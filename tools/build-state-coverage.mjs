@@ -22,8 +22,10 @@ for (const { code } of states) {
     return activity?.member_id === id && activity.status === 'verified' && Number.isInteger(activity.count);
   }).length;
   const coverage = { lawmakers: people.length, xListed: listed.length, xObserved: observed, xVerified: verified };
+  coverage.xMembers = people.filter(person => person.x?.length).length;
   if (code === 'PA') {
     coverage.xListed = paActivity.accounts.length;
+    coverage.xMembers = new Set(paActivity.accounts.filter(account => !account.excluded_reason).map(account => account.profile_url)).size;
     coverage.xObserved = paActivity.accounts.filter(account => account.latest_post_at).length;
     coverage.xVerified = paActivity.accounts.filter(account => !account.excluded_reason && account.complete_window && Number.isInteger(account.posts_30d)).length;
     coverage.bills = read('docket-expanded.json').tracked_bills.length;

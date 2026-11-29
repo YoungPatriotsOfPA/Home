@@ -81,12 +81,13 @@ async function init() {
     const byCode = new Map(states.map(state => [state.code, state]));
     const indexed = Object.values(coverageIndex);
     const recordsCount = indexed.filter(item => item.bills && item.votes).length;
+    const sourcedCount = indexed.filter(item => item.xMembers).length;
     const observedCount = indexed.filter(item => item.xObserved).length;
     const verifiedCount = indexed.filter(item => item.xVerified).length;
     if (indexed.length === states.length) {
       document.querySelector('#atlas-progress').textContent =
         recordsCount + ' of ' + states.length + ' states with bills and roll calls · ' +
-        observedCount + ' with recent X posts observed · ' + verifiedCount + ' with verified 30-day X totals';
+        sourcedCount + ' with at least one sourced X handle · ' + observedCount + ' with recent X posts observed · ' + verifiedCount + ' with verified 30-day X totals';
     }
     const shapes = new Map();
     let current = '';
@@ -111,7 +112,7 @@ async function init() {
       const explorer = explorers[state.code];
       const stateCoverage = coverageIndex[state.code];
       const hasRecords = Boolean(explorer || (stateCoverage?.bills && stateCoverage?.votes));
-      const label = explorer ? 'Full explorer' : hasRecords ? 'Roster and selected records' : 'Roster and X directory';
+      const label = explorer ? 'Pennsylvania explorer' : hasRecords ? 'Roster and selected records' : 'Roster and X directory';
       const previousShape = shapes.get(current);
       previousShape?.removeAttribute('aria-current');
       shapes.get(state.code).setAttribute('aria-current', 'true');
@@ -136,9 +137,9 @@ async function init() {
       if (stateCoverage) {
         const items = [stateCoverage.lawmakers + ' lawmakers'];
         if (hasRecords) items.push(stateCoverage.bills + ' bills', stateCoverage.votes + ' roll calls');
+        items.push(stateCoverage.xMembers + ' of ' + stateCoverage.lawmakers + ' with sourced X handles');
         if (stateCoverage.xVerified) items.push(stateCoverage.xVerified + ' verified 30-day X counts');
         else if (stateCoverage.xObserved) items.push(stateCoverage.xObserved + ' X accounts with a recent post observed');
-        else if (stateCoverage.xListed) items.push(stateCoverage.xListed + ' listed X accounts');
         resources.append(element('p', items.join(' · ')));
       }
       resources.append(primary);

@@ -220,11 +220,12 @@ async function init() {
       if (account.snapshot?.status === 'verified') account.rank = ++ranked;
     }
     const observed = data.accounts.filter(account => account.snapshot?.latest_post_url).length;
-    get('state-summary').textContent = data.people.length + ' listed lawmakers · ' + data.accounts.length +
-      ' listed X accounts' + (observed ? ' · ' + observed + ' with a recent post observed' : '');
+    const membersWithAccounts = data.people.filter(person => person.x?.length).length;
+    get('state-summary').textContent = membersWithAccounts + ' of ' + data.people.length +
+      ' listed lawmakers have a sourced X handle' + (observed ? ' · ' + observed + ' accounts with a recent post observed' : '');
     get('x-controls').hidden = !data.accounts.length;
     get('activity-method').textContent = snapshot
-      ? 'Original posts from ' + dateLabel(snapshot.window_start) + ' through ' + dateLabel(snapshot.window_end) + '. Checked ' + dateLabel(snapshot.checked_at) + '. Replies and reposts are excluded. Only accounts with a verified count are ranked. Latest observed posts come from public previews and may omit newer posts.'
+      ? 'Original posts from ' + dateLabel(snapshot.window_start) + ' through ' + dateLabel(snapshot.window_end) + '. Checked ' + dateLabel(snapshot.reviewed_at_by_state?.[code.toLowerCase()] || snapshot.checked_at) + '. Replies and reposts are excluded. Only accounts with a verified count are ranked. Latest observed posts come from public previews and may omit newer posts.'
       : '30-day timelines have yet to be verified for this state. Listed accounts are unranked.';
     if (!data.accounts.length) {
       get('activity-method').textContent = 'The sources we checked listed no individual X handles for this state.';
