@@ -9,6 +9,7 @@ import json
 from pathlib import Path
 import re
 import subprocess
+import tempfile
 import unicodedata
 from zoneinfo import ZoneInfo
 
@@ -153,41 +154,93 @@ def fetch_profile(handle, path):
         path.with_suffix(".error").write_bytes(reply.stderr)
 
 
+def write_snapshot(path, snapshot):
+    with tempfile.NamedTemporaryFile("w", dir=path.parent, delete=False) as file:
+        temp = Path(file.name)
+        try:
+            file.write(json.dumps(snapshot, ensure_ascii=False, indent=2) + "\n")
+            file.close()
+            temp.replace(path)
+        finally:
+            temp.unlink(missing_ok=True)
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("cache", type=Path, help="directory of downloaded <handle>.html files")
     parser.add_argument("--window-end", type=date.fromisoformat, required=True, help="last calendar date, Eastern time")
+    parser.add_argument("--checked-at", type=date.fromisoformat, help="actual date this batch was reviewed")
+    parser.add_argument("--state", action="append", default=[], help="state code; repeat for multiple states (PA has its own data)")
+    parser.add_argument("--merge", type=Path, help="preserve other states and evidence from a snapshot for the same window")
+    parser.add_argument("--dry-run", action="store_true", help="show coverage without fetching or writing")
     parser.add_argument("--fetch", action="store_true", help="download uncached public profile pages")
     parser.add_argument("--output", type=Path, default=ROOT / "state-directory/x-activity.json")
     args = parser.parse_args()
     start = args.window_end - timedelta(days=29)
+    checked = args.checked_at or datetime.now(EASTERN).date()
+    if checked < args.window_end:
+        parser.error("--checked-at cannot precede --window-end")
     lower = int(datetime.combine(start, time.min, EASTERN).timestamp() * 1000)
     upper = int(datetime.combine(args.window_end + timedelta(days=1), time.min, EASTERN).timestamp() * 1000)
-    accounts = roster_accounts(ROOT / "state-directory")
+    directory = ROOT / "state-directory"
+    states = {path.stem for path in directory.glob("[a-z][a-z].json")} - {"pa"}
+    wanted = {value.lower() for value in args.state} or states
+    if not wanted <= states:
+        parser.error("Unsupported state code: " + ", ".join(sorted(wanted - states)))
+    if args.state and not args.merge and args.output.resolve() == (directory / "x-activity.json").resolve() and not args.dry_run:
+        parser.error("Use --merge for a targeted update to the published file, or select a separate --output")
+    accounts = roster_accounts(directory)
+    selected = {handle: names for handle, names in accounts.items()
+                if any(state in wanted for state, _ in names)}
+    if args.dry_run:
+        print(f"{len(selected)} unique listed handles across {len(wanted)} selected states")
+        return
+    if not selected:
+        parser.error("No handles listed for these states")
+    previous = json.loads(args.merge.read_text()) if args.merge else {}
+    if previous and (previous.get("window_start"), previous.get("window_end")) != (start.isoformat(), args.window_end.isoformat()):
+        parser.error("The merge snapshot must use the same 30-day window")
+
     args.cache.mkdir(parents=True, exist_ok=True)
     if args.fetch:
         with ThreadPoolExecutor(max_workers=6) as pool:
-            for _ in pool.map(lambda handle: fetch_profile(handle, args.cache / f"{handle}.html"), accounts):
+            for _ in pool.map(lambda handle: fetch_profile(handle, args.cache / f"{handle}.html"), selected):
                 pass
 
-    results = {}
-    for handle, names in sorted(accounts.items()):
+    results = dict(previous.get("accounts", {}))
+    reviewed = dict(previous.get("reviewed_at_by_state", {}))
+    scanned = 0
+    for handle, names in sorted(selected.items()):
         path = args.cache / f"{handle}.html"
         if len(names) != 1:
             results[handle] = {"status": "identity_unverified"}
-        elif path.is_file():
-            (_, member_id), name = next(iter(names.items()))
-            results[handle] = {
-                **assess(path.read_text(errors="replace"), handle, name, lower, upper),
-                "member_id": member_id,
-            }
+            continue
+        (state, member_id), name = next(iter(names.items()))
+        if path.is_file():
+            evidence = assess(path.read_text(errors="replace"), handle, name, lower, upper)
         elif path.with_suffix(".error").is_file():
-            results[handle] = {"status": "unavailable", "member_id": next(iter(names))[1]}
+            evidence = {"status": "unavailable"}
+        else:
+            continue
+        scanned += 1
+        reviewed[state] = max(reviewed.get(state, ""), checked.isoformat())
+        prior = results.get(handle, {})
+        same_member = prior.get("member_id") == member_id
+        has_better_evidence = (prior.get("latest_post_at", "") > evidence.get("latest_post_at", "")
+                               and evidence.get("status") != "identity_unverified")
+        if same_member and (prior.get("status") == "verified" or has_better_evidence):
+            if "checked_at" not in prior and previous.get("checked_at"):
+                results[handle] = {**prior, "checked_at": previous["checked_at"]}
+            continue
+        results[handle] = {**evidence, "member_id": member_id, "checked_at": checked.isoformat()}
 
+    if not scanned:
+        parser.error("No cached profile responses. Use --fetch or choose a folder with saved responses")
     snapshot = {
         "window_start": start.isoformat(),
         "window_end": args.window_end.isoformat(),
-        "checked_at": args.window_end.isoformat(),
+        "checked_at": previous.get("checked_at", checked.isoformat()),
+        "reviewed_at_by_state": reviewed,
         "timezone": "America/New_York",
         "source": "https://x.com/",
         "method": (
@@ -197,9 +250,9 @@ def main():
         ),
         "accounts": results,
     }
-    args.output.write_text(json.dumps(snapshot, ensure_ascii=False, indent=2) + "\n")
-    print(f"{len(results)}/{len(accounts)} account results; "
-          f"{sum('latest_post_url' in account for account in results.values())} recent post links")
+    write_snapshot(args.output, snapshot)
+    print(f"{scanned}/{len(selected)} selected account responses; "
+          f"{sum('latest_post_url' in account for account in results.values())} recent post links in output")
 
 
 if __name__ == "__main__":
