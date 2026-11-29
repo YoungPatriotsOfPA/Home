@@ -256,6 +256,7 @@ async function init() {
           link('certified election results', roster.senate_source), '.');
       }
     }
+    if (roster.roster_note) source.append(' ', roster.roster_note);
     for (const vacancy of roster.vacancies || []) {
       const chamber = chamberNames[vacancy.chamber] || vacancy.chamber;
       const checked = vacancy.checked_at || roster.checked_at;
