@@ -143,7 +143,7 @@ function renderVotes(state) {
     target.append(node('p', 'Member-level roll calls have yet to be indexed for this state.'), link('Open official legislative sources', state.legislature));
     return;
   }
-  target.append(node('p', 'Selected recorded actions checked ' + dateLabel(data.checked) + '. The directory shows a vote when it can be matched to a current lawmaker.'));
+  target.append(node('p', 'Selected roll calls checked ' + dateLabel(data.checked) + '. Open the official record for the full vote details.'));
   const cards = node('div', null, 'state-record-grid');
   const people = new Map(data.people.map(person => [person.id, person]));
   for (const vote of data.votes) {
@@ -152,10 +152,12 @@ function renderVotes(state) {
     if (vote.bill_url || vote.source_url) card.append(' · ', link('Read bill', vote.bill_url || vote.url));
     const list = node('ul', null, 'state-choice-list');
     for (const [id, choice] of Object.entries(vote.choices || {})) {
-      if (people.has(id)) list.append(node('li', people.get(id).name + ' · ' + choice));
+      const person = people.get(id);
+      const former = data.historicalPeople[id];
+      if (person || former) list.append(node('li', (person?.name || former.name) + ' · ' + choice));
     }
     if (list.children.length) {
-      const details = node('details', node('summary', 'See ' + list.children.length + ' matched lawmakers'));
+      const details = node('details', node('summary', 'See ' + list.children.length + ' named votes'));
       details.append(list);
       card.append(details);
     }
@@ -202,6 +204,7 @@ async function init() {
     data.people = roster.people.sort((a, b) => a.name.localeCompare(b.name));
     data.bills = records?.bills || [];
     data.votes = records?.votes || [];
+    data.historicalPeople = records?.historical_people || {};
     data.checked = records?.checked_at;
     data.billNote = records?.bill_note;
     data.sources = records?.sources || [];
