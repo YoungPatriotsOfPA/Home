@@ -237,6 +237,8 @@ async function init() {
     source.append('Roster snapshot checked ' + dateLabel(roster.checked_at) + ' · ',
       link(code === 'NJ' ? 'New Jersey Legislature roster' : 'Open States legislator data', roster.source), '. ');
     if (code !== 'NJ') source.append('Open States supplies the base roster and listed account links. Use the official legislature for current seats and district boundaries.');
+    if (code === 'FL') source.append(' The ', link('official Florida Senate roster', 'https://www.flsenate.gov/Senators/List'),
+      ' showed nine seat changes compared with this snapshot when checked Nov 29, 2026.');
     if (code === 'OH') source.append(' The official Senate directory showed District 13 vacant when checked Nov 28, 2026.');
     const links = node('ul');
     links.append(node('li', link('Official state legislature', state.legislature)));
