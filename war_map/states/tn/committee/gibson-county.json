@@ -1,0 +1,116 @@
+{
+ "county": "Gibson County",
+ "checked_at": "2026-11-28",
+ "method": "roster",
+ "election": null,
+ "as_of": "2026-11-28",
+ "sources": [
+  {
+   "url": "https://gibsoncountytngop.com/",
+   "title": "Gibson County TN Republican Party homepage listing five officers",
+   "type": "roster",
+   "as_of": "2026-11-28",
+   "sha256": "f271854dc0f990fbf4cdc9137a35f0c40ddddafdfbdea48251fbcc1ad631cc71"
+  },
+  {
+   "url": "https://gibsoncountytngop.com/wp-content/uploads/2025/10/final-2025-county-party-bylaws-10-27-25.pdf",
+   "title": "County party posted 2025 bylaws PDF, labelled final in link but proposed in homepage text",
+   "type": "rules",
+   "as_of": "2026-11-28",
+   "sha256": "5f27cadae56b7ebf4c4610b9afc351c8d8c254160a8d0fd0535149e4511f8344"
+  },
+  {
+   "url": "https://tngop.org/tngop-bylaws-",
+   "title": "Tennessee Republican Party bylaws, amended August 8, 2026, Article VIII",
+   "type": "rules",
+   "as_of": "2026-11-28"
+  },
+  {
+   "url": "https://tngop.org/state-executive-committee",
+   "title": "Tennessee Republican Party current State Executive Committee roster: Ryan Ellegood and Tess Robbins, District 24",
+   "type": "roster",
+   "as_of": "2026-11-28",
+   "checked_at": "2026-11-28"
+  },
+  {
+   "url": "https://wapp.capitol.tn.gov/apps/LegislatorInfo/member?district=S24&ga=114",
+   "title": "Tennessee General Assembly 114th General Assembly Senate District 24 member page, listing Gibson County",
+   "type": "district_allocation",
+   "as_of": "2026-11-28",
+   "checked_at": "2026-11-28"
+  }
+ ],
+ "precincts": [
+  {
+   "name": "Listed county officers",
+   "seats": [
+    {
+     "seat": "Chair",
+     "status": "filled",
+     "holder": "Bob Moore",
+     "source_url": "https://gibsoncountytngop.com/",
+     "source_checked_at": "2026-11-28"
+    },
+    {
+     "seat": "Vice Chair",
+     "status": "filled",
+     "holder": "Alicia Owens",
+     "source_url": "https://gibsoncountytngop.com/",
+     "source_checked_at": "2026-11-28"
+    },
+    {
+     "seat": "Secretary",
+     "status": "filled",
+     "holder": "Kristian Harrison",
+     "source_url": "https://gibsoncountytngop.com/",
+     "source_checked_at": "2026-11-28"
+    },
+    {
+     "seat": "Treasurer",
+     "status": "filled",
+     "holder": "Kathy Adkisson",
+     "source_url": "https://gibsoncountytngop.com/",
+     "source_checked_at": "2026-11-28"
+    },
+    {
+     "seat": "Vice Treasurer",
+     "status": "filled",
+     "holder": "Larry Overcast",
+     "source_url": "https://gibsoncountytngop.com/",
+     "source_checked_at": "2026-11-28"
+    },
+    {
+    "seat": "State Executive Committee member, District 24 (position 1)",
+     "status": "filled",
+     "holder": "Ryan Ellegood",
+     "source_url": "https://tngop.org/state-executive-committee",
+     "source_checked_at": "2026-11-28"
+    },
+    {
+    "seat": "State Executive Committee member, District 24 (position 2)",
+     "status": "filled",
+     "holder": "Tess Robbins",
+     "source_url": "https://tngop.org/state-executive-committee",
+     "source_checked_at": "2026-11-28"
+    },
+    {
+     "seat": "Immediate past county chair",
+     "status": "unknown",
+     "source_url": "https://tngop.org/tngop-bylaws-",
+     "source_checked_at": "2026-11-28"
+    }
+   ]
+  }
+ ],
+ "totals": {
+  "precincts": 1,
+  "seats": 8,
+  "filled": 7,
+  "empty": 0,
+  "empty_no_filer": 0,
+  "unknown": 1
+ },
+ "coverage": "partial",
+ "coverage_note": "The county party names five officers, and the state party names both District 24 SEC members; the General Assembly lists Gibson County in that district. The state bylaws also establish an immediate past chair role, whose occupant is unknown. The county homepage calls its posted 2025 bylaws proposed, so additional approved roles, conditional club representation, full CEC capacity and vacancies remain unverified.",
+ "notes": "The five county officers are named on the undated county party homepage checked November 28, 2026. The current Tennessee Republican Party SEC roster names Ryan Ellegood and Tess Robbins for District 24, which the current General Assembly member page lists as representing Gibson County. Article VIII §3 of the state bylaws includes SEC members representing the county and the immediate past county chair as CEC members. No current past chair name was verified. The county site labels its linked 2025 bylaws proposed despite the PDF filename saying final, so that PDF does not establish complete capacity or rule approval. Federated women and Young Republicans representation depends on a qualifying club or state-chair appointment; neither was established for Gibson. These eight roles are a partial inventory, not a vacancy count."
+}

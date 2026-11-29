@@ -1,0 +1,212 @@
+{
+  "county": "Southeastern Connecticut Planning Region",
+  "checked_at": "2026-11-28",
+  "method": "roster",
+  "election": "2026–2028 Connecticut Republican town committee term",
+  "as_of": "2026-11-28",
+  "seats_per_precinct": null,
+  "sources": [
+    {
+      "url": "https://www.prestonct.gov/337/Republican-Town-Committee",
+      "title": "Town of Preston Republican Town Committee current public member list (17 names)",
+      "type": "roster",
+      "as_of": "2026-11-28"
+    },
+    {
+      "url": "https://portal.ct.gov/-/media/opm/igpp/municipal-directories/municipalities-planning-region-cog.pdf",
+      "title": "Connecticut Office of Policy and Management municipality-to-planning-region directory (Preston in Southeastern region)",
+      "type": "directory",
+      "as_of": "2026-11-28"
+    },
+    {
+      "url": "https://www.lisbonct.gov/208/Lisbon-Republican-Town-Committee",
+      "title": "Town of Lisbon Republican Town Committee public member list; 23 conservatively distinct people",
+      "type": "roster",
+      "as_of": "2026-11-28",
+      "sha256": "6d38656f593affacef160a9d1b7854cdbc1820a4f01dd3bc56229505db672196"
+    }
+  ],
+  "precincts": [
+    {
+      "name": "Preston Republican Town Committee",
+      "seats": [
+        {
+          "seat": "Listed member 1",
+          "status": "filled"
+        },
+        {
+          "seat": "Listed member 2",
+          "status": "filled"
+        },
+        {
+          "seat": "Listed member 3",
+          "status": "filled"
+        },
+        {
+          "seat": "Listed member 4",
+          "status": "filled"
+        },
+        {
+          "seat": "Listed member 5",
+          "status": "filled"
+        },
+        {
+          "seat": "Listed member 6",
+          "status": "filled"
+        },
+        {
+          "seat": "Listed member 7",
+          "status": "filled"
+        },
+        {
+          "seat": "Listed member 8",
+          "status": "filled"
+        },
+        {
+          "seat": "Listed member 9",
+          "status": "filled"
+        },
+        {
+          "seat": "Listed member 10",
+          "status": "filled"
+        },
+        {
+          "seat": "Listed member 11",
+          "status": "filled"
+        },
+        {
+          "seat": "Listed member 12",
+          "status": "filled"
+        },
+        {
+          "seat": "Listed member 13",
+          "status": "filled"
+        },
+        {
+          "seat": "Listed member 14",
+          "status": "filled"
+        },
+        {
+          "seat": "Listed member 15",
+          "status": "filled"
+        },
+        {
+          "seat": "Listed member 16",
+          "status": "filled"
+        },
+        {
+          "seat": "Listed member 17",
+          "status": "filled"
+        }
+      ]
+    },
+    {
+      "name": "Lisbon Republican Town Committee",
+      "seats": [
+        {
+          "seat": "Listed member 1",
+          "status": "filled"
+        },
+        {
+          "seat": "Listed member 2",
+          "status": "filled"
+        },
+        {
+          "seat": "Listed member 3",
+          "status": "filled"
+        },
+        {
+          "seat": "Listed member 4",
+          "status": "filled"
+        },
+        {
+          "seat": "Listed member 5",
+          "status": "filled"
+        },
+        {
+          "seat": "Listed member 6",
+          "status": "filled"
+        },
+        {
+          "seat": "Listed member 7",
+          "status": "filled"
+        },
+        {
+          "seat": "Listed member 8",
+          "status": "filled"
+        },
+        {
+          "seat": "Listed member 9",
+          "status": "filled"
+        },
+        {
+          "seat": "Listed member 10",
+          "status": "filled"
+        },
+        {
+          "seat": "Listed member 11",
+          "status": "filled"
+        },
+        {
+          "seat": "Listed member 12",
+          "status": "filled"
+        },
+        {
+          "seat": "Listed member 13",
+          "status": "filled"
+        },
+        {
+          "seat": "Listed member 14",
+          "status": "filled"
+        },
+        {
+          "seat": "Listed member 15",
+          "status": "filled"
+        },
+        {
+          "seat": "Listed member 16",
+          "status": "filled"
+        },
+        {
+          "seat": "Listed member 17",
+          "status": "filled"
+        },
+        {
+          "seat": "Listed member 18",
+          "status": "filled"
+        },
+        {
+          "seat": "Listed member 19",
+          "status": "filled"
+        },
+        {
+          "seat": "Listed member 20",
+          "status": "filled"
+        },
+        {
+          "seat": "Listed member 21",
+          "status": "filled"
+        },
+        {
+          "seat": "Listed member 22",
+          "status": "filled"
+        },
+        {
+          "seat": "Listed member 23",
+          "status": "filled"
+        }
+      ]
+    }
+  ],
+  "totals": {
+    "precincts": 2,
+    "seats": 40,
+    "filled": 40,
+    "empty": 0,
+    "empty_no_filer": 0,
+    "unknown": 0
+  },
+  "coverage": "partial",
+  "coverage_note": "The Preston municipal page lists 17 members, and Lisbon lists at least 23 distinct members. Neither page establishes its authorized seat count or vacancies. Other Southeastern Connecticut committees are not enumerated.",
+  "notes": "The live municipal rosters were checked November 28, 2026. Lisbon lists 26 rows: Karen Barber and Brandi Larkin each appear twice, and Robert Browne may be the same person as Robert T. Browne Sr. Only 23 conservatively distinct Lisbon people are counted. The page is undated, so it does not prove current authorized capacity or any vacancy; no names are stored in the public seat array."
+}

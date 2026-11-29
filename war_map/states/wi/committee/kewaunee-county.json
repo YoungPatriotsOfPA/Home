@@ -1,0 +1,179 @@
+{
+  "county": "Kewaunee County",
+  "checked_at": "2026-11-28",
+  "method": "seat_allocation",
+  "election": "2026 Wisconsin county party committee cycle; membership unverified",
+  "as_of": "2026-07-01",
+  "sources": [
+    {
+      "url": "https://docs.legis.wisconsin.gov/statutes/statutes/8/17",
+      "title": "Wisconsin Statutes § 8.17(1)(b), (5): one party representative per statutory election district",
+      "type": "rules",
+      "as_of": "2026-11-28"
+    },
+    {
+      "url": "https://docs.legis.wisconsin.gov/statutes/statutes/990/01/29",
+      "title": "Wisconsin Statutes § 990.01(29): population means the latest federal regular or special census",
+      "type": "rules",
+      "as_of": "2026-11-28"
+    },
+    {
+      "url": "https://doa.wi.gov/DIR/Final_Ests_MCD_2026.xlsx",
+      "title": "Wisconsin Department of Administration official 2026 minor civil divisions, with 2020 Census populations",
+      "type": "district_allocation",
+      "as_of": "2026-11-28",
+      "sha256": "9ca8d6282e927708f5018412422729f465fb3d7d69ea9da45cc88ae725b5cbac"
+    },
+    {
+      "url": "https://services1.arcgis.com/FDsAtKBk8Hy4cAH0/ArcGIS/rest/services/WI_Municipal_Wards_January/FeatureServer/0",
+      "title": "Wisconsin Legislative Technology Services Bureau January 2026 municipal wards, county-clerk submissions",
+      "type": "district_allocation",
+      "as_of": "2026-11-28"
+    },
+    {
+      "url": "https://services1.arcgis.com/FDsAtKBk8Hy4cAH0/ArcGIS/rest/services/WI_Municipal_Wards_July/FeatureServer/0",
+      "title": "Wisconsin Legislative Technology Services Bureau July 2026 municipal wards, county-clerk submissions",
+      "type": "district_allocation",
+      "as_of": "2026-11-28"
+    }
+  ],
+  "precincts": [
+    {
+      "name": "Town of Ahnapee",
+      "seats": [
+        {
+          "seat": "Election-district committeeman or committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Town of Carlton",
+      "seats": [
+        {
+          "seat": "Election-district committeeman or committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Town of Casco",
+      "seats": [
+        {
+          "seat": "Election-district committeeman or committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Town of Franklin",
+      "seats": [
+        {
+          "seat": "Election-district committeeman or committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Town of Lincoln",
+      "seats": [
+        {
+          "seat": "Election-district committeeman or committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Town of Luxemburg",
+      "seats": [
+        {
+          "seat": "Election-district committeeman or committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Town of Montpelier",
+      "seats": [
+        {
+          "seat": "Election-district committeeman or committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Town of Pierce",
+      "seats": [
+        {
+          "seat": "Election-district committeeman or committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Town of Red River",
+      "seats": [
+        {
+          "seat": "Election-district committeeman or committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Town of West Kewaunee",
+      "seats": [
+        {
+          "seat": "Election-district committeeman or committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Village of Casco",
+      "seats": [
+        {
+          "seat": "Election-district committeeman or committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Village of Luxemburg",
+      "seats": [
+        {
+          "seat": "Election-district committeeman or committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "City of Algoma",
+      "seats": [
+        {
+          "seat": "Election-district committeeman or committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "City of Kewaunee",
+      "seats": [
+        {
+          "seat": "Election-district committeeman or committeewoman",
+          "status": "unknown"
+        }
+      ]
+    }
+  ],
+  "totals": {
+    "precincts": 14,
+    "seats": 14,
+    "filled": 0,
+    "empty": 0,
+    "empty_no_filer": 0,
+    "unknown": 14
+  },
+  "coverage": "full",
+  "coverage_note": "All 14 statutory election districts are listed from the official municipality table and matching January and July 2026 clerk-submitted ward snapshots. Every 2020 Census municipality population is at most 7,500. Current members and vacancies are unverified.",
+  "notes": "Wis. Stat. § 8.17(1)(b) assigns one party committee representative per town, village, or city unless its population exceeds 7,500. The 2020 Census count is used under Wis. Stat. § 990.01(29). Both 2026 LTSB ward snapshots list the same municipalities as the 2026 Department of Administration table, with no multi-county municipality in this county. The snapshots bracket the April 15 district reference date. This inventory uses no county committee election return or appointment roster. Officer roles are separate and are not double-counted. Occupancy and vacancy are not inferred from the district inventory."
+}

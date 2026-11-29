@@ -1,0 +1,772 @@
+{
+  "county": "Allegany County",
+  "checked_at": "2026-11-28",
+  "method": "roster",
+  "election": "County GOP district roster observed November 28, 2026; publication date unstated",
+  "as_of": "2026-11-28",
+  "seats_per_precinct": 2,
+  "sources": [
+    {
+      "url": "https://publicreporting.elections.ny.gov/CountyBoardRoster/CountyBoardRoster",
+      "title": "New York State Board of Elections county board directory; contact directory only, not county committee seat evidence",
+      "type": "directory",
+      "as_of": "2026-11-28"
+    },
+    {
+      "url": "https://www.nysenate.gov/legislation/laws/ELN/2-104",
+      "title": "New York Election Law \u00a72-104: at least two county committee members per election district",
+      "type": "rules",
+      "as_of": "2026-11-28"
+    },
+    {
+      "url": "https://services6.arcgis.com/EbVsqZ18sv1kVJ3k/ArcGIS/rest/services/NYS_Elections_Districts_and_Polling_Locations/FeatureServer/4",
+      "title": "NYS election-district GIS layer; district data described as of June 12, 2025",
+      "type": "seat_allocation",
+      "as_of": "2025-06-12",
+      "sha256": "26c6c1a6c759a513f4c8062d7efb7b855f9c8e825556922b58fdb932ca45cc0a"
+    },
+    {
+      "url": "https://www.alleganycogop.com/officers-committees",
+      "title": "Allegany County GOP Committees By District live roster: 68 members mapped, two Caneadea and one Alfred 3 name unassigned; normalized roster SHA-256 pinned in importer",
+      "type": "roster",
+      "as_of": "2026-11-28",
+      "sha256": "f409522fbe959507c652de1edc3b375c6d1aed56b64b384e55fde0b197a2c28e"
+    },
+    {
+      "url": "https://www.alleganyco.gov/wp-content/uploads/2024ElectionDistricts.pdf",
+      "title": "Allegany County BOE election-district map, produced February 9, 2024: 38 labeled districts, Alfred 1 and 2 only",
+      "type": "district_allocation",
+      "as_of": "2024-02-09"
+    },
+    {
+      "url": "https://www.alleganyco.gov/wp-content/uploads/2026-Poll-Site-Locations.pdf",
+      "title": "Allegany County BOE November 2026 poll-site notice: Caneadea Districts 1 and 2; Alfred Districts 1 and 2",
+      "type": "election_districts",
+      "as_of": "2026-11-03"
+    }
+  ],
+  "precincts": [
+    {
+      "name": "Alfred 1",
+      "seats": [
+        {
+          "seat": "Minimum member 1",
+          "status": "filled",
+          "holder": "William M. Hall",
+          "source_url": "https://www.alleganycogop.com/officers-committees",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Minimum member 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Alfred 2",
+      "seats": [
+        {
+          "seat": "Minimum member 1",
+          "status": "filled",
+          "holder": "Brent Reynolds",
+          "source_url": "https://www.alleganycogop.com/officers-committees",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Minimum member 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Allen 1",
+      "seats": [
+        {
+          "seat": "Minimum member 1",
+          "status": "filled",
+          "holder": "Erica Torrey",
+          "source_url": "https://www.alleganycogop.com/officers-committees",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Minimum member 2",
+          "status": "filled",
+          "holder": "Pamela Pastorius",
+          "source_url": "https://www.alleganycogop.com/officers-committees",
+          "source_checked_at": "2026-11-28"
+        }
+      ]
+    },
+    {
+      "name": "Alma 1",
+      "seats": [
+        {
+          "seat": "Minimum member 1",
+          "status": "filled",
+          "holder": "Ronald Staedt",
+          "source_url": "https://www.alleganycogop.com/officers-committees",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Minimum member 2",
+          "status": "filled",
+          "holder": "Michelle Dunbar",
+          "source_url": "https://www.alleganycogop.com/officers-committees",
+          "source_checked_at": "2026-11-28"
+        }
+      ]
+    },
+    {
+      "name": "Almond 1",
+      "seats": [
+        {
+          "seat": "Minimum member 1",
+          "status": "filled",
+          "holder": "Nathan Woodruff",
+          "source_url": "https://www.alleganycogop.com/officers-committees",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Minimum member 2",
+          "status": "filled",
+          "holder": "Timothy Koegel",
+          "source_url": "https://www.alleganycogop.com/officers-committees",
+          "source_checked_at": "2026-11-28"
+        }
+      ]
+    },
+    {
+      "name": "Amity 1",
+      "seats": [
+        {
+          "seat": "Minimum member 1",
+          "status": "filled",
+          "holder": "Dana Hand",
+          "source_url": "https://www.alleganycogop.com/officers-committees",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Minimum member 2",
+          "status": "filled",
+          "holder": "Jonas Willson",
+          "source_url": "https://www.alleganycogop.com/officers-committees",
+          "source_checked_at": "2026-11-28"
+        }
+      ]
+    },
+    {
+      "name": "Amity 2",
+      "seats": [
+        {
+          "seat": "Minimum member 1",
+          "status": "filled",
+          "holder": "Max Gilluly",
+          "source_url": "https://www.alleganycogop.com/officers-committees",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Minimum member 2",
+          "status": "filled",
+          "holder": "D. Mike Healy",
+          "source_url": "https://www.alleganycogop.com/officers-committees",
+          "source_checked_at": "2026-11-28"
+        }
+      ]
+    },
+    {
+      "name": "Andover 1",
+      "seats": [
+        {
+          "seat": "Minimum member 1",
+          "status": "filled",
+          "holder": "Kevin LaForge",
+          "source_url": "https://www.alleganycogop.com/officers-committees",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Minimum member 2",
+          "status": "filled",
+          "holder": "Virginia LaForge",
+          "source_url": "https://www.alleganycogop.com/officers-committees",
+          "source_checked_at": "2026-11-28"
+        }
+      ]
+    },
+    {
+      "name": "Andover 2",
+      "seats": [
+        {
+          "seat": "Minimum member 1",
+          "status": "filled",
+          "holder": "Joseph Kent",
+          "source_url": "https://www.alleganycogop.com/officers-committees",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Minimum member 2",
+          "status": "filled",
+          "holder": "Amanda Joyce Phelps",
+          "source_url": "https://www.alleganycogop.com/officers-committees",
+          "source_checked_at": "2026-11-28"
+        }
+      ]
+    },
+    {
+      "name": "Angelica 1",
+      "seats": [
+        {
+          "seat": "Minimum member 1",
+          "status": "filled",
+          "holder": "Robert Jones",
+          "source_url": "https://www.alleganycogop.com/officers-committees",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Minimum member 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Angelica 2",
+      "seats": [
+        {
+          "seat": "Minimum member 1",
+          "status": "filled",
+          "holder": "Kevin \"Fred\" Demick",
+          "source_url": "https://www.alleganycogop.com/officers-committees",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Minimum member 2",
+          "status": "filled",
+          "holder": "Girard Kelly",
+          "source_url": "https://www.alleganycogop.com/officers-committees",
+          "source_checked_at": "2026-11-28"
+        }
+      ]
+    },
+    {
+      "name": "Belfast 1",
+      "seats": [
+        {
+          "seat": "Minimum member 1",
+          "status": "filled",
+          "holder": "Joe Foley",
+          "source_url": "https://www.alleganycogop.com/officers-committees",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Minimum member 2",
+          "status": "filled",
+          "holder": "Ann M. Guilford",
+          "source_url": "https://www.alleganycogop.com/officers-committees",
+          "source_checked_at": "2026-11-28"
+        }
+      ]
+    },
+    {
+      "name": "Birdsall 1",
+      "seats": [
+        {
+          "seat": "Minimum member 1",
+          "status": "filled",
+          "holder": "Thomas Shultz",
+          "source_url": "https://www.alleganycogop.com/officers-committees",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Minimum member 2",
+          "status": "filled",
+          "holder": "Patricia Shultz",
+          "source_url": "https://www.alleganycogop.com/officers-committees",
+          "source_checked_at": "2026-11-28"
+        }
+      ]
+    },
+    {
+      "name": "Bolivar 1",
+      "seats": [
+        {
+          "seat": "Minimum member 1",
+          "status": "filled",
+          "holder": "Lisa Morris",
+          "source_url": "https://www.alleganycogop.com/officers-committees",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Minimum member 2",
+          "status": "filled",
+          "holder": "Louis R. Mead",
+          "source_url": "https://www.alleganycogop.com/officers-committees",
+          "source_checked_at": "2026-11-28"
+        }
+      ]
+    },
+    {
+      "name": "Burns 1",
+      "seats": [
+        {
+          "seat": "Minimum member 1",
+          "status": "filled",
+          "holder": "Louise Molyneux",
+          "source_url": "https://www.alleganycogop.com/officers-committees",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Minimum member 2",
+          "status": "filled",
+          "holder": "Karen Thompson",
+          "source_url": "https://www.alleganycogop.com/officers-committees",
+          "source_checked_at": "2026-11-28"
+        }
+      ]
+    },
+    {
+      "name": "Caneadea 1",
+      "seats": [
+        {
+          "seat": "Minimum member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Minimum member 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Caneadea 2",
+      "seats": [
+        {
+          "seat": "Minimum member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Minimum member 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Centerville 1",
+      "seats": [
+        {
+          "seat": "Minimum member 1",
+          "status": "filled",
+          "holder": "Kaleb Armison",
+          "source_url": "https://www.alleganycogop.com/officers-committees",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Minimum member 2",
+          "status": "filled",
+          "holder": "Jeremy Hatch",
+          "source_url": "https://www.alleganycogop.com/officers-committees",
+          "source_checked_at": "2026-11-28"
+        }
+      ]
+    },
+    {
+      "name": "Clarksville 1",
+      "seats": [
+        {
+          "seat": "Minimum member 1",
+          "status": "filled",
+          "holder": "Ron Truax",
+          "source_url": "https://www.alleganycogop.com/officers-committees",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Minimum member 2",
+          "status": "filled",
+          "holder": "Julie Jones",
+          "source_url": "https://www.alleganycogop.com/officers-committees",
+          "source_checked_at": "2026-11-28"
+        }
+      ]
+    },
+    {
+      "name": "Cuba 1",
+      "seats": [
+        {
+          "seat": "Minimum member 1",
+          "status": "filled",
+          "holder": "Lee A. James",
+          "source_url": "https://www.alleganycogop.com/officers-committees",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Minimum member 2",
+          "status": "filled",
+          "holder": "James Barnes",
+          "source_url": "https://www.alleganycogop.com/officers-committees",
+          "source_checked_at": "2026-11-28"
+        }
+      ]
+    },
+    {
+      "name": "Cuba 2",
+      "seats": [
+        {
+          "seat": "Minimum member 1",
+          "status": "filled",
+          "holder": "David A Decker",
+          "source_url": "https://www.alleganycogop.com/officers-committees",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Minimum member 2",
+          "status": "filled",
+          "holder": "Richard A Hall",
+          "source_url": "https://www.alleganycogop.com/officers-committees",
+          "source_checked_at": "2026-11-28"
+        }
+      ]
+    },
+    {
+      "name": "Friendship 1",
+      "seats": [
+        {
+          "seat": "Minimum member 1",
+          "status": "filled",
+          "holder": "Linda Mascho",
+          "source_url": "https://www.alleganycogop.com/officers-committees",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Minimum member 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Genesee 1",
+      "seats": [
+        {
+          "seat": "Minimum member 1",
+          "status": "filled",
+          "holder": "Karen Reynolds",
+          "source_url": "https://www.alleganycogop.com/officers-committees",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Minimum member 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Granger 1",
+      "seats": [
+        {
+          "seat": "Minimum member 1",
+          "status": "filled",
+          "holder": "Rod Bennett",
+          "source_url": "https://www.alleganycogop.com/officers-committees",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Minimum member 2",
+          "status": "filled",
+          "holder": "Tim Voss",
+          "source_url": "https://www.alleganycogop.com/officers-committees",
+          "source_checked_at": "2026-11-28"
+        }
+      ]
+    },
+    {
+      "name": "Grove 1",
+      "seats": [
+        {
+          "seat": "Minimum member 1",
+          "status": "filled",
+          "holder": "W. Brook Harris",
+          "source_url": "https://www.alleganycogop.com/officers-committees",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Minimum member 2",
+          "status": "filled",
+          "holder": "Peter J. Degnan",
+          "source_url": "https://www.alleganycogop.com/officers-committees",
+          "source_checked_at": "2026-11-28"
+        }
+      ]
+    },
+    {
+      "name": "Hume 1",
+      "seats": [
+        {
+          "seat": "Minimum member 1",
+          "status": "filled",
+          "holder": "Christopher Austin",
+          "source_url": "https://www.alleganycogop.com/officers-committees",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Minimum member 2",
+          "status": "filled",
+          "holder": "Darlene Mason",
+          "source_url": "https://www.alleganycogop.com/officers-committees",
+          "source_checked_at": "2026-11-28"
+        }
+      ]
+    },
+    {
+      "name": "Independence 1",
+      "seats": [
+        {
+          "seat": "Minimum member 1",
+          "status": "filled",
+          "holder": "Kim Howe",
+          "source_url": "https://www.alleganycogop.com/officers-committees",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Minimum member 2",
+          "status": "filled",
+          "holder": "William Meunier",
+          "source_url": "https://www.alleganycogop.com/officers-committees",
+          "source_checked_at": "2026-11-28"
+        }
+      ]
+    },
+    {
+      "name": "New Hudson 1",
+      "seats": [
+        {
+          "seat": "Minimum member 1",
+          "status": "filled",
+          "holder": "Ronald C Perry",
+          "source_url": "https://www.alleganycogop.com/officers-committees",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Minimum member 2",
+          "status": "filled",
+          "holder": "Chris Santangelo",
+          "source_url": "https://www.alleganycogop.com/officers-committees",
+          "source_checked_at": "2026-11-28"
+        }
+      ]
+    },
+    {
+      "name": "Rushford 1",
+      "seats": [
+        {
+          "seat": "Minimum member 1",
+          "status": "filled",
+          "holder": "Deborah Aumick",
+          "source_url": "https://www.alleganycogop.com/officers-committees",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Minimum member 2",
+          "status": "filled",
+          "holder": "Frank Scott",
+          "source_url": "https://www.alleganycogop.com/officers-committees",
+          "source_checked_at": "2026-11-28"
+        }
+      ]
+    },
+    {
+      "name": "Scio 1",
+      "seats": [
+        {
+          "seat": "Minimum member 1",
+          "status": "filled",
+          "holder": "Meghan Washer",
+          "source_url": "https://www.alleganycogop.com/officers-committees",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Minimum member 2",
+          "status": "filled",
+          "holder": "Debra Root",
+          "source_url": "https://www.alleganycogop.com/officers-committees",
+          "source_checked_at": "2026-11-28"
+        }
+      ]
+    },
+    {
+      "name": "Ward 1",
+      "seats": [
+        {
+          "seat": "Minimum member 1",
+          "status": "filled",
+          "holder": "Joe Budinger",
+          "source_url": "https://www.alleganycogop.com/officers-committees",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Minimum member 2",
+          "status": "filled",
+          "holder": "Rita Budinger",
+          "source_url": "https://www.alleganycogop.com/officers-committees",
+          "source_checked_at": "2026-11-28"
+        }
+      ]
+    },
+    {
+      "name": "Wellsville 1",
+      "seats": [
+        {
+          "seat": "Minimum member 1",
+          "status": "filled",
+          "holder": "Danielle Osgood",
+          "source_url": "https://www.alleganycogop.com/officers-committees",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Minimum member 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Wellsville 2",
+      "seats": [
+        {
+          "seat": "Minimum member 1",
+          "status": "filled",
+          "holder": "Jeffrey Monroe",
+          "source_url": "https://www.alleganycogop.com/officers-committees",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Minimum member 2",
+          "status": "filled",
+          "holder": "Jered Heaney",
+          "source_url": "https://www.alleganycogop.com/officers-committees",
+          "source_checked_at": "2026-11-28"
+        }
+      ]
+    },
+    {
+      "name": "Wellsville 3",
+      "seats": [
+        {
+          "seat": "Minimum member 1",
+          "status": "filled",
+          "holder": "Tammy Christman",
+          "source_url": "https://www.alleganycogop.com/officers-committees",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Minimum member 2",
+          "status": "filled",
+          "holder": "Mike Roeske",
+          "source_url": "https://www.alleganycogop.com/officers-committees",
+          "source_checked_at": "2026-11-28"
+        }
+      ]
+    },
+    {
+      "name": "Wellsville 4",
+      "seats": [
+        {
+          "seat": "Minimum member 1",
+          "status": "filled",
+          "holder": "Patricia Graves",
+          "source_url": "https://www.alleganycogop.com/officers-committees",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Minimum member 2",
+          "status": "filled",
+          "holder": "Jessica Lynch",
+          "source_url": "https://www.alleganycogop.com/officers-committees",
+          "source_checked_at": "2026-11-28"
+        }
+      ]
+    },
+    {
+      "name": "Wellsville 5",
+      "seats": [
+        {
+          "seat": "Minimum member 1",
+          "status": "filled",
+          "holder": "Robert Christmas",
+          "source_url": "https://www.alleganycogop.com/officers-committees",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Minimum member 2",
+          "status": "filled",
+          "holder": "Michael Finn",
+          "source_url": "https://www.alleganycogop.com/officers-committees",
+          "source_checked_at": "2026-11-28"
+        }
+      ]
+    },
+    {
+      "name": "West Almond 1",
+      "seats": [
+        {
+          "seat": "Minimum member 1",
+          "status": "filled",
+          "holder": "Jenna Kelly",
+          "source_url": "https://www.alleganycogop.com/officers-committees",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Minimum member 2",
+          "status": "filled",
+          "holder": "Trevor Burt",
+          "source_url": "https://www.alleganycogop.com/officers-committees",
+          "source_checked_at": "2026-11-28"
+        }
+      ]
+    },
+    {
+      "name": "Willing 1",
+      "seats": [
+        {
+          "seat": "Minimum member 1",
+          "status": "filled",
+          "holder": "Linda Fanton",
+          "source_url": "https://www.alleganycogop.com/officers-committees",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Minimum member 2",
+          "status": "filled",
+          "holder": "Dwight Fanton",
+          "source_url": "https://www.alleganycogop.com/officers-committees",
+          "source_checked_at": "2026-11-28"
+        }
+      ]
+    },
+    {
+      "name": "Wirt 1",
+      "seats": [
+        {
+          "seat": "Minimum member 1",
+          "status": "filled",
+          "holder": "Lea Dorrett",
+          "source_url": "https://www.alleganycogop.com/officers-committees",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Minimum member 2",
+          "status": "filled",
+          "holder": "Larry Bedow",
+          "source_url": "https://www.alleganycogop.com/officers-committees",
+          "source_checked_at": "2026-11-28"
+        }
+      ]
+    }
+  ],
+  "totals": {
+    "precincts": 39,
+    "seats": 78,
+    "filled": 68,
+    "empty": 0,
+    "empty_no_filer": 0,
+    "unknown": 10
+  },
+  "coverage": "partial",
+  "coverage_note": "Sixty-eight named party-listed members match districts on the BOE 2024 map. The BOE 2026 polling notice adds Caneadea 2, but two party-listed Caneadea members are not assigned to District 1 or 2. The party page also lists Alfred 3, absent from the BOE 2024 map and 2026 polling notice. Ten of 78 minimum positions remain unknown; party-authorized extra seats remain unverified. This is a partial inventory, not a vacancy count.",
+  "notes": "The Allegany County GOP live Committees By District page, observed November 28, 2026, names 68 people matched to the BOE 2024 district map. The BOE 2026 poll-site notice explicitly lists Caneadea Districts 1 and 2, superseding the older one-district Caneadea map. The party page names David Pullen and Nancy Jo Pullen for Caneadea without a district number; they are not assigned to either precinct seat. One party spelling is Candeadea. The party page is undated and labels an additional Alfred 3 member, Matthew Snyder, although the 2026 county notice says Alfred Districts 1 and 2 only; that name is unassigned. The page lists five district chairs separately, not counted as precinct seats without district assignments. Ten of 78 current known minimum positions remain occupancy-unknown. New York Election Law \u00a72-104 permits extra party seats, and no current party-specific maximum or complete current district list was verified; county coverage remains partial. The named roster is a page observation, not a dated election certification or a guarantee against later changes."
+}

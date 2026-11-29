@@ -1,0 +1,2008 @@
+{
+  "county": "Cumberland",
+  "checked_at": "2026-11-28",
+  "method": "election_results",
+  "election": "May 19, 2026 General Primary",
+  "as_of": "2026-06-16",
+  "seats_per_precinct": 2,
+  "sources": [
+    {
+      "url": "https://records.ccpa.net/Weblink_Public/ElectronicFile.aspx?docid=1897331&dbid=7&repo=County-of-Cumberland-8",
+      "title": "Cumberland County 2026 General Primary, Summary Results - Republican (with write-ins), Election Results Archive",
+      "type": "results",
+      "as_of": "2026-06-16"
+    },
+    {
+      "url": "https://records.ccpa.net/Weblink_Public/ElectronicFile.aspx?docid=1897329&dbid=7&repo=County-of-Cumberland-8",
+      "title": "Cumberland County 2026 General Primary, Precinct Report - Republican",
+      "type": "results",
+      "as_of": "2026-06-16"
+    },
+    {
+      "url": "https://www.cumberlandcountypa.gov/3135/Election-Results",
+      "title": "Cumberland County Election Results page (links to the Election Results Archive)",
+      "type": "results",
+      "as_of": "2026-11-24"
+    },
+    {
+      "url": "https://records.ccpa.net/Weblink_Public/ElectronicFile.aspx?docid=1897331&dbid=7&repo=County-of-Cumberland-8",
+      "title": "Official results export, used for holder names (results.pdf)",
+      "type": "results",
+      "as_of": "2026-06-16",
+      "sha256": "4113f60e52424bf1c4ba2c62dc8d3bbdf3e9f3f2015d2b94f9399149190d617d"
+    },
+    {
+      "url": "https://gopccpa.org/about/",
+      "title": "Cumberland County Republican Committee About page: undated Open Committee Positions list and 118 precincts/up to 236 seats; the open list conflicts with some June 2026 official results, so it is not used for seat status",
+      "type": "source_directory",
+      "as_of": "2026-11-28"
+    },
+    {
+      "url": "https://gopccpa.org/wp-content/uploads/2026/02/2.9.26_CCRC_Newsletter_sized.pdf",
+      "title": "Cumberland County Republican Committee newsletter, February 9, 2026: committee people elected for four years at May 19, 2026 primary",
+      "type": "rules",
+      "as_of": "2026-02-09"
+    },
+    {
+      "url": "https://www.cumberlandcountypa.gov/DocumentCenter/View/52876/Nomination-Petition-Instructions?bidId=",
+      "title": "Cumberland County 2026 nomination-petition instructions: ten signatures for committee offices",
+      "type": "rules",
+      "as_of": "2026-11-28",
+      "sha256": "a31926dd629984aad5ba9bd8209e0deb65879bcd0f277ebafeead1c95ebdec0b"
+    },
+    {
+      "url": "https://gopccpa.org/wp-content/uploads/2024/09/2022-02-08_ccrc_bylaws.pdf",
+      "title": "Cumberland GOP bylaws Rule 1 §3: write-in members need the petition-signature number of votes",
+      "type": "rules",
+      "as_of": "2022-02-08",
+      "sha256": "f3a6b2028067e371f012660b5754aba676743535c1ab936dddcc8c824860bba7"
+    }
+  ],
+  "precincts": [
+    {
+      "name": "CAMP HILL 1",
+      "map_id": "420410010",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "filled",
+          "holder": "JOSEF GARRETT"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "empty",
+          "source_url": "https://records.ccpa.net/Weblink_Public/ElectronicFile.aspx?docid=1897331&dbid=7&repo=County-of-Cumberland-8",
+          "source_checked_at": "2026-11-28"
+        }
+      ]
+    },
+    {
+      "name": "CAMP HILL 2",
+      "map_id": "420410020",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "filled",
+          "holder": "CHRIS PIRRITANO"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "filled",
+          "holder": "ANITA BURTON"
+        }
+      ]
+    },
+    {
+      "name": "CAMP HILL 3",
+      "map_id": "420410030",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "filled",
+          "holder": "MARC SCARINGI"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "filled",
+          "holder": "LAURA CONRAD"
+        }
+      ]
+    },
+    {
+      "name": "CAMP HILL 4",
+      "map_id": "420410040",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "empty",
+          "source_url": "https://records.ccpa.net/Weblink_Public/ElectronicFile.aspx?docid=1897331&dbid=7&repo=County-of-Cumberland-8",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "CAMP HILL 5",
+      "map_id": "420410050",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "filled",
+          "holder": "DARYL YOUNG"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "filled",
+          "holder": "CHRISTINE YOUNG"
+        }
+      ]
+    },
+    {
+      "name": "CARLISLE 1-1",
+      "map_id": "420410060",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "empty"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "empty"
+        }
+      ]
+    },
+    {
+      "name": "CARLISLE 1-2",
+      "map_id": "420410070",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "empty",
+          "source_url": "https://records.ccpa.net/Weblink_Public/ElectronicFile.aspx?docid=1897331&dbid=7&repo=County-of-Cumberland-8",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "empty",
+          "source_url": "https://records.ccpa.net/Weblink_Public/ElectronicFile.aspx?docid=1897331&dbid=7&repo=County-of-Cumberland-8",
+          "source_checked_at": "2026-11-28"
+        }
+      ]
+    },
+    {
+      "name": "CARLISLE 2",
+      "map_id": "420410080",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "empty",
+          "source_url": "https://records.ccpa.net/Weblink_Public/ElectronicFile.aspx?docid=1897331&dbid=7&repo=County-of-Cumberland-8",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "filled",
+          "holder": "HEATHER LEATHERMAN"
+        }
+      ]
+    },
+    {
+      "name": "CARLISLE 3-1",
+      "map_id": "420410090",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "empty",
+          "source_url": "https://records.ccpa.net/Weblink_Public/ElectronicFile.aspx?docid=1897331&dbid=7&repo=County-of-Cumberland-8",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "empty",
+          "source_url": "https://records.ccpa.net/Weblink_Public/ElectronicFile.aspx?docid=1897331&dbid=7&repo=County-of-Cumberland-8",
+          "source_checked_at": "2026-11-28"
+        }
+      ]
+    },
+    {
+      "name": "CARLISLE 3-2",
+      "map_id": "420410100",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "filled",
+          "holder": "LASZLO PASZTOR JR"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "filled",
+          "holder": "ANNA JONES"
+        }
+      ]
+    },
+    {
+      "name": "CARLISLE 3-3",
+      "map_id": "420410110",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "empty",
+          "source_url": "https://records.ccpa.net/Weblink_Public/ElectronicFile.aspx?docid=1897331&dbid=7&repo=County-of-Cumberland-8",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "empty",
+          "source_url": "https://records.ccpa.net/Weblink_Public/ElectronicFile.aspx?docid=1897331&dbid=7&repo=County-of-Cumberland-8",
+          "source_checked_at": "2026-11-28"
+        }
+      ]
+    },
+    {
+      "name": "CARLISLE 4-1",
+      "map_id": "420410120",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "filled",
+          "holder": "TIM CARR"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "empty",
+          "source_url": "https://records.ccpa.net/Weblink_Public/ElectronicFile.aspx?docid=1897331&dbid=7&repo=County-of-Cumberland-8",
+          "source_checked_at": "2026-11-28"
+        }
+      ]
+    },
+    {
+      "name": "CARLISLE 4-2",
+      "map_id": "420410130",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "empty",
+          "source_url": "https://records.ccpa.net/Weblink_Public/ElectronicFile.aspx?docid=1897331&dbid=7&repo=County-of-Cumberland-8",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "filled",
+          "holder": "EMILY KATZAMAN"
+        }
+      ]
+    },
+    {
+      "name": "CARLISLE 5",
+      "map_id": "420410140",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "filled",
+          "holder": "GEZELLE LAUGHNER"
+        }
+      ]
+    },
+    {
+      "name": "COOKE",
+      "map_id": "420410150",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "filled",
+          "holder": "H JAY SEXTON"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "filled",
+          "holder": "CRYSTAL HUNT"
+        }
+      ]
+    },
+    {
+      "name": "DICKINSON NORTH",
+      "map_id": "420410160",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "filled",
+          "holder": "WILLIAM E WALKER"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "filled",
+          "holder": "LYNNE P DONNELLY"
+        }
+      ]
+    },
+    {
+      "name": "DICKINSON SOUTH",
+      "map_id": "420410170",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "filled",
+          "holder": "JOHN RHOADES"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "filled",
+          "holder": "LESLIE RHOADES"
+        }
+      ]
+    },
+    {
+      "name": "EAST PENNSBORO 1",
+      "map_id": "420410175",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "filled",
+          "holder": "SCOTT W GROB"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "filled",
+          "holder": "MARIA LOUISA GAUGHEN"
+        }
+      ]
+    },
+    {
+      "name": "EAST PENNSBORO 2",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "filled",
+          "holder": "HAROLD RITTNER"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "filled",
+          "holder": "ANNETTE LONG"
+        }
+      ]
+    },
+    {
+      "name": "EAST PENNSBORO 3",
+      "map_id": "420410183",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "filled",
+          "holder": "COOPER BRAY"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "empty",
+          "source_url": "https://records.ccpa.net/Weblink_Public/ElectronicFile.aspx?docid=1897331&dbid=7&repo=County-of-Cumberland-8",
+          "source_checked_at": "2026-11-28"
+        }
+      ]
+    },
+    {
+      "name": "EAST PENNSBORO 4",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "filled",
+          "holder": "NEAL LESHER"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "filled",
+          "holder": "DONNA RICUPERO"
+        }
+      ]
+    },
+    {
+      "name": "EAST PENNSBORO 5",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "filled",
+          "holder": "PEDRO BLACK"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "empty",
+          "source_url": "https://records.ccpa.net/Weblink_Public/ElectronicFile.aspx?docid=1897331&dbid=7&repo=County-of-Cumberland-8",
+          "source_checked_at": "2026-11-28"
+        }
+      ]
+    },
+    {
+      "name": "EAST PENNSBORO 6",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "empty",
+          "source_url": "https://records.ccpa.net/Weblink_Public/ElectronicFile.aspx?docid=1897331&dbid=7&repo=County-of-Cumberland-8",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "filled",
+          "holder": "CADI EBERLY"
+        }
+      ]
+    },
+    {
+      "name": "EAST PENNSBORO 7",
+      "map_id": "420410198",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "filled",
+          "holder": "MICHAEL W ZARCONE"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "filled",
+          "holder": "CINDI WARD"
+        }
+      ]
+    },
+    {
+      "name": "EAST PENNSBORO 8",
+      "map_id": "420410202",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "empty",
+          "source_url": "https://records.ccpa.net/Weblink_Public/ElectronicFile.aspx?docid=1897331&dbid=7&repo=County-of-Cumberland-8",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "empty",
+          "source_url": "https://records.ccpa.net/Weblink_Public/ElectronicFile.aspx?docid=1897331&dbid=7&repo=County-of-Cumberland-8",
+          "source_checked_at": "2026-11-28"
+        }
+      ]
+    },
+    {
+      "name": "EAST PENNSBORO 9",
+      "map_id": "420410206",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "empty",
+          "source_url": "https://records.ccpa.net/Weblink_Public/ElectronicFile.aspx?docid=1897331&dbid=7&repo=County-of-Cumberland-8",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "empty",
+          "source_url": "https://records.ccpa.net/Weblink_Public/ElectronicFile.aspx?docid=1897331&dbid=7&repo=County-of-Cumberland-8",
+          "source_checked_at": "2026-11-28"
+        }
+      ]
+    },
+    {
+      "name": "EAST PENNSBORO 10",
+      "map_id": "420410211",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "filled",
+          "holder": "STEPHEN RADCZENKO"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "filled",
+          "holder": "KATHLEEN RADCZENKO"
+        }
+      ]
+    },
+    {
+      "name": "HAMPDEN 1",
+      "map_id": "420410215",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "filled",
+          "holder": "RAYMOND MARDIS"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "empty",
+          "source_url": "https://records.ccpa.net/Weblink_Public/ElectronicFile.aspx?docid=1897331&dbid=7&repo=County-of-Cumberland-8",
+          "source_checked_at": "2026-11-28"
+        }
+      ]
+    },
+    {
+      "name": "HAMPDEN 2",
+      "map_id": "420410221",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "filled",
+          "holder": "JON SCOTT ALVAREZ"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "empty",
+          "source_url": "https://records.ccpa.net/Weblink_Public/ElectronicFile.aspx?docid=1897331&dbid=7&repo=County-of-Cumberland-8",
+          "source_checked_at": "2026-11-28"
+        }
+      ]
+    },
+    {
+      "name": "HAMPDEN 3",
+      "map_id": "420410227",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "filled",
+          "holder": "ROBERT J LANGAN"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "filled",
+          "holder": "TRACEY WAKEEN"
+        }
+      ]
+    },
+    {
+      "name": "HAMPDEN 4",
+      "map_id": "420410233",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "filled",
+          "holder": "JASON SNYDER"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "filled",
+          "holder": "MARJORIE LOWE"
+        }
+      ]
+    },
+    {
+      "name": "HAMPDEN 5",
+      "map_id": "420410239",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "filled",
+          "holder": "KEVIN SHIVERS"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "HAMPDEN 6",
+      "map_id": "420410245",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "filled",
+          "holder": "JOHN ZAPOTOCKY"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "filled",
+          "holder": "TRACY POLOVICK"
+        }
+      ]
+    },
+    {
+      "name": "HAMPDEN 7",
+      "map_id": "420410251",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "filled",
+          "holder": "MATTHEW AZELES"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "filled",
+          "holder": "TERESA K WILLIAMS"
+        }
+      ]
+    },
+    {
+      "name": "HAMPDEN 8",
+      "map_id": "420410257",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "filled",
+          "holder": "BROCK WARNER"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "HAMPDEN 9",
+      "map_id": "420410263",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "filled",
+          "holder": "CHARLIE O'NEILL"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "filled",
+          "holder": "AMY SPANGLER"
+        }
+      ]
+    },
+    {
+      "name": "HAMPDEN 10",
+      "map_id": "420410269",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "filled",
+          "holder": "JEFF CLARK"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "filled",
+          "holder": "MICHELLE NESTOR"
+        }
+      ]
+    },
+    {
+      "name": "HAMPDEN 11",
+      "map_id": "420410275",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "filled",
+          "holder": "NATHAN SILCOX"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "filled",
+          "holder": "SHERRI B CHIPPO"
+        }
+      ]
+    },
+    {
+      "name": "HAMPDEN 12",
+      "map_id": "420410281",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "filled",
+          "holder": "SAM ELLANKI"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "filled",
+          "holder": "NUPUR AGGARWAL"
+        }
+      ]
+    },
+    {
+      "name": "HOPEWELL",
+      "map_id": "420410290",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "filled",
+          "holder": "TROY BEAM"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "filled",
+          "holder": "DEBBIE BEAM"
+        }
+      ]
+    },
+    {
+      "name": "LEMOYNE 1",
+      "map_id": "420410300",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "empty"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "empty"
+        }
+      ]
+    },
+    {
+      "name": "LEMOYNE 2",
+      "map_id": "420410310",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "empty"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "empty"
+        }
+      ]
+    },
+    {
+      "name": "LEMOYNE 3",
+      "map_id": "420410320",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "filled",
+          "holder": "THOMAS FARR"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "filled",
+          "holder": "LINDA FARR"
+        }
+      ]
+    },
+    {
+      "name": "LEMOYNE 4",
+      "map_id": "420410330",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "filled",
+          "holder": "JOHN COBB"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "LOWER ALLEN 1 ANNEX",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "filled",
+          "holder": "DAVID HOANG"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "filled",
+          "holder": "NANCY HOANG"
+        }
+      ]
+    },
+    {
+      "name": "LOWER ALLEN 1",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "filled",
+          "holder": "DAVID HOANG"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "filled",
+          "holder": "NANCY HOANG"
+        }
+      ]
+    },
+    {
+      "name": "LOWER ALLEN 2",
+      "map_id": "420410350",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "empty",
+          "source_url": "https://records.ccpa.net/Weblink_Public/ElectronicFile.aspx?docid=1897331&dbid=7&repo=County-of-Cumberland-8",
+          "source_checked_at": "2026-11-28"
+        }
+      ]
+    },
+    {
+      "name": "LOWER ALLEN 3",
+      "map_id": "420410360",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "empty",
+          "source_url": "https://records.ccpa.net/Weblink_Public/ElectronicFile.aspx?docid=1897331&dbid=7&repo=County-of-Cumberland-8",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "LOWER ALLEN 4",
+      "map_id": "420410370",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "empty",
+          "source_url": "https://records.ccpa.net/Weblink_Public/ElectronicFile.aspx?docid=1897331&dbid=7&repo=County-of-Cumberland-8",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "empty",
+          "source_url": "https://records.ccpa.net/Weblink_Public/ElectronicFile.aspx?docid=1897331&dbid=7&repo=County-of-Cumberland-8",
+          "source_checked_at": "2026-11-28"
+        }
+      ]
+    },
+    {
+      "name": "LOWER ALLEN 5",
+      "map_id": "420410380",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "filled",
+          "holder": "ANDREW RITTER JR"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "filled",
+          "holder": "JENNA EARLEY"
+        }
+      ]
+    },
+    {
+      "name": "LOWER ALLEN 6",
+      "map_id": "420410390",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "filled",
+          "holder": "ZIGMUND REICHENBACH"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "empty",
+          "source_url": "https://records.ccpa.net/Weblink_Public/ElectronicFile.aspx?docid=1897331&dbid=7&repo=County-of-Cumberland-8",
+          "source_checked_at": "2026-11-28"
+        }
+      ]
+    },
+    {
+      "name": "LOWER FRANKFORD",
+      "map_id": "420410400",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "filled",
+          "holder": "JOHN M TISSON"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "filled",
+          "holder": "CHARLOTTE MCDONALD"
+        }
+      ]
+    },
+    {
+      "name": "LOWER MIFFLIN",
+      "map_id": "420410410",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "filled",
+          "holder": "LAURA MACKEY"
+        }
+      ]
+    },
+    {
+      "name": "MECHANICSBURG 1",
+      "map_id": "420410420",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "empty",
+          "source_url": "https://records.ccpa.net/Weblink_Public/ElectronicFile.aspx?docid=1897331&dbid=7&repo=County-of-Cumberland-8",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "empty",
+          "source_url": "https://records.ccpa.net/Weblink_Public/ElectronicFile.aspx?docid=1897331&dbid=7&repo=County-of-Cumberland-8",
+          "source_checked_at": "2026-11-28"
+        }
+      ]
+    },
+    {
+      "name": "MECHANICSBURG 2-1",
+      "map_id": "420410430",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "filled",
+          "holder": "GARY EICHELBERGER"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "filled",
+          "holder": "TRACY EICHELBERGER"
+        }
+      ]
+    },
+    {
+      "name": "MECHANICSBURG 2-2",
+      "map_id": "420410440",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "empty",
+          "source_url": "https://records.ccpa.net/Weblink_Public/ElectronicFile.aspx?docid=1897331&dbid=7&repo=County-of-Cumberland-8",
+          "source_checked_at": "2026-11-28"
+        }
+      ]
+    },
+    {
+      "name": "MECHANICSBURG 3",
+      "map_id": "420410450",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "empty",
+          "source_url": "https://records.ccpa.net/Weblink_Public/ElectronicFile.aspx?docid=1897331&dbid=7&repo=County-of-Cumberland-8",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "empty",
+          "source_url": "https://records.ccpa.net/Weblink_Public/ElectronicFile.aspx?docid=1897331&dbid=7&repo=County-of-Cumberland-8",
+          "source_checked_at": "2026-11-28"
+        }
+      ]
+    },
+    {
+      "name": "MECHANICSBURG 4",
+      "map_id": "420410460",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "filled",
+          "holder": "MATTHEW MARTIN"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "empty",
+          "source_url": "https://records.ccpa.net/Weblink_Public/ElectronicFile.aspx?docid=1897331&dbid=7&repo=County-of-Cumberland-8",
+          "source_checked_at": "2026-11-28"
+        }
+      ]
+    },
+    {
+      "name": "MECHANICSBURG 5",
+      "map_id": "420410470",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "filled",
+          "holder": "ROBERT ZAMBUTO"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "empty",
+          "source_url": "https://records.ccpa.net/Weblink_Public/ElectronicFile.aspx?docid=1897331&dbid=7&repo=County-of-Cumberland-8",
+          "source_checked_at": "2026-11-28"
+        }
+      ]
+    },
+    {
+      "name": "MIDDLESEX 1",
+      "map_id": "420410475",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "filled",
+          "holder": "MARK BITTING"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "filled",
+          "holder": "BARB GLEIM"
+        }
+      ]
+    },
+    {
+      "name": "MIDDLESEX 2",
+      "map_id": "420410485",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "filled",
+          "holder": "VINCENT CORRADO"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "filled",
+          "holder": "JONI BRICKNER"
+        }
+      ]
+    },
+    {
+      "name": "MONROE 1",
+      "map_id": "420410490",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "filled",
+          "holder": "CATHI GEORGE"
+        }
+      ]
+    },
+    {
+      "name": "MONROE 2",
+      "map_id": "420410500",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "filled",
+          "holder": "SUSAN A STEAGER"
+        }
+      ]
+    },
+    {
+      "name": "MT HOLLY SPRINGS",
+      "map_id": "420410510",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "empty",
+          "source_url": "https://records.ccpa.net/Weblink_Public/ElectronicFile.aspx?docid=1897331&dbid=7&repo=County-of-Cumberland-8",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "empty",
+          "source_url": "https://records.ccpa.net/Weblink_Public/ElectronicFile.aspx?docid=1897331&dbid=7&repo=County-of-Cumberland-8",
+          "source_checked_at": "2026-11-28"
+        }
+      ]
+    },
+    {
+      "name": "NEW CUMBERLAND 1-1",
+      "map_id": "420410525",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "filled",
+          "holder": "NICHOLAS MARTIN"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "NEW CUMBERLAND 2-1",
+      "map_id": "420410540",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "empty",
+          "source_url": "https://records.ccpa.net/Weblink_Public/ElectronicFile.aspx?docid=1897331&dbid=7&repo=County-of-Cumberland-8",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "empty",
+          "source_url": "https://records.ccpa.net/Weblink_Public/ElectronicFile.aspx?docid=1897331&dbid=7&repo=County-of-Cumberland-8",
+          "source_checked_at": "2026-11-28"
+        }
+      ]
+    },
+    {
+      "name": "NEW CUMBERLAND 2-2",
+      "map_id": "420410550",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "filled",
+          "holder": "CHRISTOPHER A DURENLEAU"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "filled",
+          "holder": "LISA STONE"
+        }
+      ]
+    },
+    {
+      "name": "NEW CUMBERLAND 2-3",
+      "map_id": "420410560",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "empty",
+          "source_url": "https://records.ccpa.net/Weblink_Public/ElectronicFile.aspx?docid=1897331&dbid=7&repo=County-of-Cumberland-8",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "filled",
+          "holder": "CATHERINE A HEIKA"
+        }
+      ]
+    },
+    {
+      "name": "NEWBURG",
+      "map_id": "420410570",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "empty",
+          "source_url": "https://records.ccpa.net/Weblink_Public/ElectronicFile.aspx?docid=1897331&dbid=7&repo=County-of-Cumberland-8",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "empty",
+          "source_url": "https://records.ccpa.net/Weblink_Public/ElectronicFile.aspx?docid=1897331&dbid=7&repo=County-of-Cumberland-8",
+          "source_checked_at": "2026-11-28"
+        }
+      ]
+    },
+    {
+      "name": "NEWVILLE NORTH",
+      "map_id": "420410580",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "empty"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "empty",
+          "source_url": "https://records.ccpa.net/Weblink_Public/ElectronicFile.aspx?docid=1897331&dbid=7&repo=County-of-Cumberland-8",
+          "source_checked_at": "2026-11-28"
+        }
+      ]
+    },
+    {
+      "name": "NEWVILLE SOUTH",
+      "map_id": "420410590",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "empty",
+          "source_url": "https://records.ccpa.net/Weblink_Public/ElectronicFile.aspx?docid=1897331&dbid=7&repo=County-of-Cumberland-8",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "empty",
+          "source_url": "https://records.ccpa.net/Weblink_Public/ElectronicFile.aspx?docid=1897331&dbid=7&repo=County-of-Cumberland-8",
+          "source_checked_at": "2026-11-28"
+        }
+      ]
+    },
+    {
+      "name": "NORTH MIDDLETON 1",
+      "map_id": "420410601",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "filled",
+          "holder": "ANDREW SHAW"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "filled",
+          "holder": "ANDREA SHAW"
+        }
+      ]
+    },
+    {
+      "name": "NORTH MIDDLETON 2",
+      "map_id": "420410610",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "empty",
+          "source_url": "https://records.ccpa.net/Weblink_Public/ElectronicFile.aspx?docid=1897331&dbid=7&repo=County-of-Cumberland-8",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "NORTH MIDDLETON 3",
+      "map_id": "420410621",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "filled",
+          "holder": "WILLIAM T DETRICK"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "filled",
+          "holder": "DAWN KEPHART"
+        }
+      ]
+    },
+    {
+      "name": "NORTH NEWTON",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "filled",
+          "holder": "DENISE MILLER"
+        }
+      ]
+    },
+    {
+      "name": "PENN",
+      "map_id": "420410640",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "filled",
+          "holder": "GARY CRIBBS"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "filled",
+          "holder": "ERIN FROST"
+        }
+      ]
+    },
+    {
+      "name": "SHIPPENSBURG EAST",
+      "map_id": "420410660",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "empty",
+          "source_url": "https://records.ccpa.net/Weblink_Public/ElectronicFile.aspx?docid=1897331&dbid=7&repo=County-of-Cumberland-8",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "empty",
+          "source_url": "https://records.ccpa.net/Weblink_Public/ElectronicFile.aspx?docid=1897331&dbid=7&repo=County-of-Cumberland-8",
+          "source_checked_at": "2026-11-28"
+        }
+      ]
+    },
+    {
+      "name": "SHIPPENSBURG MIDDLE",
+      "map_id": "420410670",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "filled",
+          "holder": "AJ NORTON"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "empty",
+          "source_url": "https://records.ccpa.net/Weblink_Public/ElectronicFile.aspx?docid=1897331&dbid=7&repo=County-of-Cumberland-8",
+          "source_checked_at": "2026-11-28"
+        }
+      ]
+    },
+    {
+      "name": "SHIPPENSBURG TWP",
+      "map_id": "420410650",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "empty",
+          "source_url": "https://records.ccpa.net/Weblink_Public/ElectronicFile.aspx?docid=1897331&dbid=7&repo=County-of-Cumberland-8",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "empty",
+          "source_url": "https://records.ccpa.net/Weblink_Public/ElectronicFile.aspx?docid=1897331&dbid=7&repo=County-of-Cumberland-8",
+          "source_checked_at": "2026-11-28"
+        }
+      ]
+    },
+    {
+      "name": "SHIREMANSTOWN",
+      "map_id": "420410690",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "empty",
+          "source_url": "https://records.ccpa.net/Weblink_Public/ElectronicFile.aspx?docid=1897331&dbid=7&repo=County-of-Cumberland-8",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "empty",
+          "source_url": "https://records.ccpa.net/Weblink_Public/ElectronicFile.aspx?docid=1897331&dbid=7&repo=County-of-Cumberland-8",
+          "source_checked_at": "2026-11-28"
+        }
+      ]
+    },
+    {
+      "name": "SILVER SPRING 1",
+      "map_id": "420410698",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "empty",
+          "source_url": "https://records.ccpa.net/Weblink_Public/ElectronicFile.aspx?docid=1897331&dbid=7&repo=County-of-Cumberland-8",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "empty",
+          "source_url": "https://records.ccpa.net/Weblink_Public/ElectronicFile.aspx?docid=1897331&dbid=7&repo=County-of-Cumberland-8",
+          "source_checked_at": "2026-11-28"
+        }
+      ]
+    },
+    {
+      "name": "SILVER SPRING 2",
+      "map_id": "420410702",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "empty",
+          "source_url": "https://records.ccpa.net/Weblink_Public/ElectronicFile.aspx?docid=1897331&dbid=7&repo=County-of-Cumberland-8",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "empty",
+          "source_url": "https://records.ccpa.net/Weblink_Public/ElectronicFile.aspx?docid=1897331&dbid=7&repo=County-of-Cumberland-8",
+          "source_checked_at": "2026-11-28"
+        }
+      ]
+    },
+    {
+      "name": "SILVER SPRING 3",
+      "map_id": "420410704",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "empty",
+          "source_url": "https://records.ccpa.net/Weblink_Public/ElectronicFile.aspx?docid=1897331&dbid=7&repo=County-of-Cumberland-8",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "filled",
+          "holder": "KELLY POTTEIGER"
+        }
+      ]
+    },
+    {
+      "name": "SILVER SPRING 4",
+      "map_id": "420410706",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "filled",
+          "holder": "JERRY L SPANGLER"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "filled",
+          "holder": "JOAN HERBERT"
+        }
+      ]
+    },
+    {
+      "name": "SILVER SPRING 5",
+      "map_id": "420410708",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "empty",
+          "source_url": "https://records.ccpa.net/Weblink_Public/ElectronicFile.aspx?docid=1897331&dbid=7&repo=County-of-Cumberland-8",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "empty",
+          "source_url": "https://records.ccpa.net/Weblink_Public/ElectronicFile.aspx?docid=1897331&dbid=7&repo=County-of-Cumberland-8",
+          "source_checked_at": "2026-11-28"
+        }
+      ]
+    },
+    {
+      "name": "SILVER SPRING 6",
+      "map_id": "420410712",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "filled",
+          "holder": "PHILIP TINNES"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "filled",
+          "holder": "NANCY OTSTOT"
+        }
+      ]
+    },
+    {
+      "name": "SILVER SPRING 7",
+      "map_id": "420410714",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "filled",
+          "holder": "ATREIA SINDIRI"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "filled",
+          "holder": "JENISE HARRIS"
+        }
+      ]
+    },
+    {
+      "name": "SILVER SPRING 8",
+      "map_id": "420410716",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "filled",
+          "holder": "BOB LONG"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "filled",
+          "holder": "PAM LONG"
+        }
+      ]
+    },
+    {
+      "name": "SILVER SPRING 9",
+      "map_id": "420410718",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "filled",
+          "holder": "JESSICA SILCOX"
+        }
+      ]
+    },
+    {
+      "name": "SOUTH MIDDLETON 1",
+      "map_id": "420410721",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "filled",
+          "holder": "RODNEY WAGNER"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "filled",
+          "holder": "DEBORAH STAHL"
+        }
+      ]
+    },
+    {
+      "name": "SOUTH MIDDLETON 2",
+      "map_id": "420410724",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "filled",
+          "holder": "MICHAEL SCHERER"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "filled",
+          "holder": "ROBIN SCHERER"
+        }
+      ]
+    },
+    {
+      "name": "SOUTH MIDDLETON 3",
+      "map_id": "420410728",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "filled",
+          "holder": "DOUGLAS G MILLER"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "filled",
+          "holder": "BEVERLY BEIDEL"
+        }
+      ]
+    },
+    {
+      "name": "SOUTH MIDDLETON 4",
+      "map_id": "420410731",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "filled",
+          "holder": "JOHN BASIAL"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "empty",
+          "source_url": "https://records.ccpa.net/Weblink_Public/ElectronicFile.aspx?docid=1897331&dbid=7&repo=County-of-Cumberland-8",
+          "source_checked_at": "2026-11-28"
+        }
+      ]
+    },
+    {
+      "name": "SOUTH MIDDLETON 5",
+      "map_id": "420410734",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "filled",
+          "holder": "ANGIE EICHELBERGER"
+        }
+      ]
+    },
+    {
+      "name": "SOUTH MIDDLETON 6",
+      "map_id": "420410738",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "filled",
+          "holder": "SAMUEL J GLESNER"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "filled",
+          "holder": "LORI A GLESNER"
+        }
+      ]
+    },
+    {
+      "name": "SOUTH MIDDLETON 7",
+      "map_id": "420410741",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "empty",
+          "source_url": "https://records.ccpa.net/Weblink_Public/ElectronicFile.aspx?docid=1897331&dbid=7&repo=County-of-Cumberland-8",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "empty",
+          "source_url": "https://records.ccpa.net/Weblink_Public/ElectronicFile.aspx?docid=1897331&dbid=7&repo=County-of-Cumberland-8",
+          "source_checked_at": "2026-11-28"
+        }
+      ]
+    },
+    {
+      "name": "SOUTH MIDDLETON 8",
+      "map_id": "420410744",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "filled",
+          "holder": "NATE DERENGE"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "filled",
+          "holder": "SHERRIE KAY WORLEY"
+        }
+      ]
+    },
+    {
+      "name": "SOUTH MIDDLETON 9",
+      "map_id": "420410748",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "filled",
+          "holder": "WILLIAM P BROWN"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "filled",
+          "holder": "ALYSSA AK KNISELY HOLSTAY"
+        }
+      ]
+    },
+    {
+      "name": "SOUTH NEWTON",
+      "map_id": "420410760",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "empty",
+          "source_url": "https://records.ccpa.net/Weblink_Public/ElectronicFile.aspx?docid=1897331&dbid=7&repo=County-of-Cumberland-8",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "empty",
+          "source_url": "https://records.ccpa.net/Weblink_Public/ElectronicFile.aspx?docid=1897331&dbid=7&repo=County-of-Cumberland-8",
+          "source_checked_at": "2026-11-28"
+        }
+      ]
+    },
+    {
+      "name": "SOUTHAMPTON LOWER",
+      "map_id": "420410770",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "empty",
+          "source_url": "https://records.ccpa.net/Weblink_Public/ElectronicFile.aspx?docid=1897331&dbid=7&repo=County-of-Cumberland-8",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "empty",
+          "source_url": "https://records.ccpa.net/Weblink_Public/ElectronicFile.aspx?docid=1897331&dbid=7&repo=County-of-Cumberland-8",
+          "source_checked_at": "2026-11-28"
+        }
+      ]
+    },
+    {
+      "name": "SOUTHAMPTON UPPER 1",
+      "map_id": "420410780",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "empty",
+          "source_url": "https://records.ccpa.net/Weblink_Public/ElectronicFile.aspx?docid=1897331&dbid=7&repo=County-of-Cumberland-8",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "empty",
+          "source_url": "https://records.ccpa.net/Weblink_Public/ElectronicFile.aspx?docid=1897331&dbid=7&repo=County-of-Cumberland-8",
+          "source_checked_at": "2026-11-28"
+        }
+      ]
+    },
+    {
+      "name": "SOUTHAMPTON UPPER 2",
+      "map_id": "420410795",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "empty",
+          "source_url": "https://records.ccpa.net/Weblink_Public/ElectronicFile.aspx?docid=1897331&dbid=7&repo=County-of-Cumberland-8",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "empty",
+          "source_url": "https://records.ccpa.net/Weblink_Public/ElectronicFile.aspx?docid=1897331&dbid=7&repo=County-of-Cumberland-8",
+          "source_checked_at": "2026-11-28"
+        }
+      ]
+    },
+    {
+      "name": "UPPER ALLEN 1",
+      "map_id": "420410803",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "empty",
+          "source_url": "https://records.ccpa.net/Weblink_Public/ElectronicFile.aspx?docid=1897331&dbid=7&repo=County-of-Cumberland-8",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "empty",
+          "source_url": "https://records.ccpa.net/Weblink_Public/ElectronicFile.aspx?docid=1897331&dbid=7&repo=County-of-Cumberland-8",
+          "source_checked_at": "2026-11-28"
+        }
+      ]
+    },
+    {
+      "name": "UPPER ALLEN 2",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "empty",
+          "source_url": "https://records.ccpa.net/Weblink_Public/ElectronicFile.aspx?docid=1897331&dbid=7&repo=County-of-Cumberland-8",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "empty",
+          "source_url": "https://records.ccpa.net/Weblink_Public/ElectronicFile.aspx?docid=1897331&dbid=7&repo=County-of-Cumberland-8",
+          "source_checked_at": "2026-11-28"
+        }
+      ]
+    },
+    {
+      "name": "UPPER ALLEN 3",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "empty",
+          "source_url": "https://records.ccpa.net/Weblink_Public/ElectronicFile.aspx?docid=1897331&dbid=7&repo=County-of-Cumberland-8",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "empty",
+          "source_url": "https://records.ccpa.net/Weblink_Public/ElectronicFile.aspx?docid=1897331&dbid=7&repo=County-of-Cumberland-8",
+          "source_checked_at": "2026-11-28"
+        }
+      ]
+    },
+    {
+      "name": "UPPER ALLEN 4",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "empty",
+          "source_url": "https://records.ccpa.net/Weblink_Public/ElectronicFile.aspx?docid=1897331&dbid=7&repo=County-of-Cumberland-8",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "empty",
+          "source_url": "https://records.ccpa.net/Weblink_Public/ElectronicFile.aspx?docid=1897331&dbid=7&repo=County-of-Cumberland-8",
+          "source_checked_at": "2026-11-28"
+        }
+      ]
+    },
+    {
+      "name": "UPPER ALLEN 5",
+      "map_id": "420410819",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "empty",
+          "source_url": "https://records.ccpa.net/Weblink_Public/ElectronicFile.aspx?docid=1897331&dbid=7&repo=County-of-Cumberland-8",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "empty",
+          "source_url": "https://records.ccpa.net/Weblink_Public/ElectronicFile.aspx?docid=1897331&dbid=7&repo=County-of-Cumberland-8",
+          "source_checked_at": "2026-11-28"
+        }
+      ]
+    },
+    {
+      "name": "UPPER ALLEN 6",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "filled",
+          "holder": "DANIEL TARVIN"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "empty",
+          "source_url": "https://records.ccpa.net/Weblink_Public/ElectronicFile.aspx?docid=1897331&dbid=7&repo=County-of-Cumberland-8",
+          "source_checked_at": "2026-11-28"
+        }
+      ]
+    },
+    {
+      "name": "UPPER ALLEN 7",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "empty",
+          "source_url": "https://records.ccpa.net/Weblink_Public/ElectronicFile.aspx?docid=1897331&dbid=7&repo=County-of-Cumberland-8",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "empty",
+          "source_url": "https://records.ccpa.net/Weblink_Public/ElectronicFile.aspx?docid=1897331&dbid=7&repo=County-of-Cumberland-8",
+          "source_checked_at": "2026-11-28"
+        }
+      ]
+    },
+    {
+      "name": "UPPER ALLEN 8",
+      "map_id": "420410831",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "UPPER ALLEN 9",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "filled",
+          "holder": "JIM COCHRAN"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "filled",
+          "holder": "KAREN COCHRAN"
+        }
+      ]
+    },
+    {
+      "name": "UPPER ALLEN 10",
+      "map_id": "420410838",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "empty",
+          "source_url": "https://records.ccpa.net/Weblink_Public/ElectronicFile.aspx?docid=1897331&dbid=7&repo=County-of-Cumberland-8",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "empty",
+          "source_url": "https://records.ccpa.net/Weblink_Public/ElectronicFile.aspx?docid=1897331&dbid=7&repo=County-of-Cumberland-8",
+          "source_checked_at": "2026-11-28"
+        }
+      ]
+    },
+    {
+      "name": "UPPER FRANKFORD",
+      "map_id": "420410840",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "filled",
+          "holder": "THOMAS BRINK"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "UPPER MIFFLIN",
+      "map_id": "420410850",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "filled",
+          "holder": "KINGSLEY BLASCO"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "filled",
+          "holder": "JULIE S BOOTHE"
+        }
+      ]
+    },
+    {
+      "name": "WEST PENNSBORO LOWER",
+      "map_id": "420410870",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "filled",
+          "holder": "JERRY BARRICK"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "filled",
+          "holder": "DEBORAH W PIPER"
+        }
+      ]
+    },
+    {
+      "name": "WEST PENNSBORO UPPER",
+      "map_id": "420410880",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "filled",
+          "holder": "DENNY LEBO"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "filled",
+          "holder": "JOY LEBO"
+        }
+      ]
+    },
+    {
+      "name": "WORMLEYSBURG 1",
+      "map_id": "420410890",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "empty",
+          "source_url": "https://records.ccpa.net/Weblink_Public/ElectronicFile.aspx?docid=1897331&dbid=7&repo=County-of-Cumberland-8",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "empty",
+          "source_url": "https://records.ccpa.net/Weblink_Public/ElectronicFile.aspx?docid=1897331&dbid=7&repo=County-of-Cumberland-8",
+          "source_checked_at": "2026-11-28"
+        }
+      ]
+    },
+    {
+      "name": "WORMLEYSBURG 2",
+      "map_id": "420410900",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "empty",
+          "source_url": "https://records.ccpa.net/Weblink_Public/ElectronicFile.aspx?docid=1897331&dbid=7&repo=County-of-Cumberland-8",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "empty",
+          "source_url": "https://records.ccpa.net/Weblink_Public/ElectronicFile.aspx?docid=1897331&dbid=7&repo=County-of-Cumberland-8",
+          "source_checked_at": "2026-11-28"
+        }
+      ]
+    }
+  ],
+  "totals": {
+    "precincts": 118,
+    "seats": 236,
+    "filled": 123,
+    "empty": 94,
+    "empty_no_filer": 0,
+    "unknown": 19
+  },
+  "notes": "Cumberland County Republicans elect a Committeeman and a Committeewoman (4-year term, vote for 1 each) in each of 118 precincts at gubernatorial-year primaries. Seat status is from the county's Republican summary report with write-ins, dated 06/16/2026: filled = a ballot candidate received the most votes; unknown = a named write-in led (8 seats; named write-in winners stay unknown because acceptance isn't public), or there was no ballot candidate but write-in votes were cast; empty = no ballot candidate and no write-in votes. Precinct names are as printed in the contest titles. The geojson precinct count for Cumberland is 117; the county's 2026 report has 118 committee districts. Appointments since the primary are not captured. Holder names come from the official results export: on each seat already counted as filled, the winning ballot candidate as printed (named write-ins are never used). The party About page checked 2026-11-28 lists open committee positions without a publication date or sex designation. It names Camp Hill 2 and East Pennsboro 2 as open even though both sex-specific seats have named ballot winners in the June 2026 official report; timing or later changes cannot be resolved from the page. The open list is linked for follow-up but does not alter seat statuses. The county party February 9, 2026 newsletter independently confirms the four-year committee cycle and the 2026 election, so the manifest records cycle_years=4. The Cumberland GOP’s published bylaws require a write-in member to receive at least as many votes as the valid nomination-petition signature requirement; the county’s 2026 instructions set that at ten. In 87 sex-specific 2026 contests with no named ballot candidate and fewer than ten total write-in votes, no write-in member was duly elected under that county rule. These positions were unfilled at the June 16 official result date. Later appointments and the remaining 19 unknown seats are not resolved by these sources. This rule is specific to Cumberland and is not presumed for other counties."
+}

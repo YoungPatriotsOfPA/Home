@@ -1,0 +1,1413 @@
+{
+  "county": "Franklin",
+  "checked_at": "2026-11-28",
+  "method": "roster",
+  "election": "May 19, 2026 General Primary",
+  "as_of": "2026-11-28",
+  "seats_per_precinct": 2,
+  "sources": [
+    {
+      "url": "https://www.livevoterturnout.com/ENR/franklinpaenr/14/en/Index_14.html",
+      "title": "Franklin County 2026 May Primary results (county's results vendor page; website updated 6/4/2026)",
+      "type": "results",
+      "as_of": "2026-06-04"
+    },
+    {
+      "url": "https://www.franklincountypa.gov/wp-content/uploads/2026/02/UMOVA-Notice-General-Primary-2026.pdf",
+      "title": "Franklin County UMOVA Notice, General Primary 2026 (Committeeperson, vote for not more than two, all precincts)",
+      "type": "rules",
+      "as_of": "2026-02"
+    },
+    {
+      "url": "https://www.franklincountypa.gov/departments/elections-voter-registration/",
+      "title": "Franklin County Elections & Voter Registration page (links the results vendor; the county's fixed-name Precinct Results and Write-In Report PDFs now hold the November 2026 general)",
+      "type": "results",
+      "as_of": "2026-11-24"
+    },
+    {
+      "url": "https://www.franklincountyrepublicans.org/about-fcrc",
+      "title": "Franklin County Republican Committee live Committeepersons directory, 11 pages and 146 cards; undated page checked November 28, 2026 (reviewed extract SHA-256 pinned in importer)",
+      "type": "roster",
+      "as_of": "2026-11-28",
+      "sha256": "ccb8dbf8612c00976f017047e862a48466e520a9fb03d8c1a86796caef29f0cc"
+    }
+  ],
+  "precincts": [
+    {
+      "name": "ANTRIM 1",
+      "map_id": "420550010",
+      "seats": [
+        {
+          "seat": "Committeeperson 1",
+          "status": "filled",
+          "source_url": "https://www.franklincountyrepublicans.org/about-fcrc",
+          "source_checked_at": "2026-11-28",
+          "holder": "Jeanette Clark"
+        },
+        {
+          "seat": "Committeeperson 2",
+          "status": "empty",
+          "source_url": "https://www.franklincountyrepublicans.org/about-fcrc",
+          "source_checked_at": "2026-11-28"
+        }
+      ]
+    },
+    {
+      "name": "ANTRIM 2",
+      "map_id": "420550020",
+      "seats": [
+        {
+          "seat": "Committeeperson 1",
+          "status": "filled",
+          "source_url": "https://www.franklincountyrepublicans.org/about-fcrc",
+          "source_checked_at": "2026-11-28",
+          "holder": "Linda Golden"
+        },
+        {
+          "seat": "Committeeperson 2",
+          "status": "empty",
+          "source_url": "https://www.franklincountyrepublicans.org/about-fcrc",
+          "source_checked_at": "2026-11-28"
+        }
+      ]
+    },
+    {
+      "name": "ANTRIM 3",
+      "map_id": "420550030",
+      "seats": [
+        {
+          "seat": "Committeeperson 1",
+          "status": "filled",
+          "source_url": "https://www.franklincountyrepublicans.org/about-fcrc",
+          "source_checked_at": "2026-11-28",
+          "holder": "Amy Spencer"
+        },
+        {
+          "seat": "Committeeperson 2",
+          "status": "empty",
+          "source_url": "https://www.franklincountyrepublicans.org/about-fcrc",
+          "source_checked_at": "2026-11-28"
+        }
+      ]
+    },
+    {
+      "name": "ANTRIM 4",
+      "map_id": "420550040",
+      "seats": [
+        {
+          "seat": "Committeeperson 1",
+          "status": "empty",
+          "source_url": "https://www.franklincountyrepublicans.org/about-fcrc",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Committeeperson 2",
+          "status": "empty",
+          "source_url": "https://www.franklincountyrepublicans.org/about-fcrc",
+          "source_checked_at": "2026-11-28"
+        }
+      ]
+    },
+    {
+      "name": "ANTRIM 5",
+      "map_id": "420550050",
+      "seats": [
+        {
+          "seat": "Committeeperson 1",
+          "status": "filled",
+          "source_url": "https://www.franklincountyrepublicans.org/about-fcrc",
+          "source_checked_at": "2026-11-28",
+          "holder": "Fred Young"
+        },
+        {
+          "seat": "Committeeperson 2",
+          "status": "filled",
+          "source_url": "https://www.franklincountyrepublicans.org/about-fcrc",
+          "source_checked_at": "2026-11-28",
+          "holder": "Alec Yohn"
+        }
+      ]
+    },
+    {
+      "name": "CHAMBERSBURG WD 1 DIST 1",
+      "map_id": "420550060",
+      "seats": [
+        {
+          "seat": "Committeeperson 1",
+          "status": "empty",
+          "source_url": "https://www.franklincountyrepublicans.org/about-fcrc",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Committeeperson 2",
+          "status": "empty",
+          "source_url": "https://www.franklincountyrepublicans.org/about-fcrc",
+          "source_checked_at": "2026-11-28"
+        }
+      ]
+    },
+    {
+      "name": "CHAMBERSBURG WD 1 DIST 2",
+      "map_id": "420550070",
+      "seats": [
+        {
+          "seat": "Committeeperson 1",
+          "status": "empty",
+          "source_url": "https://www.franklincountyrepublicans.org/about-fcrc",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Committeeperson 2",
+          "status": "empty",
+          "source_url": "https://www.franklincountyrepublicans.org/about-fcrc",
+          "source_checked_at": "2026-11-28"
+        }
+      ]
+    },
+    {
+      "name": "CHAMBERSBURG WD 2 DIST 1",
+      "map_id": "420550080",
+      "seats": [
+        {
+          "seat": "Committeeperson 1",
+          "status": "empty",
+          "source_url": "https://www.franklincountyrepublicans.org/about-fcrc",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Committeeperson 2",
+          "status": "empty",
+          "source_url": "https://www.franklincountyrepublicans.org/about-fcrc",
+          "source_checked_at": "2026-11-28"
+        }
+      ]
+    },
+    {
+      "name": "CHAMBERSBURG WD 2 DIST 2",
+      "map_id": "420550090",
+      "seats": [
+        {
+          "seat": "Committeeperson 1",
+          "status": "empty",
+          "source_url": "https://www.franklincountyrepublicans.org/about-fcrc",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Committeeperson 2",
+          "status": "empty",
+          "source_url": "https://www.franklincountyrepublicans.org/about-fcrc",
+          "source_checked_at": "2026-11-28"
+        }
+      ]
+    },
+    {
+      "name": "CHAMBERSBURG WD 3 DIST 1",
+      "map_id": "420550105",
+      "seats": [
+        {
+          "seat": "Committeeperson 1",
+          "status": "filled",
+          "source_url": "https://www.franklincountyrepublicans.org/about-fcrc",
+          "source_checked_at": "2026-11-28",
+          "holder": "Cindy Robinson"
+        },
+        {
+          "seat": "Committeeperson 2",
+          "status": "filled",
+          "source_url": "https://www.franklincountyrepublicans.org/about-fcrc",
+          "source_checked_at": "2026-11-28",
+          "holder": "Dom Brown"
+        }
+      ]
+    },
+    {
+      "name": "CHAMBERSBURG WD 4 DIST 1",
+      "map_id": "420550120",
+      "seats": [
+        {
+          "seat": "Committeeperson 1",
+          "status": "empty",
+          "source_url": "https://www.franklincountyrepublicans.org/about-fcrc",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Committeeperson 2",
+          "status": "empty",
+          "source_url": "https://www.franklincountyrepublicans.org/about-fcrc",
+          "source_checked_at": "2026-11-28"
+        }
+      ]
+    },
+    {
+      "name": "CHAMBERSBURG WD 4 DIST 2",
+      "map_id": "420550130",
+      "seats": [
+        {
+          "seat": "Committeeperson 1",
+          "status": "empty",
+          "source_url": "https://www.franklincountyrepublicans.org/about-fcrc",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Committeeperson 2",
+          "status": "empty",
+          "source_url": "https://www.franklincountyrepublicans.org/about-fcrc",
+          "source_checked_at": "2026-11-28"
+        }
+      ]
+    },
+    {
+      "name": "CHAMBERSBURG WD 5 DIST 1",
+      "map_id": "420550140",
+      "seats": [
+        {
+          "seat": "Committeeperson 1",
+          "status": "empty",
+          "source_url": "https://www.franklincountyrepublicans.org/about-fcrc",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Committeeperson 2",
+          "status": "empty",
+          "source_url": "https://www.franklincountyrepublicans.org/about-fcrc",
+          "source_checked_at": "2026-11-28"
+        }
+      ]
+    },
+    {
+      "name": "CHAMBERSBURG WD 5 DIST 2",
+      "map_id": "420550150",
+      "seats": [
+        {
+          "seat": "Committeeperson 1",
+          "status": "empty",
+          "source_url": "https://www.franklincountyrepublicans.org/about-fcrc",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Committeeperson 2",
+          "status": "empty",
+          "source_url": "https://www.franklincountyrepublicans.org/about-fcrc",
+          "source_checked_at": "2026-11-28"
+        }
+      ]
+    },
+    {
+      "name": "FANNETT CONCORD",
+      "map_id": "420550160",
+      "seats": [
+        {
+          "seat": "Committeeperson 1",
+          "status": "empty",
+          "source_url": "https://www.franklincountyrepublicans.org/about-fcrc",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Committeeperson 2",
+          "status": "empty",
+          "source_url": "https://www.franklincountyrepublicans.org/about-fcrc",
+          "source_checked_at": "2026-11-28"
+        }
+      ]
+    },
+    {
+      "name": "FANNETT DRY RUN",
+      "map_id": "420550170",
+      "seats": [
+        {
+          "seat": "Committeeperson 1",
+          "status": "empty",
+          "source_url": "https://www.franklincountyrepublicans.org/about-fcrc",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Committeeperson 2",
+          "status": "empty",
+          "source_url": "https://www.franklincountyrepublicans.org/about-fcrc",
+          "source_checked_at": "2026-11-28"
+        }
+      ]
+    },
+    {
+      "name": "FANNETT SULPHUR SPRINGS",
+      "map_id": "420550180",
+      "seats": [
+        {
+          "seat": "Committeeperson 1",
+          "status": "empty",
+          "source_url": "https://www.franklincountyrepublicans.org/about-fcrc",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Committeeperson 2",
+          "status": "empty",
+          "source_url": "https://www.franklincountyrepublicans.org/about-fcrc",
+          "source_checked_at": "2026-11-28"
+        }
+      ]
+    },
+    {
+      "name": "GREENCASTLE 1",
+      "map_id": "420550190",
+      "seats": [
+        {
+          "seat": "Committeeperson 1",
+          "status": "filled",
+          "source_url": "https://www.franklincountyrepublicans.org/about-fcrc",
+          "source_checked_at": "2026-11-28",
+          "holder": "Charles Daugherty"
+        },
+        {
+          "seat": "Committeeperson 2",
+          "status": "filled",
+          "source_url": "https://www.franklincountyrepublicans.org/about-fcrc",
+          "source_checked_at": "2026-11-28",
+          "holder": "Eileen Dickinson"
+        }
+      ]
+    },
+    {
+      "name": "GREENCASTLE 2",
+      "map_id": "420550200",
+      "seats": [
+        {
+          "seat": "Committeeperson 1",
+          "status": "filled",
+          "source_url": "https://www.franklincountyrepublicans.org/about-fcrc",
+          "source_checked_at": "2026-11-28",
+          "holder": "Robert Wertime"
+        },
+        {
+          "seat": "Committeeperson 2",
+          "status": "empty",
+          "source_url": "https://www.franklincountyrepublicans.org/about-fcrc",
+          "source_checked_at": "2026-11-28"
+        }
+      ]
+    },
+    {
+      "name": "GREENE 1",
+      "map_id": "420550213",
+      "seats": [
+        {
+          "seat": "Committeeperson 1",
+          "status": "filled",
+          "source_url": "https://www.franklincountyrepublicans.org/about-fcrc",
+          "source_checked_at": "2026-11-28",
+          "holder": "Madison Mastriano"
+        },
+        {
+          "seat": "Committeeperson 2",
+          "status": "filled",
+          "source_url": "https://www.franklincountyrepublicans.org/about-fcrc",
+          "source_checked_at": "2026-11-28",
+          "holder": "Josiah Mastriano"
+        }
+      ]
+    },
+    {
+      "name": "GREENE 2",
+      "map_id": "420550216",
+      "seats": [
+        {
+          "seat": "Committeeperson 1",
+          "status": "empty",
+          "source_url": "https://www.franklincountyrepublicans.org/about-fcrc",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Committeeperson 2",
+          "status": "empty",
+          "source_url": "https://www.franklincountyrepublicans.org/about-fcrc",
+          "source_checked_at": "2026-11-28"
+        }
+      ]
+    },
+    {
+      "name": "GREENE 3",
+      "map_id": "420550219",
+      "seats": [
+        {
+          "seat": "Committeeperson 1",
+          "status": "filled",
+          "source_url": "https://www.franklincountyrepublicans.org/about-fcrc",
+          "source_checked_at": "2026-11-28",
+          "holder": "Marlene Knode"
+        },
+        {
+          "seat": "Committeeperson 2",
+          "status": "filled",
+          "source_url": "https://www.franklincountyrepublicans.org/about-fcrc",
+          "source_checked_at": "2026-11-28",
+          "holder": "Philip Miller"
+        }
+      ]
+    },
+    {
+      "name": "GREENE 4",
+      "map_id": "420550223",
+      "seats": [
+        {
+          "seat": "Committeeperson 1",
+          "status": "filled",
+          "source_url": "https://www.franklincountyrepublicans.org/about-fcrc",
+          "source_checked_at": "2026-11-28",
+          "holder": "Kevin Wiley"
+        },
+        {
+          "seat": "Committeeperson 2",
+          "status": "empty",
+          "source_url": "https://www.franklincountyrepublicans.org/about-fcrc",
+          "source_checked_at": "2026-11-28"
+        }
+      ]
+    },
+    {
+      "name": "GREENE 5",
+      "map_id": "420550226",
+      "seats": [
+        {
+          "seat": "Committeeperson 1",
+          "status": "empty",
+          "source_url": "https://www.franklincountyrepublicans.org/about-fcrc",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Committeeperson 2",
+          "status": "empty",
+          "source_url": "https://www.franklincountyrepublicans.org/about-fcrc",
+          "source_checked_at": "2026-11-28"
+        }
+      ]
+    },
+    {
+      "name": "GREENE 6",
+      "map_id": "420550229",
+      "seats": [
+        {
+          "seat": "Committeeperson 1",
+          "status": "filled",
+          "source_url": "https://www.franklincountyrepublicans.org/about-fcrc",
+          "source_checked_at": "2026-11-28",
+          "holder": "Ruth Ebersole"
+        },
+        {
+          "seat": "Committeeperson 2",
+          "status": "empty",
+          "source_url": "https://www.franklincountyrepublicans.org/about-fcrc",
+          "source_checked_at": "2026-11-28"
+        }
+      ]
+    },
+    {
+      "name": "GUILFORD 1",
+      "map_id": "420550240",
+      "seats": [
+        {
+          "seat": "Committeeperson 1",
+          "status": "filled",
+          "source_url": "https://www.franklincountyrepublicans.org/about-fcrc",
+          "source_checked_at": "2026-11-28",
+          "holder": "Carl Helman"
+        },
+        {
+          "seat": "Committeeperson 2",
+          "status": "filled",
+          "source_url": "https://www.franklincountyrepublicans.org/about-fcrc",
+          "source_checked_at": "2026-11-28",
+          "holder": "Suzanne Piper"
+        }
+      ]
+    },
+    {
+      "name": "GUILFORD 2",
+      "map_id": "420550250",
+      "seats": [
+        {
+          "seat": "Committeeperson 1",
+          "status": "filled",
+          "source_url": "https://www.franklincountyrepublicans.org/about-fcrc",
+          "source_checked_at": "2026-11-28",
+          "holder": "William Worley"
+        },
+        {
+          "seat": "Committeeperson 2",
+          "status": "empty",
+          "source_url": "https://www.franklincountyrepublicans.org/about-fcrc",
+          "source_checked_at": "2026-11-28"
+        }
+      ]
+    },
+    {
+      "name": "GUILFORD 3",
+      "map_id": "420550260",
+      "seats": [
+        {
+          "seat": "Committeeperson 1",
+          "status": "empty",
+          "source_url": "https://www.franklincountyrepublicans.org/about-fcrc",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Committeeperson 2",
+          "status": "empty",
+          "source_url": "https://www.franklincountyrepublicans.org/about-fcrc",
+          "source_checked_at": "2026-11-28"
+        }
+      ]
+    },
+    {
+      "name": "GUILFORD 4",
+      "map_id": "420550270",
+      "seats": [
+        {
+          "seat": "Committeeperson 1",
+          "status": "empty",
+          "source_url": "https://www.franklincountyrepublicans.org/about-fcrc",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Committeeperson 2",
+          "status": "empty",
+          "source_url": "https://www.franklincountyrepublicans.org/about-fcrc",
+          "source_checked_at": "2026-11-28"
+        }
+      ]
+    },
+    {
+      "name": "GUILFORD 5",
+      "map_id": "420550280",
+      "seats": [
+        {
+          "seat": "Committeeperson 1",
+          "status": "empty",
+          "source_url": "https://www.franklincountyrepublicans.org/about-fcrc",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Committeeperson 2",
+          "status": "empty",
+          "source_url": "https://www.franklincountyrepublicans.org/about-fcrc",
+          "source_checked_at": "2026-11-28"
+        }
+      ]
+    },
+    {
+      "name": "GUILFORD 6",
+      "map_id": "420550285",
+      "seats": [
+        {
+          "seat": "Committeeperson 1",
+          "status": "empty",
+          "source_url": "https://www.franklincountyrepublicans.org/about-fcrc",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Committeeperson 2",
+          "status": "empty",
+          "source_url": "https://www.franklincountyrepublicans.org/about-fcrc",
+          "source_checked_at": "2026-11-28"
+        }
+      ]
+    },
+    {
+      "name": "HAMILTON 1",
+      "map_id": "420550305",
+      "seats": [
+        {
+          "seat": "Committeeperson 1",
+          "status": "filled",
+          "source_url": "https://www.franklincountyrepublicans.org/about-fcrc",
+          "source_checked_at": "2026-11-28",
+          "holder": "Susan Fahnestock"
+        },
+        {
+          "seat": "Committeeperson 2",
+          "status": "filled",
+          "source_url": "https://www.franklincountyrepublicans.org/about-fcrc",
+          "source_checked_at": "2026-11-28",
+          "holder": "Carol Diller"
+        }
+      ]
+    },
+    {
+      "name": "HAMILTON 2",
+      "map_id": "420550315",
+      "seats": [
+        {
+          "seat": "Committeeperson 1",
+          "status": "filled",
+          "source_url": "https://www.franklincountyrepublicans.org/about-fcrc",
+          "source_checked_at": "2026-11-28",
+          "holder": "Dylan Clingan"
+        },
+        {
+          "seat": "Committeeperson 2",
+          "status": "empty",
+          "source_url": "https://www.franklincountyrepublicans.org/about-fcrc",
+          "source_checked_at": "2026-11-28"
+        }
+      ]
+    },
+    {
+      "name": "HAMILTON 3",
+      "map_id": "420550310",
+      "seats": [
+        {
+          "seat": "Committeeperson 1",
+          "status": "filled",
+          "source_url": "https://www.franklincountyrepublicans.org/about-fcrc",
+          "source_checked_at": "2026-11-28",
+          "holder": "Jim Wyrick"
+        },
+        {
+          "seat": "Committeeperson 2",
+          "status": "filled",
+          "source_url": "https://www.franklincountyrepublicans.org/about-fcrc",
+          "source_checked_at": "2026-11-28",
+          "holder": "Deanna Barker"
+        }
+      ]
+    },
+    {
+      "name": "LETTERKENNY 1",
+      "map_id": "420550320",
+      "seats": [
+        {
+          "seat": "Committeeperson 1",
+          "status": "filled",
+          "source_url": "https://www.franklincountyrepublicans.org/about-fcrc",
+          "source_checked_at": "2026-11-28",
+          "holder": "Joel George"
+        },
+        {
+          "seat": "Committeeperson 2",
+          "status": "empty",
+          "source_url": "https://www.franklincountyrepublicans.org/about-fcrc",
+          "source_checked_at": "2026-11-28"
+        }
+      ]
+    },
+    {
+      "name": "LETTERKENNY 2",
+      "map_id": "420550330",
+      "seats": [
+        {
+          "seat": "Committeeperson 1",
+          "status": "filled",
+          "source_url": "https://www.franklincountyrepublicans.org/about-fcrc",
+          "source_checked_at": "2026-11-28",
+          "holder": "Elden Lehman"
+        },
+        {
+          "seat": "Committeeperson 2",
+          "status": "filled",
+          "source_url": "https://www.franklincountyrepublicans.org/about-fcrc",
+          "source_checked_at": "2026-11-28",
+          "holder": "Nina VanCampen"
+        }
+      ]
+    },
+    {
+      "name": "LURGAN",
+      "map_id": "420550340",
+      "seats": [
+        {
+          "seat": "Committeeperson 1",
+          "status": "empty",
+          "source_url": "https://www.franklincountyrepublicans.org/about-fcrc",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Committeeperson 2",
+          "status": "empty",
+          "source_url": "https://www.franklincountyrepublicans.org/about-fcrc",
+          "source_checked_at": "2026-11-28"
+        }
+      ]
+    },
+    {
+      "name": "MERCERSBURG",
+      "map_id": "420550350",
+      "seats": [
+        {
+          "seat": "Committeeperson 1",
+          "status": "filled",
+          "source_url": "https://www.franklincountyrepublicans.org/about-fcrc",
+          "source_checked_at": "2026-11-28",
+          "holder": "Erich Hawbaker"
+        },
+        {
+          "seat": "Committeeperson 2",
+          "status": "empty",
+          "source_url": "https://www.franklincountyrepublicans.org/about-fcrc",
+          "source_checked_at": "2026-11-28"
+        }
+      ]
+    },
+    {
+      "name": "METAL 1",
+      "map_id": "420550360",
+      "seats": [
+        {
+          "seat": "Committeeperson 1",
+          "status": "empty",
+          "source_url": "https://www.franklincountyrepublicans.org/about-fcrc",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Committeeperson 2",
+          "status": "empty",
+          "source_url": "https://www.franklincountyrepublicans.org/about-fcrc",
+          "source_checked_at": "2026-11-28"
+        }
+      ]
+    },
+    {
+      "name": "METAL 2",
+      "map_id": "420550370",
+      "seats": [
+        {
+          "seat": "Committeeperson 1",
+          "status": "empty",
+          "source_url": "https://www.franklincountyrepublicans.org/about-fcrc",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Committeeperson 2",
+          "status": "empty",
+          "source_url": "https://www.franklincountyrepublicans.org/about-fcrc",
+          "source_checked_at": "2026-11-28"
+        }
+      ]
+    },
+    {
+      "name": "METAL 3",
+      "map_id": "420550380",
+      "seats": [
+        {
+          "seat": "Committeeperson 1",
+          "status": "empty",
+          "source_url": "https://www.franklincountyrepublicans.org/about-fcrc",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Committeeperson 2",
+          "status": "empty",
+          "source_url": "https://www.franklincountyrepublicans.org/about-fcrc",
+          "source_checked_at": "2026-11-28"
+        }
+      ]
+    },
+    {
+      "name": "MONT ALTO",
+      "map_id": "420550390",
+      "seats": [
+        {
+          "seat": "Committeeperson 1",
+          "status": "empty",
+          "source_url": "https://www.franklincountyrepublicans.org/about-fcrc",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Committeeperson 2",
+          "status": "empty",
+          "source_url": "https://www.franklincountyrepublicans.org/about-fcrc",
+          "source_checked_at": "2026-11-28"
+        }
+      ]
+    },
+    {
+      "name": "MONTGOMERY 1",
+      "map_id": "420550402",
+      "seats": [
+        {
+          "seat": "Committeeperson 1",
+          "status": "filled",
+          "source_url": "https://www.franklincountyrepublicans.org/about-fcrc",
+          "source_checked_at": "2026-11-28",
+          "holder": "Chris Ardinger"
+        },
+        {
+          "seat": "Committeeperson 2",
+          "status": "empty",
+          "source_url": "https://www.franklincountyrepublicans.org/about-fcrc",
+          "source_checked_at": "2026-11-28"
+        }
+      ]
+    },
+    {
+      "name": "MONTGOMERY 2",
+      "map_id": "420550412",
+      "seats": [
+        {
+          "seat": "Committeeperson 1",
+          "status": "filled",
+          "source_url": "https://www.franklincountyrepublicans.org/about-fcrc",
+          "source_checked_at": "2026-11-28",
+          "holder": "Jim Taylor IV"
+        },
+        {
+          "seat": "Committeeperson 2",
+          "status": "filled",
+          "source_url": "https://www.franklincountyrepublicans.org/about-fcrc",
+          "source_checked_at": "2026-11-28",
+          "holder": "Jim Taylor"
+        }
+      ]
+    },
+    {
+      "name": "MONTGOMERY 3",
+      "map_id": "420550422",
+      "seats": [
+        {
+          "seat": "Committeeperson 1",
+          "status": "empty",
+          "source_url": "https://www.franklincountyrepublicans.org/about-fcrc",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Committeeperson 2",
+          "status": "empty",
+          "source_url": "https://www.franklincountyrepublicans.org/about-fcrc",
+          "source_checked_at": "2026-11-28"
+        }
+      ]
+    },
+    {
+      "name": "ORRSTOWN",
+      "map_id": "420550440",
+      "seats": [
+        {
+          "seat": "Committeeperson 1",
+          "status": "empty",
+          "source_url": "https://www.franklincountyrepublicans.org/about-fcrc",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Committeeperson 2",
+          "status": "empty",
+          "source_url": "https://www.franklincountyrepublicans.org/about-fcrc",
+          "source_checked_at": "2026-11-28"
+        }
+      ]
+    },
+    {
+      "name": "PETERS 1",
+      "map_id": "420550452",
+      "seats": [
+        {
+          "seat": "Committeeperson 1",
+          "status": "empty",
+          "source_url": "https://www.franklincountyrepublicans.org/about-fcrc",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Committeeperson 2",
+          "status": "empty",
+          "source_url": "https://www.franklincountyrepublicans.org/about-fcrc",
+          "source_checked_at": "2026-11-28"
+        }
+      ]
+    },
+    {
+      "name": "PETERS 2",
+      "map_id": "420550462",
+      "seats": [
+        {
+          "seat": "Committeeperson 1",
+          "status": "filled",
+          "source_url": "https://www.franklincountyrepublicans.org/about-fcrc",
+          "source_checked_at": "2026-11-28",
+          "holder": "Pat Glasgow"
+        },
+        {
+          "seat": "Committeeperson 2",
+          "status": "filled",
+          "source_url": "https://www.franklincountyrepublicans.org/about-fcrc",
+          "source_checked_at": "2026-11-28",
+          "holder": "Don Glasgow"
+        }
+      ]
+    },
+    {
+      "name": "PETERS 3",
+      "map_id": "420550472",
+      "seats": [
+        {
+          "seat": "Committeeperson 1",
+          "status": "empty",
+          "source_url": "https://www.franklincountyrepublicans.org/about-fcrc",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Committeeperson 2",
+          "status": "empty",
+          "source_url": "https://www.franklincountyrepublicans.org/about-fcrc",
+          "source_checked_at": "2026-11-28"
+        }
+      ]
+    },
+    {
+      "name": "QUINCY 1",
+      "map_id": "420550490",
+      "seats": [
+        {
+          "seat": "Committeeperson 1",
+          "status": "filled",
+          "source_url": "https://www.franklincountyrepublicans.org/about-fcrc",
+          "source_checked_at": "2026-11-28",
+          "holder": "Josh Peters"
+        },
+        {
+          "seat": "Committeeperson 2",
+          "status": "empty",
+          "source_url": "https://www.franklincountyrepublicans.org/about-fcrc",
+          "source_checked_at": "2026-11-28"
+        }
+      ]
+    },
+    {
+      "name": "QUINCY 2",
+      "map_id": "420550500",
+      "seats": [
+        {
+          "seat": "Committeeperson 1",
+          "status": "filled",
+          "source_url": "https://www.franklincountyrepublicans.org/about-fcrc",
+          "source_checked_at": "2026-11-28",
+          "holder": "Matthew Toney"
+        },
+        {
+          "seat": "Committeeperson 2",
+          "status": "filled",
+          "source_url": "https://www.franklincountyrepublicans.org/about-fcrc",
+          "source_checked_at": "2026-11-28",
+          "holder": "Debbi Toney"
+        }
+      ]
+    },
+    {
+      "name": "QUINCY 3",
+      "map_id": "420550510",
+      "seats": [
+        {
+          "seat": "Committeeperson 1",
+          "status": "filled",
+          "source_url": "https://www.franklincountyrepublicans.org/about-fcrc",
+          "source_checked_at": "2026-11-28",
+          "holder": "Alan Peck"
+        },
+        {
+          "seat": "Committeeperson 2",
+          "status": "filled",
+          "source_url": "https://www.franklincountyrepublicans.org/about-fcrc",
+          "source_checked_at": "2026-11-28",
+          "holder": "Erica Peck"
+        }
+      ]
+    },
+    {
+      "name": "QUINCY 4",
+      "map_id": "420550520",
+      "seats": [
+        {
+          "seat": "Committeeperson 1",
+          "status": "filled",
+          "source_url": "https://www.franklincountyrepublicans.org/about-fcrc",
+          "source_checked_at": "2026-11-28",
+          "holder": "Ryan Wagaman"
+        },
+        {
+          "seat": "Committeeperson 2",
+          "status": "empty",
+          "source_url": "https://www.franklincountyrepublicans.org/about-fcrc",
+          "source_checked_at": "2026-11-28"
+        }
+      ]
+    },
+    {
+      "name": "SOUTHAMPTON EAST",
+      "seats": [
+        {
+          "seat": "Committeeperson 1",
+          "status": "empty",
+          "source_url": "https://www.franklincountyrepublicans.org/about-fcrc",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Committeeperson 2",
+          "status": "empty",
+          "source_url": "https://www.franklincountyrepublicans.org/about-fcrc",
+          "source_checked_at": "2026-11-28"
+        }
+      ]
+    },
+    {
+      "name": "SOUTHAMPTON MT ROCK",
+      "map_id": "420550543",
+      "seats": [
+        {
+          "seat": "Committeeperson 1",
+          "status": "filled",
+          "source_url": "https://www.franklincountyrepublicans.org/about-fcrc",
+          "source_checked_at": "2026-11-28",
+          "holder": "Kathy Mahon"
+        },
+        {
+          "seat": "Committeeperson 2",
+          "status": "empty",
+          "source_url": "https://www.franklincountyrepublicans.org/about-fcrc",
+          "source_checked_at": "2026-11-28"
+        }
+      ]
+    },
+    {
+      "name": "SOUTHAMPTON WEST",
+      "map_id": "420550550",
+      "seats": [
+        {
+          "seat": "Committeeperson 1",
+          "status": "filled",
+          "source_url": "https://www.franklincountyrepublicans.org/about-fcrc",
+          "source_checked_at": "2026-11-28",
+          "holder": "Nancy Godfrey"
+        },
+        {
+          "seat": "Committeeperson 2",
+          "status": "empty",
+          "source_url": "https://www.franklincountyrepublicans.org/about-fcrc",
+          "source_checked_at": "2026-11-28"
+        }
+      ]
+    },
+    {
+      "name": "ST THOMAS 1",
+      "map_id": "420550560",
+      "seats": [
+        {
+          "seat": "Committeeperson 1",
+          "status": "empty",
+          "source_url": "https://www.franklincountyrepublicans.org/about-fcrc",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Committeeperson 2",
+          "status": "empty",
+          "source_url": "https://www.franklincountyrepublicans.org/about-fcrc",
+          "source_checked_at": "2026-11-28"
+        }
+      ]
+    },
+    {
+      "name": "ST THOMAS 2",
+      "map_id": "420550570",
+      "seats": [
+        {
+          "seat": "Committeeperson 1",
+          "status": "filled",
+          "source_url": "https://www.franklincountyrepublicans.org/about-fcrc",
+          "source_checked_at": "2026-11-28",
+          "holder": "Angela Miller"
+        },
+        {
+          "seat": "Committeeperson 2",
+          "status": "filled",
+          "source_url": "https://www.franklincountyrepublicans.org/about-fcrc",
+          "source_checked_at": "2026-11-28",
+          "holder": "Dean Miller"
+        }
+      ]
+    },
+    {
+      "name": "ST THOMAS 3",
+      "map_id": "420550580",
+      "seats": [
+        {
+          "seat": "Committeeperson 1",
+          "status": "filled",
+          "source_url": "https://www.franklincountyrepublicans.org/about-fcrc",
+          "source_checked_at": "2026-11-28",
+          "holder": "Allen Piper"
+        },
+        {
+          "seat": "Committeeperson 2",
+          "status": "filled",
+          "source_url": "https://www.franklincountyrepublicans.org/about-fcrc",
+          "source_checked_at": "2026-11-28",
+          "holder": "Laurie Rice"
+        }
+      ]
+    },
+    {
+      "name": "WARREN",
+      "map_id": "420550590",
+      "seats": [
+        {
+          "seat": "Committeeperson 1",
+          "status": "empty",
+          "source_url": "https://www.franklincountyrepublicans.org/about-fcrc",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Committeeperson 2",
+          "status": "empty",
+          "source_url": "https://www.franklincountyrepublicans.org/about-fcrc",
+          "source_checked_at": "2026-11-28"
+        }
+      ]
+    },
+    {
+      "name": "WASHINGTON 1",
+      "map_id": "420550600",
+      "seats": [
+        {
+          "seat": "Committeeperson 1",
+          "status": "filled",
+          "source_url": "https://www.franklincountyrepublicans.org/about-fcrc",
+          "source_checked_at": "2026-11-28",
+          "holder": "Mary Brennan"
+        },
+        {
+          "seat": "Committeeperson 2",
+          "status": "filled",
+          "source_url": "https://www.franklincountyrepublicans.org/about-fcrc",
+          "source_checked_at": "2026-11-28",
+          "holder": "Deborah Myers"
+        }
+      ]
+    },
+    {
+      "name": "WASHINGTON 2",
+      "map_id": "420550610",
+      "seats": [
+        {
+          "seat": "Committeeperson 1",
+          "status": "filled",
+          "source_url": "https://www.franklincountyrepublicans.org/about-fcrc",
+          "source_checked_at": "2026-11-28",
+          "holder": "Stewart McCleaf"
+        },
+        {
+          "seat": "Committeeperson 2",
+          "status": "filled",
+          "source_url": "https://www.franklincountyrepublicans.org/about-fcrc",
+          "source_checked_at": "2026-11-28",
+          "holder": "Chris Richwine"
+        }
+      ]
+    },
+    {
+      "name": "WASHINGTON 3",
+      "map_id": "420550620",
+      "seats": [
+        {
+          "seat": "Committeeperson 1",
+          "status": "empty",
+          "source_url": "https://www.franklincountyrepublicans.org/about-fcrc",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Committeeperson 2",
+          "status": "empty",
+          "source_url": "https://www.franklincountyrepublicans.org/about-fcrc",
+          "source_checked_at": "2026-11-28"
+        }
+      ]
+    },
+    {
+      "name": "WASHINGTON 4",
+      "map_id": "420550630",
+      "seats": [
+        {
+          "seat": "Committeeperson 1",
+          "status": "empty",
+          "source_url": "https://www.franklincountyrepublicans.org/about-fcrc",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Committeeperson 2",
+          "status": "empty",
+          "source_url": "https://www.franklincountyrepublicans.org/about-fcrc",
+          "source_checked_at": "2026-11-28"
+        }
+      ]
+    },
+    {
+      "name": "WASHINGTON 5",
+      "map_id": "420550635",
+      "seats": [
+        {
+          "seat": "Committeeperson 1",
+          "status": "filled",
+          "source_url": "https://www.franklincountyrepublicans.org/about-fcrc",
+          "source_checked_at": "2026-11-28",
+          "holder": "Brenda Haugh"
+        },
+        {
+          "seat": "Committeeperson 2",
+          "status": "filled",
+          "source_url": "https://www.franklincountyrepublicans.org/about-fcrc",
+          "source_checked_at": "2026-11-28",
+          "holder": "Larry Haugh"
+        }
+      ]
+    },
+    {
+      "name": "WAYNESBORO WD 1 DIST 1",
+      "map_id": "420550640",
+      "seats": [
+        {
+          "seat": "Committeeperson 1",
+          "status": "empty",
+          "source_url": "https://www.franklincountyrepublicans.org/about-fcrc",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Committeeperson 2",
+          "status": "empty",
+          "source_url": "https://www.franklincountyrepublicans.org/about-fcrc",
+          "source_checked_at": "2026-11-28"
+        }
+      ]
+    },
+    {
+      "name": "WAYNESBORO WD 1 DIST 2",
+      "map_id": "420550650",
+      "seats": [
+        {
+          "seat": "Committeeperson 1",
+          "status": "empty",
+          "source_url": "https://www.franklincountyrepublicans.org/about-fcrc",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Committeeperson 2",
+          "status": "empty",
+          "source_url": "https://www.franklincountyrepublicans.org/about-fcrc",
+          "source_checked_at": "2026-11-28"
+        }
+      ]
+    },
+    {
+      "name": "WAYNESBORO WD 2 DIST 1",
+      "map_id": "420550660",
+      "seats": [
+        {
+          "seat": "Committeeperson 1",
+          "status": "filled",
+          "source_url": "https://www.franklincountyrepublicans.org/about-fcrc",
+          "source_checked_at": "2026-11-28",
+          "holder": "Ascohi Helman"
+        },
+        {
+          "seat": "Committeeperson 2",
+          "status": "empty",
+          "source_url": "https://www.franklincountyrepublicans.org/about-fcrc",
+          "source_checked_at": "2026-11-28"
+        }
+      ]
+    },
+    {
+      "name": "WAYNESBORO WD 2 DIST 2",
+      "map_id": "420550670",
+      "seats": [
+        {
+          "seat": "Committeeperson 1",
+          "status": "empty",
+          "source_url": "https://www.franklincountyrepublicans.org/about-fcrc",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Committeeperson 2",
+          "status": "empty",
+          "source_url": "https://www.franklincountyrepublicans.org/about-fcrc",
+          "source_checked_at": "2026-11-28"
+        }
+      ]
+    },
+    {
+      "name": "WAYNESBORO WD 3 DIST 1",
+      "map_id": "420550705",
+      "seats": [
+        {
+          "seat": "Committeeperson 1",
+          "status": "filled",
+          "source_url": "https://www.franklincountyrepublicans.org/about-fcrc",
+          "source_checked_at": "2026-11-28",
+          "holder": "Nicholas Haines"
+        },
+        {
+          "seat": "Committeeperson 2",
+          "status": "filled",
+          "source_url": "https://www.franklincountyrepublicans.org/about-fcrc",
+          "source_checked_at": "2026-11-28",
+          "holder": "Detta Wolfe"
+        }
+      ]
+    },
+    {
+      "name": "WAYNESBORO WD 3 DIST 2",
+      "map_id": "420550690",
+      "seats": [
+        {
+          "seat": "Committeeperson 1",
+          "status": "empty",
+          "source_url": "https://www.franklincountyrepublicans.org/about-fcrc",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Committeeperson 2",
+          "status": "empty",
+          "source_url": "https://www.franklincountyrepublicans.org/about-fcrc",
+          "source_checked_at": "2026-11-28"
+        }
+      ]
+    },
+    {
+      "name": "WAYNESBORO WD 3 DIST 3",
+      "map_id": "420550725",
+      "seats": [
+        {
+          "seat": "Committeeperson 1",
+          "status": "empty",
+          "source_url": "https://www.franklincountyrepublicans.org/about-fcrc",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Committeeperson 2",
+          "status": "empty",
+          "source_url": "https://www.franklincountyrepublicans.org/about-fcrc",
+          "source_checked_at": "2026-11-28"
+        }
+      ]
+    },
+    {
+      "name": "WEST END SHIPPENSBURG",
+      "seats": [
+        {
+          "seat": "Committeeperson 1",
+          "status": "filled",
+          "source_url": "https://www.franklincountyrepublicans.org/about-fcrc",
+          "source_checked_at": "2026-11-28",
+          "holder": "BJ Brink"
+        },
+        {
+          "seat": "Committeeperson 2",
+          "status": "empty",
+          "source_url": "https://www.franklincountyrepublicans.org/about-fcrc",
+          "source_checked_at": "2026-11-28"
+        }
+      ]
+    }
+  ],
+  "totals": {
+    "precincts": 73,
+    "seats": 146,
+    "filled": 55,
+    "empty": 91,
+    "empty_no_filer": 0,
+    "unknown": 0
+  },
+  "notes": "Franklin County Republicans allocate two generic Committeeperson seats in each of 73 precincts. The county party's undated live Committeepersons directory, checked November 28, 2026, lists all 146 positions: 55 named occupants and 91 explicitly marked OPEN. These are party-roster observations at the check date, not certified May 2026 election results; later changes remain unverified. The 11-page public directory was captured without contact details and pinned by checksum in the importer. The two positions within each precinct are not distinguished by the directory, so member names are assigned to generic slots in display order with named positions first. The county's separately cited May 2026 primary results remain historical evidence; their reported write-in totals do not establish accepted winners or override this dated roster."
+}

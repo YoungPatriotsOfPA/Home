@@ -1,0 +1,615 @@
+{
+ "state": "MD",
+ "checked_at": "2026-11-28",
+ "structure": {
+  "summary": "County Republican central committees, elected on the gubernatorial primary ballot for 4-year terms, countywide or by district. The state party constitution sets each committee's size (at least 5); state law overrides it in some counties. Next election: the 2030 gubernatorial primary.",
+  "source": "https://mgaleg.maryland.gov/mgawebsite/Laws/StatuteText?article=gel&section=4-202",
+  "source_title": "Md. Code, Election Law \u00a74-202",
+  "seat_data_source": "Maryland State Board of Elections 2026 county primary results and Maryland State Archives local Republican central committee roster"
+ },
+ "totals": {
+  "seats": 277,
+  "precincts": 68,
+  "filled": 236,
+  "empty": 29,
+  "empty_no_filer": 0,
+  "unknown": 12
+ },
+ "notes": "All 24 jurisdictions have a complete elected-seat allocation. Named members and explicit vacancies follow the Maryland State Archives roster, checked 2026-11-28; later membership changes are unverified. Seat status follows war_map/committee/README.md.",
+ "counties": [
+  {
+   "slug": "allegany-county",
+   "name": "Allegany County",
+   "method": "roster",
+   "election": "June 23, 2026 Gubernatorial Primary Election",
+   "as_of": "2026-11-24",
+   "checked_at": "2026-11-28",
+   "totals": {
+    "precincts": 1,
+    "seats": 9,
+    "filled": 8,
+    "empty": 1,
+    "empty_no_filer": 0,
+    "unknown": 0
+   },
+   "coverage": "full",
+   "coverage_note": "Full elected-seat allocation with named members and explicitly listed vacancies from the Maryland State Archives roster, checked 2026-11-28. Later membership changes are not verified.",
+   "verified_leadership": [
+    {
+     "role": "Chair",
+     "name": "Todd Joseph Logsdon",
+     "source_url": "https://www.msa.maryland.gov/msa/mdmanual/40party/html/repl.html",
+     "checked_at": "2026-11-28"
+    }
+   ]
+  },
+  {
+   "slug": "anne-arundel-county",
+   "name": "Anne Arundel County",
+   "method": "roster",
+   "election": "June 23, 2026 Gubernatorial Primary Election",
+   "as_of": "2026-11-24",
+   "checked_at": "2026-11-28",
+   "totals": {
+    "precincts": 8,
+    "seats": 15,
+    "filled": 15,
+    "empty": 0,
+    "empty_no_filer": 0,
+    "unknown": 0
+   },
+   "coverage": "full",
+   "coverage_note": "Full elected-seat allocation with named members and explicitly listed vacancies from the Maryland State Archives roster, checked 2026-11-28. Later membership changes are not verified.",
+   "verified_leadership": [
+    {
+     "role": "Chair",
+     "name": "David Wayne Morsberger",
+     "source_url": "https://www.msa.maryland.gov/msa/mdmanual/40party/html/repl.html",
+     "checked_at": "2026-11-28"
+    }
+   ]
+  },
+  {
+   "slug": "baltimore-city",
+   "name": "Baltimore city",
+   "method": "roster",
+   "election": "June 23, 2026 Gubernatorial Primary Election",
+   "as_of": "2026-11-24",
+   "checked_at": "2026-11-28",
+   "totals": {
+    "precincts": 14,
+    "seats": 28,
+    "filled": 18,
+    "empty": 4,
+    "empty_no_filer": 0,
+    "unknown": 6
+   },
+   "coverage": "full",
+   "coverage_note": "Full 28-seat statutory election allocation across 14 council districts. The State Archives names 18 members and explicitly marks four vacancies in 11 districts; six positions in Districts 3, 12, and 13 are occupancy-unknown because the roster and 2026 result page omit those contests. Omission is not a vacancy finding.",
+   "verified_leadership": [
+    {
+     "role": "Chair",
+     "name": "Dennis Betzel",
+     "source_url": "https://www.msa.maryland.gov/msa/mdmanual/40party/html/repl.html",
+     "checked_at": "2026-11-28"
+    }
+   ]
+  },
+  {
+   "slug": "baltimore-county",
+   "name": "Baltimore County",
+   "method": "roster",
+   "election": "June 23, 2026 Gubernatorial Primary Election",
+   "as_of": "2026-11-24",
+   "checked_at": "2026-11-28",
+   "totals": {
+    "precincts": 9,
+    "seats": 27,
+    "filled": 24,
+    "empty": 3,
+    "empty_no_filer": 0,
+    "unknown": 0
+   },
+   "coverage": "full",
+   "coverage_note": "Full elected-seat allocation with named members and explicitly listed vacancies from the Maryland State Archives roster, checked 2026-11-28. Later membership changes are not verified.",
+   "verified_leadership": [
+    {
+     "role": "Chair",
+     "name": "Patricia R. Fallon",
+     "source_url": "https://www.msa.maryland.gov/msa/mdmanual/40party/html/repl.html",
+     "checked_at": "2026-11-28"
+    }
+   ]
+  },
+  {
+   "slug": "calvert-county",
+   "name": "Calvert County",
+   "method": "roster",
+   "election": "June 23, 2026 Gubernatorial Primary Election",
+   "as_of": "2026-11-24",
+   "checked_at": "2026-11-28",
+   "totals": {
+    "precincts": 1,
+    "seats": 9,
+    "filled": 9,
+    "empty": 0,
+    "empty_no_filer": 0,
+    "unknown": 0
+   },
+   "coverage": "full",
+   "coverage_note": "Full elected-seat allocation with named members and explicitly listed vacancies from the Maryland State Archives roster, checked 2026-11-28. Later membership changes are not verified.",
+   "verified_leadership": [
+    {
+     "role": "Chair",
+     "name": "Joseph Wilkinson",
+     "source_url": "https://www.msa.maryland.gov/msa/mdmanual/40party/html/repl.html",
+     "checked_at": "2026-11-28"
+    }
+   ]
+  },
+  {
+   "slug": "caroline-county",
+   "name": "Caroline County",
+   "method": "roster",
+   "election": "June 23, 2026 Gubernatorial Primary Election",
+   "as_of": "2026-11-24",
+   "checked_at": "2026-11-28",
+   "totals": {
+    "precincts": 1,
+    "seats": 9,
+    "filled": 4,
+    "empty": 5,
+    "empty_no_filer": 0,
+    "unknown": 0
+   },
+   "coverage": "full",
+   "coverage_note": "Full elected-seat allocation with named members and explicitly listed vacancies from the Maryland State Archives roster, checked 2026-11-28. Later membership changes are not verified.",
+   "verified_leadership": [
+    {
+     "role": "Chair",
+     "name": "Julie Jo Quick",
+     "source_url": "https://www.msa.maryland.gov/msa/mdmanual/40party/html/repl.html",
+     "checked_at": "2026-11-28"
+    }
+   ]
+  },
+  {
+   "slug": "carroll-county",
+   "name": "Carroll County",
+   "method": "roster",
+   "election": "June 23, 2026 Gubernatorial Primary Election",
+   "as_of": "2026-11-24",
+   "checked_at": "2026-11-28",
+   "totals": {
+    "precincts": 1,
+    "seats": 9,
+    "filled": 9,
+    "empty": 0,
+    "empty_no_filer": 0,
+    "unknown": 0
+   },
+   "coverage": "full",
+   "coverage_note": "Full elected-seat allocation with named members and explicitly listed vacancies from the Maryland State Archives roster, checked 2026-11-28. Later membership changes are not verified.",
+   "verified_leadership": [
+    {
+     "role": "Chair",
+     "name": "Krista Schultz",
+     "source_url": "https://www.msa.maryland.gov/msa/mdmanual/40party/html/repl.html",
+     "checked_at": "2026-11-28"
+    }
+   ]
+  },
+  {
+   "slug": "cecil-county",
+   "name": "Cecil County",
+   "method": "roster",
+   "election": "June 23, 2026 Gubernatorial Primary Election",
+   "as_of": "2026-11-24",
+   "checked_at": "2026-11-28",
+   "totals": {
+    "precincts": 1,
+    "seats": 9,
+    "filled": 9,
+    "empty": 0,
+    "empty_no_filer": 0,
+    "unknown": 0
+   },
+   "coverage": "full",
+   "coverage_note": "Full elected-seat allocation with named members and explicitly listed vacancies from the Maryland State Archives roster, checked 2026-11-28. Later membership changes are not verified."
+  },
+  {
+   "slug": "charles-county",
+   "name": "Charles County",
+   "method": "roster",
+   "election": "June 23, 2026 Gubernatorial Primary Election",
+   "as_of": "2026-11-24",
+   "checked_at": "2026-11-28",
+   "totals": {
+    "precincts": 1,
+    "seats": 9,
+    "filled": 8,
+    "empty": 1,
+    "empty_no_filer": 0,
+    "unknown": 0
+   },
+   "coverage": "full",
+   "coverage_note": "Full elected-seat allocation with named members and explicitly listed vacancies from the Maryland State Archives roster, checked 2026-11-28. Later membership changes are not verified.",
+   "verified_leadership": [
+    {
+     "role": "Chair",
+     "name": "Joseph Crawford",
+     "source_url": "https://www.msa.maryland.gov/msa/mdmanual/40party/html/repl.html",
+     "checked_at": "2026-11-28"
+    }
+   ]
+  },
+  {
+   "slug": "dorchester-county",
+   "name": "Dorchester County",
+   "method": "roster",
+   "election": "June 23, 2026 Gubernatorial Primary Election",
+   "as_of": "2026-11-24",
+   "checked_at": "2026-11-28",
+   "totals": {
+    "precincts": 1,
+    "seats": 9,
+    "filled": 9,
+    "empty": 0,
+    "empty_no_filer": 0,
+    "unknown": 0
+   },
+   "coverage": "full",
+   "coverage_note": "Full elected-seat allocation with named members and explicitly listed vacancies from the Maryland State Archives roster, checked 2026-11-28. Later membership changes are not verified.",
+   "verified_leadership": [
+    {
+     "role": "Chair",
+     "name": "Michael Diaz",
+     "source_url": "https://www.msa.maryland.gov/msa/mdmanual/40party/html/repl.html",
+     "checked_at": "2026-11-28"
+    }
+   ]
+  },
+  {
+   "slug": "frederick-county",
+   "name": "Frederick County",
+   "method": "roster",
+   "election": "June 23, 2026 Gubernatorial Primary Election",
+   "as_of": "2026-11-24",
+   "checked_at": "2026-11-28",
+   "totals": {
+    "precincts": 1,
+    "seats": 9,
+    "filled": 9,
+    "empty": 0,
+    "empty_no_filer": 0,
+    "unknown": 0
+   },
+   "coverage": "full",
+   "coverage_note": "Full elected-seat allocation with named members and explicitly listed vacancies from the Maryland State Archives roster, checked 2026-11-28. Later membership changes are not verified.",
+   "verified_leadership": [
+    {
+     "role": "Chair",
+     "name": "Justin Wages",
+     "source_url": "https://www.msa.maryland.gov/msa/mdmanual/40party/html/repl.html",
+     "checked_at": "2026-11-28"
+    }
+   ]
+  },
+  {
+   "slug": "garrett-county",
+   "name": "Garrett County",
+   "method": "roster",
+   "election": "June 23, 2026 Gubernatorial Primary Election",
+   "as_of": "2026-11-24",
+   "checked_at": "2026-11-28",
+   "totals": {
+    "precincts": 1,
+    "seats": 9,
+    "filled": 8,
+    "empty": 1,
+    "empty_no_filer": 0,
+    "unknown": 0
+   },
+   "coverage": "full",
+   "coverage_note": "Full elected-seat allocation with named members and explicitly listed vacancies from the Maryland State Archives roster, checked 2026-11-28. Later membership changes are not verified.",
+   "verified_leadership": [
+    {
+     "role": "Chair",
+     "name": "Isaac S. Browning",
+     "source_url": "https://www.msa.maryland.gov/msa/mdmanual/40party/html/repl.html",
+     "checked_at": "2026-11-28"
+    }
+   ]
+  },
+  {
+   "slug": "harford-county",
+   "name": "Harford County",
+   "method": "roster",
+   "election": "June 23, 2026 Gubernatorial Primary Election",
+   "as_of": "2026-11-24",
+   "checked_at": "2026-11-28",
+   "totals": {
+    "precincts": 1,
+    "seats": 12,
+    "filled": 12,
+    "empty": 0,
+    "empty_no_filer": 0,
+    "unknown": 0
+   },
+   "coverage": "full",
+   "coverage_note": "Full elected-seat allocation with named members and explicitly listed vacancies from the Maryland State Archives roster, checked 2026-11-28. Later membership changes are not verified.",
+   "verified_leadership": [
+    {
+     "role": "Chair",
+     "name": "Jeffery P. McBride",
+     "source_url": "https://www.msa.maryland.gov/msa/mdmanual/40party/html/repl.html",
+     "checked_at": "2026-11-28"
+    }
+   ]
+  },
+  {
+   "slug": "howard-county",
+   "name": "Howard County",
+   "method": "roster",
+   "election": "June 23, 2026 Gubernatorial Primary Election",
+   "as_of": "2026-11-24",
+   "checked_at": "2026-11-28",
+   "totals": {
+    "precincts": 1,
+    "seats": 9,
+    "filled": 8,
+    "empty": 1,
+    "empty_no_filer": 0,
+    "unknown": 0
+   },
+   "coverage": "full",
+   "coverage_note": "Full elected-seat allocation with named members and explicitly listed vacancies from the Maryland State Archives roster, checked 2026-11-28. Later membership changes are not verified."
+  },
+  {
+   "slug": "kent-county",
+   "name": "Kent County",
+   "method": "roster",
+   "election": "June 23, 2026 Gubernatorial Primary Election",
+   "as_of": "2026-11-24",
+   "checked_at": "2026-11-28",
+   "totals": {
+    "precincts": 1,
+    "seats": 7,
+    "filled": 4,
+    "empty": 3,
+    "empty_no_filer": 0,
+    "unknown": 0
+   },
+   "coverage": "full",
+   "coverage_note": "Full elected-seat allocation with named members and explicitly listed vacancies from the Maryland State Archives roster, checked 2026-11-28. Later membership changes are not verified."
+  },
+  {
+   "slug": "montgomery-county",
+   "name": "Montgomery County",
+   "method": "roster",
+   "election": "June 23, 2026 Gubernatorial Primary Election",
+   "as_of": "2026-11-24",
+   "checked_at": "2026-11-28",
+   "totals": {
+    "precincts": 10,
+    "seats": 21,
+    "filled": 20,
+    "empty": 1,
+    "empty_no_filer": 0,
+    "unknown": 0
+   },
+   "coverage": "full",
+   "coverage_note": "Full elected-seat allocation with named members and explicitly listed vacancies from the Maryland State Archives roster, checked 2026-11-28. Later membership changes are not verified."
+  },
+  {
+   "slug": "prince-george-s-county",
+   "name": "Prince George's County",
+   "method": "roster",
+   "election": "June 23, 2026 Gubernatorial Primary Election",
+   "as_of": "2026-11-24",
+   "checked_at": "2026-11-28",
+   "totals": {
+    "precincts": 8,
+    "seats": 16,
+    "filled": 9,
+    "empty": 1,
+    "empty_no_filer": 0,
+    "unknown": 6
+   },
+   "coverage": "full",
+   "coverage_note": "Full 16-seat county-party allocation across eight legislative districts. The State Archives names nine members and explicitly marks one District 24 vacancy; six positions in Districts 21, 25 and 27 have unknown occupancy. The party announces vacancies in those three districts without counts, so their individual seat statuses are not inferred.",
+   "verified_leadership": [
+    {
+     "role": "Chair",
+     "name": "Jesse A. Peed",
+     "source_url": "https://www.msa.maryland.gov/msa/mdmanual/40party/html/repl.html",
+     "checked_at": "2026-11-28"
+    }
+   ]
+  },
+  {
+   "slug": "queen-anne-s-county",
+   "name": "Queen Anne's County",
+   "method": "roster",
+   "election": "June 23, 2026 Gubernatorial Primary Election",
+   "as_of": "2026-11-24",
+   "checked_at": "2026-11-28",
+   "totals": {
+    "precincts": 1,
+    "seats": 7,
+    "filled": 7,
+    "empty": 0,
+    "empty_no_filer": 0,
+    "unknown": 0
+   },
+   "coverage": "full",
+   "coverage_note": "Full elected-seat allocation with named members and explicitly listed vacancies from the Maryland State Archives roster, checked 2026-11-28. Later membership changes are not verified.",
+   "verified_leadership": [
+    {
+     "role": "Chair",
+     "name": "Helen Bennett",
+     "source_url": "https://www.msa.maryland.gov/msa/mdmanual/40party/html/repl.html",
+     "checked_at": "2026-11-28"
+    }
+   ]
+  },
+  {
+   "slug": "somerset-county",
+   "name": "Somerset County",
+   "method": "roster",
+   "election": "June 23, 2026 Gubernatorial Primary Election",
+   "as_of": "2026-11-24",
+   "checked_at": "2026-11-28",
+   "totals": {
+    "precincts": 1,
+    "seats": 9,
+    "filled": 7,
+    "empty": 2,
+    "empty_no_filer": 0,
+    "unknown": 0
+   },
+   "coverage": "full",
+   "coverage_note": "Full elected-seat allocation with named members and explicitly listed vacancies from the Maryland State Archives roster, checked 2026-11-28. Later membership changes are not verified.",
+   "verified_leadership": [
+    {
+     "role": "Chair",
+     "name": "Tammy Chaffey Truitt",
+     "source_url": "https://www.msa.maryland.gov/msa/mdmanual/40party/html/repl.html",
+     "checked_at": "2026-11-28"
+    }
+   ]
+  },
+  {
+   "slug": "st-mary-s-county",
+   "name": "St. Mary's County",
+   "method": "roster",
+   "election": "June 23, 2026 Gubernatorial Primary Election",
+   "as_of": "2026-11-24",
+   "checked_at": "2026-11-28",
+   "totals": {
+    "precincts": 1,
+    "seats": 9,
+    "filled": 7,
+    "empty": 2,
+    "empty_no_filer": 0,
+    "unknown": 0
+   },
+   "coverage": "full",
+   "coverage_note": "Full elected-seat allocation with named members and explicitly listed vacancies from the Maryland State Archives roster, checked 2026-11-28. Later membership changes are not verified.",
+   "verified_leadership": [
+    {
+     "role": "Chair",
+     "name": "Jennifer H. Boyd",
+     "source_url": "https://www.msa.maryland.gov/msa/mdmanual/40party/html/repl.html",
+     "checked_at": "2026-11-28"
+    }
+   ]
+  },
+  {
+   "slug": "talbot-county",
+   "name": "Talbot County",
+   "method": "roster",
+   "election": "June 23, 2026 Gubernatorial Primary Election",
+   "as_of": "2026-11-24",
+   "checked_at": "2026-11-28",
+   "totals": {
+    "precincts": 1,
+    "seats": 9,
+    "filled": 7,
+    "empty": 2,
+    "empty_no_filer": 0,
+    "unknown": 0
+   },
+   "coverage": "full",
+   "coverage_note": "Full elected-seat allocation with named members and explicitly listed vacancies from the Maryland State Archives roster, checked 2026-11-28. Later membership changes are not verified.",
+   "verified_leadership": [
+    {
+     "role": "Chair",
+     "name": "Shari S. Wilcoxon",
+     "source_url": "https://www.msa.maryland.gov/msa/mdmanual/40party/html/repl.html",
+     "checked_at": "2026-11-28"
+    }
+   ]
+  },
+  {
+   "slug": "washington-county",
+   "name": "Washington County",
+   "method": "roster",
+   "election": "June 23, 2026 Gubernatorial Primary Election",
+   "as_of": "2026-11-24",
+   "checked_at": "2026-11-28",
+   "totals": {
+    "precincts": 1,
+    "seats": 9,
+    "filled": 9,
+    "empty": 0,
+    "empty_no_filer": 0,
+    "unknown": 0
+   },
+   "coverage": "full",
+   "coverage_note": "Full elected-seat allocation with named members and explicitly listed vacancies from the Maryland State Archives roster, checked 2026-11-28. Later membership changes are not verified.",
+   "verified_leadership": [
+    {
+     "role": "Chair",
+     "name": "Seth Edward Wilson",
+     "source_url": "https://www.msa.maryland.gov/msa/mdmanual/40party/html/repl.html",
+     "checked_at": "2026-11-28"
+    }
+   ]
+  },
+  {
+   "slug": "wicomico-county",
+   "name": "Wicomico County",
+   "method": "roster",
+   "election": "June 23, 2026 Gubernatorial Primary Election",
+   "as_of": "2026-11-24",
+   "checked_at": "2026-11-28",
+   "totals": {
+    "precincts": 1,
+    "seats": 9,
+    "filled": 9,
+    "empty": 0,
+    "empty_no_filer": 0,
+    "unknown": 0
+   },
+   "coverage": "full",
+   "coverage_note": "Full elected-seat allocation with named members and explicitly listed vacancies from the Maryland State Archives roster, checked 2026-11-28. Later membership changes are not verified.",
+   "verified_leadership": [
+    {
+     "role": "Chair",
+     "name": "Ralph C. Giordano, Jr.",
+     "source_url": "https://www.msa.maryland.gov/msa/mdmanual/40party/html/repl.html",
+     "checked_at": "2026-11-28"
+    }
+   ]
+  },
+  {
+   "slug": "worcester-county",
+   "name": "Worcester County",
+   "method": "roster",
+   "election": "June 23, 2026 Gubernatorial Primary Election",
+   "as_of": "2026-11-24",
+   "checked_at": "2026-11-28",
+   "totals": {
+    "precincts": 1,
+    "seats": 9,
+    "filled": 7,
+    "empty": 2,
+    "empty_no_filer": 0,
+    "unknown": 0
+   },
+   "coverage": "full",
+   "coverage_note": "Full elected-seat allocation with named members and explicitly listed vacancies from the Maryland State Archives roster, checked 2026-11-28. Later membership changes are not verified.",
+   "verified_leadership": [
+    {
+     "role": "Chair",
+     "name": "Linda A. Moran",
+     "source_url": "https://www.msa.maryland.gov/msa/mdmanual/40party/html/repl.html",
+     "checked_at": "2026-11-28"
+    }
+   ]
+  }
+ ],
+ "counties_total": 24,
+ "counties_counted": 24
+}

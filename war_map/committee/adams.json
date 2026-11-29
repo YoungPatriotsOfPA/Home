@@ -1,0 +1,2082 @@
+{
+  "county": "Adams",
+  "checked_at": "2026-11-28",
+  "method": "election_results",
+  "election": "May 20, 2025 Municipal Primary",
+  "as_of": "2025-05-30",
+  "seats_per_precinct": null,
+  "sources": [
+    {
+      "url": "https://www.adamscountypa.gov/getmedia/26d20d82-6443-4d28-8390-deca1715b958/b-Precinct-Summary-Results.pdf",
+      "title": "Adams County 2025 Primary Precinct Summary Results (report header reads UNOFFICIAL RESULTS, generated 05/23/2025)",
+      "type": "results",
+      "as_of": "2025-05-23"
+    },
+    {
+      "url": "https://adamscountypa.gov/getmedia/f1d63c2d-481a-4d63-9170-b7f01c56a63a/2025-NOTICE-OF-MUNICIPAL-PRIMARY-ELECTION.pdf",
+      "title": "Adams County 2025 Notice of Municipal Primary Election (Republican Committee Member seats per election district, 4-year term, as set by party by-laws)",
+      "type": "rules",
+      "as_of": "2025-02-19"
+    },
+    {
+      "url": "https://www.adamscountypa.gov/getmedia/575d07bc-6b97-44d7-90ca-cd1aad4ae3ad/e_Republican-Committee-Write-Ins.pdf",
+      "title": "Adams County 2025 Primary Republican Committee Write-In Winners and unresolved tie draws",
+      "type": "results",
+      "as_of": "2025-05-30",
+      "sha256": "d3665ae3da4d908a1a51dcf8627f1106898c79c4befebc1ecb17e4e4d12d8915"
+    },
+    {
+      "url": "https://www.adamscountypa.gov/getmedia/8b4685ab-9f35-420a-81dc-0e6dab0caa4f/Official-Republican-General-Primary-Ballot.pdf",
+      "title": "Adams County Official Republican General Primary Ballot, May 19, 2026 (no county committee contest, confirming committee is not elected in 2026)",
+      "type": "rules",
+      "as_of": "2026-04-28"
+    },
+    {
+      "url": "https://www.adamscountypa.gov/getmedia/69c281a0-e196-4956-8e3e-d3108925c882/ElectionSummary2026Primary.pdf",
+      "title": "Adams County May 19, 2026 primary summary reports 53 election-day precincts; this 2025 committee inventory covers 51 source precincts",
+      "type": "district_allocation",
+      "as_of": "2026-05-22"
+    },
+    {
+      "url": "https://www.adamscountypa.gov/getmedia/26d20d82-6443-4d28-8390-deca1715b958/b-Precinct-Summary-Results.pdf",
+      "title": "County precinct PDF used to review ballot candidates (report header says UNOFFICIAL RESULTS)",
+      "type": "results",
+      "as_of": "2025-05-23",
+      "sha256": "2d33f6cf07e42b1ef3e15cdd18c81a4452ca37de4de8a0e658ba6f869ff5ac0e"
+    },
+    {
+      "url": "https://www.adamscountypa.gov/getmedia/5565c4f3-36c4-44bb-bd7a-ba168542bed3/g_TGIF-APR-17-2026.pdf",
+      "title": "Adams County commissioner newsletter, April 17, 2026, page 2: Straban Districts 3 and 4 created for May 19, 2026 primary",
+      "type": "election_districts",
+      "as_of": "2026-04-17"
+    },
+    {
+      "url": "https://www.adamscountypa.gov/getmedia/d35ad4f5-eb29-45b7-84ee-d3cbdd7d78c3/2026-Adams-County-Polling-Places.pdf",
+      "title": "Adams County 2026 official polling places: 53 districts, including Straban Township 3 and 4",
+      "type": "election_districts",
+      "as_of": "2026-09"
+    },
+    {
+      "url": "https://www.adamscountypa.gov/getmedia/a9c8634d-d2fd-4e4d-9eb5-c9269fd4f7e9/2025-Republican-Candidates-w-out-Address.pdf",
+      "title": "Adams County 2025 Republican candidates list, prepared March 18, 2025; filed committee candidates only, not certified winners",
+      "type": "candidate_listing",
+      "as_of": "2025-03-18",
+      "sha256": "bbe3e1805f863ec5cd6a045f82bc9693094fdf8572643407e086affbbf3c55ca"
+    },
+    {
+      "url": "https://adamsgop.org/acrc-leadership",
+      "title": "Adams County Republican Committee region captain and co-captain directory; publication date not stated",
+      "type": "roster",
+      "as_of": "2026-11-28"
+    },
+    {
+      "url": "https://adamsgop.org/acrc-member-resources",
+      "title": "Adams County Republican Committee member handbook directory; publication date not stated, checked November 28, 2026",
+      "type": "source_directory",
+      "as_of": "2026-11-28"
+    },
+    {
+      "url": "https://img1.wsimg.com/blobby/go/9ec3f698-7572-4624-8852-6d426837a243/downloads/ACRC_ORGANIZATION.pdf?ver=1795104797259",
+      "title": "Adams County Republican Committee organization handbook: precinct members and regional structure; publication date not stated, checked November 28, 2026",
+      "type": "source_directory",
+      "as_of": "2026-11-28",
+      "sha256": "710d92ac59713d5fb2f0769c3046ab0c65173b00862c12909f716be57f3ebe86"
+    }
+  ],
+  "precincts": [
+    {
+      "name": "Abbottstown",
+      "map_id": "420010010",
+      "seats": [
+        {
+          "seat": "Member 1",
+          "status": "filled",
+          "holder": "Travis Johnson",
+          "source_url": "https://www.adamscountypa.gov/getmedia/575d07bc-6b97-44d7-90ca-cd1aad4ae3ad/e_Republican-Committee-Write-Ins.pdf",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Member 2",
+          "status": "filled",
+          "holder": "Debbie Shearer",
+          "source_url": "https://www.adamscountypa.gov/getmedia/575d07bc-6b97-44d7-90ca-cd1aad4ae3ad/e_Republican-Committee-Write-Ins.pdf",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Member 3",
+          "status": "filled",
+          "holder": "Nancy Posey",
+          "source_url": "https://www.adamscountypa.gov/getmedia/575d07bc-6b97-44d7-90ca-cd1aad4ae3ad/e_Republican-Committee-Write-Ins.pdf",
+          "source_checked_at": "2026-11-28"
+        }
+      ]
+    },
+    {
+      "name": "Arendtsville",
+      "map_id": "420010020",
+      "seats": [
+        {
+          "seat": "Member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Bendersville",
+      "map_id": "420010030",
+      "seats": [
+        {
+          "seat": "Member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Berwick",
+      "map_id": "420010040",
+      "seats": [
+        {
+          "seat": "Member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member 2",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member 3",
+          "status": "filled",
+          "holder": "Robert Frock",
+          "source_url": "https://www.adamscountypa.gov/getmedia/575d07bc-6b97-44d7-90ca-cd1aad4ae3ad/e_Republican-Committee-Write-Ins.pdf",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Member 4",
+          "status": "filled",
+          "holder": "Jeremy Frey",
+          "source_url": "https://www.adamscountypa.gov/getmedia/575d07bc-6b97-44d7-90ca-cd1aad4ae3ad/e_Republican-Committee-Write-Ins.pdf",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Member 5",
+          "status": "filled",
+          "holder": "Steve Caler",
+          "source_url": "https://www.adamscountypa.gov/getmedia/575d07bc-6b97-44d7-90ca-cd1aad4ae3ad/e_Republican-Committee-Write-Ins.pdf",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Member 6",
+          "status": "filled",
+          "holder": "Shelby Jenkins",
+          "source_url": "https://www.adamscountypa.gov/getmedia/575d07bc-6b97-44d7-90ca-cd1aad4ae3ad/e_Republican-Committee-Write-Ins.pdf",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Member 7",
+          "status": "filled",
+          "holder": "Howard Seachrist",
+          "source_url": "https://www.adamscountypa.gov/getmedia/575d07bc-6b97-44d7-90ca-cd1aad4ae3ad/e_Republican-Committee-Write-Ins.pdf",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Member 8",
+          "status": "filled",
+          "holder": "Dwain Smith",
+          "source_url": "https://www.adamscountypa.gov/getmedia/575d07bc-6b97-44d7-90ca-cd1aad4ae3ad/e_Republican-Committee-Write-Ins.pdf",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Member 9",
+          "status": "filled",
+          "holder": "Stephen Miller",
+          "source_url": "https://www.adamscountypa.gov/getmedia/575d07bc-6b97-44d7-90ca-cd1aad4ae3ad/e_Republican-Committee-Write-Ins.pdf",
+          "source_checked_at": "2026-11-28"
+        }
+      ]
+    },
+    {
+      "name": "Biglerville",
+      "map_id": "420010050",
+      "seats": [
+        {
+          "seat": "Member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member 2",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member 3",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Bonneauville",
+      "map_id": "420010060",
+      "seats": [
+        {
+          "seat": "Member 1",
+          "status": "filled",
+          "holder": "Josh Turner",
+          "source_url": "https://www.adamscountypa.gov/getmedia/575d07bc-6b97-44d7-90ca-cd1aad4ae3ad/e_Republican-Committee-Write-Ins.pdf",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Member 2",
+          "status": "filled",
+          "holder": "Gary Heagy",
+          "source_url": "https://www.adamscountypa.gov/getmedia/575d07bc-6b97-44d7-90ca-cd1aad4ae3ad/e_Republican-Committee-Write-Ins.pdf",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Member 3",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member 4",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member 5",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Butler",
+      "map_id": "420010070",
+      "seats": [
+        {
+          "seat": "Member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member 2",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member 3",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member 4",
+          "status": "filled",
+          "holder": "Richard A Funt",
+          "source_url": "https://www.adamscountypa.gov/getmedia/575d07bc-6b97-44d7-90ca-cd1aad4ae3ad/e_Republican-Committee-Write-Ins.pdf",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Member 5",
+          "status": "filled",
+          "holder": "Thomas May",
+          "source_url": "https://www.adamscountypa.gov/getmedia/575d07bc-6b97-44d7-90ca-cd1aad4ae3ad/e_Republican-Committee-Write-Ins.pdf",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Member 6",
+          "status": "filled",
+          "holder": "Michael DeBroeck",
+          "source_url": "https://www.adamscountypa.gov/getmedia/575d07bc-6b97-44d7-90ca-cd1aad4ae3ad/e_Republican-Committee-Write-Ins.pdf",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Member 7",
+          "status": "filled",
+          "holder": "Rick Bower",
+          "source_url": "https://www.adamscountypa.gov/getmedia/575d07bc-6b97-44d7-90ca-cd1aad4ae3ad/e_Republican-Committee-Write-Ins.pdf",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Member 8",
+          "status": "filled",
+          "holder": "Kathleen Bower",
+          "source_url": "https://www.adamscountypa.gov/getmedia/575d07bc-6b97-44d7-90ca-cd1aad4ae3ad/e_Republican-Committee-Write-Ins.pdf",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Member 9",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Carroll Valley 1",
+      "map_id": "420010078",
+      "seats": [
+        {
+          "seat": "Member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member 2",
+          "status": "filled",
+          "holder": "Laura Mathews",
+          "source_url": "https://www.adamscountypa.gov/getmedia/575d07bc-6b97-44d7-90ca-cd1aad4ae3ad/e_Republican-Committee-Write-Ins.pdf",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Member 3",
+          "status": "filled",
+          "holder": "Yvette Florian",
+          "source_url": "https://www.adamscountypa.gov/getmedia/575d07bc-6b97-44d7-90ca-cd1aad4ae3ad/e_Republican-Committee-Write-Ins.pdf",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Member 4",
+          "status": "filled",
+          "holder": "Bruce Carr",
+          "source_url": "https://www.adamscountypa.gov/getmedia/575d07bc-6b97-44d7-90ca-cd1aad4ae3ad/e_Republican-Committee-Write-Ins.pdf",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Member 5",
+          "status": "filled",
+          "holder": "Zachary White",
+          "source_url": "https://www.adamscountypa.gov/getmedia/575d07bc-6b97-44d7-90ca-cd1aad4ae3ad/e_Republican-Committee-Write-Ins.pdf",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Member 6",
+          "status": "filled",
+          "holder": "Mark Ounan",
+          "source_url": "https://www.adamscountypa.gov/getmedia/575d07bc-6b97-44d7-90ca-cd1aad4ae3ad/e_Republican-Committee-Write-Ins.pdf",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Member 7",
+          "status": "filled",
+          "holder": "David Lillard",
+          "source_url": "https://www.adamscountypa.gov/getmedia/575d07bc-6b97-44d7-90ca-cd1aad4ae3ad/e_Republican-Committee-Write-Ins.pdf",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Member 8",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Carroll Valley 2",
+      "map_id": "420010082",
+      "seats": [
+        {
+          "seat": "Member 1",
+          "status": "filled",
+          "holder": "Tony Wivell",
+          "source_url": "https://www.adamscountypa.gov/getmedia/575d07bc-6b97-44d7-90ca-cd1aad4ae3ad/e_Republican-Committee-Write-Ins.pdf",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Member 2",
+          "status": "filled",
+          "holder": "John Schubring",
+          "source_url": "https://www.adamscountypa.gov/getmedia/575d07bc-6b97-44d7-90ca-cd1aad4ae3ad/e_Republican-Committee-Write-Ins.pdf",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Member 3",
+          "status": "filled",
+          "holder": "Catherine Schubring",
+          "source_url": "https://www.adamscountypa.gov/getmedia/575d07bc-6b97-44d7-90ca-cd1aad4ae3ad/e_Republican-Committee-Write-Ins.pdf",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Member 4",
+          "status": "filled",
+          "holder": "Ron Harris",
+          "source_url": "https://www.adamscountypa.gov/getmedia/575d07bc-6b97-44d7-90ca-cd1aad4ae3ad/e_Republican-Committee-Write-Ins.pdf",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Member 5",
+          "status": "filled",
+          "holder": "Rick Renn",
+          "source_url": "https://www.adamscountypa.gov/getmedia/575d07bc-6b97-44d7-90ca-cd1aad4ae3ad/e_Republican-Committee-Write-Ins.pdf",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Member 6",
+          "status": "filled",
+          "holder": "Daniel J Riley",
+          "source_url": "https://www.adamscountypa.gov/getmedia/575d07bc-6b97-44d7-90ca-cd1aad4ae3ad/e_Republican-Committee-Write-Ins.pdf",
+          "source_checked_at": "2026-11-28"
+        }
+      ]
+    },
+    {
+      "name": "Conewago 1",
+      "map_id": "420010090",
+      "seats": [
+        {
+          "seat": "Member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member 2",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member 3",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member 4",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member 5",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member 6",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member 7",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member 8",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Conewago 2",
+      "map_id": "420010100",
+      "seats": [
+        {
+          "seat": "Member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member 2",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member 3",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member 4",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member 5",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member 6",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member 7",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member 8",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Conewago 3",
+      "map_id": "420010101",
+      "seats": [
+        {
+          "seat": "Member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member 2",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member 3",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member 4",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member 5",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member 6",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member 7",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member 8",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Cumberland 1",
+      "map_id": "420010110",
+      "seats": [
+        {
+          "seat": "Member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member 2",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member 3",
+          "status": "filled",
+          "holder": "Jason Jenkins",
+          "source_url": "https://www.adamscountypa.gov/getmedia/575d07bc-6b97-44d7-90ca-cd1aad4ae3ad/e_Republican-Committee-Write-Ins.pdf",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Member 4",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member 5",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member 6",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Cumberland 2",
+      "map_id": "420010120",
+      "seats": [
+        {
+          "seat": "Member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member 2",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member 3",
+          "status": "filled",
+          "holder": "Colin Arnold",
+          "source_url": "https://www.adamscountypa.gov/getmedia/575d07bc-6b97-44d7-90ca-cd1aad4ae3ad/e_Republican-Committee-Write-Ins.pdf",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Member 4",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member 5",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Cumberland 3",
+      "map_id": "420010130",
+      "seats": [
+        {
+          "seat": "Member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member 2",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member 3",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member 4",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member 5",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Cumberland 4",
+      "map_id": "420010140",
+      "seats": [
+        {
+          "seat": "Member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member 2",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member 3",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member 4",
+          "status": "filled",
+          "holder": "Braden Glenny",
+          "source_url": "https://www.adamscountypa.gov/getmedia/575d07bc-6b97-44d7-90ca-cd1aad4ae3ad/e_Republican-Committee-Write-Ins.pdf",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Member 5",
+          "status": "filled",
+          "holder": "Michelle Glenny",
+          "source_url": "https://www.adamscountypa.gov/getmedia/575d07bc-6b97-44d7-90ca-cd1aad4ae3ad/e_Republican-Committee-Write-Ins.pdf",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Member 6",
+          "status": "filled",
+          "holder": "Paige Glenny",
+          "source_url": "https://www.adamscountypa.gov/getmedia/575d07bc-6b97-44d7-90ca-cd1aad4ae3ad/e_Republican-Committee-Write-Ins.pdf",
+          "source_checked_at": "2026-11-28"
+        }
+      ]
+    },
+    {
+      "name": "East Berlin",
+      "map_id": "420010150",
+      "seats": [
+        {
+          "seat": "Member 1",
+          "status": "filled",
+          "holder": "Anne Derita",
+          "source_url": "https://www.adamscountypa.gov/getmedia/575d07bc-6b97-44d7-90ca-cd1aad4ae3ad/e_Republican-Committee-Write-Ins.pdf",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Member 2",
+          "status": "filled",
+          "holder": "Raeann Hamon",
+          "source_url": "https://www.adamscountypa.gov/getmedia/575d07bc-6b97-44d7-90ca-cd1aad4ae3ad/e_Republican-Committee-Write-Ins.pdf",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Member 3",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member 4",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member 5",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Fairfield",
+      "map_id": "420010160",
+      "seats": [
+        {
+          "seat": "Member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Franklin 1",
+      "map_id": "420010170",
+      "seats": [
+        {
+          "seat": "Member 1",
+          "status": "filled",
+          "holder": "Aimee Hagan",
+          "source_url": "https://www.adamscountypa.gov/getmedia/575d07bc-6b97-44d7-90ca-cd1aad4ae3ad/e_Republican-Committee-Write-Ins.pdf",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Member 2",
+          "status": "filled",
+          "holder": "Howard Hagan",
+          "source_url": "https://www.adamscountypa.gov/getmedia/575d07bc-6b97-44d7-90ca-cd1aad4ae3ad/e_Republican-Committee-Write-Ins.pdf",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Member 3",
+          "status": "filled",
+          "holder": "Suzanne Bryson",
+          "source_url": "https://www.adamscountypa.gov/getmedia/575d07bc-6b97-44d7-90ca-cd1aad4ae3ad/e_Republican-Committee-Write-Ins.pdf",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Member 4",
+          "status": "filled",
+          "holder": "Matt Williams",
+          "source_url": "https://www.adamscountypa.gov/getmedia/575d07bc-6b97-44d7-90ca-cd1aad4ae3ad/e_Republican-Committee-Write-Ins.pdf",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Member 5",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member 6",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member 7",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member 8",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Franklin 2",
+      "map_id": "420010180",
+      "seats": [
+        {
+          "seat": "Member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member 2",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member 3",
+          "status": "filled",
+          "holder": "Jeremiah Light",
+          "source_url": "https://www.adamscountypa.gov/getmedia/575d07bc-6b97-44d7-90ca-cd1aad4ae3ad/e_Republican-Committee-Write-Ins.pdf",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Member 4",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member 5",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member 6",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member 7",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member 8",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Freedom",
+      "map_id": "420010190",
+      "seats": [
+        {
+          "seat": "Member 1",
+          "status": "filled",
+          "holder": "Judith Bugert",
+          "source_url": "https://www.adamscountypa.gov/getmedia/575d07bc-6b97-44d7-90ca-cd1aad4ae3ad/e_Republican-Committee-Write-Ins.pdf",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Member 2",
+          "status": "filled",
+          "holder": "Kathleen M Carroll",
+          "source_url": "https://www.adamscountypa.gov/getmedia/575d07bc-6b97-44d7-90ca-cd1aad4ae3ad/e_Republican-Committee-Write-Ins.pdf",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Member 3",
+          "status": "filled",
+          "holder": "Earl Shrawder",
+          "source_url": "https://www.adamscountypa.gov/getmedia/575d07bc-6b97-44d7-90ca-cd1aad4ae3ad/e_Republican-Committee-Write-Ins.pdf",
+          "source_checked_at": "2026-11-28"
+        }
+      ]
+    },
+    {
+      "name": "Germany",
+      "map_id": "420010200",
+      "seats": [
+        {
+          "seat": "Member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member 2",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member 3",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member 4",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member 5",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member 6",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member 7",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member 8",
+          "status": "filled",
+          "holder": "Alberta Ally McCall",
+          "source_url": "https://www.adamscountypa.gov/getmedia/575d07bc-6b97-44d7-90ca-cd1aad4ae3ad/e_Republican-Committee-Write-Ins.pdf",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Member 9",
+          "status": "filled",
+          "holder": "Brandon Lovell",
+          "source_url": "https://www.adamscountypa.gov/getmedia/575d07bc-6b97-44d7-90ca-cd1aad4ae3ad/e_Republican-Committee-Write-Ins.pdf",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Member 10",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member 11",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Gettysburg 1",
+      "map_id": "420010210",
+      "seats": [
+        {
+          "seat": "Member 1",
+          "status": "filled",
+          "holder": "J Hunter Hartman",
+          "source_url": "https://www.adamscountypa.gov/getmedia/575d07bc-6b97-44d7-90ca-cd1aad4ae3ad/e_Republican-Committee-Write-Ins.pdf",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Member 2",
+          "status": "filled",
+          "holder": "Andrew Biesecker",
+          "source_url": "https://www.adamscountypa.gov/getmedia/575d07bc-6b97-44d7-90ca-cd1aad4ae3ad/e_Republican-Committee-Write-Ins.pdf",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Member 3",
+          "status": "filled",
+          "holder": "Leah Sieber",
+          "source_url": "https://www.adamscountypa.gov/getmedia/575d07bc-6b97-44d7-90ca-cd1aad4ae3ad/e_Republican-Committee-Write-Ins.pdf",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Member 4",
+          "status": "filled",
+          "holder": "Paul A Templin",
+          "source_url": "https://www.adamscountypa.gov/getmedia/575d07bc-6b97-44d7-90ca-cd1aad4ae3ad/e_Republican-Committee-Write-Ins.pdf",
+          "source_checked_at": "2026-11-28"
+        }
+      ]
+    },
+    {
+      "name": "Gettysburg 2",
+      "map_id": "420010230",
+      "seats": [
+        {
+          "seat": "Member 1",
+          "status": "filled",
+          "holder": "Garrett Bumps",
+          "source_url": "https://www.adamscountypa.gov/getmedia/575d07bc-6b97-44d7-90ca-cd1aad4ae3ad/e_Republican-Committee-Write-Ins.pdf",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Member 2",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member 3",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member 4",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Gettysburg 3",
+      "map_id": "420010240",
+      "seats": [
+        {
+          "seat": "Member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member 2",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member 3",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Hamilton",
+      "map_id": "420010260",
+      "seats": [
+        {
+          "seat": "Member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member 2",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member 3",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member 4",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member 5",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member 6",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member 7",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member 8",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member 9",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member 10",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Hamiltonban",
+      "map_id": "420010270",
+      "seats": [
+        {
+          "seat": "Member 1",
+          "status": "filled",
+          "holder": "Carol Leaman",
+          "source_url": "https://www.adamscountypa.gov/getmedia/575d07bc-6b97-44d7-90ca-cd1aad4ae3ad/e_Republican-Committee-Write-Ins.pdf",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Member 2",
+          "status": "filled",
+          "holder": "Donald Leaman Jr",
+          "source_url": "https://www.adamscountypa.gov/getmedia/575d07bc-6b97-44d7-90ca-cd1aad4ae3ad/e_Republican-Committee-Write-Ins.pdf",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Member 3",
+          "status": "filled",
+          "holder": "William Leaman",
+          "source_url": "https://www.adamscountypa.gov/getmedia/575d07bc-6b97-44d7-90ca-cd1aad4ae3ad/e_Republican-Committee-Write-Ins.pdf",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Member 4",
+          "status": "filled",
+          "holder": "Greg Gipe",
+          "source_url": "https://www.adamscountypa.gov/getmedia/575d07bc-6b97-44d7-90ca-cd1aad4ae3ad/e_Republican-Committee-Write-Ins.pdf",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Member 5",
+          "status": "filled",
+          "holder": "Meagan Becker",
+          "source_url": "https://www.adamscountypa.gov/getmedia/575d07bc-6b97-44d7-90ca-cd1aad4ae3ad/e_Republican-Committee-Write-Ins.pdf",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Member 6",
+          "status": "filled",
+          "holder": "Benjamin Becker",
+          "source_url": "https://www.adamscountypa.gov/getmedia/575d07bc-6b97-44d7-90ca-cd1aad4ae3ad/e_Republican-Committee-Write-Ins.pdf",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Member 7",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member 8",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Highland",
+      "map_id": "420010280",
+      "seats": [
+        {
+          "seat": "Member 1",
+          "status": "filled",
+          "holder": "Ryan Morris",
+          "source_url": "https://www.adamscountypa.gov/getmedia/575d07bc-6b97-44d7-90ca-cd1aad4ae3ad/e_Republican-Committee-Write-Ins.pdf",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Member 2",
+          "status": "filled",
+          "holder": "Kevin Legg",
+          "source_url": "https://www.adamscountypa.gov/getmedia/575d07bc-6b97-44d7-90ca-cd1aad4ae3ad/e_Republican-Committee-Write-Ins.pdf",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Member 3",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member 4",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Huntington",
+      "map_id": "420010290",
+      "seats": [
+        {
+          "seat": "Member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member 2",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member 3",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member 4",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member 5",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member 6",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member 7",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member 8",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member 9",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Latimore",
+      "map_id": "420010310",
+      "seats": [
+        {
+          "seat": "Member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member 2",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member 3",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member 4",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member 5",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member 6",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member 7",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member 8",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member 9",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member 10",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Liberty",
+      "map_id": "420010320",
+      "seats": [
+        {
+          "seat": "Member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member 2",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member 3",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member 4",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member 5",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Littlestown 1",
+      "map_id": "420010330",
+      "seats": [
+        {
+          "seat": "Member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member 2",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member 3",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member 4",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member 5",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member 6",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member 7",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Littlestown 2",
+      "map_id": "420010340",
+      "seats": [
+        {
+          "seat": "Member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member 2",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member 3",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member 4",
+          "status": "filled",
+          "holder": "Paul Hardy",
+          "source_url": "https://www.adamscountypa.gov/getmedia/575d07bc-6b97-44d7-90ca-cd1aad4ae3ad/e_Republican-Committee-Write-Ins.pdf",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Member 5",
+          "status": "filled",
+          "holder": "Patricia Abrams",
+          "source_url": "https://www.adamscountypa.gov/getmedia/575d07bc-6b97-44d7-90ca-cd1aad4ae3ad/e_Republican-Committee-Write-Ins.pdf",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Member 6",
+          "status": "filled",
+          "holder": "Wayne Redding",
+          "source_url": "https://www.adamscountypa.gov/getmedia/575d07bc-6b97-44d7-90ca-cd1aad4ae3ad/e_Republican-Committee-Write-Ins.pdf",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Member 7",
+          "status": "filled",
+          "holder": "Jerry Gorline",
+          "source_url": "https://www.adamscountypa.gov/getmedia/575d07bc-6b97-44d7-90ca-cd1aad4ae3ad/e_Republican-Committee-Write-Ins.pdf",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Member 8",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "McSherrystown 1",
+      "seats": [
+        {
+          "seat": "Member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member 2",
+          "status": "filled",
+          "holder": "Cynthia Blum",
+          "source_url": "https://www.adamscountypa.gov/getmedia/575d07bc-6b97-44d7-90ca-cd1aad4ae3ad/e_Republican-Committee-Write-Ins.pdf",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Member 3",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member 4",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "McSherrystown 2",
+      "seats": [
+        {
+          "seat": "Member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member 2",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member 3",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Menallen",
+      "map_id": "420010370",
+      "seats": [
+        {
+          "seat": "Member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member 2",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member 3",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member 4",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member 5",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member 6",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member 7",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member 8",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member 9",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member 10",
+          "status": "filled",
+          "holder": "Melissa Anders",
+          "source_url": "https://www.adamscountypa.gov/getmedia/575d07bc-6b97-44d7-90ca-cd1aad4ae3ad/e_Republican-Committee-Write-Ins.pdf",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Member 11",
+          "status": "filled",
+          "holder": "Lisa Patrick",
+          "source_url": "https://www.adamscountypa.gov/getmedia/575d07bc-6b97-44d7-90ca-cd1aad4ae3ad/e_Republican-Committee-Write-Ins.pdf",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Member 12",
+          "status": "filled",
+          "holder": "Blaine Paulus, Jr",
+          "source_url": "https://www.adamscountypa.gov/getmedia/575d07bc-6b97-44d7-90ca-cd1aad4ae3ad/e_Republican-Committee-Write-Ins.pdf",
+          "source_checked_at": "2026-11-28"
+        }
+      ]
+    },
+    {
+      "name": "Mt Joy 1",
+      "map_id": "420010380",
+      "seats": [
+        {
+          "seat": "Member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member 2",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member 3",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member 4",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member 5",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member 6",
+          "status": "filled",
+          "holder": "Ruth Haines",
+          "source_url": "https://www.adamscountypa.gov/getmedia/575d07bc-6b97-44d7-90ca-cd1aad4ae3ad/e_Republican-Committee-Write-Ins.pdf",
+          "source_checked_at": "2026-11-28"
+        }
+      ]
+    },
+    {
+      "name": "Mt Joy 2",
+      "map_id": "420010385",
+      "seats": [
+        {
+          "seat": "Member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member 2",
+          "status": "filled",
+          "holder": "Walter J Wright",
+          "source_url": "https://www.adamscountypa.gov/getmedia/575d07bc-6b97-44d7-90ca-cd1aad4ae3ad/e_Republican-Committee-Write-Ins.pdf",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Member 3",
+          "status": "filled",
+          "holder": "Chad Yingling",
+          "source_url": "https://www.adamscountypa.gov/getmedia/575d07bc-6b97-44d7-90ca-cd1aad4ae3ad/e_Republican-Committee-Write-Ins.pdf",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Member 4",
+          "status": "filled",
+          "holder": "Craig L Yingling",
+          "source_url": "https://www.adamscountypa.gov/getmedia/575d07bc-6b97-44d7-90ca-cd1aad4ae3ad/e_Republican-Committee-Write-Ins.pdf",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Member 5",
+          "status": "filled",
+          "holder": "Scott Shriver",
+          "source_url": "https://www.adamscountypa.gov/getmedia/575d07bc-6b97-44d7-90ca-cd1aad4ae3ad/e_Republican-Committee-Write-Ins.pdf",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Member 6",
+          "status": "filled",
+          "holder": "Amanda Martin",
+          "source_url": "https://www.adamscountypa.gov/getmedia/575d07bc-6b97-44d7-90ca-cd1aad4ae3ad/e_Republican-Committee-Write-Ins.pdf",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Member 7",
+          "status": "filled",
+          "holder": "David Williams",
+          "source_url": "https://www.adamscountypa.gov/getmedia/575d07bc-6b97-44d7-90ca-cd1aad4ae3ad/e_Republican-Committee-Write-Ins.pdf",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Member 8",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Mt Pleasant 1",
+      "map_id": "420010390",
+      "seats": [
+        {
+          "seat": "Member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member 2",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member 3",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member 4",
+          "status": "filled",
+          "holder": "Miranda Leigh Blazek",
+          "source_url": "https://www.adamscountypa.gov/getmedia/575d07bc-6b97-44d7-90ca-cd1aad4ae3ad/e_Republican-Committee-Write-Ins.pdf",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Member 5",
+          "status": "filled",
+          "holder": "Nathaniel Myers",
+          "source_url": "https://www.adamscountypa.gov/getmedia/575d07bc-6b97-44d7-90ca-cd1aad4ae3ad/e_Republican-Committee-Write-Ins.pdf",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Member 6",
+          "status": "filled",
+          "holder": "James G Tavenner",
+          "source_url": "https://www.adamscountypa.gov/getmedia/575d07bc-6b97-44d7-90ca-cd1aad4ae3ad/e_Republican-Committee-Write-Ins.pdf",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Member 7",
+          "status": "filled",
+          "holder": "Hunter J Shaffer",
+          "source_url": "https://www.adamscountypa.gov/getmedia/575d07bc-6b97-44d7-90ca-cd1aad4ae3ad/e_Republican-Committee-Write-Ins.pdf",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Member 8",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member 9",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Mt Pleasant 2",
+      "map_id": "420010400",
+      "seats": [
+        {
+          "seat": "Member 1",
+          "status": "filled",
+          "holder": "Christopher Livelsberger",
+          "source_url": "https://www.adamscountypa.gov/getmedia/575d07bc-6b97-44d7-90ca-cd1aad4ae3ad/e_Republican-Committee-Write-Ins.pdf",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Member 2",
+          "status": "filled",
+          "holder": "Kimberly Livelsberger",
+          "source_url": "https://www.adamscountypa.gov/getmedia/575d07bc-6b97-44d7-90ca-cd1aad4ae3ad/e_Republican-Committee-Write-Ins.pdf",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Member 3",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member 4",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member 5",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member 6",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "New Oxford",
+      "map_id": "420010410",
+      "seats": [
+        {
+          "seat": "Member 1",
+          "status": "filled",
+          "holder": "Jeff Lebo",
+          "source_url": "https://www.adamscountypa.gov/getmedia/575d07bc-6b97-44d7-90ca-cd1aad4ae3ad/e_Republican-Committee-Write-Ins.pdf",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Member 2",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member 3",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member 4",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Oxford 1",
+      "map_id": "420010425",
+      "seats": [
+        {
+          "seat": "Member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member 2",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member 3",
+          "status": "filled",
+          "holder": "Verna J Feeser",
+          "source_url": "https://www.adamscountypa.gov/getmedia/575d07bc-6b97-44d7-90ca-cd1aad4ae3ad/e_Republican-Committee-Write-Ins.pdf",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Member 4",
+          "status": "filled",
+          "holder": "Michael Sokolowski",
+          "source_url": "https://www.adamscountypa.gov/getmedia/575d07bc-6b97-44d7-90ca-cd1aad4ae3ad/e_Republican-Committee-Write-Ins.pdf",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Member 5",
+          "status": "filled",
+          "holder": "Buddie Sowers",
+          "source_url": "https://www.adamscountypa.gov/getmedia/575d07bc-6b97-44d7-90ca-cd1aad4ae3ad/e_Republican-Committee-Write-Ins.pdf",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Member 6",
+          "status": "filled",
+          "holder": "Bryan J Felix",
+          "source_url": "https://www.adamscountypa.gov/getmedia/575d07bc-6b97-44d7-90ca-cd1aad4ae3ad/e_Republican-Committee-Write-Ins.pdf",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Member 7",
+          "status": "filled",
+          "holder": "Brent Kieffer",
+          "source_url": "https://www.adamscountypa.gov/getmedia/575d07bc-6b97-44d7-90ca-cd1aad4ae3ad/e_Republican-Committee-Write-Ins.pdf",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Member 8",
+          "status": "filled",
+          "holder": "Ed Zeak",
+          "source_url": "https://www.adamscountypa.gov/getmedia/575d07bc-6b97-44d7-90ca-cd1aad4ae3ad/e_Republican-Committee-Write-Ins.pdf",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Member 9",
+          "status": "filled",
+          "holder": "Mark Goldstein",
+          "source_url": "https://www.adamscountypa.gov/getmedia/575d07bc-6b97-44d7-90ca-cd1aad4ae3ad/e_Republican-Committee-Write-Ins.pdf",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Member 10",
+          "status": "filled",
+          "holder": "Jeremy Weaver",
+          "source_url": "https://www.adamscountypa.gov/getmedia/575d07bc-6b97-44d7-90ca-cd1aad4ae3ad/e_Republican-Committee-Write-Ins.pdf",
+          "source_checked_at": "2026-11-28"
+        }
+      ]
+    },
+    {
+      "name": "Oxford 2",
+      "map_id": "420010427",
+      "seats": [
+        {
+          "seat": "Member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member 2",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member 3",
+          "status": "filled",
+          "holder": "Don Forest",
+          "source_url": "https://www.adamscountypa.gov/getmedia/575d07bc-6b97-44d7-90ca-cd1aad4ae3ad/e_Republican-Committee-Write-Ins.pdf",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Member 4",
+          "status": "filled",
+          "holder": "Robert Meckley",
+          "source_url": "https://www.adamscountypa.gov/getmedia/575d07bc-6b97-44d7-90ca-cd1aad4ae3ad/e_Republican-Committee-Write-Ins.pdf",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Member 5",
+          "status": "filled",
+          "holder": "Dwight Mummert",
+          "source_url": "https://www.adamscountypa.gov/getmedia/575d07bc-6b97-44d7-90ca-cd1aad4ae3ad/e_Republican-Committee-Write-Ins.pdf",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Member 6",
+          "status": "filled",
+          "holder": "Mary Forrest",
+          "source_url": "https://www.adamscountypa.gov/getmedia/575d07bc-6b97-44d7-90ca-cd1aad4ae3ad/e_Republican-Committee-Write-Ins.pdf",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Member 7",
+          "status": "filled",
+          "holder": "Linda Paul",
+          "source_url": "https://www.adamscountypa.gov/getmedia/575d07bc-6b97-44d7-90ca-cd1aad4ae3ad/e_Republican-Committee-Write-Ins.pdf",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Member 8",
+          "status": "filled",
+          "holder": "Donna Dorr",
+          "source_url": "https://www.adamscountypa.gov/getmedia/575d07bc-6b97-44d7-90ca-cd1aad4ae3ad/e_Republican-Committee-Write-Ins.pdf",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Member 9",
+          "status": "filled",
+          "holder": "Donald Dorr",
+          "source_url": "https://www.adamscountypa.gov/getmedia/575d07bc-6b97-44d7-90ca-cd1aad4ae3ad/e_Republican-Committee-Write-Ins.pdf",
+          "source_checked_at": "2026-11-28"
+        }
+      ]
+    },
+    {
+      "name": "Reading 1",
+      "map_id": "420010432",
+      "seats": [
+        {
+          "seat": "Member 1",
+          "status": "filled",
+          "holder": "Donald Godfrey",
+          "source_url": "https://www.adamscountypa.gov/getmedia/575d07bc-6b97-44d7-90ca-cd1aad4ae3ad/e_Republican-Committee-Write-Ins.pdf",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Member 2",
+          "status": "filled",
+          "holder": "Janet Emrich",
+          "source_url": "https://www.adamscountypa.gov/getmedia/575d07bc-6b97-44d7-90ca-cd1aad4ae3ad/e_Republican-Committee-Write-Ins.pdf",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Member 3",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member 4",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member 5",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member 6",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member 7",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Reading 2",
+      "map_id": "420010434",
+      "seats": [
+        {
+          "seat": "Member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member 2",
+          "status": "filled",
+          "holder": "Stanley Weidler",
+          "source_url": "https://www.adamscountypa.gov/getmedia/575d07bc-6b97-44d7-90ca-cd1aad4ae3ad/e_Republican-Committee-Write-Ins.pdf",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Member 3",
+          "status": "filled",
+          "holder": "Chelsea Stoner",
+          "source_url": "https://www.adamscountypa.gov/getmedia/575d07bc-6b97-44d7-90ca-cd1aad4ae3ad/e_Republican-Committee-Write-Ins.pdf",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Member 4",
+          "status": "filled",
+          "holder": "Jennifer Goldhahn",
+          "source_url": "https://www.adamscountypa.gov/getmedia/575d07bc-6b97-44d7-90ca-cd1aad4ae3ad/e_Republican-Committee-Write-Ins.pdf",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Member 5",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member 6",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member 7",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Reading 3",
+      "map_id": "420010436",
+      "seats": [
+        {
+          "seat": "Member 1",
+          "status": "filled",
+          "holder": "Robert A Blandy",
+          "source_url": "https://www.adamscountypa.gov/getmedia/575d07bc-6b97-44d7-90ca-cd1aad4ae3ad/e_Republican-Committee-Write-Ins.pdf",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Member 2",
+          "status": "filled",
+          "holder": "Seth B Grebbien",
+          "source_url": "https://www.adamscountypa.gov/getmedia/575d07bc-6b97-44d7-90ca-cd1aad4ae3ad/e_Republican-Committee-Write-Ins.pdf",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Member 3",
+          "status": "filled",
+          "holder": "Joanne M Boyle",
+          "source_url": "https://www.adamscountypa.gov/getmedia/575d07bc-6b97-44d7-90ca-cd1aad4ae3ad/e_Republican-Committee-Write-Ins.pdf",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Member 4",
+          "status": "filled",
+          "holder": "Victor Frank",
+          "source_url": "https://www.adamscountypa.gov/getmedia/575d07bc-6b97-44d7-90ca-cd1aad4ae3ad/e_Republican-Committee-Write-Ins.pdf",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Member 5",
+          "status": "filled",
+          "holder": "Peter Johnston",
+          "source_url": "https://www.adamscountypa.gov/getmedia/575d07bc-6b97-44d7-90ca-cd1aad4ae3ad/e_Republican-Committee-Write-Ins.pdf",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Member 6",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member 7",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Straban 1",
+      "map_id": "420010440",
+      "seats": [
+        {
+          "seat": "Member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member 2",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member 3",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member 4",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member 5",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member 6",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member 7",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Straban 2",
+      "map_id": "420010450",
+      "seats": [
+        {
+          "seat": "Member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member 2",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member 3",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member 4",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member 5",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member 6",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member 7",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member 8",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member 9",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member 10",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Straban 3",
+      "source_url": "https://www.adamscountypa.gov/getmedia/5565c4f3-36c4-44bb-bd7a-ba168542bed3/g_TGIF-APR-17-2026.pdf",
+      "seats": []
+    },
+    {
+      "name": "Straban 4",
+      "source_url": "https://www.adamscountypa.gov/getmedia/5565c4f3-36c4-44bb-bd7a-ba168542bed3/g_TGIF-APR-17-2026.pdf",
+      "seats": []
+    },
+    {
+      "name": "Tyrone",
+      "map_id": "420010460",
+      "seats": [
+        {
+          "seat": "Member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member 2",
+          "status": "filled",
+          "holder": "Kurt Anschuetz",
+          "source_url": "https://www.adamscountypa.gov/getmedia/575d07bc-6b97-44d7-90ca-cd1aad4ae3ad/e_Republican-Committee-Write-Ins.pdf",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Member 3",
+          "status": "filled",
+          "holder": "Todd W Gardner",
+          "source_url": "https://www.adamscountypa.gov/getmedia/575d07bc-6b97-44d7-90ca-cd1aad4ae3ad/e_Republican-Committee-Write-Ins.pdf",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Member 4",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member 5",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member 6",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member 7",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Union",
+      "map_id": "420010480",
+      "seats": [
+        {
+          "seat": "Member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member 2",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member 3",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member 4",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member 5",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member 6",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member 7",
+          "status": "filled",
+          "holder": "Emily Koons",
+          "source_url": "https://www.adamscountypa.gov/getmedia/575d07bc-6b97-44d7-90ca-cd1aad4ae3ad/e_Republican-Committee-Write-Ins.pdf",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Member 8",
+          "status": "filled",
+          "holder": "William Barthel",
+          "source_url": "https://www.adamscountypa.gov/getmedia/575d07bc-6b97-44d7-90ca-cd1aad4ae3ad/e_Republican-Committee-Write-Ins.pdf",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Member 9",
+          "status": "filled",
+          "holder": "Wanda Barthel",
+          "source_url": "https://www.adamscountypa.gov/getmedia/575d07bc-6b97-44d7-90ca-cd1aad4ae3ad/e_Republican-Committee-Write-Ins.pdf",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Member 10",
+          "status": "filled",
+          "holder": "Melinda Jones",
+          "source_url": "https://www.adamscountypa.gov/getmedia/575d07bc-6b97-44d7-90ca-cd1aad4ae3ad/e_Republican-Committee-Write-Ins.pdf",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Member 11",
+          "status": "filled",
+          "holder": "Carolyn Lawrence",
+          "source_url": "https://www.adamscountypa.gov/getmedia/575d07bc-6b97-44d7-90ca-cd1aad4ae3ad/e_Republican-Committee-Write-Ins.pdf",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Member 12",
+          "status": "filled",
+          "holder": "Thomas McClay",
+          "source_url": "https://www.adamscountypa.gov/getmedia/575d07bc-6b97-44d7-90ca-cd1aad4ae3ad/e_Republican-Committee-Write-Ins.pdf",
+          "source_checked_at": "2026-11-28"
+        }
+      ]
+    },
+    {
+      "name": "York Springs",
+      "map_id": "420010490",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "Nina Tipler",
+          "source_url": "https://www.adamscountypa.gov/getmedia/575d07bc-6b97-44d7-90ca-cd1aad4ae3ad/e_Republican-Committee-Write-Ins.pdf",
+          "source_checked_at": "2026-11-28"
+        }
+      ]
+    }
+  ],
+  "totals": {
+    "precincts": 53,
+    "seats": 331,
+    "filled": 115,
+    "empty": 0,
+    "empty_no_filer": 0,
+    "unknown": 216
+  },
+  "coverage": "partial",
+  "coverage_note": "The May 2025 Republican committee election listed 51 precincts and 331 seats. The county created Straban Township Districts 3 and 4 for the May 19, 2026 primary, bringing the county to 53 precincts. Their committee seat allocations and occupants are unverified; they appear here without inferred seats. Historical 2025 seats remain on this county page but are excluded from the statewide complete-inventory total.",
+  "notes": "Adams County Republicans elect committee members in odd-year municipal primaries for 4-year terms, and the number of seats varies by election district (1 to 12; 331 total) under the party's by-laws, so seats_per_precinct is null and seats are labelled Member 1..N. The 2026 Republican primary ballot has no county committee contest and the 2024 primary results have none either. Seat status: for each district with N seats, ballot candidates in the unofficial precinct report remain unknown; remaining seats were checked against the county write-in winners list, and unresolved write-in votes remain unknown. The county published a separate Republican committee write-in winners list with explicit tie draws (see sources). Determinable winners from that list are counted filled without storing their names; seats subject to unresolved draws or unmatched write-in votes remain unknown. Write-in winners may subsequently have declined. The precinct report used is labelled UNOFFICIAL; it is the only 2025 primary precinct report on the county's archive page. Only the county’s May 30 write-in winners list supports filled statuses; ballot candidates visible only in the unofficial precinct report remain unknown. These statuses reflect the election outcome through the May 30 write-in winners list, not current occupancy; subsequent declines, vacancies, and appointments are not captured. The unofficial ballot-candidate report does not establish winners. Named write-in winners are transcribed only where the county certified list supports them; other counted write-in seats remain unnamed. The county created Straban Township Districts 3 and 4 for the May 2026 primary. The 2025 committee election covered 51 precincts; this page shows all 53 current precinct names but only 331 allocated seats from the 2025 election. The new districts have no inferred seats, and current allocation and occupancy remain unverified. All 115 filled write-in winner seats in 33 precincts now carry names transcribed from visually reviewed county scan pages. Berwick and Oxford 1 have respectively seven and eight named write-in winners for the seven and eight positions remaining after two ballot candidates shown in the unofficial precinct report. Those write-ins are counted from the county winner sheet; ballot candidates remain unknown because the precinct report is marked unofficial. Unresolved draws and all other unknown seats remain unknown. The county also published a March 18, 2025 Republican candidate list showing filed committee candidates, including Straban 1 and 2. This pre-election list does not certify any ballot winner, fill an unknown seat, or establish allocation for the Straban 3 and 4 districts created in 2026. The county party leadership page, checked November 28, 2026, lists Region 17 (Straban) Captain S. Moyer and Co-Captain C. Redding. The page gives only initials and surnames and no publication date. These are region leadership roles, not verified committee seat holders or evidence of the new Straban 3 and 4 seat allocation; no seat status changes are inferred. The county party member-resources page and its organization handbook, checked November 28, 2026, describe elected or appointed precinct members and regional captains but provide no Straban 3 or 4 committee seat allocation. No seat totals or statuses are inferred from these directory materials."
+}

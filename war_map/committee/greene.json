@@ -1,0 +1,702 @@
+{
+  "county": "Greene",
+  "checked_at": "2026-11-28",
+  "method": "election_results",
+  "election": "May 19, 2026 General Primary",
+  "as_of": "2026-11-24",
+  "seats_per_precinct": 2,
+  "sources": [
+    {
+      "url": "https://greenecountypa.gov/Elections/Default.aspx?PageLayout=SUMMARY&Election=30067",
+      "title": "Greene County election results, 2026 Primary Election summary (county-hosted results site)",
+      "type": "results",
+      "as_of": "2026-11-24",
+      "sha256": "dddfe9f782dcdfb0a45a03b7723316364ddc5e05cb41adafd2a733aef47efb07"
+    },
+    {
+      "url": "https://greenecountypa.gov/resources/58491",
+      "title": "Unofficial 2026 Primary Election Candidate Listing (May 19th, 2026), Member of the Republican County Committee, vote for one male and one female per precinct",
+      "type": "candidate_listing",
+      "as_of": "2026-05-19"
+    },
+    {
+      "url": "https://greenecountypa.gov/Elections/Default.aspx?PageLayout=PRECINCTS&Election=30067",
+      "title": "Greene County 2026 Primary precinct list (42 precincts)",
+      "type": "results",
+      "as_of": "2026-11-24"
+    }
+  ],
+  "precincts": [
+    {
+      "name": "ALEPPO TOWNSHIP",
+      "map_id": "420590010",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "empty_no_filer"
+        },
+        {
+          "seat": "Member",
+          "status": "empty_no_filer"
+        }
+      ]
+    },
+    {
+      "name": "CARMICHAELS BORO",
+      "map_id": "420590020",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "David A. Antonini",
+          "source_url": "https://greenecountypa.gov/Elections/Default.aspx?PageLayout=SUMMARY&Election=30067",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "CENTER TOWNSHIP",
+      "map_id": "420590030",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "Gene Rush",
+          "source_url": "https://greenecountypa.gov/Elections/Default.aspx?PageLayout=SUMMARY&Election=30067",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "CLARKSVILLE BORO",
+      "map_id": "420590040",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "empty_no_filer"
+        },
+        {
+          "seat": "Member",
+          "status": "empty_no_filer"
+        }
+      ]
+    },
+    {
+      "name": "CUMBERLAND TOWNSHIP #1",
+      "map_id": "420590060",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "Crystal D. Walters",
+          "source_url": "https://greenecountypa.gov/Elections/Default.aspx?PageLayout=SUMMARY&Election=30067",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "CUMBERLAND TOWNSHIP #2",
+      "map_id": "420590070",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "empty_no_filer"
+        },
+        {
+          "seat": "Member",
+          "status": "empty_no_filer"
+        }
+      ]
+    },
+    {
+      "name": "CUMBERLAND TOWNSHIP NEMACOLIN",
+      "map_id": "420590050",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "empty_no_filer"
+        },
+        {
+          "seat": "Member",
+          "status": "empty_no_filer"
+        }
+      ]
+    },
+    {
+      "name": "CUMBERLAND TOWNSHIP #4",
+      "map_id": "420590080",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "Jeff Hathaway",
+          "source_url": "https://greenecountypa.gov/Elections/Default.aspx?PageLayout=SUMMARY&Election=30067",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Member",
+          "status": "empty_no_filer"
+        }
+      ]
+    },
+    {
+      "name": "DUNKARD #1",
+      "map_id": "420590102",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "empty_no_filer"
+        },
+        {
+          "seat": "Member",
+          "status": "empty_no_filer"
+        }
+      ]
+    },
+    {
+      "name": "DUNKARD #2",
+      "map_id": "420590104",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "empty_no_filer"
+        },
+        {
+          "seat": "Member",
+          "status": "empty_no_filer"
+        }
+      ]
+    },
+    {
+      "name": "FRANKLIN TOWNSHIP EAST",
+      "map_id": "420590130",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "Eric John Rohanna",
+          "source_url": "https://greenecountypa.gov/Elections/Default.aspx?PageLayout=SUMMARY&Election=30067",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "FRANKLIN TOWNSHIP WEST",
+      "map_id": "420590160",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "empty_no_filer"
+        },
+        {
+          "seat": "Member",
+          "status": "empty_no_filer"
+        }
+      ]
+    },
+    {
+      "name": "FRANKLIN TOWNSHIP NORTH",
+      "map_id": "420590140",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "empty_no_filer"
+        },
+        {
+          "seat": "Member",
+          "status": "empty_no_filer"
+        }
+      ]
+    },
+    {
+      "name": "FRANKLIN TOWNSHIP SOUTH",
+      "map_id": "420590150",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "Keith Mcclure",
+          "source_url": "https://greenecountypa.gov/Elections/Default.aspx?PageLayout=SUMMARY&Election=30067",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "FREEPORT TOWNSHIP",
+      "map_id": "420590170",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "empty_no_filer"
+        },
+        {
+          "seat": "Member",
+          "status": "empty_no_filer"
+        }
+      ]
+    },
+    {
+      "name": "GILMORE TOWNSHIP",
+      "map_id": "420590180",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "Deborah K. Metheny",
+          "source_url": "https://greenecountypa.gov/Elections/Default.aspx?PageLayout=SUMMARY&Election=30067",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Member",
+          "status": "empty_no_filer"
+        }
+      ]
+    },
+    {
+      "name": "GRAY TOWNSHIP",
+      "map_id": "420590190",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "empty_no_filer"
+        },
+        {
+          "seat": "Member",
+          "status": "empty_no_filer"
+        }
+      ]
+    },
+    {
+      "name": "GREENE TOWNSHIP",
+      "map_id": "420590200",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "Faye Vandevender",
+          "source_url": "https://greenecountypa.gov/Elections/Default.aspx?PageLayout=SUMMARY&Election=30067",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Member",
+          "status": "empty_no_filer"
+        }
+      ]
+    },
+    {
+      "name": "GREENSBORO BORO",
+      "map_id": "420590210",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "empty_no_filer"
+        },
+        {
+          "seat": "Member",
+          "status": "empty_no_filer"
+        }
+      ]
+    },
+    {
+      "name": "JACKSON TOWNSHIP",
+      "map_id": "420590220",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "empty_no_filer"
+        },
+        {
+          "seat": "Member",
+          "status": "empty_no_filer"
+        }
+      ]
+    },
+    {
+      "name": "JEFFERSON BORO",
+      "map_id": "420590270",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "empty_no_filer"
+        },
+        {
+          "seat": "Member",
+          "status": "empty_no_filer"
+        }
+      ]
+    },
+    {
+      "name": "JEFFERSON TOWNSHIP #1",
+      "map_id": "420590230",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "Donald P. Wilson",
+          "source_url": "https://greenecountypa.gov/Elections/Default.aspx?PageLayout=SUMMARY&Election=30067",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "JEFFERSON TOWNSHIP #2",
+      "map_id": "420590240",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "Mark W. Starostanko",
+          "source_url": "https://greenecountypa.gov/Elections/Default.aspx?PageLayout=SUMMARY&Election=30067",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Member",
+          "status": "empty_no_filer"
+        }
+      ]
+    },
+    {
+      "name": "JEFFERSON TOWNSHIP #3",
+      "map_id": "420590250",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "Daniel Wagner",
+          "source_url": "https://greenecountypa.gov/Elections/Default.aspx?PageLayout=SUMMARY&Election=30067",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "JEFFERSON TOWNSHIP #4",
+      "map_id": "420590260",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "Cheryl Stickovich-kefover",
+          "source_url": "https://greenecountypa.gov/Elections/Default.aspx?PageLayout=SUMMARY&Election=30067",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "MONONGAHELA TOWNSHIP #1",
+      "map_id": "420590280",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "Gary P. Moser",
+          "source_url": "https://greenecountypa.gov/Elections/Default.aspx?PageLayout=SUMMARY&Election=30067",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Member",
+          "status": "empty_no_filer"
+        }
+      ]
+    },
+    {
+      "name": "MONONGAHELA TOWNSHIP #2",
+      "map_id": "420590295",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "empty_no_filer"
+        },
+        {
+          "seat": "Member",
+          "status": "empty_no_filer"
+        }
+      ]
+    },
+    {
+      "name": "MORGAN TOWNSHIP CHART/TGDN",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "empty_no_filer"
+        },
+        {
+          "seat": "Member",
+          "status": "empty_no_filer"
+        }
+      ]
+    },
+    {
+      "name": "MORGAN TOWNSHIP LIPPENCOTT",
+      "map_id": "420590320",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "Clint Blaney",
+          "source_url": "https://greenecountypa.gov/Elections/Default.aspx?PageLayout=SUMMARY&Election=30067",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "MORGAN TOWNSHIP MATHER",
+      "map_id": "420590330",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "Darrell Day",
+          "source_url": "https://greenecountypa.gov/Elections/Default.aspx?PageLayout=SUMMARY&Election=30067",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Member",
+          "status": "empty_no_filer"
+        }
+      ]
+    },
+    {
+      "name": "MORRIS TOWNSHIP",
+      "map_id": "420590340",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "Greg Hopkins",
+          "source_url": "https://greenecountypa.gov/Elections/Default.aspx?PageLayout=SUMMARY&Election=30067",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "PERRY TOWNSHIP",
+      "map_id": "420590350",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "Bridget M. Patton",
+          "source_url": "https://greenecountypa.gov/Elections/Default.aspx?PageLayout=SUMMARY&Election=30067",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "RICES LANDING BORO",
+      "map_id": "420590360",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "empty_no_filer"
+        },
+        {
+          "seat": "Member",
+          "status": "empty_no_filer"
+        }
+      ]
+    },
+    {
+      "name": "RICHHILL TOWNSHIP",
+      "map_id": "420590370",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "Lawrence Headley",
+          "source_url": "https://greenecountypa.gov/Elections/Default.aspx?PageLayout=SUMMARY&Election=30067",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "SPRINGHILL TOWNSHIP",
+      "map_id": "420590380",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "empty_no_filer"
+        },
+        {
+          "seat": "Member",
+          "status": "empty_no_filer"
+        }
+      ]
+    },
+    {
+      "name": "WASHINGTON TOWNSHIP",
+      "map_id": "420590395",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "Thomas Ayres",
+          "source_url": "https://greenecountypa.gov/Elections/Default.aspx?PageLayout=SUMMARY&Election=30067",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "WAYNE TOWNSHIP EAST",
+      "map_id": "420590410",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "Renee Jones",
+          "source_url": "https://greenecountypa.gov/Elections/Default.aspx?PageLayout=SUMMARY&Election=30067",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Member",
+          "status": "empty_no_filer"
+        }
+      ]
+    },
+    {
+      "name": "WAYNE TOWNSHIP WEST",
+      "map_id": "420590420",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "Jessie M. Leidecker",
+          "source_url": "https://greenecountypa.gov/Elections/Default.aspx?PageLayout=SUMMARY&Election=30067",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "WAYNESBURG BORO #1",
+      "map_id": "420590435",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "Tom Rohanna",
+          "source_url": "https://greenecountypa.gov/Elections/Default.aspx?PageLayout=SUMMARY&Election=30067",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "WAYNESBURG BORO #2",
+      "map_id": "420590455",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "Aaron A k Ketchem",
+          "source_url": "https://greenecountypa.gov/Elections/Default.aspx?PageLayout=SUMMARY&Election=30067",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "WAYNESBURG BORO #3",
+      "map_id": "420590470",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "Teresa Simms",
+          "source_url": "https://greenecountypa.gov/Elections/Default.aspx?PageLayout=SUMMARY&Election=30067",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "WHITELEY TOWNSHIP",
+      "map_id": "420590480",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "Judy L. Snyder",
+          "source_url": "https://greenecountypa.gov/Elections/Default.aspx?PageLayout=SUMMARY&Election=30067",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    }
+  ],
+  "totals": {
+    "precincts": 42,
+    "seats": 84,
+    "filled": 25,
+    "empty": 0,
+    "empty_no_filer": 41,
+    "unknown": 18
+  },
+  "notes": "Each of Greene's 42 precincts elects one male and one female Republican County Committee member (per the county's candidate listing). The county results site reports each precinct as one 'vote for 2' contest, lists only ballot candidates, and publishes no write-in totals; it does not show the candidates' sex. Status rules: no ballot candidate = 'empty_no_filer' (write-ins could have won but are not published); top vote-getter = 'filled'; where two or more candidates ran, the second seat is 'unknown' because the results do not show whether the runner-up is eligible for the other-sex seat (18 precincts). Results and candidate listing agree on which 25 precincts had candidates. Seats are labeled 'Member' because the results do not distinguish them. Appointments after the primary are not reflected. The unique highest-vote candidate in each of the 25 precincts with a ballot candidate is named from the official final results page. This election result does not establish current membership or resolve second-seat eligibility and unpublished write-ins."
+}

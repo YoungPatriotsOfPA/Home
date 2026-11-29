@@ -1,0 +1,6466 @@
+{
+ "county": "Delaware",
+ "checked_at": "2026-11-28",
+ "method": "election_results",
+ "election": "April 23, 2024 General Primary",
+ "as_of": "2024-05-20",
+ "seats_per_precinct": 2,
+ "sources": [
+  {
+   "url": "https://results.enr.clarityelections.com/PA/Delaware/120839/web.317647/#/summary",
+   "title": "Delaware County Official Results: 2024 Primary Election (Clarity, data version 338133)",
+   "type": "results",
+   "as_of": "2024-04-23"
+  },
+  {
+   "url": "https://www.delcopa.gov/delco-votes/election-results-archive",
+   "title": "Delaware County Election Results Archive",
+   "type": "results",
+   "as_of": "2026-11-24"
+  },
+  {
+   "url": "https://delcopa.gov/sites/default/files/2026-02/2026-Precinct-Consolidation-Overview-and-Maps-2-19-2026.pdf",
+   "title": "Delaware County Board of Elections 2026 precinct consolidation overview (428 precincts through 2025; 383 effective before May 19, 2026 primary)",
+   "type": "district_allocation",
+   "as_of": "2026-01-29"
+  },
+  {
+   "url": "https://www.delcopa.gov/sites/default/files/media/REP_MORTON_BOR_MAY-2026.pdf",
+   "title": "Republican preview ballot, Morton Borough, May 19, 2026 (no county committee contest)",
+   "type": "candidate_listing",
+   "as_of": "2026-03-30"
+  },
+  {
+   "url": "https://delcopa.gov/sites/default/files/2026-05/Write-in-Cumulative-Results-Updated_5-27-2026.pdf",
+   "title": "2026 Primary write-in cumulative results (only Democratic county committee and Republican state committee contests appear)",
+   "type": "results",
+   "as_of": "2026-05-27"
+  },
+  {
+   "url": "https://results.enr.clarityelections.com/PA/Delaware/120839/338133/reports/summary.zip",
+   "title": "Summary CSV export of the official results, used for holder names (summary.zip, generated 2024-05-20)",
+   "type": "results",
+   "as_of": "2024-05-20",
+   "sha256": "05c5b76d8680dd35fd4be9afcab2ddd27b4bbdd7ac31b7c6836856cdf5f38da5"
+  },
+  {
+   "url": "https://www.delcopa.gov/sites/default/files/2025-07/Write-in%20Cumulative%20Results%20with%20Aliases-5-1-2024%2004-55-31%20PM.pdf",
+   "title": "May 1, 2024 write-in resolution report with candidate names; marked unofficial and insufficient to establish certified winners or current occupancy (reviewed 2026-11-28)",
+   "type": "results",
+   "as_of": "2024-05-01",
+   "sha256": "321370514e14e50703e9185008db60c14f14458c8777cf4a17f82712b66951a1"
+  },
+  {
+   "url": "https://www.concordrepublicans.com/our-team",
+   "title": "Republicans for Concord, Members by Precinct (undated roster; checked November 28, 2026)",
+   "type": "roster",
+   "as_of": "2026-11-28",
+   "sha256": "9bf7f58ae03aaba980bd013de111cbed39ce97c3241a5b61b0ed107b6f8fe1fb"
+  },
+  {
+   "url": "https://www.betheltownshiprepublicanparty.com/committee-people",
+   "title": "Bethel Township Republican Party committee people by precinct (undated live roster; checked November 28, 2026)",
+   "type": "roster",
+   "as_of": "2026-11-28",
+   "sha256": "7b224c8b19696faac7f9f5d0f693ac3078e8d48c9149ff870fc8cae167266588"
+  },
+  {
+   "url": "https://www.ridleygop.com/committeepeople",
+   "title": "Ridley Township Republican Organization, Committee People by Ward and Precinct (undated live roster; checked November 28, 2026)",
+   "type": "roster",
+   "as_of": "2026-11-28"
+  }
+ ],
+ "precincts": [
+  {
+   "name": "Aldan Borough Precinct Eastern",
+   "map_id": "42045-ALDAN PRECINCT EAST",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "unknown"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "unknown"
+    }
+   ]
+  },
+  {
+   "name": "Aldan Borough Precinct Western",
+   "map_id": "42045-ALDAN PRECINCT WEST",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "filled",
+     "holder": "(111) Ross E. Feinberg"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "filled",
+     "holder": "(121) Barbara Post"
+    }
+   ]
+  },
+  {
+   "name": "Aston Township Ward 1",
+   "map_id": "42045-ASTON WARD 1",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "filled",
+     "holder": "(111) Leon Armour"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "filled",
+     "holder": "(121) Cindy Tibbetts"
+    }
+   ]
+  },
+  {
+   "name": "Aston Township Ward 2",
+   "map_id": "42045-ASTON WARD 2",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "filled",
+     "holder": "(111) Paul Mullen"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "unknown"
+    }
+   ]
+  },
+  {
+   "name": "Aston Township Ward 3",
+   "map_id": "42045-ASTON WARD 3",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "filled",
+     "holder": "(111) Lester F. Berry Jr."
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "filled",
+     "holder": "(121) Margaret A. Berry"
+    }
+   ]
+  },
+  {
+   "name": "Aston Township Ward 4",
+   "map_id": "42045-ASTON WARD 4",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "filled",
+     "holder": "(111) Patrick J. Twisler"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "filled",
+     "holder": "(121) Maria A. Bullen"
+    }
+   ]
+  },
+  {
+   "name": "Aston Township Ward 5",
+   "map_id": "42045-ASTON WARD 5",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "filled",
+     "holder": "(111) Tom Fooks"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "filled",
+     "holder": "(121) Nancy Bowden"
+    }
+   ]
+  },
+  {
+   "name": "Aston Township Ward 6",
+   "map_id": "42045-ASTON WARD 6",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "filled",
+     "holder": "(111) Kevin F. Tinsley"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "filled",
+     "holder": "(121) Michelle Saunders"
+    }
+   ]
+  },
+  {
+   "name": "Aston Township Ward 7",
+   "map_id": "42045-ASTON WARD 7",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "filled",
+     "holder": "(112) Mike Higgins"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "filled",
+     "holder": "(122) Amber Icenhour"
+    }
+   ]
+  },
+  {
+   "name": "Bethel Township Precinct 1",
+   "map_id": "42045-BETHEL PRECINCT 1",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "filled",
+     "source_url": "https://www.betheltownshiprepublicanparty.com/committee-people",
+     "source_checked_at": "2026-11-28"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "filled",
+     "source_url": "https://www.betheltownshiprepublicanparty.com/committee-people",
+     "source_checked_at": "2026-11-28",
+     "holder": "Stephanie Toth"
+    }
+   ]
+  },
+  {
+   "name": "Bethel Township Precinct 2",
+   "map_id": "42045-BETHEL PRECINCT 2",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "filled",
+     "holder": "(111) Michael Kuhlman"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "filled",
+     "holder": "(121) Donna Vance"
+    }
+   ]
+  },
+  {
+   "name": "Bethel Township Precinct 3",
+   "map_id": "42045-BETHEL PRECINCT 3",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "filled",
+     "holder": "(111) Daniel C. VanWyk"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "unknown"
+    }
+   ]
+  },
+  {
+   "name": "Bethel Township Precinct 4",
+   "map_id": "42045-BETHEL PRECINCT 4",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "filled",
+     "holder": "(111) Michael Lamia"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "filled",
+     "holder": "(121) Kristina Lamia"
+    }
+   ]
+  },
+  {
+   "name": "Bethel Township Precinct 5",
+   "map_id": "42045-BETHEL PRECINCT 5",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "unknown"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "unknown"
+    }
+   ]
+  },
+  {
+   "name": "Bethel Township Precinct 6",
+   "map_id": "42045-BETHEL PRECINCT 6",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "filled",
+     "source_url": "https://www.betheltownshiprepublicanparty.com/committee-people",
+     "source_checked_at": "2026-11-28"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "filled",
+     "holder": "(121) Jane Woytowich"
+    }
+   ]
+  },
+  {
+   "name": "Chadds Ford Township Precinct Northeastern",
+   "map_id": "42045-CHADDS FORD NORTHEAST PRECINCT",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "filled",
+     "holder": "(111) Paul Koch"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "filled"
+    }
+   ]
+  },
+  {
+   "name": "Chadds Ford Township Precinct Southwestern",
+   "map_id": "42045-CHADDS FORD SOUTHWEST PRECINCT",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "filled",
+     "holder": "(111) Michael DelRossi"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "filled"
+    }
+   ]
+  },
+  {
+   "name": "Brookhaven Borough Precinct 1",
+   "map_id": "42045-BROOKHAVEN PRECINCT 1",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "filled",
+     "holder": "(111) George Pappas"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "filled",
+     "holder": "(121) Donna Miles"
+    }
+   ]
+  },
+  {
+   "name": "Brookhaven Borough Precinct 2",
+   "map_id": "42045-BROOKHAVEN PRECINCT 2",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "unknown"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "unknown"
+    }
+   ]
+  },
+  {
+   "name": "Brookhaven Borough Precinct 3",
+   "map_id": "42045-BROOKHAVEN PRECINCT 3",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "filled",
+     "holder": "(111) David A. Duplicki"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "filled",
+     "holder": "(121) Holly Josten"
+    }
+   ]
+  },
+  {
+   "name": "Brookhaven Borough Precinct 4",
+   "map_id": "42045-BROOKHAVEN PRECINCT 4",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "filled",
+     "holder": "(111) Matthew Stone"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "filled",
+     "holder": "(121) Christine Paciello"
+    }
+   ]
+  },
+  {
+   "name": "Brookhaven Borough Precinct 5",
+   "map_id": "42045-BROOKHAVEN PRECINCT 5",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "filled",
+     "holder": "(111) Anthony Corrado"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "filled",
+     "holder": "(121) Tami Copple"
+    }
+   ]
+  },
+  {
+   "name": "Brookhaven Borough Precinct 6",
+   "map_id": "42045-BROOKHAVEN PRECINCT 6",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "unknown"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "unknown"
+    }
+   ]
+  },
+  {
+   "name": "Chester Heights Borough",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "filled",
+     "holder": "(111) Drew Baum"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "filled",
+     "holder": "(121) Gina Marie Ellis"
+    }
+   ]
+  },
+  {
+   "name": "Chester Township Precinct 1",
+   "map_id": "42045-CHESTER TOWNSHIP PRECINCT 1",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "unknown"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "unknown"
+    }
+   ]
+  },
+  {
+   "name": "Chester Township Precinct 2",
+   "map_id": "42045-CHESTER TOWNSHIP PRECINCT 2",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "unknown"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "unknown"
+    }
+   ]
+  },
+  {
+   "name": "Chester Township Precinct 3",
+   "map_id": "42045-CHESTER TOWNSHIP PRECINCT 3",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "unknown"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "unknown"
+    }
+   ]
+  },
+  {
+   "name": "Chester Township Precinct 4",
+   "map_id": "42045-CHESTER TOWNSHIP PRECINCT 4",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "unknown"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "unknown"
+    }
+   ]
+  },
+  {
+   "name": "Chester Township Precinct 5",
+   "map_id": "42045-CHESTER TOWNSHIP PRECINCT 5",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "unknown"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "empty"
+    }
+   ]
+  },
+  {
+   "name": "Lower Chichester Township Precinct 1",
+   "map_id": "42045-LOWER CHICHESTER PRECINCT 1",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "unknown"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "unknown"
+    }
+   ]
+  },
+  {
+   "name": "Lower Chichester Township Precinct 2",
+   "map_id": "42045-LOWER CHICHESTER PRECINCT 2",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "unknown"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "unknown"
+    }
+   ]
+  },
+  {
+   "name": "Upper Chichester Township Ward 1 Precinct 1",
+   "map_id": "42045-UPPER CHICHESTER WARD 1 DISTRICT 1",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "unknown"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "filled",
+     "holder": "(121) Tamara L. Buckalew"
+    }
+   ]
+  },
+  {
+   "name": "Upper Chichester Township Ward 1 Precinct 2",
+   "map_id": "42045-UPPER CHICHESTER WARD 1 DISTRICT 2",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "unknown"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "filled",
+     "holder": "(121) Ruth Moton"
+    }
+   ]
+  },
+  {
+   "name": "Upper Chichester Township Ward 2 Precinct 1",
+   "map_id": "42045-UPPER CHICHESTER WARD 2 DISTRICT 1",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "filled",
+     "holder": "(111) Jason Heacock"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "filled",
+     "holder": "(121) Donna Heacock"
+    }
+   ]
+  },
+  {
+   "name": "Upper Chichester Township Ward 2 Precinct 2",
+   "map_id": "42045-UPPER CHICHESTER WARD 2 DISTRICT 2",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "filled",
+     "holder": "(111) Louis J. Perti"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "unknown"
+    }
+   ]
+  },
+  {
+   "name": "Upper Chichester Township Ward 3 Precinct 1",
+   "map_id": "42045-UPPER CHICHESTER WARD 3 DISTRICT 1",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "filled",
+     "holder": "(111) William Laverty"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "filled",
+     "holder": "(121) Ruth Ann Baiocco"
+    }
+   ]
+  },
+  {
+   "name": "Upper Chichester Township Ward 3 Precinct 2",
+   "map_id": "42045-UPPER CHICHESTER WARD 3 DISTRICT 2",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "filled",
+     "holder": "(111) Joseph Stafford"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "filled",
+     "holder": "(121) Maryanne Stafford"
+    }
+   ]
+  },
+  {
+   "name": "Upper Chichester Township Ward 4 Precinct 1",
+   "map_id": "42045-UPPER CHICHESTER WARD 4 DISTRICT 1",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "filled",
+     "holder": "(111) Frank Sill"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "filled",
+     "holder": "(121) Michelle Fanelli"
+    }
+   ]
+  },
+  {
+   "name": "Upper Chichester Township Ward 4 Precinct 2",
+   "map_id": "42045-UPPER CHICHESTER WARD 4 DISTRICT 2",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "filled",
+     "holder": "(111) Daniel F. Senchishin"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "unknown"
+    }
+   ]
+  },
+  {
+   "name": "Upper Chichester Township Ward 5 Precinct 1",
+   "map_id": "42045-UPPER CHICHESTER WARD 5 DISTRICT 1",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "filled",
+     "holder": "(111) David J. Bartholf"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "filled",
+     "holder": "(121) Kelly A. Nonemacker"
+    }
+   ]
+  },
+  {
+   "name": "Upper Chichester Township Ward 5 Precinct 2",
+   "map_id": "42045-UPPER CHICHESTER WARD 5 DISTRICT 2",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "filled",
+     "holder": "(111) Edward J. Cardow"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "filled",
+     "holder": "(121) Amber Bennett"
+    }
+   ]
+  },
+  {
+   "name": "Clifton Heights Borough Ward 1",
+   "map_id": "42045-CLIFTON HEIGHTS WARD 1",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "unknown"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "unknown"
+    }
+   ]
+  },
+  {
+   "name": "Clifton Heights Borough Ward 2",
+   "map_id": "42045-CLIFTON HEIGHTS WARD 2",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "unknown"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "unknown"
+    }
+   ]
+  },
+  {
+   "name": "Clifton Heights Borough Ward 3 Precinct 1",
+   "map_id": "42045-CLIFTON HEIGHTS WARD 3 PRECINCT 1",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "unknown"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "filled",
+     "holder": "(121) Destiny Borrelli"
+    }
+   ]
+  },
+  {
+   "name": "Clifton Heights Borough Ward 3 Precinct 2",
+   "map_id": "42045-CLIFTON HEIGHTS WARD 3 PRECINCT 2",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "unknown"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "unknown"
+    }
+   ]
+  },
+  {
+   "name": "Clifton Heights Borough Ward 4",
+   "map_id": "42045-CLIFTON HEIGHTS WARD 4",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "filled",
+     "holder": "(111) Eric Gantz"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "unknown"
+    }
+   ]
+  },
+  {
+   "name": "Collingdale Borough Precinct 1",
+   "map_id": "42045-COLLINGDALE PRECINCT 1",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "unknown"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "unknown"
+    }
+   ]
+  },
+  {
+   "name": "Collingdale Borough Precinct 2",
+   "map_id": "42045-COLLINGDALE PRECINCT 2",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "unknown"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "empty"
+    }
+   ]
+  },
+  {
+   "name": "Collingdale Borough Precinct 3",
+   "map_id": "42045-COLLINGDALE PRECINCT 3",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "unknown"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "unknown"
+    }
+   ]
+  },
+  {
+   "name": "Collingdale Borough Precinct 4",
+   "map_id": "42045-COLLINGDALE PRECINCT 4",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "filled",
+     "holder": "(111) Daniel J. Platt"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "unknown"
+    }
+   ]
+  },
+  {
+   "name": "Collingdale Borough Precinct 5",
+   "map_id": "42045-COLLINGDALE PRECINCT 5",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "unknown"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "unknown"
+    }
+   ]
+  },
+  {
+   "name": "Collingdale Borough Precinct 6",
+   "map_id": "42045-COLLINGDALE PRECINCT 6",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "unknown"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "unknown"
+    }
+   ]
+  },
+  {
+   "name": "Collingdale Borough Precinct 7",
+   "map_id": "42045-COLLINGDALE PRECINCT 7",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "unknown"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "unknown"
+    }
+   ]
+  },
+  {
+   "name": "Colwyn Borough Precinct 1",
+   "map_id": "42045-COLWYN PRECINCT 1",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "empty"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "empty"
+    }
+   ]
+  },
+  {
+   "name": "Colwyn Borough Precinct 2",
+   "map_id": "42045-COLWYN PRECINCT 2",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "unknown"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "unknown"
+    }
+   ]
+  },
+  {
+   "name": "Concord Township Precinct 1",
+   "map_id": "42045-CONCORD PRECINCT 1",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "filled",
+     "holder": "(111) Larry Mutschler II"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "filled",
+     "holder": "(121) Kristin Bledsoe"
+    }
+   ]
+  },
+  {
+   "name": "Concord Township Precinct 2",
+   "map_id": "42045-CONCORD PRECINCT 2",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "filled",
+     "holder": "(111) Richard D. Julason Sr."
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "filled",
+     "holder": "(121) Elizabeth Salvucci"
+    }
+   ]
+  },
+  {
+   "name": "Concord Township Precinct 3",
+   "map_id": "42045-CONCORD PRECINCT 3",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "filled",
+     "holder": "Raymond Falzone Jr",
+     "source_url": "https://www.concordrepublicans.com/our-team",
+     "source_checked_at": "2026-11-28"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "filled",
+     "holder": "(121) Dana M. Rankin"
+    }
+   ]
+  },
+  {
+   "name": "Concord Township Precinct 4",
+   "map_id": "42045-CONCORD PRECINCT 4",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "filled",
+     "holder": "(111) Henry Panzer"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "filled",
+     "holder": "(121) Barbara L. Doherty"
+    }
+   ]
+  },
+  {
+   "name": "Concord Township Precinct 5",
+   "map_id": "42045-CONCORD PRECINCT 5",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "filled",
+     "holder": "(111) Joseph M. Oliver"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "filled",
+     "holder": "(121) Pauline M. Pastore"
+    }
+   ]
+  },
+  {
+   "name": "Concord Township Precinct 6",
+   "map_id": "42045-CONCORD PRECINCT 6",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "filled",
+     "holder": "(111) G. Jerry Weinhardt"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "filled",
+     "holder": "(121) Cindy J. Cappelli"
+    }
+   ]
+  },
+  {
+   "name": "Concord Township Precinct 7",
+   "map_id": "42045-CONCORD PRECINCT 7",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "filled",
+     "holder": "(111) Raymond Stufflet"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "filled",
+     "holder": "(121) Melissa Sitley"
+    }
+   ]
+  },
+  {
+   "name": "Concord Township Precinct 8",
+   "map_id": "42045-CONCORD PRECINCT 8",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "filled",
+     "holder": "(111) John Gillespie"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "filled",
+     "holder": "(121) Rita Gillespie"
+    }
+   ]
+  },
+  {
+   "name": "Concord Township Precinct 9",
+   "map_id": "42045-CONCORD PRECINCT 9",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "filled",
+     "holder": "(111) Thomas E. Ferro"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "filled",
+     "holder": "Maryann Davis",
+     "source_url": "https://www.concordrepublicans.com/our-team",
+     "source_checked_at": "2026-11-28"
+    }
+   ]
+  },
+  {
+   "name": "Concord Township Precinct 10",
+   "map_id": "42045-CONCORD PRECINCT 10",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "filled",
+     "source_url": "https://www.concordrepublicans.com/our-team",
+     "source_checked_at": "2026-11-28",
+     "holder": "James Hunt Jr."
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "filled",
+     "source_url": "https://www.concordrepublicans.com/our-team",
+     "source_checked_at": "2026-11-28",
+     "holder": "Margaret Brown"
+    }
+   ]
+  },
+  {
+   "name": "Concord Township Precinct 11",
+   "map_id": "42045-CONCORD PRECINCT 11",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "filled",
+     "holder": "(111) Daniel Foltz"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "filled",
+     "holder": "(121) Colleen Morrone"
+    }
+   ]
+  },
+  {
+   "name": "Darby Borough Ward 1 Precinct 1",
+   "map_id": "42045-DARBY BOROUGH WARD 1 PRECINCT 1",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "unknown"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "unknown"
+    }
+   ]
+  },
+  {
+   "name": "Darby Borough Ward 1 Precinct 2",
+   "map_id": "42045-DARBY BOROUGH WARD 1 PRECINCT 2",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "unknown"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "unknown"
+    }
+   ]
+  },
+  {
+   "name": "Darby Borough Ward 2 Precinct 1",
+   "map_id": "42045-DARBY BOROUGH WARD 2 PRECINCT 1",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "unknown"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "empty"
+    }
+   ]
+  },
+  {
+   "name": "Darby Borough Ward 2 Precinct 2",
+   "map_id": "42045-DARBY BOROUGH WARD 2, PRECINCT 2",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "empty"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "empty"
+    }
+   ]
+  },
+  {
+   "name": "Darby Borough Ward 3 Precinct 1",
+   "map_id": "42045-DARBY BOROUGH WARD 3 PRECINCT 1",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "unknown"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "unknown"
+    }
+   ]
+  },
+  {
+   "name": "Darby Borough Ward 3 Precinct 2",
+   "map_id": "42045-DARBY BOROUGH WARD 3 PRECINCT 2",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "unknown"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "unknown"
+    }
+   ]
+  },
+  {
+   "name": "Darby Township Ward 1",
+   "map_id": "42045-DARBY TOWNSHIP WARD 1",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "unknown"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "unknown"
+    }
+   ]
+  },
+  {
+   "name": "Darby Township Ward 2",
+   "map_id": "42045-DARBY TOWNSHIP WARD 2",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "empty"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "filled",
+     "holder": "(121) Linda Miller"
+    }
+   ]
+  },
+  {
+   "name": "Darby Township Ward 3 Precinct 1",
+   "map_id": "42045-DARBY TOWNSHIP WARD 3 PRECINCT 1",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "filled",
+     "holder": "(111) Edward G. McBride"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "filled",
+     "holder": "(121) Mary Glover"
+    }
+   ]
+  },
+  {
+   "name": "Darby Township Ward 3 Precinct 2",
+   "map_id": "42045-DARBY TOWNSHIP WARD 3 PRECINCT 2",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "filled",
+     "holder": "(111) Anthony Gavin"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "filled",
+     "holder": "(121) Theresa M. Myers"
+    }
+   ]
+  },
+  {
+   "name": "Darby Township Ward 4",
+   "map_id": "42045-DARBY TOWNSHIP WARD 4",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "filled",
+     "holder": "(111) Barry H. Merlino"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "filled",
+     "holder": "(121) Evelyn R. Merlino"
+    }
+   ]
+  },
+  {
+   "name": "Darby Township Ward 5 Precinct 1",
+   "map_id": "42045-DARBY TOWNSHIP WARD 5 PRECINCT 1",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "filled",
+     "holder": "(111) Santo Durso"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "unknown"
+    }
+   ]
+  },
+  {
+   "name": "Darby Township Ward 5 Precinct 2",
+   "map_id": "42045-DARBY TOWNSHIP WARD 5 PRECINCT 2",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "unknown"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "filled",
+     "holder": "(121) Josette Dwyer"
+    }
+   ]
+  },
+  {
+   "name": "Upper Darby Township District 1 Precinct 1",
+   "map_id": "42045-UPPER DARBY DISTRICT 1 PRECINCT 1",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "unknown"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "unknown"
+    }
+   ]
+  },
+  {
+   "name": "Upper Darby Township District 1 Precinct 2",
+   "map_id": "42045-UPPER DARBY DISTRICT 1 PRECINCT 2",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "unknown"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "unknown"
+    }
+   ]
+  },
+  {
+   "name": "Upper Darby Township District 1 Precinct 3",
+   "map_id": "42045-UPPER DARBY DISTRICT 1 PRECINCT 3",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "filled",
+     "holder": "(111) John DeMasi"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "filled",
+     "holder": "(121) Meaghan R. Wagner"
+    }
+   ]
+  },
+  {
+   "name": "Upper Darby Township District 1 Precinct 4",
+   "map_id": "42045-UPPER DARBY DISTRICT 1 PRECINCT 4",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "unknown"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "unknown"
+    }
+   ]
+  },
+  {
+   "name": "Upper Darby Township District 1 Precinct 5",
+   "map_id": "42045-UPPER DARBY DISTRICT 1 PRECINCT 5",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "unknown"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "unknown"
+    }
+   ]
+  },
+  {
+   "name": "Upper Darby Township District 1 Precinct 6",
+   "map_id": "42045-UPPER DARBY DISTRICT 1 PRECINCT 6",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "unknown"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "filled",
+     "holder": "(121) Ilona C. Ebbert"
+    }
+   ]
+  },
+  {
+   "name": "Upper Darby Township District 1 Precinct 7",
+   "map_id": "42045-UPPER DARBY DISTRICT 1 PRECINCT 7",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "unknown"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "unknown"
+    }
+   ]
+  },
+  {
+   "name": "Upper Darby Township District 1 Precinct 8",
+   "map_id": "42045-UPPER DARBY DISTRICT 1 PRECINCT 8",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "unknown"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "unknown"
+    }
+   ]
+  },
+  {
+   "name": "Upper Darby Township District 1 Precinct 9",
+   "map_id": "42045-UPPER DARBY DISTRICT 1 PRECINCT 9",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "filled",
+     "holder": "(111) David Schaffer"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "unknown"
+    }
+   ]
+  },
+  {
+   "name": "Upper Darby Township District 2 Precinct 1",
+   "map_id": "42045-UPPER DARBY DISTRICT 2 PRECINCT 1",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "unknown"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "unknown"
+    }
+   ]
+  },
+  {
+   "name": "Upper Darby Township District 2 Precinct 2",
+   "map_id": "42045-UPPER DARBY DISTRICT 2 PRECINCT 2",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "unknown"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "unknown"
+    }
+   ]
+  },
+  {
+   "name": "Upper Darby Township District 2 Precinct 3",
+   "map_id": "42045-UPPER DARBY DISTRICT 2 PRECINCT 3",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "unknown"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "unknown"
+    }
+   ]
+  },
+  {
+   "name": "Upper Darby Township District 2 Precinct 4",
+   "map_id": "42045-UPPER DARBY DISTRICT 2 PRECINCT 4",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "unknown"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "unknown"
+    }
+   ]
+  },
+  {
+   "name": "Upper Darby Township District 2 Precinct 5",
+   "map_id": "42045-UPPER DARBY DISTRICT 2 PRECINCT 5",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "unknown"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "unknown"
+    }
+   ]
+  },
+  {
+   "name": "Upper Darby Township District 2 Precinct 6",
+   "map_id": "42045-UPPER DARBY DISTRICT 2 PRECINCT 6",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "unknown"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "unknown"
+    }
+   ]
+  },
+  {
+   "name": "Upper Darby Township District 2 Precinct 7",
+   "map_id": "42045-UPPER DARBY DISTRICT 2 PRECINCT 7",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "unknown"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "unknown"
+    }
+   ]
+  },
+  {
+   "name": "Upper Darby Township District 3 Precinct 1",
+   "map_id": "42045-UPPER DARBY DISTRICT 3 PRECINCT 1",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "filled",
+     "holder": "(111) Jeffrey Jones"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "filled",
+     "holder": "(121) Jacqueline Pellegrini"
+    }
+   ]
+  },
+  {
+   "name": "Upper Darby Township District 3 Precinct 2",
+   "map_id": "42045-UPPER DARBY DISTRICT 3 PRECINCT 2",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "filled",
+     "holder": "(111) Edward J. McKinney"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "unknown"
+    }
+   ]
+  },
+  {
+   "name": "Upper Darby Township District 3 Precinct 3",
+   "map_id": "42045-UPPER DARBY DISTRICT 3 PRECINCT 3",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "filled",
+     "holder": "(111) Jere A. Young Jr."
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "filled",
+     "holder": "(121) Joy Schwartz"
+    }
+   ]
+  },
+  {
+   "name": "Upper Darby Township District 3 Precinct 4",
+   "map_id": "42045-UPPER DARBY DISTRICT 3 PRECINCT 4",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "unknown"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "unknown"
+    }
+   ]
+  },
+  {
+   "name": "Upper Darby Township District 3 Precinct 5",
+   "map_id": "42045-UPPER DARBY DISTRICT 3 PRECINCT 5",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "unknown"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "unknown"
+    }
+   ]
+  },
+  {
+   "name": "Upper Darby Township District 3 Precinct 6",
+   "map_id": "42045-UPPER DARBY DISTRICT 3 PRECINCT 6",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "unknown"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "unknown"
+    }
+   ]
+  },
+  {
+   "name": "Upper Darby Township District 3 Precinct 7",
+   "map_id": "42045-UPPER DARBY DISTRICT 3 PRECINCT 7",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "filled",
+     "holder": "(111) Craig Calderaio"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "unknown"
+    }
+   ]
+  },
+  {
+   "name": "Upper Darby Township District 3 Precinct 8",
+   "map_id": "42045-UPPER DARBY DISTRICT 3 PRECINCT 8",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "filled",
+     "holder": "(111) Matthew P. Verdi Jr."
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "unknown"
+    }
+   ]
+  },
+  {
+   "name": "Upper Darby Township District 3 Precinct 9",
+   "map_id": "42045-UPPER DARBY DISTRICT 3 PRECINCT 9",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "unknown"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "unknown"
+    }
+   ]
+  },
+  {
+   "name": "Upper Darby Township District 3 Precinct 10",
+   "map_id": "42045-UPPER DARBY DISTRICT 3 PRECINCT 10",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "unknown"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "unknown"
+    }
+   ]
+  },
+  {
+   "name": "Upper Darby Township District 3 Precinct 11",
+   "map_id": "42045-UPPER DARBY DISTRICT 3 PRECINCT 11",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "unknown"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "unknown"
+    }
+   ]
+  },
+  {
+   "name": "Upper Darby Township District 4 Precinct 1",
+   "map_id": "42045-UPPER DARBY DISTRICT 4 PRECINCT 1",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "unknown"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "unknown"
+    }
+   ]
+  },
+  {
+   "name": "Upper Darby Township District 4 Precinct 2",
+   "map_id": "42045-UPPER DARBY DISTRICT 4 PRECINCT 2",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "unknown"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "empty"
+    }
+   ]
+  },
+  {
+   "name": "Upper Darby Township District 4 Precinct 3",
+   "map_id": "42045-UPPER DARBY DISTRICT 4 PRECINCT 3",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "unknown"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "unknown"
+    }
+   ]
+  },
+  {
+   "name": "Upper Darby Township District 4 Precinct 4",
+   "map_id": "42045-UPPER DARBY DISTRICT 4 PRECINCT 4",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "unknown"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "unknown"
+    }
+   ]
+  },
+  {
+   "name": "Upper Darby Township District 4 Precinct 5",
+   "map_id": "42045-UPPER DARBY DISTRICT 4 PRECINCT 5",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "unknown"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "unknown"
+    }
+   ]
+  },
+  {
+   "name": "Upper Darby Township District 4 Precinct 6",
+   "map_id": "42045-UPPER DARBY DISTRICT 4 PRECINCT 6",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "unknown"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "unknown"
+    }
+   ]
+  },
+  {
+   "name": "Upper Darby Township District 4 Precinct 7",
+   "map_id": "42045-UPPER DARBY DISTRICT 4 PRECINCT 7",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "unknown"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "unknown"
+    }
+   ]
+  },
+  {
+   "name": "Upper Darby Township District 4 Precinct 8",
+   "map_id": "42045-UPPER DARBY DISTRICT 4 PRECINCT 8",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "unknown"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "unknown"
+    }
+   ]
+  },
+  {
+   "name": "Upper Darby Township District 4 Precinct 9",
+   "map_id": "42045-UPPER DARBY DISTRICT 4 PRECINCT 9",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "unknown"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "unknown"
+    }
+   ]
+  },
+  {
+   "name": "Upper Darby Township District 4 Precinct 10",
+   "map_id": "42045-UPPER DARBY DISTRICT 4 PRECINCT 10",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "unknown"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "unknown"
+    }
+   ]
+  },
+  {
+   "name": "Upper Darby Township District 4 Precinct 11",
+   "map_id": "42045-UPPER DARBY DISTRICT 4 PRECINCT 11",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "unknown"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "filled",
+     "holder": "(121) Rebecca C. Duggan"
+    }
+   ]
+  },
+  {
+   "name": "Upper Darby Township District 5 Precinct 1",
+   "map_id": "42045-UPPER DARBY DISTRICT 5 PRECINCT 1",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "unknown"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "unknown"
+    }
+   ]
+  },
+  {
+   "name": "Upper Darby Township District 5 Precinct 2",
+   "map_id": "42045-UPPER DARBY DISTRICT 5 PRECINCT 2",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "unknown"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "unknown"
+    }
+   ]
+  },
+  {
+   "name": "Upper Darby Township District 5 Precinct 3",
+   "map_id": "42045-UPPER DARBY DISTRICT 5 PRECINCT 3",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "unknown"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "unknown"
+    }
+   ]
+  },
+  {
+   "name": "Upper Darby Township District 5 Precinct 4",
+   "map_id": "42045-UPPER DARBY DISTRICT 5 PRECINCT 4",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "unknown"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "unknown"
+    }
+   ]
+  },
+  {
+   "name": "Upper Darby Township District 5 Precinct 5",
+   "map_id": "42045-UPPER DARBY DISTRICT 5 PRECINCT 5",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "empty"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "empty"
+    }
+   ]
+  },
+  {
+   "name": "Upper Darby Township District 5 Precinct 6",
+   "map_id": "42045-UPPER DARBY DISTRICT 5 PRECINCT 6",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "unknown"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "unknown"
+    }
+   ]
+  },
+  {
+   "name": "Upper Darby Township District 5 Precinct 7",
+   "map_id": "42045-UPPER DARBY DISTRICT 5 PRECINCT 7",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "unknown"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "unknown"
+    }
+   ]
+  },
+  {
+   "name": "Upper Darby Township District 5 Precinct 8",
+   "map_id": "42045-UPPER DARBY DISTRICT 5 PRECINCT 8",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "unknown"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "unknown"
+    }
+   ]
+  },
+  {
+   "name": "Upper Darby Township District 5 Precinct 9",
+   "map_id": "42045-UPPER DARBY DISTRICT 5 PRECINCT 9",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "filled",
+     "holder": "(111) William D. Scott Jr."
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "filled",
+     "holder": "(121) Gail R. Scott"
+    }
+   ]
+  },
+  {
+   "name": "Upper Darby Township District 5 Precinct 10",
+   "map_id": "42045-UPPER DARBY DISTRICT 5 PRECINCT 10",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "empty"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "empty"
+    }
+   ]
+  },
+  {
+   "name": "Upper Darby Township District 6 Precinct 1",
+   "map_id": "42045-UPPER DARBY DISTRICT 6 PRECINCT 1",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "unknown"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "empty"
+    }
+   ]
+  },
+  {
+   "name": "Upper Darby Township District 6 Precinct 2",
+   "map_id": "42045-UPPER DARBY DISTRICT 6 PRECINCT 2",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "unknown"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "unknown"
+    }
+   ]
+  },
+  {
+   "name": "Upper Darby Township District 6 Precinct 3",
+   "map_id": "42045-UPPER DARBY DISTRICT 6 PRECINCT 3",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "unknown"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "empty"
+    }
+   ]
+  },
+  {
+   "name": "Upper Darby Township District 6 Precinct 4",
+   "map_id": "42045-UPPER DARBY DISTRICT 6 PRECINCT 4",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "unknown"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "unknown"
+    }
+   ]
+  },
+  {
+   "name": "Upper Darby Township District 6 Precinct 5",
+   "map_id": "42045-UPPER DARBY DISTRICT 6 PRECINCT 5",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "empty"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "empty"
+    }
+   ]
+  },
+  {
+   "name": "Upper Darby Township District 6 Precinct 6",
+   "map_id": "42045-UPPER DARBY DISTRICT 6 PRECINCT 6",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "unknown"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "unknown"
+    }
+   ]
+  },
+  {
+   "name": "Upper Darby Township District 6 Precinct 7",
+   "map_id": "42045-UPPER DARBY DISTRICT 6 PRECINCT 7",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "empty"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "empty"
+    }
+   ]
+  },
+  {
+   "name": "Upper Darby Township District 6 Precinct 8",
+   "map_id": "42045-UPPER DARBY DISTRICT 6 PRECINCT 8",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "empty"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "empty"
+    }
+   ]
+  },
+  {
+   "name": "Upper Darby Township District 6 Precinct 9",
+   "map_id": "42045-UPPER DARBY DISTRICT 6 PRECINCT 9",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "empty"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "empty"
+    }
+   ]
+  },
+  {
+   "name": "Upper Darby Township District 6 Precinct 10",
+   "map_id": "42045-UPPER DARBY DISTRICT 6 PRECINCT 10",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "empty"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "empty"
+    }
+   ]
+  },
+  {
+   "name": "Upper Darby Township District 6 Precinct 11",
+   "map_id": "42045-UPPER DARBY DISTRICT 6 PRECINCT 11",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "unknown"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "unknown"
+    }
+   ]
+  },
+  {
+   "name": "Upper Darby Township District 6 Precinct 12",
+   "map_id": "42045-UPPER DARBY DISTRICT 6 PRECINCT 12",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "unknown"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "unknown"
+    }
+   ]
+  },
+  {
+   "name": "Upper Darby Township District 7 Precinct 1",
+   "map_id": "42045-UPPER DARBY DISTRICT 7 PRECINCT 1",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "unknown"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "unknown"
+    }
+   ]
+  },
+  {
+   "name": "Upper Darby Township District 7 Precinct 2",
+   "map_id": "42045-UPPER DARBY DISTRICT 7 PRECINCT 2",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "unknown"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "unknown"
+    }
+   ]
+  },
+  {
+   "name": "Upper Darby Township District 7 Precinct 3",
+   "map_id": "42045-UPPER DARBY DISTRICT 7 PRECINCT 3",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "unknown"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "unknown"
+    }
+   ]
+  },
+  {
+   "name": "Upper Darby Township District 7 Precinct 4",
+   "map_id": "42045-UPPER DARBY DISTRICT 7 PRECINCT 4",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "empty"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "empty"
+    }
+   ]
+  },
+  {
+   "name": "Upper Darby Township District 7 Precinct 5",
+   "map_id": "42045-UPPER DARBY DISTRICT 7 PRECINCT 5",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "filled",
+     "holder": "(111) Oswald Okebata"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "unknown"
+    }
+   ]
+  },
+  {
+   "name": "Upper Darby Township District 7 Precinct 6",
+   "map_id": "42045-UPPER DARBY DISTRICT 7 PRECINCT 6",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "empty"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "empty"
+    }
+   ]
+  },
+  {
+   "name": "Upper Darby Township District 7 Precinct 7",
+   "map_id": "42045-UPPER DARBY DISTRICT 7 PRECINCT 7",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "empty"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "empty"
+    }
+   ]
+  },
+  {
+   "name": "Upper Darby Township District 7 Precinct 8",
+   "map_id": "42045-UPPER DARBY DISTRICT 7 PRECINCT 8",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "unknown"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "empty"
+    }
+   ]
+  },
+  {
+   "name": "Upper Darby Township District 7 Precinct 9",
+   "map_id": "42045-UPPER DARBY DISTRICT 7 PRECINCT 9",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "unknown"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "unknown"
+    }
+   ]
+  },
+  {
+   "name": "Upper Darby Township District 7 Precinct 10",
+   "map_id": "42045-UPPER DARBY DISTRICT 7 PRECINCT 10",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "filled",
+     "holder": "(111) Frank Zarrilli"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "filled",
+     "holder": "(121) Arlene M. Leaf"
+    }
+   ]
+  },
+  {
+   "name": "Upper Darby Township District 7 Precinct 11",
+   "map_id": "42045-UPPER DARBY DISTRICT 7 PRECINCT 11",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "unknown"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "unknown"
+    }
+   ]
+  },
+  {
+   "name": "East Lansdowne Borough Precinct Eastern",
+   "map_id": "42045-EAST LANSDOWNE EASTERN PRECINCT",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "empty"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "unknown"
+    }
+   ]
+  },
+  {
+   "name": "East Lansdowne Borough Precinct Western",
+   "map_id": "42045-EAST LANSDOWNE WESTERN PRECINCT",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "unknown"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "unknown"
+    }
+   ]
+  },
+  {
+   "name": "Eddystone Borough Precinct Northern",
+   "map_id": "42045-EDDYSTONE NORTHERN PRECINCT",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "filled",
+     "holder": "(111) Stan Sigda"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "filled",
+     "holder": "(121) Beth Gross"
+    }
+   ]
+  },
+  {
+   "name": "Eddystone Borough Precinct Southern",
+   "map_id": "42045-EDDYSTONE SOUTHERN PRECINCT",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "filled",
+     "holder": "(111) Bill Bolton"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "filled",
+     "holder": "(121) Judy Fecondo"
+    }
+   ]
+  },
+  {
+   "name": "Edgmont Township Precinct 1",
+   "map_id": "42045-EDGMONT TOWNSHIP DISTRICT 1",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "filled",
+     "holder": "(111) Ryan Richards"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "filled",
+     "holder": "(121) Joanne Torrillo"
+    }
+   ]
+  },
+  {
+   "name": "Edgmont Township Precinct 2",
+   "map_id": "42045-EDGMONT TOWNSHIP DISTRICT 2",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "filled",
+     "holder": "(111) Randy Bates"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "filled",
+     "holder": "(121) Kathryn Buckley"
+    }
+   ]
+  },
+  {
+   "name": "Folcroft Borough Precinct 1",
+   "map_id": "42045-FOLCROFT PRECINCT 1",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "unknown"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "empty"
+    }
+   ]
+  },
+  {
+   "name": "Folcroft Borough Precinct 2",
+   "map_id": "42045-FOLCROFT PRECINCT 2",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "unknown"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "unknown"
+    }
+   ]
+  },
+  {
+   "name": "Folcroft Borough Precinct 3",
+   "map_id": "42045-FOLCROFT PRECINCT 3",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "filled",
+     "holder": "(111) Harry L. McGuigan Jr."
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "filled",
+     "holder": "(121) Megan Dumian"
+    }
+   ]
+  },
+  {
+   "name": "Folcroft Borough Precinct 4",
+   "map_id": "42045-FOLCROFT PRECINCT 4",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "unknown"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "unknown"
+    }
+   ]
+  },
+  {
+   "name": "Folcroft Borough Precinct 5",
+   "map_id": "42045-FOLCROFT PRECINCT 5",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "unknown"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "unknown"
+    }
+   ]
+  },
+  {
+   "name": "Glenolden Borough Precinct 1",
+   "map_id": "42045-GLENOLDEN PRECINCT 1",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "unknown"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "unknown"
+    }
+   ]
+  },
+  {
+   "name": "Glenolden Borough Precinct 2",
+   "map_id": "42045-GLENOLDEN PRECINCT 2",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "unknown"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "unknown"
+    }
+   ]
+  },
+  {
+   "name": "Glenolden Borough Precinct 3",
+   "map_id": "42045-GLENOLDEN PRECINCT 3",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "unknown"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "unknown"
+    }
+   ]
+  },
+  {
+   "name": "Glenolden Borough Precinct 4",
+   "map_id": "42045-GLENOLDEN PRECINCT 4",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "unknown"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "unknown"
+    }
+   ]
+  },
+  {
+   "name": "Glenolden Borough Precinct 5",
+   "map_id": "42045-GLENOLDEN PRECINCT 5",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "unknown"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "unknown"
+    }
+   ]
+  },
+  {
+   "name": "Glenolden Borough Precinct 6",
+   "map_id": "42045-GLENOLDEN PRECINCT 6",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "unknown"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "unknown"
+    }
+   ]
+  },
+  {
+   "name": "Haverford Township Ward 1 Precinct 1",
+   "map_id": "42045-HAVERFORD WARD 1 PRECINCT 1",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "unknown"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "unknown"
+    }
+   ]
+  },
+  {
+   "name": "Haverford Township Ward 1 Precinct 2",
+   "map_id": "42045-HAVERFORD WARD 1 PRECINCT 2",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "unknown"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "unknown"
+    }
+   ]
+  },
+  {
+   "name": "Haverford Township Ward 1 Precinct 3",
+   "map_id": "42045-HAVERFORD WARD 1 PRECINCT 3",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "unknown"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "unknown"
+    }
+   ]
+  },
+  {
+   "name": "Haverford Township Ward 1 Precinct 4",
+   "map_id": "42045-HAVERFORD WARD 1 PRECINCT 4",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "unknown"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "unknown"
+    }
+   ]
+  },
+  {
+   "name": "Haverford Township Ward 2 Precinct 1",
+   "map_id": "42045-HAVERFORD WARD 2 PRECINCT 1",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "unknown"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "filled",
+     "holder": "(121) Dee McCrossin"
+    }
+   ]
+  },
+  {
+   "name": "Haverford Township Ward 2 Precinct 2",
+   "map_id": "42045-HAVERFORD WARD 2 PRECINCT 2",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "filled",
+     "holder": "(111) Michael Rogers"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "unknown"
+    }
+   ]
+  },
+  {
+   "name": "Haverford Township Ward 2 Precinct 3",
+   "map_id": "42045-HAVERFORD WARD 2 PRECINCT 3",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "filled",
+     "holder": "(111) Todd Hall"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "filled",
+     "holder": "(121) Jeanmarie Lorello"
+    }
+   ]
+  },
+  {
+   "name": "Haverford Township Ward 2 Precinct 4",
+   "map_id": "42045-HAVERFORD WARD 2 PRECINCT 4",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "filled",
+     "holder": "(111) James Hazelton"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "filled",
+     "holder": "(121) Lorraine Williams"
+    }
+   ]
+  },
+  {
+   "name": "Haverford Township Ward 3 Precinct 1",
+   "map_id": "42045-HAVERFORD WARD 3 PRECINCT 1",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "unknown"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "unknown"
+    }
+   ]
+  },
+  {
+   "name": "Haverford Township Ward 3 Precinct 2",
+   "map_id": "42045-HAVERFORD WARD 3 PRECINCT 2",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "unknown"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "unknown"
+    }
+   ]
+  },
+  {
+   "name": "Haverford Township Ward 3 Precinct 3",
+   "map_id": "42045-HAVERFORD WARD 3 PRECINCT 3",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "unknown"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "unknown"
+    }
+   ]
+  },
+  {
+   "name": "Haverford Township Ward 3 Precinct 4",
+   "map_id": "42045-HAVERFORD WARD 3 PRECINCT 4",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "unknown"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "unknown"
+    }
+   ]
+  },
+  {
+   "name": "Haverford Township Ward 4 Precinct 1",
+   "map_id": "42045-HAVERFORD WARD 4 PRECINCT 1",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "filled",
+     "holder": "(111) Douglas W. Degenhardt"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "filled",
+     "holder": "(121) Leslie Martinelli Cyr"
+    }
+   ]
+  },
+  {
+   "name": "Haverford Township Ward 4 Precinct 2",
+   "map_id": "42045-HAVERFORD WARD 4 PRECINCT 2",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "filled",
+     "holder": "(111) H. Ross Peterson"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "filled",
+     "holder": "(121) Lauren Pilotti"
+    }
+   ]
+  },
+  {
+   "name": "Haverford Township Ward 4 Precinct 3",
+   "map_id": "42045-HAVERFORD WARD 4 PRECINCT 3",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "unknown"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "unknown"
+    }
+   ]
+  },
+  {
+   "name": "Haverford Township Ward 4 Precinct 4",
+   "map_id": "42045-HAVERFORD WARD 4 PRECINCT 4",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "filled",
+     "holder": "(111) Thomas J. Howard"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "filled",
+     "holder": "(121) Michelle Howard"
+    }
+   ]
+  },
+  {
+   "name": "Haverford Township Ward 5 Precinct 1",
+   "map_id": "42045-HAVERFORD WARD 5 PRECINCT 1",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "filled",
+     "holder": "(111) John Thomas Howard"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "unknown"
+    }
+   ]
+  },
+  {
+   "name": "Haverford Township Ward 5 Precinct 2",
+   "map_id": "42045-HAVERFORD WARD 5 PRECINCT 2",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "filled",
+     "holder": "(111) Earle Blair Fox III"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "filled",
+     "holder": "(121) Melissa Haub"
+    }
+   ]
+  },
+  {
+   "name": "Haverford Township Ward 5 Precinct 3",
+   "map_id": "42045-HAVERFORD WARD 5 PRECINCT 3",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "unknown"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "unknown"
+    }
+   ]
+  },
+  {
+   "name": "Haverford Township Ward 5 Precinct 4",
+   "map_id": "42045-HAVERFORD WARD 5 PRECINCT 4",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "filled",
+     "holder": "(111) Michael J. McMahon"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "filled",
+     "holder": "(121) Colleen McMahon"
+    }
+   ]
+  },
+  {
+   "name": "Haverford Township Ward 6 Precinct 1",
+   "map_id": "42045-HAVERFORD WARD 6 PRECINCT 1",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "unknown"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "unknown"
+    }
+   ]
+  },
+  {
+   "name": "Haverford Township Ward 6 Precinct 2",
+   "map_id": "42045-HAVERFORD WARD 6 PRECINCT 2",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "unknown"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "filled",
+     "holder": "(121) Teresa Walther"
+    }
+   ]
+  },
+  {
+   "name": "Haverford Township Ward 6 Precinct 3",
+   "map_id": "42045-HAVERFORD WARD 6 PRECINCT 3",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "filled",
+     "holder": "(111) Robert B. Meigs"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "unknown"
+    }
+   ]
+  },
+  {
+   "name": "Haverford Township Ward 6 Precinct 4",
+   "map_id": "42045-HAVERFORD WARD 6 PRECINCT 4",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "unknown"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "filled",
+     "holder": "(121) Dorothy L. Doughty"
+    }
+   ]
+  },
+  {
+   "name": "Haverford Township Ward 7 Precinct 1",
+   "map_id": "42045-HAVERFORD WARD 7 PRECINCT 1",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "unknown"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "unknown"
+    }
+   ]
+  },
+  {
+   "name": "Haverford Township Ward 7 Precinct 2",
+   "map_id": "42045-HAVERFORD WARD 7 PRECINCT 2",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "filled",
+     "holder": "(111) John C. Lynch"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "filled",
+     "holder": "(121) Flossie DelGaone"
+    }
+   ]
+  },
+  {
+   "name": "Haverford Township Ward 7 Precinct 3",
+   "map_id": "42045-HAVERFORD WARD 7 PRECINCT 3",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "filled",
+     "holder": "(111) Henry Jude Eichman Sr."
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "unknown"
+    }
+   ]
+  },
+  {
+   "name": "Haverford Township Ward 7 Precinct 4",
+   "map_id": "42045-HAVERFORD WARD 7 PRECINCT 4",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "unknown"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "unknown"
+    }
+   ]
+  },
+  {
+   "name": "Haverford Township Ward 8 Precinct 1",
+   "map_id": "42045-HAVERFORD WARD 8 PRECINCT 1",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "filled",
+     "holder": "(111) John Alessandroni"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "filled",
+     "holder": "(121) Mary F. Dickter"
+    }
+   ]
+  },
+  {
+   "name": "Haverford Township Ward 8 Precinct 2",
+   "map_id": "42045-HAVERFORD WARD 8 PRECINCT 2",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "filled",
+     "holder": "(111) Robert B. Cohen"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "filled",
+     "holder": "(121) Janette Boccella"
+    }
+   ]
+  },
+  {
+   "name": "Haverford Township Ward 8 Precinct 3",
+   "map_id": "42045-HAVERFORD WARD 8 PRECINCT 3",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "filled",
+     "holder": "(111) Jim Knapp"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "filled",
+     "holder": "(121) Courtney Rostand"
+    }
+   ]
+  },
+  {
+   "name": "Haverford Township Ward 8 Precinct 4",
+   "map_id": "42045-HAVERFORD WARD 8 PRECINCT 4",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "filled",
+     "holder": "(111) Joe Cardamone"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "filled",
+     "holder": "(121) Gabby Cardamone"
+    }
+   ]
+  },
+  {
+   "name": "Haverford Township Ward 9 Precinct 1",
+   "map_id": "42045-HAVERFORD WARD 9 PRECINCT 1",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "unknown"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "filled",
+     "holder": "(121) Carie Litz"
+    }
+   ]
+  },
+  {
+   "name": "Haverford Township Ward 9 Precinct 2",
+   "map_id": "42045-HAVERFORD WARD 9 PRECINCT 2",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "unknown"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "unknown"
+    }
+   ]
+  },
+  {
+   "name": "Haverford Township Ward 9 Precinct 3",
+   "map_id": "42045-HAVERFORD WARD 9 PRECINCT 3",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "unknown"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "unknown"
+    }
+   ]
+  },
+  {
+   "name": "Haverford Township Ward 9 Precinct 4",
+   "map_id": "42045-HAVERFORD WARD 9 PRECINCT 4",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "filled",
+     "holder": "(111) Jim McLaughlin"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "unknown"
+    }
+   ]
+  },
+  {
+   "name": "Lansdowne Borough Precinct 1",
+   "map_id": "42045-LANSDOWNE PRECINCT 1",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "empty"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "empty"
+    }
+   ]
+  },
+  {
+   "name": "Lansdowne Borough Precinct 2",
+   "map_id": "42045-LANSDOWNE PRECINCT 2",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "unknown"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "unknown"
+    }
+   ]
+  },
+  {
+   "name": "Lansdowne Borough Precinct 3",
+   "map_id": "42045-LANSDOWNE PRECINCT 3",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "empty"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "empty"
+    }
+   ]
+  },
+  {
+   "name": "Lansdowne Borough Precinct 4",
+   "map_id": "42045-LANSDOWNE PRECINCT 4",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "unknown"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "unknown"
+    }
+   ]
+  },
+  {
+   "name": "Lansdowne Borough Precinct 5",
+   "map_id": "42045-LANSDOWNE PRECINCT 5",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "unknown"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "unknown"
+    }
+   ]
+  },
+  {
+   "name": "Lansdowne Borough Precinct 6",
+   "map_id": "42045-LANSDOWNE PRECINCT 6",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "unknown"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "unknown"
+    }
+   ]
+  },
+  {
+   "name": "Lansdowne Borough Precinct 7",
+   "map_id": "42045-LANSDOWNE PRECINCT 7",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "empty"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "empty"
+    }
+   ]
+  },
+  {
+   "name": "Lansdowne Borough Precinct 8",
+   "map_id": "42045-LANSDOWNE PRECINCT 8",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "unknown"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "unknown"
+    }
+   ]
+  },
+  {
+   "name": "Lansdowne Borough Precinct 9",
+   "map_id": "42045-LANSDOWNE PRECINCT 9",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "empty"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "empty"
+    }
+   ]
+  },
+  {
+   "name": "Lansdowne Borough Precinct 10",
+   "map_id": "42045-LANSDOWNE PRECINCT 10",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "unknown"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "unknown"
+    }
+   ]
+  },
+  {
+   "name": "Lansdowne Borough Precinct 11",
+   "map_id": "42045-LANSDOWNE PRECINCT 11",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "unknown"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "unknown"
+    }
+   ]
+  },
+  {
+   "name": "Marcus Hook Borough Precinct 1",
+   "map_id": "42045-MARCUS HOOK PRECINCT 1",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "filled",
+     "holder": "(111) Robert L. Kersey Sr."
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "filled",
+     "holder": "(121) Josephine Gigi Laird"
+    }
+   ]
+  },
+  {
+   "name": "Marcus Hook Borough Precinct 2",
+   "map_id": "42045-MARCUS HOOK PRECINCT 2",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "filled",
+     "holder": "(111) Lawrence E. Weigand III"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "filled",
+     "holder": "(121) Janette Weigand"
+    }
+   ]
+  },
+  {
+   "name": "Marcus Hook Borough Precinct 3",
+   "map_id": "42045-MARCUS HOOK PRECINCT 3",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "filled",
+     "holder": "(111) Joe Flynn"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "unknown"
+    }
+   ]
+  },
+  {
+   "name": "Marcus Hook Borough Precinct 4",
+   "map_id": "42045-MARCUS HOOK PRECINCT 4",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "filled",
+     "holder": "(111) James Gene Taylor"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "filled",
+     "holder": "(121) Cheryl J. Everngham"
+    }
+   ]
+  },
+  {
+   "name": "Marple Township Ward 1 Precinct 1",
+   "map_id": "42045-MARPLE WARD 1 PRECINCT 1",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "filled",
+     "holder": "(111) Joe Rufo"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "filled",
+     "holder": "(121) Maryanne Vechercofski"
+    }
+   ]
+  },
+  {
+   "name": "Marple Township Ward 1 Precinct 2",
+   "map_id": "42045-MARPLE WARD 1 PRECINCT 2",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "filled",
+     "holder": "(111) John P. Capuzzi Jr."
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "filled",
+     "holder": "(121) Tara Capuzzi"
+    }
+   ]
+  },
+  {
+   "name": "Marple Township Ward 1 Precinct 3",
+   "map_id": "42045-MARPLE WARD 1 PRECINCT 3",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "filled",
+     "holder": "(111) Harry Sioutis"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "filled",
+     "holder": "(121) Sharon Capuzzi"
+    }
+   ]
+  },
+  {
+   "name": "Marple Township Ward 2 Precinct 1",
+   "map_id": "42045-MARPLE WARD 2 PRECINCT 1",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "filled",
+     "holder": "(111) Joe Kostack"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "filled",
+     "holder": "(121) Janice Kostack"
+    }
+   ]
+  },
+  {
+   "name": "Marple Township Ward 2 Precinct 2",
+   "map_id": "42045-MARPLE WARD 2 PRECINCT 2",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "filled",
+     "holder": "(111) A. J. Baker"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "filled",
+     "holder": "(121) Julie Baker"
+    }
+   ]
+  },
+  {
+   "name": "Marple Township Ward 2 Precinct 3",
+   "map_id": "42045-MARPLE WARD 2 PRECINCT 3",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "filled",
+     "holder": "(111) David Leefson"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "filled",
+     "holder": "(121) Julie Rengepes"
+    }
+   ]
+  },
+  {
+   "name": "Marple Township Ward 3 Precinct 1",
+   "map_id": "42045-MARPLE WARD 3 PRECINCT 1",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "filled",
+     "holder": "(111) Tim Capuzzi"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "filled",
+     "holder": "(121) Fran Leider"
+    }
+   ]
+  },
+  {
+   "name": "Marple Township Ward 3 Precinct 2",
+   "map_id": "42045-MARPLE WARD 3 PRECINCT 2",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "filled",
+     "holder": "(111) Joe Colagreco"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "filled",
+     "holder": "(121) Kristen Abbonizio"
+    }
+   ]
+  },
+  {
+   "name": "Marple Township Ward 3 Precinct 3",
+   "map_id": "42045-MARPLE WARD 3 PRECINCT 3",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "filled",
+     "holder": "(111) Robert Fortebuono"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "filled",
+     "holder": "(121) Katie Fortebuono"
+    }
+   ]
+  },
+  {
+   "name": "Marple Township Ward 4 Precinct 1",
+   "map_id": "42045-MARPLE WARD 4 PRECINCT 1",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "filled",
+     "holder": "(111) John Lucas"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "filled",
+     "holder": "(121) Donna Aquilino"
+    }
+   ]
+  },
+  {
+   "name": "Marple Township Ward 4 Precinct 2",
+   "map_id": "42045-MARPLE WARD 4 PRECINCT 2",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "filled",
+     "holder": "(111) Bill Harvey"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "filled",
+     "holder": "(121) Barbara Harvey"
+    }
+   ]
+  },
+  {
+   "name": "Marple Township Ward 4 Precinct 3",
+   "map_id": "42045-MARPLE WARD 4 PRECINCT 3",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "filled",
+     "holder": "(111) Anthony Paoletti"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "filled",
+     "holder": "(121) Suzanne Paoletti"
+    }
+   ]
+  },
+  {
+   "name": "Marple Township Ward 5 Precinct 1",
+   "map_id": "42045-MARPLE WARD 5 PRECINCT 1",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "filled",
+     "holder": "(111) John R. Longacre"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "filled",
+     "holder": "(121) Arpi D. Longacre"
+    }
+   ]
+  },
+  {
+   "name": "Marple Township Ward 5 Precinct 2",
+   "map_id": "42045-MARPLE WARD 5 PRECINCT 2",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "filled",
+     "holder": "(111) George Downs"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "filled",
+     "holder": "(121) Daneen Downs"
+    }
+   ]
+  },
+  {
+   "name": "Marple Township Ward 5 Precinct 3",
+   "map_id": "42045-MARPLE WARD 5 PRECINCT 3",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "unknown"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "filled",
+     "holder": "(121) Graison Daniel"
+    }
+   ]
+  },
+  {
+   "name": "Marple Township Ward 6 Precinct 1",
+   "map_id": "42045-MARPLE WARD 6 PRECINCT 1",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "filled",
+     "holder": "(111) Kevin Diegnan"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "filled",
+     "holder": "(121) Patricia Steger"
+    }
+   ]
+  },
+  {
+   "name": "Marple Township Ward 6 Precinct 2",
+   "map_id": "42045-MARPLE WARD 6 PRECINCT 2",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "filled",
+     "holder": "(111) Anthony Orfanelli"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "filled",
+     "holder": "(121) Denise Orfanelli"
+    }
+   ]
+  },
+  {
+   "name": "Marple Township Ward 6 Precinct 3",
+   "map_id": "42045-MARPLE WARD 6 PRECINCT 3",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "unknown"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "filled",
+     "holder": "(121) Karen Standen"
+    }
+   ]
+  },
+  {
+   "name": "Marple Township Ward 7 Precinct 1",
+   "map_id": "42045-MARPLE WARD 7 PRECINCT 1",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "filled",
+     "holder": "(111) Patrick V. Larkin Sr."
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "filled",
+     "holder": "(121) Susan E. Larkin"
+    }
+   ]
+  },
+  {
+   "name": "Marple Township Ward 7 Precinct 2",
+   "map_id": "42045-MARPLE WARD 7 PRECINCT 2",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "filled",
+     "holder": "(111) Patrick V. Larkin Jr."
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "filled",
+     "holder": "(121) Nancy Ricca"
+    }
+   ]
+  },
+  {
+   "name": "Marple Township Ward 7 Precinct 3",
+   "map_id": "42045-MARPLE WARD 7 PRECINCT 3",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "filled",
+     "holder": "(111) Mike May"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "filled",
+     "holder": "(121) Kristina May"
+    }
+   ]
+  },
+  {
+   "name": "Media Borough Precinct Eastern",
+   "map_id": "42045-MEDIA EASTERN PRECINCT",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "filled",
+     "holder": "(111) John Cunningham"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "filled",
+     "holder": "(121) Cheryl Carliss"
+    }
+   ]
+  },
+  {
+   "name": "Media Borough Precinct Northern",
+   "map_id": "42045-MEDIA NORTHERN PRECINCT",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "filled",
+     "holder": "(111) Robert Sebastian"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "unknown"
+    }
+   ]
+  },
+  {
+   "name": "Media Borough Precinct Southern",
+   "map_id": "42045-MEDIA SOUTHERN PRECINCT",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "filled",
+     "holder": "(111) Jim DiVito"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "filled",
+     "holder": "(121) Katherine Scharr"
+    }
+   ]
+  },
+  {
+   "name": "Media Borough Precinct Western",
+   "map_id": "42045-MEDIA WESTERN PRECINCT",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "filled",
+     "holder": "(111) Michael D. Straw"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "filled",
+     "holder": "(121) Deborah Dougherty"
+    }
+   ]
+  },
+  {
+   "name": "Middletown Township District 1 Precinct 1",
+   "map_id": "42045-MIDDLETOWN DISTRICT 1 PRECINCT 1",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "unknown"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "unknown"
+    }
+   ]
+  },
+  {
+   "name": "Middletown Township District 1 Precinct 2",
+   "map_id": "42045-MIDDLETOWN DISTRICT 1 PRECINCT 2",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "filled",
+     "holder": "(111) Charles Marcozzi"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "unknown"
+    }
+   ]
+  },
+  {
+   "name": "Middletown Township District 1 Precinct 3",
+   "map_id": "42045-MIDDLETOWN DISTRICT 1 PRECINCT 3",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "unknown"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "filled",
+     "holder": "(121) Susan Powell"
+    }
+   ]
+  },
+  {
+   "name": "Middletown Township District 2 Precinct 1",
+   "map_id": "42045-MIDDLETOWN DISTRICT 2 PRECINCT 1",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "filled",
+     "holder": "(111) Douglas Gramo"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "filled",
+     "holder": "(121) Kathleen Mancill"
+    }
+   ]
+  },
+  {
+   "name": "Middletown Township District 2 Precinct 2",
+   "map_id": "42045-MIDDLETOWN DISTRICT 2 PRECINCT 2",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "filled",
+     "holder": "(111) William J. Piel"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "unknown"
+    }
+   ]
+  },
+  {
+   "name": "Middletown Township District 2 Precinct 3",
+   "map_id": "42045-MIDDLETOWN DISTRICT 2 PRECINCT 3",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "unknown"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "filled",
+     "holder": "(121) Margaret M. Sullivan Rogowski"
+    }
+   ]
+  },
+  {
+   "name": "Middletown Township District 3 Precinct 1",
+   "map_id": "42045-MIDDLETOWN DISTRICT 3 PRECINCT 1",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "unknown"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "filled",
+     "holder": "(121) Mary Jo Shell"
+    }
+   ]
+  },
+  {
+   "name": "Middletown Township District 3 Precinct 2",
+   "map_id": "42045-MIDDLETOWN DISTRICT 3 PRECINCT 2",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "unknown"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "unknown"
+    }
+   ]
+  },
+  {
+   "name": "Middletown Township District 3 Precinct 3",
+   "map_id": "42045-MIDDLETOWN DISTRICT 3 PRECINCT 3",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "filled",
+     "holder": "(111) Robert Holt"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "unknown"
+    }
+   ]
+  },
+  {
+   "name": "Middletown Township District 4 Precinct 1",
+   "map_id": "42045-MIDDLETOWN DISTRICT 4 PRECINCT 1",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "unknown"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "filled",
+     "holder": "(121) Linda Giannini"
+    }
+   ]
+  },
+  {
+   "name": "Middletown Township District 4 Precinct 2",
+   "map_id": "42045-MIDDLETOWN DISTRICT 4 PRECINCT 2",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "filled",
+     "holder": "(111) Harry Postles"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "filled",
+     "holder": "(121) Melissa Doogan"
+    }
+   ]
+  },
+  {
+   "name": "Middletown Township District 4 Precinct 3",
+   "map_id": "42045-MIDDLETOWN DISTRICT 4 PRECINCT 3",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "filled",
+     "holder": "(111) John Hosier"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "filled",
+     "holder": "(121) Jenny Dresden"
+    }
+   ]
+  },
+  {
+   "name": "Millbourne Borough",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "unknown"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "unknown"
+    }
+   ]
+  },
+  {
+   "name": "Morton Borough",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "filled",
+     "holder": "(111) Charles J. Lillicrapp Jr."
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "filled",
+     "holder": "(121) Maureen A. Piselli"
+    }
+   ]
+  },
+  {
+   "name": "Newtown Township Precinct 1",
+   "map_id": "42045-NEWTOWN PRECINCT 1",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "filled",
+     "holder": "(111) Richard Thompson"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "filled",
+     "holder": "(121) Lisa Pacell"
+    }
+   ]
+  },
+  {
+   "name": "Newtown Township Precinct 2",
+   "map_id": "42045-NEWTOWN PRECINCT 2",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "filled",
+     "holder": "(111) Steven Durkee"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "filled",
+     "holder": "(121) Cheryl A. Altieri"
+    }
+   ]
+  },
+  {
+   "name": "Newtown Township Precinct 3",
+   "map_id": "42045-NEWTOWN PRECINCT 3",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "filled",
+     "holder": "(111) Elliot F. Shalita"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "unknown"
+    }
+   ]
+  },
+  {
+   "name": "Newtown Township Precinct 4",
+   "map_id": "42045-NEWTOWN PRECINCT 4",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "filled",
+     "holder": "(111) Leonard B. Altieri III"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "filled",
+     "holder": "(121) Devlin Welch"
+    }
+   ]
+  },
+  {
+   "name": "Newtown Township Precinct 5",
+   "map_id": "42045-NEWTOWN PRECINCT 5",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "filled",
+     "holder": "(111) Chris Anderson"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "filled",
+     "holder": "(121) Susan McAnally"
+    }
+   ]
+  },
+  {
+   "name": "Newtown Township Precinct 6",
+   "map_id": "42045-NEWTOWN PRECINCT 6",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "filled",
+     "holder": "(111) Brendan Magee"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "filled",
+     "holder": "(121) Dana Altobelli"
+    }
+   ]
+  },
+  {
+   "name": "Newtown Township Precinct 7",
+   "map_id": "42045-NEWTOWN PRECINCT 7",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "filled",
+     "holder": "(111) Paul R. Sanfrancesco"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "filled",
+     "holder": "(121) Kristen A. Sanfrancesco"
+    }
+   ]
+  },
+  {
+   "name": "Newtown Township Precinct 8",
+   "map_id": "42045-NEWTOWN PRECINCT 8",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "filled",
+     "holder": "(111) Brandon Jolly"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "filled",
+     "holder": "(121) Maria Frigoletto"
+    }
+   ]
+  },
+  {
+   "name": "Norwood Borough Precinct 1",
+   "map_id": "42045-NORWOOD PRECINCT 1",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "unknown"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "empty"
+    }
+   ]
+  },
+  {
+   "name": "Norwood Borough Precinct 2",
+   "map_id": "42045-NORWOOD PRECINCT 2",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "unknown"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "unknown"
+    }
+   ]
+  },
+  {
+   "name": "Norwood Borough Precinct 3",
+   "map_id": "42045-NORWOOD PRECINCT 3",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "unknown"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "unknown"
+    }
+   ]
+  },
+  {
+   "name": "Norwood Borough Precinct 4",
+   "map_id": "42045-NORWOOD PRECINCT 4",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "empty"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "unknown"
+    }
+   ]
+  },
+  {
+   "name": "Norwood Borough Precinct 5",
+   "map_id": "42045-NORWOOD PRECINCT 5",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "unknown"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "unknown"
+    }
+   ]
+  },
+  {
+   "name": "Norwood Borough Precinct 6",
+   "map_id": "42045-NORWOOD PRECINCT 6",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "unknown"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "unknown"
+    }
+   ]
+  },
+  {
+   "name": "Norwood Borough Precinct 7",
+   "map_id": "42045-NORWOOD PRECINCT 7",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "unknown"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "unknown"
+    }
+   ]
+  },
+  {
+   "name": "Norwood Borough Precinct 8",
+   "map_id": "42045-NORWOOD PRECINCT 8",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "unknown"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "unknown"
+    }
+   ]
+  },
+  {
+   "name": "Parkside Borough",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "filled",
+     "holder": "(111) Dominic Capobianco"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "filled",
+     "holder": "(121) Shirley Purcival"
+    }
+   ]
+  },
+  {
+   "name": "Prospect Park Borough Precinct 1",
+   "map_id": "42045-PROSPECT PARK PRECINCT 1",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "unknown"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "unknown"
+    }
+   ]
+  },
+  {
+   "name": "Prospect Park Borough Precinct 2",
+   "map_id": "42045-PROSPECT PARK PRECINCT 2",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "unknown"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "filled",
+     "holder": "(121) Rochelle Amadio"
+    }
+   ]
+  },
+  {
+   "name": "Prospect Park Borough Precinct 3",
+   "map_id": "42045-PROSPECT PARK PRECINCT 3",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "filled",
+     "holder": "(111) Greg Sutphin"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "filled",
+     "holder": "(121) Roxanne Tryson"
+    }
+   ]
+  },
+  {
+   "name": "Prospect Park Borough Precinct 4",
+   "map_id": "42045-PROSPECT PARK PRECINCT 4",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "unknown"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "unknown"
+    }
+   ]
+  },
+  {
+   "name": "Prospect Park Borough Precinct 5",
+   "map_id": "42045-PROSPECT PARK PRECINCT 5",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "unknown"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "filled",
+     "holder": "(121) Becky Kalbach"
+    }
+   ]
+  },
+  {
+   "name": "Nether Providence Township Ward 1 Precinct 1",
+   "map_id": "42045-NETHER PROVIDENCE WARD 1 PRECINCT 1",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "unknown"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "unknown"
+    }
+   ]
+  },
+  {
+   "name": "Nether Providence Township Ward 1 Precinct 2",
+   "map_id": "42045-NETHER PROVIDENCE WARD 1 PRECINCT 2",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "unknown"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "unknown"
+    }
+   ]
+  },
+  {
+   "name": "Nether Providence Township Ward 2 Precinct 1",
+   "map_id": "42045-NETHER PROVIDENCE WARD 2 PRECINCT 1",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "unknown"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "unknown"
+    }
+   ]
+  },
+  {
+   "name": "Nether Providence Township Ward 2 Precinct 2",
+   "map_id": "42045-NETHER PROVIDENCE WARD 2 PRECINCT 2",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "unknown"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "unknown"
+    }
+   ]
+  },
+  {
+   "name": "Nether Providence Township Ward 3",
+   "map_id": "42045-NETHER PROVIDENCE WARD 3",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "filled",
+     "holder": "(111) Michael Craig"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "unknown"
+    }
+   ]
+  },
+  {
+   "name": "Nether Providence Township Ward 4 Precinct 1",
+   "map_id": "42045-NETHER PROVIDENCE WARD 4 PRECINCT 1",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "unknown"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "unknown"
+    }
+   ]
+  },
+  {
+   "name": "Nether Providence Township Ward 4 Precinct 2",
+   "map_id": "42045-NETHER PROVIDENCE WARD 4 PRECINCT 2",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "unknown"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "unknown"
+    }
+   ]
+  },
+  {
+   "name": "Nether Providence Township Ward 5 Precinct 1",
+   "map_id": "42045-NETHER PROVIDENCE WARD 5 PRECINCT 1",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "unknown"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "unknown"
+    }
+   ]
+  },
+  {
+   "name": "Nether Providence Township Ward 5 Precinct 2",
+   "map_id": "42045-NETHER PROVIDENCE WARD 5 PRECINCT 2",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "unknown"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "unknown"
+    }
+   ]
+  },
+  {
+   "name": "Nether Providence Township Ward 6 Precinct 1",
+   "map_id": "42045-NETHER PROVIDENCE WARD 6 PRECINCT 1",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "unknown"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "empty"
+    }
+   ]
+  },
+  {
+   "name": "Nether Providence Township Ward 6 Precinct 2",
+   "map_id": "42045-NETHER PROVIDENCE WARD 6 PRECINCT 2",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "filled",
+     "holder": "(111) Robert E. O'Connor"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "unknown"
+    }
+   ]
+  },
+  {
+   "name": "Nether Providence Township Ward 7 Precinct 1",
+   "map_id": "42045-NETHER PROVIDENCE WARD 7 PRECINCT 1",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "unknown"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "unknown"
+    }
+   ]
+  },
+  {
+   "name": "Nether Providence Township Ward 7 Precinct 2",
+   "map_id": "42045-NETHER PROVIDENCE WARD 7 PRECINCT 2",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "unknown"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "unknown"
+    }
+   ]
+  },
+  {
+   "name": "Upper Providence Township District 1",
+   "map_id": "42045-UPPER PROVIDENCE DISTRICT 1",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "filled",
+     "holder": "(111) Anthony K. Caruso"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "filled",
+     "holder": "(121) Kristen Gorman"
+    }
+   ]
+  },
+  {
+   "name": "Upper Providence Township District 2",
+   "map_id": "42045-UPPER PROVIDENCE DISTRICT 2",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "filled",
+     "holder": "(111) Walter C. Meyer"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "filled",
+     "holder": "(121) Liz Piazza"
+    }
+   ]
+  },
+  {
+   "name": "Upper Providence Township District 3",
+   "map_id": "42045-UPPER PROVIDENCE DISTRICT 3",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "filled",
+     "holder": "(111) David Thomas"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "filled",
+     "holder": "(121) Deborah Truscello"
+    }
+   ]
+  },
+  {
+   "name": "Upper Providence Township District 4",
+   "map_id": "42045-UPPER PROVIDENCE DISTRICT 4",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "filled",
+     "holder": "(111) Justin R. Perry"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "filled",
+     "holder": "(121) Allaire Moran"
+    }
+   ]
+  },
+  {
+   "name": "Upper Providence Township District 5",
+   "map_id": "42045-UPPER PROVIDENCE DISTRICT 5",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "unknown"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "unknown"
+    }
+   ]
+  },
+  {
+   "name": "Radnor Township Ward 1 Precinct 1",
+   "map_id": "42045-RADNOR WARD 1 PRECINCT 1",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "filled",
+     "holder": "(111) Thomas H. Rogers"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "unknown"
+    }
+   ]
+  },
+  {
+   "name": "Radnor Township Ward 1 Precinct 2",
+   "map_id": "42045-RADNOR WARD 1 PRECINCT 2",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "filled",
+     "holder": "(111) Michael Mercuri"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "filled",
+     "holder": "(122) Evelyn C. Giegerich"
+    }
+   ]
+  },
+  {
+   "name": "Radnor Township Ward 2 Precinct 1",
+   "map_id": "42045-RADNOR WARD 2 PRECINCT 1",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "unknown"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "unknown"
+    }
+   ]
+  },
+  {
+   "name": "Radnor Township Ward 2 Precinct 2",
+   "map_id": "42045-RADNOR WARD 2 PRECINCT 2",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "filled",
+     "holder": "(111) Alan Brink"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "unknown"
+    }
+   ]
+  },
+  {
+   "name": "Radnor Township Ward 2 Precinct 3",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "empty"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "empty"
+    }
+   ]
+  },
+  {
+   "name": "Radnor Township Ward 3 Precinct 1",
+   "map_id": "42045-RADNOR WARD 3 PRECINCT 1",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "unknown"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "filled",
+     "holder": "(121) Liz Madden"
+    }
+   ]
+  },
+  {
+   "name": "Radnor Township Ward 3 Precinct 2",
+   "map_id": "42045-RADNOR WARD 3 PRECINCT 2",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "filled",
+     "holder": "(111) Charles E. Madden III"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "filled",
+     "holder": "(121) Linda Gray Calio"
+    }
+   ]
+  },
+  {
+   "name": "Radnor Township Ward 4 Precinct 1",
+   "map_id": "42045-RADNOR WARD 4 PRECINCT 1",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "filled",
+     "holder": "(111) Howard Gartland"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "filled",
+     "holder": "(121) Katherine Brooks"
+    }
+   ]
+  },
+  {
+   "name": "Radnor Township Ward 4 Precinct 2",
+   "map_id": "42045-RADNOR WARD 4 PRECINCT 2",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "unknown"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "filled",
+     "holder": "(121) Patricia A. Orlando"
+    }
+   ]
+  },
+  {
+   "name": "Radnor Township Ward 5 Precinct 1",
+   "map_id": "42045-RADNOR WARD 5 PRECINCT 1",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "unknown"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "filled",
+     "holder": "(121) Lucy Tscherne"
+    }
+   ]
+  },
+  {
+   "name": "Radnor Township Ward 5 Precinct 2",
+   "map_id": "42045-RADNOR WARD 5 PRECINCT 2",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "unknown"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "unknown"
+    }
+   ]
+  },
+  {
+   "name": "Radnor Township Ward 6 Precinct 1",
+   "map_id": "42045-RADNOR WARD 6 PRECINCT 1",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "unknown"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "filled",
+     "holder": "(121) Moira Fitzpatrick"
+    }
+   ]
+  },
+  {
+   "name": "Radnor Township Ward 6 Precinct 2",
+   "map_id": "42045-RADNOR WARD 6 PRECINCT 2",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "unknown"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "unknown"
+    }
+   ]
+  },
+  {
+   "name": "Radnor Township Ward 7 Precinct 1",
+   "map_id": "42045-RADNOR WARD 7 PRECINCT 1",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "filled",
+     "holder": "(111) Nick Manganaro"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "filled",
+     "holder": "(121) Leslie Flick"
+    }
+   ]
+  },
+  {
+   "name": "Radnor Township Ward 7 Precinct 2",
+   "map_id": "42045-RADNOR WARD 7 PRECINCT 2",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "filled",
+     "holder": "(111) John Child"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "filled",
+     "holder": "(121) Lucy Carvalho"
+    }
+   ]
+  },
+  {
+   "name": "Ridley Park Borough Precinct 1",
+   "map_id": "42045-RIDLEY PARK PRECINCT 1",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "unknown"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "unknown"
+    }
+   ]
+  },
+  {
+   "name": "Ridley Park Borough Precinct 2",
+   "map_id": "42045-RIDLEY PARK PRECINCT 2",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "filled",
+     "holder": "(111) Michael J. Brochet"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "filled",
+     "holder": "(121) Susan M. Brochet"
+    }
+   ]
+  },
+  {
+   "name": "Ridley Park Borough Precinct 3",
+   "map_id": "42045-RIDLEY PARK PRECINCT 3",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "filled",
+     "holder": "(111) Dane Collins"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "unknown"
+    }
+   ]
+  },
+  {
+   "name": "Ridley Park Borough Precinct 4",
+   "map_id": "42045-RIDLEY PARK PRECINCT 4",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "filled",
+     "holder": "(111) Daniel Dalessio"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "filled",
+     "holder": "(121) Michele Endriss Dalessio"
+    }
+   ]
+  },
+  {
+   "name": "Ridley Township Ward 1 Precinct 1",
+   "map_id": "42045-RIDLEY WARD 1 PRECINCT 1",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "unknown"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "unknown"
+    }
+   ]
+  },
+  {
+   "name": "Ridley Township Ward 1 Precinct 2",
+   "map_id": "42045-RIDLEY WARD 1 PRECINCT 2",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "filled",
+     "holder": "(111) Thomas D. Fagan"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "filled",
+     "holder": "(121) Madison Saraceni"
+    }
+   ]
+  },
+  {
+   "name": "Ridley Township Ward 1 Precinct 3",
+   "map_id": "42045-RIDLEY WARD 1 PRECINCT 3",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "filled",
+     "holder": "Franklin Fitzgerald Sr.",
+     "source_url": "https://www.ridleygop.com/committeepeople",
+     "source_checked_at": "2026-11-28"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "unknown"
+    }
+   ]
+  },
+  {
+   "name": "Ridley Township Ward 2 Precinct 1",
+   "map_id": "42045-RIDLEY WARD 2 PRECINCT 1",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "filled",
+     "holder": "(111) Andrew Caponi"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "filled",
+     "holder": "Donna M. Mazza",
+     "source_url": "https://www.ridleygop.com/committeepeople",
+     "source_checked_at": "2026-11-28"
+    }
+   ]
+  },
+  {
+   "name": "Ridley Township Ward 2 Precinct 2",
+   "map_id": "42045-RIDLEY WARD 2 PRECINCT 2",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "filled",
+     "holder": "Michael J. Messina",
+     "source_url": "https://www.ridleygop.com/committeepeople",
+     "source_checked_at": "2026-11-28"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "filled",
+     "holder": "Mary T. Messina",
+     "source_url": "https://www.ridleygop.com/committeepeople",
+     "source_checked_at": "2026-11-28"
+    }
+   ]
+  },
+  {
+   "name": "Ridley Township Ward 2 Precinct 3",
+   "map_id": "42045-RIDLEY WARD 2 PRECINCT 3",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "filled",
+     "holder": "(111) William Boyer"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "filled",
+     "holder": "Danielle M. Donahue",
+     "source_url": "https://www.ridleygop.com/committeepeople",
+     "source_checked_at": "2026-11-28"
+    }
+   ]
+  },
+  {
+   "name": "Ridley Township Ward 3 Precinct 1",
+   "map_id": "42045-RIDLEY WARD 3 PRECINCT 1",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "filled",
+     "holder": "(111) Brian Newman"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "unknown"
+    }
+   ]
+  },
+  {
+   "name": "Ridley Township Ward 3 Precinct 2",
+   "map_id": "42045-RIDLEY WARD 3 PRECINCT 2",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "filled",
+     "holder": "(111) James Cartafalsa"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "filled",
+     "holder": "(121) Patricia Hollabaugh"
+    }
+   ]
+  },
+  {
+   "name": "Ridley Township Ward 4 Precinct 1",
+   "map_id": "42045-RIDLEY WARD 4 PRECINCT 1",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "filled",
+     "holder": "(111) Joseph Driscoll"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "filled",
+     "holder": "(121) Lisa Saraceni"
+    }
+   ]
+  },
+  {
+   "name": "Ridley Township Ward 4 Precinct 2",
+   "map_id": "42045-RIDLEY WARD 4 PRECINCT 2",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "filled",
+     "holder": "(111) William Devine"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "filled",
+     "holder": "(121) Elizabeth Diedrich"
+    }
+   ]
+  },
+  {
+   "name": "Ridley Township Ward 5 Precinct 1",
+   "map_id": "42045-RIDLEY WARD 5 PRECINCT 1",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "filled",
+     "holder": "Samuel E. Lappen",
+     "source_url": "https://www.ridleygop.com/committeepeople",
+     "source_checked_at": "2026-11-28"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "filled",
+     "holder": "Donna M. Stilwell",
+     "source_url": "https://www.ridleygop.com/committeepeople",
+     "source_checked_at": "2026-11-28"
+    }
+   ]
+  },
+  {
+   "name": "Ridley Township Ward 5 Precinct 2",
+   "map_id": "42045-RIDLEY WARD 5 PRECINCT 2",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "unknown"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "unknown"
+    }
+   ]
+  },
+  {
+   "name": "Ridley Township Ward 6 Precinct 1",
+   "map_id": "42045-RIDLEY WARD 6 PRECINCT 1",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "filled",
+     "holder": "(111) Timothy McCrea"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "filled",
+     "holder": "(121) Carli Pio McCrea"
+    }
+   ]
+  },
+  {
+   "name": "Ridley Township Ward 6 Precinct 2",
+   "map_id": "42045-RIDLEY WARD 6 PRECINCT 2",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "filled",
+     "holder": "(111) William Sprague"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "filled",
+     "holder": "(121) Taryn Kelly"
+    }
+   ]
+  },
+  {
+   "name": "Ridley Township Ward 7 Precinct 1",
+   "map_id": "42045-RIDLEY WARD 7 PRECINCT 1",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "filled",
+     "holder": "(111) Christopher Lenton"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "filled",
+     "holder": "(121) Meagann Palmer"
+    }
+   ]
+  },
+  {
+   "name": "Ridley Township Ward 7 Precinct 2",
+   "map_id": "42045-RIDLEY WARD 7 PRECINCT 2",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "filled",
+     "holder": "(111) Robert Bowers"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "unknown"
+    }
+   ]
+  },
+  {
+   "name": "Ridley Township Ward 8 Precinct 1",
+   "map_id": "42045-RIDLEY WARD 8 PRECINCT 1",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "filled",
+     "holder": "(111) Joseph Steinbacher"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "filled",
+     "holder": "(121) Nancy Urian"
+    }
+   ]
+  },
+  {
+   "name": "Ridley Township Ward 8 Precinct 2",
+   "map_id": "42045-RIDLEY WARD 8 PRECINCT 2",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "filled",
+     "holder": "(111) George Buckley"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "filled",
+     "holder": "(121) Sylvia Fritz"
+    }
+   ]
+  },
+  {
+   "name": "Ridley Township Ward 9 Precinct 1",
+   "map_id": "42045-RIDLEY WARD 9 PRECINCT 1",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "filled",
+     "holder": "(111) John DePietro"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "filled",
+     "holder": "(121) Gwendolyn LeFevre"
+    }
+   ]
+  },
+  {
+   "name": "Ridley Township Ward 9 Precinct 2",
+   "map_id": "42045-RIDLEY WARD 9 PRECINCT 2",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "filled",
+     "holder": "(111) Michael D. Reagan"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "filled",
+     "holder": "(121) Allison Bidoli"
+    }
+   ]
+  },
+  {
+   "name": "Rose Valley Borough",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "filled",
+     "holder": "(111) Julio Loor"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "filled",
+     "holder": "(121) Marion S. Taxin"
+    }
+   ]
+  },
+  {
+   "name": "Rutledge Borough",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "unknown"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "unknown"
+    }
+   ]
+  },
+  {
+   "name": "Sharon Hill Borough Precinct 1",
+   "map_id": "42045-SHARON HILL PRECINCT 1",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "unknown"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "empty"
+    }
+   ]
+  },
+  {
+   "name": "Sharon Hill Borough Precinct 2",
+   "map_id": "42045-SHARON HILL PRECINCT 2",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "unknown"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "unknown"
+    }
+   ]
+  },
+  {
+   "name": "Sharon Hill Borough Precinct 3",
+   "map_id": "42045-SHARON HILL PRECINCT 3",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "unknown"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "unknown"
+    }
+   ]
+  },
+  {
+   "name": "Sharon Hill Borough Precinct 4",
+   "map_id": "42045-SHARON HILL PRECINCT 4",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "unknown"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "unknown"
+    }
+   ]
+  },
+  {
+   "name": "Springfield Township Ward 1 Precinct 1",
+   "map_id": "42045-SPRINGFIELD WARD 1 PRECINCT 1",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "filled",
+     "holder": "(111) Ronald Berardocco"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "filled",
+     "holder": "(121) Christina Hess"
+    }
+   ]
+  },
+  {
+   "name": "Springfield Township Ward 1 Precinct 2",
+   "map_id": "42045-SPRINGFIELD WARD 1 PRECINCT 2",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "filled",
+     "holder": "(111) Michael Puppio"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "filled",
+     "holder": "(121) Karen Miller"
+    }
+   ]
+  },
+  {
+   "name": "Springfield Township Ward 1 Precinct 3",
+   "map_id": "42045-SPRINGFIELD WARD 1 PRECINCT 3",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "filled",
+     "holder": "(111) Leonard F. Morrissey"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "filled",
+     "holder": "(121) Diane Marker"
+    }
+   ]
+  },
+  {
+   "name": "Springfield Township Ward 2 Precinct 1",
+   "map_id": "42045-SPRINGFIELD WARD 2 PRECINCT 1",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "filled",
+     "holder": "(111) Doug Milana"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "filled",
+     "holder": "(121) Monica Toal"
+    }
+   ]
+  },
+  {
+   "name": "Springfield Township Ward 2 Precinct 2",
+   "map_id": "42045-SPRINGFIELD WARD 2 PRECINCT 2",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "filled",
+     "holder": "(111) Paul Rumley"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "filled",
+     "holder": "(121) Dana O'Brien"
+    }
+   ]
+  },
+  {
+   "name": "Springfield Township Ward 2 Precinct 3",
+   "map_id": "42045-SPRINGFIELD WARD 2 PRECINCT 3",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "filled",
+     "holder": "(111) Frank DeFeo"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "filled",
+     "holder": "(121) Gina Sage"
+    }
+   ]
+  },
+  {
+   "name": "Springfield Township Ward 3 Precinct 1",
+   "map_id": "42045-SPRINGFIELD WARD 3 PRECINCT 1",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "filled",
+     "holder": "(111) Raymond C. Wilfong"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "unknown"
+    }
+   ]
+  },
+  {
+   "name": "Springfield Township Ward 3 Precinct 2",
+   "map_id": "42045-SPRINGFIELD WARD 3 PRECINCT 2",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "filled",
+     "holder": "(111) Kevin Dion"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "filled",
+     "holder": "(121) Adrianne Catona"
+    }
+   ]
+  },
+  {
+   "name": "Springfield Township Ward 3 Precinct 3",
+   "map_id": "42045-SPRINGFIELD WARD 3 PRECINCT 3",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "unknown"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "filled",
+     "holder": "(121) Donna L. Simpson"
+    }
+   ]
+  },
+  {
+   "name": "Springfield Township Ward 4 Precinct 1",
+   "map_id": "42045-SPRINGFIELD WARD 4 PRECINCT 1",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "unknown"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "filled",
+     "holder": "(121) Elizabeth K. Sparks"
+    }
+   ]
+  },
+  {
+   "name": "Springfield Township Ward 4 Precinct 2",
+   "map_id": "42045-SPRINGFIELD WARD 4 PRECINCT 2",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "unknown"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "filled",
+     "holder": "(121) Kathy Wike"
+    }
+   ]
+  },
+  {
+   "name": "Springfield Township Ward 4 Precinct 3",
+   "map_id": "42045-SPRINGFIELD WARD 4 PRECINCT 3",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "filled",
+     "holder": "(111) Patrick J. Bradley"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "filled",
+     "holder": "(121) Theresa Bennett"
+    }
+   ]
+  },
+  {
+   "name": "Springfield Township Ward 5 Precinct 1",
+   "map_id": "42045-SPRINGFIELD WARD 5 PRECINCT 1",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "filled",
+     "holder": "(111) Robert Simpson"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "filled",
+     "holder": "(121) Donna Ferraiolo"
+    }
+   ]
+  },
+  {
+   "name": "Springfield Township Ward 5 Precinct 2",
+   "map_id": "42045-SPRINGFIELD WARD 5 PRECINCT 2",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "filled",
+     "holder": "(111) Jeffrey Rudolph"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "filled",
+     "holder": "(121) Michele McGarrigle"
+    }
+   ]
+  },
+  {
+   "name": "Springfield Township Ward 5 Precinct 3",
+   "map_id": "42045-SPRINGFIELD WARD 5 PRECINCT 3",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "filled",
+     "holder": "(111) Daniel Plank"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "filled",
+     "holder": "(121) Maria Rayer"
+    }
+   ]
+  },
+  {
+   "name": "Springfield Township Ward 6 Precinct 1",
+   "map_id": "42045-SPRINGFIELD WARD 6 PRECINCT 1",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "filled",
+     "holder": "(111) Michael Simpson"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "filled",
+     "holder": "(121) Deborah DiVario"
+    }
+   ]
+  },
+  {
+   "name": "Springfield Township Ward 6 Precinct 2",
+   "map_id": "42045-SPRINGFIELD WARD 6 PRECINCT 2",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "filled",
+     "holder": "(111) Robert T. Layden Jr."
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "unknown"
+    }
+   ]
+  },
+  {
+   "name": "Springfield Township Ward 6 Precinct 3",
+   "map_id": "42045-SPRINGFIELD WARD 6 PRECINCT 3",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "unknown"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "unknown"
+    }
+   ]
+  },
+  {
+   "name": "Springfield Township Ward 6 Precinct 4",
+   "map_id": "42045-SPRINGFIELD WARD 6 PRECINCT 4",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "filled",
+     "holder": "(111) Brian R. Gougler"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "unknown"
+    }
+   ]
+  },
+  {
+   "name": "Springfield Township Ward 7 Precinct 1",
+   "map_id": "42045-SPRINGFIELD WARD 7 PRECINCT 1",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "filled",
+     "holder": "(111) William Anderson"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "filled",
+     "holder": "(121) Kelly Johnson"
+    }
+   ]
+  },
+  {
+   "name": "Springfield Township Ward 7 Precinct 2",
+   "map_id": "42045-SPRINGFIELD WARD 7 PRECINCT 2",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "unknown"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "filled",
+     "holder": "(121) Alana Cervino"
+    }
+   ]
+  },
+  {
+   "name": "Springfield Township Ward 7 Precinct 3",
+   "map_id": "42045-SPRINGFIELD WARD 7 PRECINCT 3",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "filled",
+     "holder": "(111) Michael Mattox"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "filled",
+     "holder": "(121) Jeannie Smyth"
+    }
+   ]
+  },
+  {
+   "name": "Swarthmore Borough Precinct Eastern",
+   "map_id": "42045-SWARTHMORE EASTERN PRECINCT",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "filled",
+     "holder": "(111) Alexander Jablokov"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "filled",
+     "holder": "(121) Monica Hanly Foley"
+    }
+   ]
+  },
+  {
+   "name": "Swarthmore Borough Precinct Northern",
+   "map_id": "42045-SWARTHMORE NORTHERN PRECINCT",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "filled",
+     "holder": "(111) William Pearce"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "filled",
+     "holder": "(121) Kerrianne Itgen"
+    }
+   ]
+  },
+  {
+   "name": "Swarthmore Borough Precinct Western",
+   "map_id": "42045-SWARTHMORE WESTERN PRECINCT",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "filled",
+     "holder": "(112) Jim Riviello"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "filled",
+     "holder": "(121) Deborah Carunchio"
+    }
+   ]
+  },
+  {
+   "name": "Thornbury Township Precinct 1",
+   "map_id": "42045-THORNBURY DISTRICT 1",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "filled",
+     "holder": "(111) James P. Kelly"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "filled",
+     "holder": "(121) Katie Gricco"
+    }
+   ]
+  },
+  {
+   "name": "Thornbury Township Precinct 2",
+   "map_id": "42045-THORNBURY DISTRICT 2",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "filled",
+     "holder": "(111) Mike Mattson"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "filled",
+     "holder": "(121) Lindsay McDonald Dugan"
+    }
+   ]
+  },
+  {
+   "name": "Thornbury Township Precinct 3",
+   "map_id": "42045-THORNBURY DISTRICT 3",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "filled",
+     "holder": "(111) Ron Hudecheck"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "filled",
+     "holder": "(121) Kandy Hughes"
+    }
+   ]
+  },
+  {
+   "name": "Thornbury Township Precinct 4",
+   "map_id": "42045-THORNBURY DISTRICT 4",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "filled",
+     "holder": "(111) Joe Burke"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "filled",
+     "holder": "(121) Beth Miscichowski"
+    }
+   ]
+  },
+  {
+   "name": "Thornbury Township Precinct 5",
+   "map_id": "42045-THORNBURY DISTRICT 5",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "filled",
+     "holder": "(111) Rich Simpson"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "unknown"
+    }
+   ]
+  },
+  {
+   "name": "Tinicum Township Ward 1",
+   "map_id": "42045-TINICUM WARD 1",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "filled",
+     "holder": "(111) Roger L. Joseph Jr."
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "filled",
+     "holder": "(121) Cynthia F. Joseph"
+    }
+   ]
+  },
+  {
+   "name": "Tinicum Township Ward 2",
+   "map_id": "42045-TINICUM WARD 2",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "filled",
+     "holder": "(111) Dennis R. Arthur"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "filled",
+     "holder": "(121) Antoinette C. Meindl"
+    }
+   ]
+  },
+  {
+   "name": "Tinicum Township Ward 3",
+   "map_id": "42045-TINICUM WARD 3",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "filled",
+     "holder": "(111) Colen Lee Miller"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "filled",
+     "holder": "(121) Melanie Sue Breslin"
+    }
+   ]
+  },
+  {
+   "name": "Tinicum Township Ward 4",
+   "map_id": "42045-TINICUM WARD 4",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "filled",
+     "holder": "(111) Paul J. Cebek"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "filled",
+     "holder": "(121) Victoria A. Cebek"
+    }
+   ]
+  },
+  {
+   "name": "Tinicum Township Ward 5",
+   "map_id": "42045-TINICUM WARD 5",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "filled",
+     "holder": "(111) Donald M. Dallal Jr."
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "filled",
+     "holder": "(121) Tamara A. Bucci"
+    }
+   ]
+  },
+  {
+   "name": "Trainer Borough Precinct Lennox Park",
+   "map_id": "42045-TRAINER LENNOX PARK PRECINCT",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "unknown"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "unknown"
+    }
+   ]
+  },
+  {
+   "name": "Trainer Borough Precinct Lower",
+   "map_id": "42045-TRAINER LOWER PRECINCT",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "unknown"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "unknown"
+    }
+   ]
+  },
+  {
+   "name": "Trainer Borough Precinct Upper",
+   "map_id": "42045-TRAINER UPPER PRECINCT",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "empty"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "empty"
+    }
+   ]
+  },
+  {
+   "name": "Upland Borough Precinct 1",
+   "map_id": "42045-UPLAND PRECINCT 1",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "filled",
+     "holder": "(111) Charles Boyd"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "filled",
+     "holder": "(121) Christine Peterson"
+    }
+   ]
+  },
+  {
+   "name": "Upland Borough Precinct 2",
+   "map_id": "42045-UPLAND PRECINCT 2",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "filled",
+     "holder": "(111) Michael J. Ciach"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "filled",
+     "holder": "(121) Judith Bush"
+    }
+   ]
+  },
+  {
+   "name": "Upland Borough Precinct 3",
+   "map_id": "42045-UPLAND PRECINCT 3",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "filled",
+     "holder": "(111) William Dennon"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "filled",
+     "holder": "(121) Doreen McGettigan"
+    }
+   ]
+  },
+  {
+   "name": "Yeadon Borough Precinct 1",
+   "map_id": "42045-YEADON PRECINCT 1",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "empty"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "empty"
+    }
+   ]
+  },
+  {
+   "name": "Yeadon Borough Precinct 2",
+   "map_id": "42045-YEADON PRECINCT 2",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "unknown"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "unknown"
+    }
+   ]
+  },
+  {
+   "name": "Yeadon Borough Precinct 3",
+   "map_id": "42045-YEADON PRECINCT 3",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "unknown"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "empty"
+    }
+   ]
+  },
+  {
+   "name": "Yeadon Borough Precinct 4",
+   "map_id": "42045-YEADON PRECINCT 4",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "unknown"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "empty"
+    }
+   ]
+  },
+  {
+   "name": "Yeadon Borough Precinct 5",
+   "map_id": "42045-YEADON PRECINCT 5",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "empty"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "unknown"
+    }
+   ]
+  },
+  {
+   "name": "Yeadon Borough Precinct 6",
+   "map_id": "42045-YEADON PRECINCT 6",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "unknown"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "empty"
+    }
+   ]
+  },
+  {
+   "name": "Yeadon Borough Precinct 7",
+   "map_id": "42045-YEADON PRECINCT 7",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "empty"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "empty"
+    }
+   ]
+  },
+  {
+   "name": "Yeadon Borough Precinct 8",
+   "map_id": "42045-YEADON PRECINCT 8",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "empty"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "unknown"
+    }
+   ]
+  },
+  {
+   "name": "Yeadon Borough Precinct 9",
+   "map_id": "42045-YEADON PRECINCT 9",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "empty"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "empty"
+    }
+   ]
+  },
+  {
+   "name": "Chester City Ward 1 Precinct 1",
+   "map_id": "42045-CHESTER CITY WARD 1 PRECINCT 1",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "unknown"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "unknown"
+    }
+   ]
+  },
+  {
+   "name": "Chester City Ward 1 Precinct 2",
+   "map_id": "42045-CHESTER CITY WARD 1 PRECINCT 2",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "unknown"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "unknown"
+    }
+   ]
+  },
+  {
+   "name": "Chester City Ward 1 Precinct 3",
+   "map_id": "42045-CHESTER CITY WARD 1 PRECINCT 3",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "unknown"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "unknown"
+    }
+   ]
+  },
+  {
+   "name": "Chester City Ward 1 Precinct 4",
+   "map_id": "42045-CHESTER CITY WARD 1 PRECINCT 4",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "unknown"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "empty"
+    }
+   ]
+  },
+  {
+   "name": "Chester City Ward 1 Precinct 5",
+   "map_id": "42045-CHESTER CITY WARD 1 PRECINCT 5",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "unknown"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "unknown"
+    }
+   ]
+  },
+  {
+   "name": "Chester City Ward 1 Precinct 6",
+   "map_id": "42045-CHESTER CITY WARD 1 PRECINCT 6",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "unknown"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "unknown"
+    }
+   ]
+  },
+  {
+   "name": "Chester City Ward 1 Precinct 7",
+   "map_id": "42045-CHESTER CITY WARD 1 PRECINCT 7",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "unknown"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "unknown"
+    }
+   ]
+  },
+  {
+   "name": "Chester City Ward 1 Precinct 8",
+   "map_id": "42045-CHESTER CITY WARD 1 PRECINCT 8",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "unknown"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "empty"
+    }
+   ]
+  },
+  {
+   "name": "Chester City Ward 2 Precinct 1",
+   "map_id": "42045-CHESTER CITY WARD 2 PRECINCT 1",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "unknown"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "empty"
+    }
+   ]
+  },
+  {
+   "name": "Chester City Ward 2 Precinct 2",
+   "map_id": "42045-CHESTER CITY WARD 2 PRECINCT 2",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "unknown"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "unknown"
+    }
+   ]
+  },
+  {
+   "name": "Chester City Ward 2 Precinct 3",
+   "map_id": "42045-CHESTER CITY WARD 2 PRECINCT 3",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "unknown"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "unknown"
+    }
+   ]
+  },
+  {
+   "name": "Chester City Ward 2 Precinct 4",
+   "map_id": "42045-CHESTER CITY WARD 2 PRECINCT 4",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "unknown"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "empty"
+    }
+   ]
+  },
+  {
+   "name": "Chester City Ward 3",
+   "map_id": "42045-CHESTER CITY WARD 3",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "unknown"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "unknown"
+    }
+   ]
+  },
+  {
+   "name": "Chester City Ward 4",
+   "map_id": "42045-CHESTER CITY WARD 4",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "unknown"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "empty"
+    }
+   ]
+  },
+  {
+   "name": "Chester City Ward 5 Precinct 1",
+   "map_id": "42045-CHESTER CITY WARD 5 PRECINCT 1",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "empty"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "empty"
+    }
+   ]
+  },
+  {
+   "name": "Chester City Ward 5 Precinct 2",
+   "map_id": "42045-CHESTER CITY WARD 5 PRECINCT 2",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "empty"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "empty"
+    }
+   ]
+  },
+  {
+   "name": "Chester City Ward 6 Precinct 1",
+   "map_id": "42045-CHESTER CITY WARD 6 PRECINCT 1",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "unknown"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "empty"
+    }
+   ]
+  },
+  {
+   "name": "Chester City Ward 6 Precinct 2",
+   "map_id": "42045-CHESTER CITY WARD 6 PRECINCT 2",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "unknown"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "unknown"
+    }
+   ]
+  },
+  {
+   "name": "Chester City Ward 7 Precinct 1",
+   "map_id": "42045-CHESTER CITY WARD 7 PRECINCT 1",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "unknown"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "empty"
+    }
+   ]
+  },
+  {
+   "name": "Chester City Ward 7 Precinct 2",
+   "map_id": "42045-CHESTER CITY WARD 7 PRECINCT 2",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "unknown"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "unknown"
+    }
+   ]
+  },
+  {
+   "name": "Chester City Ward 7 Precinct 3",
+   "map_id": "42045-CHESTER CITY WARD 7 PRECINCT 3",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "unknown"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "unknown"
+    }
+   ]
+  },
+  {
+   "name": "Chester City Ward 7 Precinct 4",
+   "map_id": "42045-CHESTER CITY WARD 7 PRECINCT 4",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "unknown"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "unknown"
+    }
+   ]
+  },
+  {
+   "name": "Chester City Ward 8 Precinct 1",
+   "map_id": "42045-CHESTER CITY WARD 8 PRECINCT 1",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "unknown"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "unknown"
+    }
+   ]
+  },
+  {
+   "name": "Chester City Ward 8 Precinct 2",
+   "map_id": "42045-CHESTER CITY WARD 8 PRECINCT 2",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "empty"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "empty"
+    }
+   ]
+  },
+  {
+   "name": "Chester City Ward 9 Precinct 1",
+   "map_id": "42045-CHESTER CITY WARD 9 PRECINCT 1",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "empty"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "empty"
+    }
+   ]
+  },
+  {
+   "name": "Chester City Ward 9 Precinct 2",
+   "map_id": "42045-CHESTER CITY WARD 9 PRECINCT 2",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "empty"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "empty"
+    }
+   ]
+  },
+  {
+   "name": "Chester City Ward 9 Precinct 3",
+   "map_id": "42045-CHESTER CITY WARD 9 PRECINCT 3",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "empty"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "empty"
+    }
+   ]
+  },
+  {
+   "name": "Chester City Ward 10 Precinct 1",
+   "map_id": "42045-CHESTER CITY WARD 10 PRECINCT 1",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "unknown"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "unknown"
+    }
+   ]
+  },
+  {
+   "name": "Chester City Ward 10 Precinct 2",
+   "map_id": "42045-CHESTER CITY WARD 10 PRECINCT 2",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "empty"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "empty"
+    }
+   ]
+  },
+  {
+   "name": "Chester City Ward 10 Precinct 3",
+   "map_id": "42045-CHESTER CITY WARD 10 PRECINCT 3",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "unknown"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "unknown"
+    }
+   ]
+  },
+  {
+   "name": "Chester City Ward 11 Precinct 1",
+   "map_id": "42045-CHESTER CITY WARD 11 PRECINCT 1",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "empty"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "unknown"
+    }
+   ]
+  },
+  {
+   "name": "Chester City Ward 11 Precinct 2",
+   "map_id": "42045-CHESTER CITY WARD 11 PRECINCT 2",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "empty"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "empty"
+    }
+   ]
+  },
+  {
+   "name": "Chester City Ward 11 Precinct 3",
+   "map_id": "42045-CHESTER CITY WARD 11 PRECINCT 3",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "empty"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "empty"
+    }
+   ]
+  },
+  {
+   "name": "Chester City Ward 11 Precinct 4",
+   "map_id": "42045-CHESTER CITY WARD 11 PRECINCT 4",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "unknown"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "empty"
+    }
+   ]
+  },
+  {
+   "name": "Chester City Ward 11 Precinct 5",
+   "map_id": "42045-CHESTER CITY WARD 11 PRECINCT 5",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "empty"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "empty"
+    }
+   ]
+  },
+  {
+   "name": "Chester City Ward 11 Precinct 6",
+   "map_id": "42045-CHESTER CITY WARD 11 PRECINCT 6",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "unknown"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "empty"
+    }
+   ]
+  }
+ ],
+ "totals": {
+  "precincts": 428,
+  "seats": 856,
+  "filled": 370,
+  "empty": 91,
+  "empty_no_filer": 0,
+  "unknown": 395
+ },
+ "notes": "Delaware County Republicans did not elect county committee in the May 19, 2026 primary: the 2026 Republican ballot and results list only state committee. The most recent Republican committee election found is the April 23, 2024 primary, with one Committeeman and one Committeewoman contest (Vote for 1) per precinct across 428 precincts. Filled = a ballot candidate won with more votes than all write-ins combined. Empty = no ballot candidate and zero write-in votes. The 2024 election export initially left 408 seats with write-in votes only and no certified winner names, plus one seat where a ballot candidate did not exceed the write-in total; later party roster observations resolve some of those positions. The source has two contests labelled \"Committeewoman, Chadds Ford Township\" with no precinct; both are filled, so they are assigned to the Northeastern and Southwestern precincts in source order without affecting the count. Precinct names are the 2024 names. The county Board of Elections approved consolidation from 428 to 383 election precincts on January 29, 2026, effective before the May 19 primary. The 2024 committee seat inventory has not been reconciled to those 383 precincts, and whether or how incumbent seats continue across consolidation is unverified. Appointments after 2024 are captured only when a cited party roster explicitly names an occupant; other later changes remain unverified. Holder names come from the Summary CSV export: on each seat already counted as filled, the winning ballot candidate as printed (named write-ins are never used). The official 2024 summary export used for these seat statuses was generated May 20, 2024; as_of reflects that report date. Concord Township party roster (undated; checked 2026-11-28) verifies four additional filled seats in precincts 3, 9, and 10. The two Precinct 10 names are not assigned to gender-labeled seats because the roster does not label their seats; both seats are counted filled without holder names. Bethel Township party roster (undated; live page checked 2026-11-28) lists two named committee people in Precinct 1 and two in Precinct 6, verifying three additional previously unknown seats as filled; the names are not assigned to gender-labeled seats because the roster calls both committee person. Blank roster lines in Bethel Precincts 3 and 5 remain unknown. The Bethel Precinct 4 roster names John Oddo where the 2024 election export names Kristina Lamia; the historical election winner remains recorded, while current gender-specific occupancy requires reconciliation. Other blank or unlisted seats on an undated roster remain unknown. Ridley Township Republican Organization committee-people page (undated; checked November 28, 2026) names seven occupants of previously unresolved seats in Wards 1, 2, and 5. These are roster observations, not 2024 election winners. The page labels other precinct positions \"No Candidate,\" which does not certify a current vacancy; those remain unknown. Several names on the page differ from 2024 election winners; the historical election records are retained, and later turnover is not inferred for those seats. Three previously unnamed Bethel 1 and Concord 10 members are named where the local GOP roster agrees with the same precinct and gender-labeled 2024 county result. The result PDF says unofficial; the live party pages were checked November 28, 2026 and are undated. Other roster names cannot be assigned to gender-labeled seats from these sources.",
+ "coverage": "partial",
+ "coverage_note": "The 2024 Republican committee election covered 428 precincts and 856 seats. Delaware County reduced its election precincts to 383 effective before the May 19, 2026 primary. No public Republican committee rule or current countywide roster found reconciles the surviving 2024 committee positions to the consolidated precincts. This historical inventory is excluded from the statewide complete-inventory total until current allocations are verified."
+}

@@ -1,0 +1,124 @@
+{
+  "county": "Sullivan County",
+  "checked_at": "2026-11-28",
+  "method": "roster",
+  "election": null,
+  "as_of": "2026-11-28",
+  "sources": [
+    {
+      "url": "https://www.sullivancountygop.com/about-us",
+      "title": "Sullivan County Republican Party live Executive Committee roster naming eleven role holders, checked November 28, 2026",
+      "type": "roster",
+      "as_of": "2026-11-28",
+      "sha256": "951aa93068b6d2431af9e58e4487ad34d6ccdcdda14e4677421d0704401b51b1"
+    },
+    {
+      "url": "https://tngop.org/state-executive-committee",
+      "title": "Tennessee Republican Party current State Executive Committee roster, District 4",
+      "type": "roster",
+      "as_of": "2026-11-28",
+      "sha256": "0840f0cb11de024063127bd502670cd2ea5d2b871ef0f159629bf10d1283ad4d"
+    },
+    {
+      "url": "https://tngop.org/tngop-bylaws-",
+      "title": "Tennessee Republican Party bylaws, amended August 8, 2026, Article VIII",
+      "type": "rules",
+      "as_of": "2026-11-28"
+    }
+  ],
+  "precincts": [
+    {
+      "name": "County Executive Committee roles on current party roster",
+      "seats": [
+        {
+          "seat": "Chairman",
+          "status": "filled",
+          "holder": "Keith Parker",
+          "source_url": "https://www.sullivancountygop.com/about-us",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Vice-Chair",
+          "status": "filled",
+          "holder": "Jamie Fuller",
+          "source_url": "https://www.sullivancountygop.com/about-us",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "2nd-Vice Chair",
+          "status": "filled",
+          "holder": "Dwight King",
+          "source_url": "https://www.sullivancountygop.com/about-us",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Treasurer",
+          "status": "filled",
+          "holder": "Sheena Ramsey Tinsley",
+          "source_url": "https://www.sullivancountygop.com/about-us",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Vice-Treasurer",
+          "status": "filled",
+          "holder": "Chuck Pyne",
+          "source_url": "https://www.sullivancountygop.com/about-us",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Secretary",
+          "status": "filled",
+          "holder": "Miriam Thompson",
+          "source_url": "https://www.sullivancountygop.com/about-us",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Corresponding Secretary",
+          "status": "filled",
+          "holder": "Jane Thomas",
+          "source_url": "https://www.sullivancountygop.com/about-us",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Immediate Past Chair",
+          "status": "filled",
+          "holder": "LeAnn Crawford",
+          "source_url": "https://www.sullivancountygop.com/about-us",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "State Executive Committeewoman, District 4",
+          "status": "filled",
+          "holder": "Linda D. Buckles",
+          "source_url": "https://www.sullivancountygop.com/about-us",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "State Executive Committeeman, District 4",
+          "status": "filled",
+          "holder": "Dan Bolton",
+          "source_url": "https://www.sullivancountygop.com/about-us",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "President, Tennessee Federated Republican Women's Club",
+          "status": "filled",
+          "holder": "Leslie Lynch",
+          "source_url": "https://www.sullivancountygop.com/about-us",
+          "source_checked_at": "2026-11-28"
+        }
+      ]
+    }
+  ],
+  "totals": {
+    "precincts": 1,
+    "seats": 11,
+    "filled": 11,
+    "empty": 0,
+    "empty_no_filer": 0,
+    "unknown": 0
+  },
+  "coverage": "partial",
+  "coverage_note": "The county party live Executive Committee page names all eleven listed role holders, and the current state party SEC roster corroborates Dan Bolton and Linda D. Buckles for District 4. This is a dated party website snapshot, not an election certification. Approved county bylaws, any Young Republican representative, other authorized positions, full capacity, and vacancies remain unverified.",
+  "notes": "The live county party page was fetched and checked November 28, 2026; its HTML SHA-256 is pinned. It names eleven CEC role holders. Bill Kilgore appears separately as Past Chairman, while the page labels LeAnn Crawford Immediate Past Chair, so only LeAnn is counted for that role. The public web reader has an older cached roster naming Matthew Johnson as chair and SEC District 4 man; the live page and current state party SEC roster instead name Keith Parker as county chair and Dan Bolton as SEC man. No extra seat or vacancy is inferred from the older copy. The roster is undated and does not certify the election or any unlisted county positions."
+}

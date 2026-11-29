@@ -1,0 +1,900 @@
+{
+  "county": "Cattaraugus County",
+  "checked_at": "2026-11-28",
+  "method": "seat_allocation",
+  "election": "June 23, 2026 Republican Primary",
+  "as_of": "2026-07-01",
+  "seats_per_precinct": null,
+  "sources": [
+    {
+      "url": "https://www.cattco.gov/election/2026/primary-election",
+      "title": "Cattaraugus County BOE 2026 primary page linking Official Election Results",
+      "type": "results",
+      "as_of": "2026-11-28"
+    },
+    {
+      "url": "https://app.enhancedvoting.com/results/public/cattaraugus-county-ny/elections/PE26",
+      "title": "Cattaraugus County BOE official 2026 primary results, fully reported, updated July 1, 2026",
+      "type": "results",
+      "as_of": "2026-07-01"
+    },
+    {
+      "url": "https://www.cattco.gov/sites/default/files/2026-04/2026-Primary-Election-Certification-Cattaraugus-County--opt.pdf",
+      "title": "Cattaraugus County BOE certification of 2026 primary candidates and committee seats per contest",
+      "type": "candidate_listing",
+      "as_of": "2026-04-29"
+    },
+    {
+      "url": "https://app.enhancedvoting.com/results/public/cattaraugus-county-ny/elections/PE26/ballot-items/01000000-1ad0-f2e4-0376-08dece3be2f2",
+      "title": "Official 2026 Republican county committee result: City of Olean Ward 5 (vote for 3); winners: George L. Fillgrove; Michiko H. McElfresh; Amy B. Sherburne",
+      "type": "results",
+      "as_of": "2026-07-01"
+    },
+    {
+      "url": "https://app.enhancedvoting.com/results/public/cattaraugus-county-ny/elections/PE26/ballot-items/01000000-1ad0-f2e4-03c6-08dece3be2f2",
+      "title": "Official 2026 Republican county committee result: City of Salamanca Ward 2 (vote for 3); winners: Stephanie Keis; Dianne Ball; William Butler (adjudicated write-ins)",
+      "type": "results",
+      "as_of": "2026-07-01"
+    },
+    {
+      "url": "https://app.enhancedvoting.com/results/public/cattaraugus-county-ny/elections/PE26/ballot-items/01000000-1ad0-f2e4-0743-08dece3be2f2",
+      "title": "Official 2026 Republican county committee result: Town of Olean District 1 (vote for 3); winners: Annette Parker; Joshua Torrey; Patrick Zink (adjudicated write-ins)",
+      "type": "results",
+      "as_of": "2026-07-01"
+    },
+    {
+      "url": "https://app.enhancedvoting.com/results/public/cattaraugus-county-ny/elections/PE26/ballot-items/01000000-1ad0-f2e4-0777-08dece3be2f2",
+      "title": "Official 2026 Republican county committee result: Town of Portville District 1 (vote for 3); winners: Anthony L. Evans; Danny M. Hale; Joseph C. McLarney",
+      "type": "results",
+      "as_of": "2026-07-01"
+    },
+    {
+      "url": "https://app.enhancedvoting.com/results/public/cattaraugus-county-ny/elections/PE26/ballot-items/01000000-1ad0-f2e4-07cc-08dece3be2f2",
+      "title": "Official 2026 Republican county committee result: Town of Portville District 2 (vote for 3); winners: Todd J. Shaw; Timothy D. Emley; Todd D. Shaw",
+      "type": "results",
+      "as_of": "2026-07-01"
+    },
+    {
+      "url": "https://app.enhancedvoting.com/results/public/cattaraugus-county-ny/elections/PE26/ballot-items/01000000-1ad0-f2e4-082f-08dece3be2f2",
+      "title": "Official 2026 Republican county committee result: Town of Red House (vote for 3); winners: Nancy Schaal; Cliff Schaal; Ryan Anderson (adjudicated write-ins)",
+      "type": "results",
+      "as_of": "2026-07-01"
+    },
+    {
+      "url": "https://app.enhancedvoting.com/results/public/cattaraugus-county-ny/elections/PE26/ballot-items/01000000-1ad0-f2e4-0865-08dece3be2f2",
+      "title": "Official 2026 Republican county committee result: Town of South Valley (vote for 3); winners: Kathy Burch; Mark Burch; Mary Ruth (adjudicated write-ins)",
+      "type": "results",
+      "as_of": "2026-07-01"
+    },
+    {
+      "url": "https://www.cattco.gov/sites/default/files/boe/20260220-Enrollment-Report.pdf",
+      "title": "Cattaraugus County BOE February 20, 2026 enrollment report: 55 election districts",
+      "type": "district_allocation",
+      "as_of": "2026-02-20",
+      "sha256": "c6f3c428060be11d96b33cd9f9be7794190b2551bd77ea0a23ca54776cff055f"
+    },
+    {
+      "url": "https://www.cattco.gov/election/2026/general-election",
+      "title": "Cattaraugus County BOE 2026 general election: all 55 election districts open",
+      "type": "district_allocation",
+      "as_of": "2026-11-03"
+    },
+    {
+      "url": "https://www.nysenate.gov/legislation/laws/ELN/2-104",
+      "title": "New York Election Law §2-104: at least two county committee members per election district; county rules may add members",
+      "type": "rules",
+      "as_of": "2026-11-28"
+    }
+  ],
+  "precincts": [
+    {
+      "name": "Town of Allegany District 1",
+      "seats": [
+        {
+          "seat": "Statutory minimum member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Statutory minimum member 2",
+          "status": "unknown"
+        }
+      ],
+      "election_district_code": "000001"
+    },
+    {
+      "name": "Town of Allegany District 2",
+      "seats": [
+        {
+          "seat": "Statutory minimum member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Statutory minimum member 2",
+          "status": "unknown"
+        }
+      ],
+      "election_district_code": "000002"
+    },
+    {
+      "name": "Town of Allegany District 3",
+      "seats": [
+        {
+          "seat": "Statutory minimum member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Statutory minimum member 2",
+          "status": "unknown"
+        }
+      ],
+      "election_district_code": "000003"
+    },
+    {
+      "name": "Town of Allegany District 4",
+      "seats": [
+        {
+          "seat": "Statutory minimum member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Statutory minimum member 2",
+          "status": "unknown"
+        }
+      ],
+      "election_district_code": "000004"
+    },
+    {
+      "name": "Town of Allegany District 5",
+      "seats": [
+        {
+          "seat": "Statutory minimum member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Statutory minimum member 2",
+          "status": "unknown"
+        }
+      ],
+      "election_district_code": "000005"
+    },
+    {
+      "name": "Town of Ashford District 1",
+      "seats": [
+        {
+          "seat": "Statutory minimum member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Statutory minimum member 2",
+          "status": "unknown"
+        }
+      ],
+      "election_district_code": "000001"
+    },
+    {
+      "name": "Town of Ashford District 2",
+      "seats": [
+        {
+          "seat": "Statutory minimum member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Statutory minimum member 2",
+          "status": "unknown"
+        }
+      ],
+      "election_district_code": "000002"
+    },
+    {
+      "name": "Town of Carrollton",
+      "seats": [
+        {
+          "seat": "Statutory minimum member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Statutory minimum member 2",
+          "status": "unknown"
+        }
+      ],
+      "election_district_code": "000001"
+    },
+    {
+      "name": "City of Olean Ward 1",
+      "seats": [
+        {
+          "seat": "Statutory minimum member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Statutory minimum member 2",
+          "status": "unknown"
+        }
+      ],
+      "election_district_code": "001001"
+    },
+    {
+      "name": "City of Olean Ward 2",
+      "seats": [
+        {
+          "seat": "Statutory minimum member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Statutory minimum member 2",
+          "status": "unknown"
+        }
+      ],
+      "election_district_code": "002001"
+    },
+    {
+      "name": "City of Olean Ward 3",
+      "seats": [
+        {
+          "seat": "Statutory minimum member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Statutory minimum member 2",
+          "status": "unknown"
+        }
+      ],
+      "election_district_code": "003001"
+    },
+    {
+      "name": "City of Olean Ward 4",
+      "seats": [
+        {
+          "seat": "Statutory minimum member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Statutory minimum member 2",
+          "status": "unknown"
+        }
+      ],
+      "election_district_code": "004001"
+    },
+    {
+      "name": "City of Olean Ward 5",
+      "seats": [
+        {
+          "seat": "Member 1",
+          "status": "filled"
+        },
+        {
+          "seat": "Member 2",
+          "status": "filled"
+        },
+        {
+          "seat": "Member 3",
+          "status": "filled"
+        }
+      ],
+      "election_district_code": "005001"
+    },
+    {
+      "name": "City of Olean Ward 6",
+      "seats": [
+        {
+          "seat": "Statutory minimum member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Statutory minimum member 2",
+          "status": "unknown"
+        }
+      ],
+      "election_district_code": "006001"
+    },
+    {
+      "name": "City of Olean Ward 7",
+      "seats": [
+        {
+          "seat": "Statutory minimum member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Statutory minimum member 2",
+          "status": "unknown"
+        }
+      ],
+      "election_district_code": "007001"
+    },
+    {
+      "name": "City of Salamanca Ward 1",
+      "seats": [
+        {
+          "seat": "Statutory minimum member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Statutory minimum member 2",
+          "status": "unknown"
+        }
+      ],
+      "election_district_code": "001001"
+    },
+    {
+      "name": "City of Salamanca Ward 2",
+      "seats": [
+        {
+          "seat": "Member 1",
+          "status": "filled"
+        },
+        {
+          "seat": "Member 2",
+          "status": "filled"
+        },
+        {
+          "seat": "Member 3",
+          "status": "filled"
+        }
+      ],
+      "election_district_code": "002001"
+    },
+    {
+      "name": "City of Salamanca Ward 3",
+      "seats": [
+        {
+          "seat": "Statutory minimum member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Statutory minimum member 2",
+          "status": "unknown"
+        }
+      ],
+      "election_district_code": "003001"
+    },
+    {
+      "name": "City of Salamanca Ward 4",
+      "seats": [
+        {
+          "seat": "Statutory minimum member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Statutory minimum member 2",
+          "status": "unknown"
+        }
+      ],
+      "election_district_code": "004001"
+    },
+    {
+      "name": "City of Salamanca Ward 5",
+      "seats": [
+        {
+          "seat": "Statutory minimum member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Statutory minimum member 2",
+          "status": "unknown"
+        }
+      ],
+      "election_district_code": "005001"
+    },
+    {
+      "name": "Town of Coldspring",
+      "seats": [
+        {
+          "seat": "Statutory minimum member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Statutory minimum member 2",
+          "status": "unknown"
+        }
+      ],
+      "election_district_code": "000001"
+    },
+    {
+      "name": "Town of Conewango",
+      "seats": [
+        {
+          "seat": "Statutory minimum member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Statutory minimum member 2",
+          "status": "unknown"
+        }
+      ],
+      "election_district_code": "000001"
+    },
+    {
+      "name": "Town of Dayton",
+      "seats": [
+        {
+          "seat": "Statutory minimum member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Statutory minimum member 2",
+          "status": "unknown"
+        }
+      ],
+      "election_district_code": "000001"
+    },
+    {
+      "name": "Town of East Otto",
+      "seats": [
+        {
+          "seat": "Statutory minimum member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Statutory minimum member 2",
+          "status": "unknown"
+        }
+      ],
+      "election_district_code": "000001"
+    },
+    {
+      "name": "Town of Ellicottville",
+      "seats": [
+        {
+          "seat": "Statutory minimum member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Statutory minimum member 2",
+          "status": "unknown"
+        }
+      ],
+      "election_district_code": "000001"
+    },
+    {
+      "name": "Town of Farmersville",
+      "seats": [
+        {
+          "seat": "Statutory minimum member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Statutory minimum member 2",
+          "status": "unknown"
+        }
+      ],
+      "election_district_code": "000001"
+    },
+    {
+      "name": "Town of Franklinville District 1",
+      "seats": [
+        {
+          "seat": "Statutory minimum member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Statutory minimum member 2",
+          "status": "unknown"
+        }
+      ],
+      "election_district_code": "000001"
+    },
+    {
+      "name": "Town of Franklinville District 2",
+      "seats": [
+        {
+          "seat": "Statutory minimum member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Statutory minimum member 2",
+          "status": "unknown"
+        }
+      ],
+      "election_district_code": "000002"
+    },
+    {
+      "name": "Town of Freedom",
+      "seats": [
+        {
+          "seat": "Statutory minimum member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Statutory minimum member 2",
+          "status": "unknown"
+        }
+      ],
+      "election_district_code": "000001"
+    },
+    {
+      "name": "Town of Great Valley District 1",
+      "seats": [
+        {
+          "seat": "Statutory minimum member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Statutory minimum member 2",
+          "status": "unknown"
+        }
+      ],
+      "election_district_code": "000001"
+    },
+    {
+      "name": "Town of Great Valley District 2",
+      "seats": [
+        {
+          "seat": "Statutory minimum member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Statutory minimum member 2",
+          "status": "unknown"
+        }
+      ],
+      "election_district_code": "000002"
+    },
+    {
+      "name": "Town of Hinsdale",
+      "seats": [
+        {
+          "seat": "Statutory minimum member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Statutory minimum member 2",
+          "status": "unknown"
+        }
+      ],
+      "election_district_code": "000001"
+    },
+    {
+      "name": "Town of Humphrey",
+      "seats": [
+        {
+          "seat": "Statutory minimum member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Statutory minimum member 2",
+          "status": "unknown"
+        }
+      ],
+      "election_district_code": "000001"
+    },
+    {
+      "name": "Town of Ischua",
+      "seats": [
+        {
+          "seat": "Statutory minimum member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Statutory minimum member 2",
+          "status": "unknown"
+        }
+      ],
+      "election_district_code": "000001"
+    },
+    {
+      "name": "Town of Leon",
+      "seats": [
+        {
+          "seat": "Statutory minimum member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Statutory minimum member 2",
+          "status": "unknown"
+        }
+      ],
+      "election_district_code": "000001"
+    },
+    {
+      "name": "Town of Little Valley",
+      "seats": [
+        {
+          "seat": "Statutory minimum member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Statutory minimum member 2",
+          "status": "unknown"
+        }
+      ],
+      "election_district_code": "000001"
+    },
+    {
+      "name": "Town of Lyndon",
+      "seats": [
+        {
+          "seat": "Statutory minimum member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Statutory minimum member 2",
+          "status": "unknown"
+        }
+      ],
+      "election_district_code": "000001"
+    },
+    {
+      "name": "Town of Machias",
+      "seats": [
+        {
+          "seat": "Statutory minimum member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Statutory minimum member 2",
+          "status": "unknown"
+        }
+      ],
+      "election_district_code": "000001"
+    },
+    {
+      "name": "Town of Mansfield",
+      "seats": [
+        {
+          "seat": "Statutory minimum member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Statutory minimum member 2",
+          "status": "unknown"
+        }
+      ],
+      "election_district_code": "000001"
+    },
+    {
+      "name": "Town of Napoli",
+      "seats": [
+        {
+          "seat": "Statutory minimum member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Statutory minimum member 2",
+          "status": "unknown"
+        }
+      ],
+      "election_district_code": "000001"
+    },
+    {
+      "name": "Town of New Albion",
+      "seats": [
+        {
+          "seat": "Statutory minimum member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Statutory minimum member 2",
+          "status": "unknown"
+        }
+      ],
+      "election_district_code": "000001"
+    },
+    {
+      "name": "Town of Otto",
+      "seats": [
+        {
+          "seat": "Statutory minimum member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Statutory minimum member 2",
+          "status": "unknown"
+        }
+      ],
+      "election_district_code": "000001"
+    },
+    {
+      "name": "Town of Perrysburg",
+      "seats": [
+        {
+          "seat": "Statutory minimum member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Statutory minimum member 2",
+          "status": "unknown"
+        }
+      ],
+      "election_district_code": "000001"
+    },
+    {
+      "name": "Town of Persia",
+      "seats": [
+        {
+          "seat": "Statutory minimum member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Statutory minimum member 2",
+          "status": "unknown"
+        }
+      ],
+      "election_district_code": "000001"
+    },
+    {
+      "name": "Town of Portville District 1",
+      "seats": [
+        {
+          "seat": "Member 1",
+          "status": "filled"
+        },
+        {
+          "seat": "Member 2",
+          "status": "filled"
+        },
+        {
+          "seat": "Member 3",
+          "status": "filled"
+        }
+      ],
+      "election_district_code": "000001"
+    },
+    {
+      "name": "Town of Portville District 2",
+      "seats": [
+        {
+          "seat": "Member 1",
+          "status": "filled"
+        },
+        {
+          "seat": "Member 2",
+          "status": "filled"
+        },
+        {
+          "seat": "Member 3",
+          "status": "filled"
+        }
+      ],
+      "election_district_code": "000002"
+    },
+    {
+      "name": "Town of Randolph District 1",
+      "seats": [
+        {
+          "seat": "Statutory minimum member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Statutory minimum member 2",
+          "status": "unknown"
+        }
+      ],
+      "election_district_code": "000001"
+    },
+    {
+      "name": "Town of Randolph District 2",
+      "seats": [
+        {
+          "seat": "Statutory minimum member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Statutory minimum member 2",
+          "status": "unknown"
+        }
+      ],
+      "election_district_code": "000002"
+    },
+    {
+      "name": "Town of Red House",
+      "seats": [
+        {
+          "seat": "Member 1",
+          "status": "filled"
+        },
+        {
+          "seat": "Member 2",
+          "status": "filled"
+        },
+        {
+          "seat": "Member 3",
+          "status": "filled"
+        }
+      ],
+      "election_district_code": "000001"
+    },
+    {
+      "name": "Town of South Valley",
+      "seats": [
+        {
+          "seat": "Member 1",
+          "status": "filled"
+        },
+        {
+          "seat": "Member 2",
+          "status": "filled"
+        },
+        {
+          "seat": "Member 3",
+          "status": "filled"
+        }
+      ],
+      "election_district_code": "000001"
+    },
+    {
+      "name": "Town of Olean District 1",
+      "seats": [
+        {
+          "seat": "Member 1",
+          "status": "filled"
+        },
+        {
+          "seat": "Member 2",
+          "status": "filled"
+        },
+        {
+          "seat": "Member 3",
+          "status": "filled"
+        }
+      ],
+      "election_district_code": "000001"
+    },
+    {
+      "name": "Town of Olean District 2",
+      "seats": [
+        {
+          "seat": "Statutory minimum member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Statutory minimum member 2",
+          "status": "unknown"
+        }
+      ],
+      "election_district_code": "000002"
+    },
+    {
+      "name": "Town of Salamanca",
+      "seats": [
+        {
+          "seat": "Statutory minimum member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Statutory minimum member 2",
+          "status": "unknown"
+        }
+      ],
+      "election_district_code": "000001"
+    },
+    {
+      "name": "Town of Yorkshire District 1",
+      "seats": [
+        {
+          "seat": "Statutory minimum member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Statutory minimum member 2",
+          "status": "unknown"
+        }
+      ],
+      "election_district_code": "000001"
+    },
+    {
+      "name": "Town of Yorkshire District 2",
+      "seats": [
+        {
+          "seat": "Statutory minimum member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Statutory minimum member 2",
+          "status": "unknown"
+        }
+      ],
+      "election_district_code": "000002"
+    }
+  ],
+  "totals": {
+    "precincts": 55,
+    "seats": 117,
+    "filled": 21,
+    "empty": 0,
+    "empty_no_filer": 0,
+    "unknown": 96
+  },
+  "notes": "The 55 district labels and codes were transcribed from the county BOE February 20, 2026 enrollment report and checked against the BOE general-election statement that all 55 districts were open November 3, 2026. The seven vote-for-three 2026 Republican county committee contests and winners are preserved from the BOE-linked official results. The other 48 districts are shown at the two-member statutory minimum, with no inference that any seat is vacant or that two is the exact local allocation. Later appointments, membership changes, and county party rules remain unverified.",
+  "coverage": "partial",
+  "coverage_note": "The BOE reports 55 current election districts. New York law guarantees at least two Republican county committee seats per district, and seven certified 2026 primary contests each establish a third seat and three winners. Thus 117 positions are documented at minimum: 21 primary winners and 96 seats of unknown occupancy. County rules may add positions; current full capacity and vacancies are unverified."
+}

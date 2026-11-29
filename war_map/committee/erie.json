@@ -1,0 +1,2188 @@
+{
+  "county": "Erie",
+  "checked_at": "2026-11-28",
+  "method": "election_results",
+  "election": "May 19, 2026 General Primary",
+  "as_of": "2026-06-08",
+  "seats_per_precinct": 2,
+  "sources": [
+    {
+      "url": "https://www.eriecountycouncilpa.gov/uploads/modules/resources/031365_2026_general_primary_official_results.pdf",
+      "title": "Erie County May 19, 2026 General Primary Official Election Results (summary by contest)",
+      "type": "results",
+      "as_of": "2026-06-08"
+    },
+    {
+      "url": "https://www.eriecountycouncilpa.gov/uploads/modules/resources/842773_2026_general_primary_official_candidate_listing.pdf",
+      "title": "Erie County Official Candidate Listing - 2026 General Primary",
+      "type": "candidate_listing",
+      "as_of": "2026-11-24"
+    },
+    {
+      "url": "https://www.eriecountycouncilpa.gov/uploads/modules/resources/031365_2026_general_primary_official_results.pdf",
+      "title": "Official results export, used for holder names (results.pdf)",
+      "type": "results",
+      "as_of": "2026-06-08",
+      "sha256": "c132e41fe4b11782ca4d8303926ad9db03e65cc403ee0fb5edb267f2c13be4c0"
+    },
+    {
+      "url": "https://eriepa.gop/leadership/",
+      "title": "Erie County GOP current leadership page; officers and regional chairs, not a precinct committee roster",
+      "type": "source_directory",
+      "as_of": "2026-11-28",
+      "sha256": "9b03bced894eb4c29bef2e0974247cffb91b3cd2ffbb2a3a0e3d756a7688792d"
+    },
+    {
+      "url": "https://www.eriecountycouncilpa.gov/uploads/modules/resources/618899_erie_republican_committee_members_2026_pri..pdf",
+      "title": "Erie County 2026 Republican Committee Members, elected in the 2026 General Primary; updated June 8, 2026",
+      "type": "roster",
+      "as_of": "2026-06-08",
+      "sha256": "64e6f3e286c1064fe155aff2caf2146c914514b08ea506b92056b735808c53d4"
+    }
+  ],
+  "precincts": [
+    {
+      "name": "ERIE WARD 01 DISTRICT 01",
+      "map_id": "420490141",
+      "seats": [
+        {
+          "seat": "Committee Person",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committee Person",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "ERIE WARD 01 DISTRICT 03",
+      "seats": [
+        {
+          "seat": "Committee Person",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committee Person",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "ERIE WARD 01 DISTRICT 05",
+      "seats": [
+        {
+          "seat": "Committee Person",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committee Person",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "ERIE WARD 01 DISTRICT 07",
+      "map_id": "420490200",
+      "seats": [
+        {
+          "seat": "Committee Person",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committee Person",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "ERIE WARD 01 DISTRICT 08",
+      "map_id": "420490210",
+      "seats": [
+        {
+          "seat": "Committee Person",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committee Person",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "ERIE WARD 02 DISTRICT 01",
+      "map_id": "420490225",
+      "seats": [
+        {
+          "seat": "Committee Person",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committee Person",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "ERIE WARD 02 DISTRICT 04",
+      "map_id": "420490245",
+      "seats": [
+        {
+          "seat": "Committee Person",
+          "status": "empty"
+        },
+        {
+          "seat": "Committee Person",
+          "status": "empty"
+        }
+      ]
+    },
+    {
+      "name": "ERIE WARD 02 DISTRICT 05",
+      "map_id": "420490250",
+      "seats": [
+        {
+          "seat": "Committee Person",
+          "status": "empty"
+        },
+        {
+          "seat": "Committee Person",
+          "status": "empty"
+        }
+      ]
+    },
+    {
+      "name": "ERIE WARD 02 DISTRICT 06",
+      "map_id": "420490260",
+      "seats": [
+        {
+          "seat": "Committee Person",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committee Person",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "ERIE WARD 02 DISTRICT 07",
+      "map_id": "420490270",
+      "seats": [
+        {
+          "seat": "Committee Person",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committee Person",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "ERIE WARD 02 DISTRICT 08",
+      "map_id": "420490280",
+      "seats": [
+        {
+          "seat": "Committee Person",
+          "status": "empty"
+        },
+        {
+          "seat": "Committee Person",
+          "status": "empty"
+        }
+      ]
+    },
+    {
+      "name": "ERIE WARD 03 DISTRICT 01",
+      "map_id": "420490300",
+      "seats": [
+        {
+          "seat": "Committee Person",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committee Person",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "ERIE WARD 03 DISTRICT 02",
+      "map_id": "420490310",
+      "seats": [
+        {
+          "seat": "Committee Person",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committee Person",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "ERIE WARD 03 DISTRICT 03",
+      "map_id": "420490320",
+      "seats": [
+        {
+          "seat": "Committee Person",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committee Person",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "ERIE WARD 03 DISTRICT 04",
+      "map_id": "420490330",
+      "seats": [
+        {
+          "seat": "Committee Person",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committee Person",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "ERIE WARD 03 DISTRICT 05",
+      "map_id": "420490340",
+      "seats": [
+        {
+          "seat": "Committee Person",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committee Person",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "ERIE WARD 03 DISTRICT 06",
+      "map_id": "420490350",
+      "seats": [
+        {
+          "seat": "Committee Person",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committee Person",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "ERIE WARD 03 DISTRICT 07",
+      "map_id": "420490360",
+      "seats": [
+        {
+          "seat": "Committee Person",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committee Person",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "ERIE WARD 04 DISTRICT 01",
+      "map_id": "420490370",
+      "seats": [
+        {
+          "seat": "Committee Person",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committee Person",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "ERIE WARD 04 DISTRICT 02",
+      "map_id": "420490380",
+      "seats": [
+        {
+          "seat": "Committee Person",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committee Person",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "ERIE WARD 04 DISTRICT 03",
+      "map_id": "420490390",
+      "seats": [
+        {
+          "seat": "Committee Person",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committee Person",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "ERIE WARD 04 DISTRICT 04",
+      "map_id": "420490400",
+      "seats": [
+        {
+          "seat": "Committee Person",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committee Person",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "ERIE WARD 04 DISTRICT 06",
+      "map_id": "420490410",
+      "seats": [
+        {
+          "seat": "Committee Person",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committee Person",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "ERIE WARD 04 DISTRICT 07",
+      "map_id": "420490420",
+      "seats": [
+        {
+          "seat": "Committee Person",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committee Person",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "ERIE WARD 04 DISTRICT 08",
+      "map_id": "420490430",
+      "seats": [
+        {
+          "seat": "Committee Person",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committee Person",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "ERIE WARD 04 DISTRICT 09",
+      "map_id": "420490440",
+      "seats": [
+        {
+          "seat": "Committee Person",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committee Person",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "ERIE WARD 05 DISTRICT 01",
+      "map_id": "420490450",
+      "seats": [
+        {
+          "seat": "Committee Person",
+          "status": "empty"
+        },
+        {
+          "seat": "Committee Person",
+          "status": "empty"
+        }
+      ]
+    },
+    {
+      "name": "ERIE WARD 05 DISTRICT 02",
+      "map_id": "420490460",
+      "seats": [
+        {
+          "seat": "Committee Person",
+          "status": "filled",
+          "holder": "ANITA FAY"
+        },
+        {
+          "seat": "Committee Person",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "ERIE WARD 05 DISTRICT 03",
+      "map_id": "420490470",
+      "seats": [
+        {
+          "seat": "Committee Person",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committee Person",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "ERIE WARD 05 DISTRICT 04",
+      "map_id": "420490480",
+      "seats": [
+        {
+          "seat": "Committee Person",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committee Person",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "ERIE WARD 05 DISTRICT 05",
+      "map_id": "420490490",
+      "seats": [
+        {
+          "seat": "Committee Person",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committee Person",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "ERIE WARD 05 DISTRICT 06",
+      "map_id": "420490500",
+      "seats": [
+        {
+          "seat": "Committee Person",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committee Person",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "ERIE WARD 05 DISTRICT 07",
+      "map_id": "420490510",
+      "seats": [
+        {
+          "seat": "Committee Person",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committee Person",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "ERIE WARD 05 DISTRICT 08",
+      "map_id": "420490520",
+      "seats": [
+        {
+          "seat": "Committee Person",
+          "status": "empty"
+        },
+        {
+          "seat": "Committee Person",
+          "status": "empty"
+        }
+      ]
+    },
+    {
+      "name": "ERIE WARD 05 DISTRICT 09",
+      "map_id": "420490530",
+      "seats": [
+        {
+          "seat": "Committee Person",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committee Person",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "ERIE WARD 05 DISTRICT 10",
+      "map_id": "420490540",
+      "seats": [
+        {
+          "seat": "Committee Person",
+          "status": "empty"
+        },
+        {
+          "seat": "Committee Person",
+          "status": "empty"
+        }
+      ]
+    },
+    {
+      "name": "ERIE WARD 05 DISTRICT 11",
+      "map_id": "420490550",
+      "seats": [
+        {
+          "seat": "Committee Person",
+          "status": "empty"
+        },
+        {
+          "seat": "Committee Person",
+          "status": "empty"
+        }
+      ]
+    },
+    {
+      "name": "ERIE WARD 05 DISTRICT 12",
+      "map_id": "420490560",
+      "seats": [
+        {
+          "seat": "Committee Person",
+          "status": "filled",
+          "holder": "MICHELLE PREVITE"
+        },
+        {
+          "seat": "Committee Person",
+          "status": "filled",
+          "holder": "JOSEPH PREVITE"
+        }
+      ]
+    },
+    {
+      "name": "ERIE WARD 05 DISTRICT 13",
+      "map_id": "420490570",
+      "seats": [
+        {
+          "seat": "Committee Person",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committee Person",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "ERIE WARD 05 DISTRICT 14",
+      "map_id": "420490580",
+      "seats": [
+        {
+          "seat": "Committee Person",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committee Person",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "ERIE WARD 05 DISTRICT 15",
+      "map_id": "420490590",
+      "seats": [
+        {
+          "seat": "Committee Person",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committee Person",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "ERIE WARD 05 DISTRICT 16",
+      "map_id": "420490600",
+      "seats": [
+        {
+          "seat": "Committee Person",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committee Person",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "ERIE WARD 05 DISTRICT 17",
+      "map_id": "420490610",
+      "seats": [
+        {
+          "seat": "Committee Person",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committee Person",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "ERIE WARD 05 DISTRICT 18",
+      "map_id": "420490620",
+      "seats": [
+        {
+          "seat": "Committee Person",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committee Person",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "ERIE WARD 05 DISTRICT 19",
+      "map_id": "420490630",
+      "seats": [
+        {
+          "seat": "Committee Person",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committee Person",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "ERIE WARD 05 DISTRICT 20",
+      "map_id": "420490640",
+      "seats": [
+        {
+          "seat": "Committee Person",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committee Person",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "ERIE WARD 05 DISTRICT 21",
+      "map_id": "420490650",
+      "seats": [
+        {
+          "seat": "Committee Person",
+          "status": "filled",
+          "holder": "TIMOTHY P KUZMA"
+        },
+        {
+          "seat": "Committee Person",
+          "status": "filled",
+          "holder": "ELIZABETH WHELPLEY"
+        }
+      ]
+    },
+    {
+      "name": "ERIE WARD 06 DISTRICT 01",
+      "map_id": "420490660",
+      "seats": [
+        {
+          "seat": "Committee Person",
+          "status": "empty"
+        },
+        {
+          "seat": "Committee Person",
+          "status": "empty"
+        }
+      ]
+    },
+    {
+      "name": "ERIE WARD 06 DISTRICT 02",
+      "map_id": "420490671",
+      "seats": [
+        {
+          "seat": "Committee Person",
+          "status": "empty"
+        },
+        {
+          "seat": "Committee Person",
+          "status": "empty"
+        }
+      ]
+    },
+    {
+      "name": "ERIE WARD 06 DISTRICT 04",
+      "map_id": "420490690",
+      "seats": [
+        {
+          "seat": "Committee Person",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committee Person",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "ERIE WARD 06 DISTRICT 05",
+      "map_id": "420490700",
+      "seats": [
+        {
+          "seat": "Committee Person",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committee Person",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "ERIE WARD 06 DISTRICT 06",
+      "map_id": "420490710",
+      "seats": [
+        {
+          "seat": "Committee Person",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committee Person",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "ERIE WARD 06 DISTRICT 07",
+      "map_id": "420490720",
+      "seats": [
+        {
+          "seat": "Committee Person",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committee Person",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "ERIE WARD 06 DISTRICT 08",
+      "map_id": "420490730",
+      "seats": [
+        {
+          "seat": "Committee Person",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committee Person",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "ERIE WARD 06 DISTRICT 09",
+      "map_id": "420490740",
+      "seats": [
+        {
+          "seat": "Committee Person",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committee Person",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "ERIE WARD 06 DISTRICT 10",
+      "map_id": "420490750",
+      "seats": [
+        {
+          "seat": "Committee Person",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committee Person",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "ERIE WARD 06 DISTRICT 11",
+      "map_id": "420490760",
+      "seats": [
+        {
+          "seat": "Committee Person",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committee Person",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "ERIE WARD 06 DISTRICT 12",
+      "map_id": "420490770",
+      "seats": [
+        {
+          "seat": "Committee Person",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committee Person",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "ERIE WARD 06 DISTRICT 13",
+      "map_id": "420490780",
+      "seats": [
+        {
+          "seat": "Committee Person",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committee Person",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "ERIE WARD 06 DISTRICT 14",
+      "map_id": "420490790",
+      "seats": [
+        {
+          "seat": "Committee Person",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committee Person",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "ERIE WARD 06 DISTRICT 15",
+      "map_id": "420490800",
+      "seats": [
+        {
+          "seat": "Committee Person",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committee Person",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "ERIE WARD 06 DISTRICT 16",
+      "map_id": "420490810",
+      "seats": [
+        {
+          "seat": "Committee Person",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committee Person",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "ERIE WARD 06 DISTRICT 17",
+      "map_id": "420490820",
+      "seats": [
+        {
+          "seat": "Committee Person",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committee Person",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "CORRY WARD 01",
+      "map_id": "420490050",
+      "seats": [
+        {
+          "seat": "Committee Person",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committee Person",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "CORRY WARD 02",
+      "map_id": "420490060",
+      "seats": [
+        {
+          "seat": "Committee Person",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committee Person",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "CORRY WARD 03",
+      "map_id": "420490075",
+      "seats": [
+        {
+          "seat": "Committee Person",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committee Person",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "ALBION BOR",
+      "map_id": "420490010",
+      "seats": [
+        {
+          "seat": "Committee Person",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committee Person",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "CRANESVILLE BOR",
+      "map_id": "420490090",
+      "seats": [
+        {
+          "seat": "Committee Person",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committee Person",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "EDINBORO DISTRICT 1",
+      "map_id": "420490100",
+      "seats": [
+        {
+          "seat": "Committee Person",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committee Person",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "EDINBORO DISTRICT 2",
+      "map_id": "420490110",
+      "seats": [
+        {
+          "seat": "Committee Person",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committee Person",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "ELGIN BOR",
+      "map_id": "420490120",
+      "seats": [
+        {
+          "seat": "Committee Person",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committee Person",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "GIRARD BOR",
+      "map_id": "420490910",
+      "seats": [
+        {
+          "seat": "Committee Person",
+          "status": "filled",
+          "holder": "DOUGLAS J TOMLINSON"
+        },
+        {
+          "seat": "Committee Person",
+          "status": "filled",
+          "holder": "JENNIFER DAVIS"
+        }
+      ]
+    },
+    {
+      "name": "LAKE CITY BOR",
+      "map_id": "420491020",
+      "seats": [
+        {
+          "seat": "Committee Person",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committee Person",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "MCKEAN BOR",
+      "map_id": "420491080",
+      "seats": [
+        {
+          "seat": "Committee Person",
+          "status": "filled",
+          "holder": "MARK FISCHER"
+        },
+        {
+          "seat": "Committee Person",
+          "status": "empty"
+        }
+      ]
+    },
+    {
+      "name": "MILL VILLAGE BOR",
+      "map_id": "420491090",
+      "seats": [
+        {
+          "seat": "Committee Person",
+          "status": "empty"
+        },
+        {
+          "seat": "Committee Person",
+          "status": "empty"
+        }
+      ]
+    },
+    {
+      "name": "NORTH EAST BOR WARD 1",
+      "map_id": "420491340",
+      "seats": [
+        {
+          "seat": "Committee Person",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committee Person",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "NORTH EAST BOR WARD 2",
+      "map_id": "420491350",
+      "seats": [
+        {
+          "seat": "Committee Person",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committee Person",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "PLATEA BOR",
+      "map_id": "420491360",
+      "seats": [
+        {
+          "seat": "Committee Person",
+          "status": "filled",
+          "holder": "ROSE M KUHN"
+        },
+        {
+          "seat": "Committee Person",
+          "status": "filled",
+          "holder": "WILLIAM R KUHN"
+        }
+      ]
+    },
+    {
+      "name": "UNION CITY BOR DISTRICT 1",
+      "map_id": "420491410",
+      "seats": [
+        {
+          "seat": "Committee Person",
+          "status": "filled",
+          "holder": "PAMELA J BROWN"
+        },
+        {
+          "seat": "Committee Person",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "UNION CITY BOR DISTRICT 2",
+      "map_id": "420491420",
+      "seats": [
+        {
+          "seat": "Committee Person",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committee Person",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "WATERFORD BOR",
+      "map_id": "420491470",
+      "seats": [
+        {
+          "seat": "Committee Person",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committee Person",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "WATTSBURG BOR",
+      "map_id": "420491480",
+      "seats": [
+        {
+          "seat": "Committee Person",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committee Person",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "WESLEYVILLE BOR DISTRICT 1",
+      "map_id": "420491510",
+      "seats": [
+        {
+          "seat": "Committee Person",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committee Person",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "WESLEYVILLE BOR DISTRICT 2",
+      "map_id": "420491520",
+      "seats": [
+        {
+          "seat": "Committee Person",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committee Person",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "AMITY TWP",
+      "map_id": "420490020",
+      "seats": [
+        {
+          "seat": "Committee Person",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committee Person",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "CONCORD TWP",
+      "map_id": "420490030",
+      "seats": [
+        {
+          "seat": "Committee Person",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committee Person",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "CONNEAUT TWP",
+      "map_id": "420490040",
+      "seats": [
+        {
+          "seat": "Committee Person",
+          "status": "filled",
+          "holder": "CALEB J LANDIS"
+        },
+        {
+          "seat": "Committee Person",
+          "status": "filled",
+          "holder": "KERRY KERR"
+        }
+      ]
+    },
+    {
+      "name": "ELK CREEK TWP",
+      "map_id": "420490130",
+      "seats": [
+        {
+          "seat": "Committee Person",
+          "status": "filled",
+          "holder": "DALE KLOBUSNIK"
+        },
+        {
+          "seat": "Committee Person",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "FAIRVIEW TWP DISTRICT 1",
+      "map_id": "420490830",
+      "seats": [
+        {
+          "seat": "Committee Person",
+          "status": "filled",
+          "holder": "CRAIG HELFERT"
+        },
+        {
+          "seat": "Committee Person",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "FAIRVIEW TWP DISTRICT 2",
+      "map_id": "420490840",
+      "seats": [
+        {
+          "seat": "Committee Person",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committee Person",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "FAIRVIEW TWP DISTRICT 3",
+      "map_id": "420490850",
+      "seats": [
+        {
+          "seat": "Committee Person",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committee Person",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "FAIRVIEW TWP DISTRICT 4",
+      "map_id": "420490860",
+      "seats": [
+        {
+          "seat": "Committee Person",
+          "status": "filled",
+          "holder": "MICAH GORING"
+        },
+        {
+          "seat": "Committee Person",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "FAIRVIEW TWP DISTRICT 5",
+      "map_id": "420490865",
+      "seats": [
+        {
+          "seat": "Committee Person",
+          "status": "filled",
+          "holder": "KAREN JACKMAN"
+        },
+        {
+          "seat": "Committee Person",
+          "status": "filled",
+          "holder": "ANGELA BARSOTTI"
+        }
+      ]
+    },
+    {
+      "name": "FRANKLIN TWP",
+      "map_id": "420490880",
+      "seats": [
+        {
+          "seat": "Committee Person",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committee Person",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "GIRARD TWP DISTRICT 1",
+      "map_id": "420490890",
+      "seats": [
+        {
+          "seat": "Committee Person",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committee Person",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "GIRARD TWP DISTRICT 2",
+      "map_id": "420490898",
+      "seats": [
+        {
+          "seat": "Committee Person",
+          "status": "filled",
+          "holder": "WALTER ADDIS",
+          "source_url": "https://www.eriecountycouncilpa.gov/uploads/modules/resources/618899_erie_republican_committee_members_2026_pri..pdf",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Committee Person",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "GIRARD TWP DISTRICT 3",
+      "map_id": "420490902",
+      "seats": [
+        {
+          "seat": "Committee Person",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committee Person",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "GREENE TWP DISTRICT 1",
+      "map_id": "420490920",
+      "seats": [
+        {
+          "seat": "Committee Person",
+          "status": "filled",
+          "holder": "STAN WILLIAMS"
+        },
+        {
+          "seat": "Committee Person",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "GREENE TWP DISTRICT 2",
+      "map_id": "420490930",
+      "seats": [
+        {
+          "seat": "Committee Person",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committee Person",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "GREENFIELD TWP",
+      "map_id": "420490940",
+      "seats": [
+        {
+          "seat": "Committee Person",
+          "status": "filled",
+          "holder": "KEVIN BARTLETT"
+        },
+        {
+          "seat": "Committee Person",
+          "status": "filled",
+          "holder": "JANICE BARTLETT"
+        }
+      ]
+    },
+    {
+      "name": "HARBORCREEK TWP DISTRICT 1",
+      "map_id": "420490950",
+      "seats": [
+        {
+          "seat": "Committee Person",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committee Person",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "HARBORCREEK TWP DISTRICT 2",
+      "map_id": "420490960",
+      "seats": [
+        {
+          "seat": "Committee Person",
+          "status": "filled",
+          "holder": "BRIAN SHANK"
+        },
+        {
+          "seat": "Committee Person",
+          "status": "filled",
+          "holder": "JOSEPH C JACOBS"
+        }
+      ]
+    },
+    {
+      "name": "HARBORCREEK TWP DISTRICT 3",
+      "map_id": "420490970",
+      "seats": [
+        {
+          "seat": "Committee Person",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committee Person",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "HARBORCREEK TWP DISTRICT 4",
+      "map_id": "420490980",
+      "seats": [
+        {
+          "seat": "Committee Person",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committee Person",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "HARBORCREEK TWP DISTRICT 5",
+      "map_id": "420490990",
+      "seats": [
+        {
+          "seat": "Committee Person",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committee Person",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "HARBORCREEK TWP DISTRICT 6",
+      "map_id": "420491000",
+      "seats": [
+        {
+          "seat": "Committee Person",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committee Person",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "HARBORCREEK TWP DISTRICT 7",
+      "map_id": "420491010",
+      "seats": [
+        {
+          "seat": "Committee Person",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committee Person",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "LAWRENCE PARK TWP DISTRICT 1",
+      "map_id": "420491030",
+      "seats": [
+        {
+          "seat": "Committee Person",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committee Person",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "LAWRENCE PARK TWP DISTRICT 2",
+      "map_id": "420491040",
+      "seats": [
+        {
+          "seat": "Committee Person",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committee Person",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "LAWRENCE PARK TWP DISTRICT 3",
+      "map_id": "420491050",
+      "seats": [
+        {
+          "seat": "Committee Person",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committee Person",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "LEBOEUF TWP",
+      "seats": [
+        {
+          "seat": "Committee Person",
+          "status": "filled",
+          "holder": "JEREMY J MARKHAM"
+        },
+        {
+          "seat": "Committee Person",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "MCKEAN TWP DISTRICT 1",
+      "seats": [
+        {
+          "seat": "Committee Person",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committee Person",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "MCKEAN TWP DISTRICT 2",
+      "seats": [
+        {
+          "seat": "Committee Person",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committee Person",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "MILLCREEK TWP DISTRICT 1",
+      "map_id": "420491100",
+      "seats": [
+        {
+          "seat": "Committee Person",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committee Person",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "MILLCREEK TWP DISTRICT 2",
+      "map_id": "420491110",
+      "seats": [
+        {
+          "seat": "Committee Person",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committee Person",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "MILLCREEK TWP DISTRICT 3",
+      "map_id": "420491125",
+      "seats": [
+        {
+          "seat": "Committee Person",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committee Person",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "MILLCREEK TWP DISTRICT 4",
+      "map_id": "420491130",
+      "seats": [
+        {
+          "seat": "Committee Person",
+          "status": "filled",
+          "holder": "BRANDON E BARR"
+        },
+        {
+          "seat": "Committee Person",
+          "status": "filled",
+          "holder": "BRAD PEGANOFF"
+        }
+      ]
+    },
+    {
+      "name": "MILLCREEK TWP DISTRICT 5",
+      "map_id": "420491140",
+      "seats": [
+        {
+          "seat": "Committee Person",
+          "status": "filled",
+          "holder": "BARBARA SHANNON"
+        },
+        {
+          "seat": "Committee Person",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "MILLCREEK TWP DISTRICT 6",
+      "map_id": "420491150",
+      "seats": [
+        {
+          "seat": "Committee Person",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committee Person",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "MILLCREEK TWP DISTRICT 7",
+      "map_id": "420491160",
+      "seats": [
+        {
+          "seat": "Committee Person",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committee Person",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "MILLCREEK TWP DISTRICT 8",
+      "map_id": "420491170",
+      "seats": [
+        {
+          "seat": "Committee Person",
+          "status": "filled",
+          "holder": "KEITH D CANFIELD"
+        },
+        {
+          "seat": "Committee Person",
+          "status": "filled",
+          "holder": "JOHN M GUYTON"
+        }
+      ]
+    },
+    {
+      "name": "MILLCREEK TWP DISTRICT 9",
+      "map_id": "420491180",
+      "seats": [
+        {
+          "seat": "Committee Person",
+          "status": "filled",
+          "holder": "BRADLEY J CURRY"
+        },
+        {
+          "seat": "Committee Person",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "MILLCREEK TWP DISTRICT 10",
+      "map_id": "420491190",
+      "seats": [
+        {
+          "seat": "Committee Person",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committee Person",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "MILLCREEK TWP DISTRICT 11",
+      "map_id": "420491200",
+      "seats": [
+        {
+          "seat": "Committee Person",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committee Person",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "MILLCREEK TWP DISTRICT 12",
+      "map_id": "420491210",
+      "seats": [
+        {
+          "seat": "Committee Person",
+          "status": "filled",
+          "holder": "MATTHEW BLACKBURN"
+        },
+        {
+          "seat": "Committee Person",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "MILLCREEK TWP DISTRICT 13",
+      "map_id": "420491220",
+      "seats": [
+        {
+          "seat": "Committee Person",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committee Person",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "MILLCREEK TWP DISTRICT 14",
+      "map_id": "420491230",
+      "seats": [
+        {
+          "seat": "Committee Person",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committee Person",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "MILLCREEK TWP DISTRICT 15",
+      "map_id": "420491240",
+      "seats": [
+        {
+          "seat": "Committee Person",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committee Person",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "MILLCREEK TWP DISTRICT 16",
+      "map_id": "420491250",
+      "seats": [
+        {
+          "seat": "Committee Person",
+          "status": "filled",
+          "holder": "NANCY S SHEA"
+        },
+        {
+          "seat": "Committee Person",
+          "status": "filled",
+          "holder": "JASON D SHEA"
+        }
+      ]
+    },
+    {
+      "name": "MILLCREEK TWP DISTRICT 17",
+      "map_id": "420491260",
+      "seats": [
+        {
+          "seat": "Committee Person",
+          "status": "filled",
+          "holder": "CAROL L PFEIFLE"
+        },
+        {
+          "seat": "Committee Person",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "MILLCREEK TWP DISTRICT 18",
+      "map_id": "420491270",
+      "seats": [
+        {
+          "seat": "Committee Person",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committee Person",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "MILLCREEK TWP DISTRICT 19",
+      "map_id": "420491280",
+      "seats": [
+        {
+          "seat": "Committee Person",
+          "status": "filled",
+          "holder": "MATTHEW SAFT"
+        },
+        {
+          "seat": "Committee Person",
+          "status": "filled",
+          "holder": "GWENDOLYN SAFT"
+        }
+      ]
+    },
+    {
+      "name": "MILLCREEK TWP DISTRICT 20",
+      "map_id": "420491290",
+      "seats": [
+        {
+          "seat": "Committee Person",
+          "status": "filled",
+          "holder": "BARBARA J GUELCHER",
+          "source_url": "https://www.eriecountycouncilpa.gov/uploads/modules/resources/618899_erie_republican_committee_members_2026_pri..pdf",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Committee Person",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "MILLCREEK TWP DISTRICT 21",
+      "map_id": "420491300",
+      "seats": [
+        {
+          "seat": "Committee Person",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committee Person",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "MILLCREEK TWP DISTRICT 22",
+      "map_id": "420491305",
+      "seats": [
+        {
+          "seat": "Committee Person",
+          "status": "filled",
+          "holder": "PAUL WOJCIK"
+        },
+        {
+          "seat": "Committee Person",
+          "status": "filled",
+          "holder": "LAUREN HANSON"
+        }
+      ]
+    },
+    {
+      "name": "MILLCREEK TWP DISTRICT 23",
+      "map_id": "420491316",
+      "seats": [
+        {
+          "seat": "Committee Person",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committee Person",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "MILLCREEK TWP DISTRICT 24",
+      "map_id": "420491317",
+      "seats": [
+        {
+          "seat": "Committee Person",
+          "status": "filled",
+          "holder": "MARK A STEG"
+        },
+        {
+          "seat": "Committee Person",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "MILLCREEK TWP DISTRICT 25",
+      "map_id": "420491325",
+      "seats": [
+        {
+          "seat": "Committee Person",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committee Person",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "NORTH EAST TWP DISTRICT 1",
+      "map_id": "420491320",
+      "seats": [
+        {
+          "seat": "Committee Person",
+          "status": "filled",
+          "holder": "DANA RICHTER"
+        },
+        {
+          "seat": "Committee Person",
+          "status": "filled",
+          "holder": "THERESA RICHTER"
+        }
+      ]
+    },
+    {
+      "name": "NORTH EAST TWP DISTRICT 2",
+      "map_id": "420491330",
+      "seats": [
+        {
+          "seat": "Committee Person",
+          "status": "filled",
+          "holder": "GRACIE SMATHERS"
+        },
+        {
+          "seat": "Committee Person",
+          "status": "filled",
+          "holder": "CLIFF SMATHERS"
+        }
+      ]
+    },
+    {
+      "name": "SPRINGFIELD TWP",
+      "map_id": "420491370",
+      "seats": [
+        {
+          "seat": "Committee Person",
+          "status": "filled",
+          "holder": "ELIZABETH SMITH"
+        },
+        {
+          "seat": "Committee Person",
+          "status": "filled",
+          "holder": "JOE SALORINO"
+        }
+      ]
+    },
+    {
+      "name": "SUMMIT TWP DISTRICT 1",
+      "map_id": "420491380",
+      "seats": [
+        {
+          "seat": "Committee Person",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committee Person",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "SUMMIT TWP DISTRICT 2",
+      "map_id": "420491390",
+      "seats": [
+        {
+          "seat": "Committee Person",
+          "status": "filled",
+          "holder": "KOLLEEN SWEENEY"
+        },
+        {
+          "seat": "Committee Person",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "UNION TWP",
+      "map_id": "420491400",
+      "seats": [
+        {
+          "seat": "Committee Person",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committee Person",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "VENANGO TWP",
+      "map_id": "420491430",
+      "seats": [
+        {
+          "seat": "Committee Person",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committee Person",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "WASHINGTON TWP",
+      "map_id": "420491440",
+      "seats": [
+        {
+          "seat": "Committee Person",
+          "status": "filled",
+          "holder": "GREG HAYES"
+        },
+        {
+          "seat": "Committee Person",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "WATERFORD TWP DISTRICT 1",
+      "map_id": "420491450",
+      "seats": [
+        {
+          "seat": "Committee Person",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committee Person",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "WATERFORD TWP DISTRICT 2",
+      "map_id": "420491460",
+      "seats": [
+        {
+          "seat": "Committee Person",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committee Person",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "WAYNE TWP",
+      "map_id": "420491492",
+      "seats": [
+        {
+          "seat": "Committee Person",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committee Person",
+          "status": "unknown"
+        }
+      ]
+    }
+  ],
+  "totals": {
+    "precincts": 149,
+    "seats": 298,
+    "filled": 49,
+    "empty": 21,
+    "empty_no_filer": 0,
+    "unknown": 228
+  },
+  "notes": "Erie County lists one contest per precinct, 'Erie County Republican Committee Person', vote for two, 2-year term (per the official candidate listing). Seats are labelled generically because the county does not split them into committeeman/committeewoman. A seat is 'filled' when a printed ballot candidate received votes or the county's elected-member roster identifies a winner; remaining seats are 'empty' when the contest recorded no write-in votes at all and 'unknown' when any write-in votes (resolved or unresolved) were cast without an identified elected member. No tie at the winning cutoff was found. Appointments after the primary are not reflected. Ballot-winner holder names come from the official results export; the two named write-in winners come only from the county elected-member roster. The county GOP leadership page checked November 28, 2026 lists county officers, state committee members, and regional chairs, but no precinct committee-person roster. Those leadership roles are not assigned to the 149 precinct contests; the other 228 unknown precinct seat statuses remain unverified. The Erie County elected-member roster updated June 8, 2026 directly names two additional write-in winners, Walter Addis in Girard Township District 2 and Barbara J Guelcher in Millcreek Township District 20. Its blank entries describe election winners as of June 8, not current vacancy after possible appointments, so those seats remain unknown. The results report alone cannot establish write-in acceptance: Girard District 2 shows a different write-in vote leader, but the roster names only Addis."
+}

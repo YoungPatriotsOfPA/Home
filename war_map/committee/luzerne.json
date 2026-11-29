@@ -1,0 +1,2842 @@
+{
+  "county": "Luzerne",
+  "checked_at": "2026-11-28",
+  "method": "election_results",
+  "election": "April 23, 2024 General Primary",
+  "as_of": "2025-04-09",
+  "seats_per_precinct": 2,
+  "sources": [
+    {
+      "url": "https://www.luzernecounty.org/DocumentCenter/View/43924/2024-Primary-Election-Results",
+      "title": "Luzerne County Election Summary Report, Closed Primary April 23, 2024 (report dated 4/9/2025), listed as 'General Primary Election Results 2024' in the county's results archive",
+      "type": "results",
+      "as_of": "2025-04-09",
+      "sha256": "9a5bc9b78dedb187b84e92cf709cf5d6fb4e5f0f66b05dadadd94b262369f1b9"
+    },
+    {
+      "url": "https://www.luzernecounty.org/404/Election-Results-Archive",
+      "title": "Luzerne County Election Results Archive",
+      "type": "results",
+      "as_of": "2026-11-28"
+    },
+    {
+      "url": "https://results.enr.clarityelections.com/PA/Luzerne/126281/",
+      "title": "Luzerne County 2026 Primary Election results (Clarity, detail XML timestamp 5/26/2026): contains Democratic county committee contests and no Republican county committee contests",
+      "type": "results",
+      "as_of": "2026-05-26"
+    },
+    {
+      "url": "https://www.luzernecounty.org/DocumentCenter/View/43924/2024-Primary-Election-Results",
+      "title": "Official results export, used for holder names (results.pdf)",
+      "type": "results",
+      "as_of": "2025-04-09",
+      "sha256": "9a5bc9b78dedb187b84e92cf709cf5d6fb4e5f0f66b05dadadd94b262369f1b9"
+    }
+  ],
+  "precincts": [
+    {
+      "name": "Ashley Boro Ward 01",
+      "map_id": "420790010",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Ashley Boro Ward 02",
+      "map_id": "420790025",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Avoca Boro Ward 01",
+      "map_id": "420790050",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Avoca Boro Ward 02",
+      "map_id": "420790060",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "Charles L Sciandra"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Avoca Boro Ward 03",
+      "map_id": "420790070",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Bear Creek Township Dist 01",
+      "map_id": "420790080",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Bear Creek Township Dist 02",
+      "map_id": "420790083",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "Gayle Lentini"
+        },
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "Emanuel Tom Poslaszny"
+        }
+      ]
+    },
+    {
+      "name": "Bear Creek Township Dist 03",
+      "map_id": "420790088",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Bear Creek Village Boro",
+      "map_id": "420790095",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "Michael Harostock"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Black Creek Township",
+      "map_id": "420790105",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "Rick Davis"
+        },
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "Denise Davis"
+        }
+      ]
+    },
+    {
+      "name": "Buck Township",
+      "map_id": "420790120",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "Louise F Hoekstra"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Butler Township Dist 01",
+      "map_id": "420790132",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Butler Township Dist 02",
+      "map_id": "420790138",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Butler Township Dist 03",
+      "map_id": "420790142",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "Kayla Canaan"
+        },
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "Joseph J Callen"
+        }
+      ]
+    },
+    {
+      "name": "Butler Township Dist 04",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "Michael J Reich"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Butler Township Dist 05",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "Frank Polidora"
+        },
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "Frances L Petrovich"
+        }
+      ]
+    },
+    {
+      "name": "Conyngham Boro",
+      "map_id": "420790180",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "Richard Tihansky"
+        },
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "Tony Ryba"
+        }
+      ]
+    },
+    {
+      "name": "Conyngham Township",
+      "map_id": "420790165",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "Jeffrey S Moorhead"
+        },
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "Robin Moorhead"
+        }
+      ]
+    },
+    {
+      "name": "Courtdale Boro",
+      "map_id": "420790190",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Dallas Boro Dist 01",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "Terrance W Casey"
+        },
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "Alexandra Treslar"
+        }
+      ]
+    },
+    {
+      "name": "Dallas Boro Dist 02",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "Jessica Morgan"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Dallas Township Dist 01",
+      "map_id": "420790205",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "Mary Barral"
+        },
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "Harry Haas"
+        }
+      ]
+    },
+    {
+      "name": "Dallas Township Dist 02",
+      "map_id": "420790215",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "Melissa Callahan"
+        },
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "Gerald Harteis"
+        }
+      ]
+    },
+    {
+      "name": "Dallas Township Dist 03",
+      "map_id": "420790225",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "John F Dodson"
+        },
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "Walter Kochan"
+        }
+      ]
+    },
+    {
+      "name": "Dallas Township Dist 04",
+      "map_id": "420790227",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "John R Bestwick Jr"
+        },
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "Jenny L Centrella"
+        }
+      ]
+    },
+    {
+      "name": "Dallas Township Dist 05",
+      "map_id": "420790229",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "Anthony Randazzo"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Dennison Township",
+      "map_id": "420790250",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "Michael Kappre"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Dorrance Township",
+      "map_id": "420790260",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "Edward R Button Jr"
+        },
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "Chris Huntzinger"
+        }
+      ]
+    },
+    {
+      "name": "Dupont Boro Ward 01",
+      "map_id": "420790275",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Dupont Boro Ward 02",
+      "map_id": "420790280",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "Elaine Starinski"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Duryea Boro Ward 01",
+      "map_id": "420790300",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Duryea Boro Ward 02",
+      "map_id": "420790310",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "Eugene Marriggi"
+        },
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "Charles Sciandra"
+        }
+      ]
+    },
+    {
+      "name": "Duryea Boro Ward 03",
+      "map_id": "420790325",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Edwardsville Boro Ward 01",
+      "map_id": "420790352",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "John K Rundle"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Edwardsville Boro Ward 02",
+      "map_id": "420790366",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Exeter Boro Ward 01",
+      "map_id": "420790430",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Exeter Boro Ward 02",
+      "map_id": "420790442",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Exeter Boro Ward 03",
+      "map_id": "420790452",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "Lisa Pribula"
+        },
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "Patrick Pribula"
+        }
+      ]
+    },
+    {
+      "name": "Exeter Township",
+      "map_id": "420790420",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "Jeff Thomas"
+        },
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "Jordan Thomas"
+        }
+      ]
+    },
+    {
+      "name": "Fairmount Township",
+      "map_id": "420790470",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Fairview Township Dist 01",
+      "map_id": "420790482",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Fairview Township Dist 02",
+      "map_id": "420790484",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "John Lee"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Forty Fort Boro Ward 01",
+      "map_id": "420790495",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "Robert Griffin"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Forty Fort Boro Ward 02",
+      "map_id": "420790515",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "Amy S Carrozza"
+        },
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "Kevin Carrozza"
+        }
+      ]
+    },
+    {
+      "name": "Forty Fort Boro Ward 03",
+      "map_id": "420790535",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "James J Angley"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Foster Township Dist 01",
+      "map_id": "420790555",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "Nicholas A Eroh"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Foster Township Dist 02",
+      "map_id": "420790565",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "Gerald S Flynn"
+        },
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "Alexander S Flynn"
+        }
+      ]
+    },
+    {
+      "name": "Franklin Township",
+      "map_id": "420790580",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "Joel Avila"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Freeland Boro",
+      "map_id": "420790596",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Hanover Township Ward 01",
+      "map_id": "420790650",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "Carl Bienias III"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Hanover Township Ward 02",
+      "map_id": "420790666",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "Ronald F Krushnowski"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Hanover Township Ward 03",
+      "map_id": "420790682",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Hanover Township Ward 04",
+      "map_id": "420790702",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "David A Shipula"
+        },
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "Greg Wolovich Jr"
+        }
+      ]
+    },
+    {
+      "name": "Hanover Township Ward 05",
+      "map_id": "420790725",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "Eric J Haines"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Hanover Township Ward 06",
+      "map_id": "420790750",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "Travis O'Boyle"
+        },
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "Jaylyn Fulkersin"
+        }
+      ]
+    },
+    {
+      "name": "Harveys Lake Boro",
+      "map_id": "420790790",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "Eugene Ziemba"
+        },
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "Sandra Serhan"
+        }
+      ]
+    },
+    {
+      "name": "Hazle Township Dist 01",
+      "map_id": "420790806",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "William Ebert"
+        },
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "Mike Larocca"
+        }
+      ]
+    },
+    {
+      "name": "Hazle Township Dist 02",
+      "map_id": "420790815",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "Angelo M LaRocca"
+        },
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "Angelo A LaRocca"
+        }
+      ]
+    },
+    {
+      "name": "Hazle Township Dist 03",
+      "map_id": "420790825",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "James G Bognet"
+        },
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "Tom Heinzel"
+        }
+      ]
+    },
+    {
+      "name": "Hazle Township Dist 04",
+      "map_id": "420790835",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "Sandra Debias"
+        },
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "Darlene Trovitch"
+        }
+      ]
+    },
+    {
+      "name": "Hazle Township Dist 05",
+      "map_id": "420790845",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Hazleton City Ward 01",
+      "map_id": "420790910",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Hazleton City Ward 02",
+      "map_id": "420790920",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Hazleton City Ward 03",
+      "map_id": "420790930",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "Carmene Barletta"
+        },
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "Beth Barletta"
+        }
+      ]
+    },
+    {
+      "name": "Hazleton City Ward 04",
+      "map_id": "420790955",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "Phil Bonafair"
+        },
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "Don Johnson"
+        }
+      ]
+    },
+    {
+      "name": "Hazleton City Ward 05",
+      "map_id": "420790965",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Hazleton City Ward 06",
+      "map_id": "420790975",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "Lauren Sacco"
+        },
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "Gloria Clement"
+        }
+      ]
+    },
+    {
+      "name": "Hazleton City Ward 07",
+      "map_id": "420790985",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "Peter J Andrasko"
+        },
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "Joseph C Zeller III"
+        }
+      ]
+    },
+    {
+      "name": "Hazleton City Ward 08",
+      "map_id": "420790995",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "Tommy Bruno"
+        },
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "John R Nilles"
+        }
+      ]
+    },
+    {
+      "name": "Hazleton City Ward 09",
+      "map_id": "420791005",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "Trinity Cusat"
+        },
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "Edward J Kulish"
+        }
+      ]
+    },
+    {
+      "name": "Hazleton City Ward 10",
+      "map_id": "420791025",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Hazleton City Ward 11",
+      "map_id": "420791035",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "Ann Marie Kaschak"
+        },
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "Mary Ann Quinn"
+        }
+      ]
+    },
+    {
+      "name": "Hollenback Township",
+      "map_id": "420791150",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "Marla Conklin"
+        },
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "Clint J Lanning"
+        }
+      ]
+    },
+    {
+      "name": "Hughestown Boro",
+      "map_id": "420791165",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Hunlock Township",
+      "map_id": "420791180",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Huntington Township",
+      "map_id": "420791190",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Jackson Township",
+      "map_id": "420791200",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "Mark Giovanelli"
+        },
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "Arthur Price"
+        }
+      ]
+    },
+    {
+      "name": "Jeddo Boro",
+      "map_id": "420791210",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Jenkins Township Dist 01",
+      "map_id": "420791225",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "James A Nardone"
+        },
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "Anthony M Rostock"
+        }
+      ]
+    },
+    {
+      "name": "Jenkins Township Dist 02",
+      "map_id": "420791235",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "James Lombardo"
+        },
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "Jenna Lombardo"
+        }
+      ]
+    },
+    {
+      "name": "Jenkins Township Dist 03",
+      "map_id": "420791245",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Kingston Boro Ward 01",
+      "map_id": "420791310",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "Kristin Haas"
+        },
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "Harry Haas"
+        }
+      ]
+    },
+    {
+      "name": "Kingston Boro Ward 02",
+      "map_id": "420791320",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "Stephen J Urban"
+        },
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "Moshe Ringler"
+        }
+      ]
+    },
+    {
+      "name": "Kingston Boro Ward 03",
+      "map_id": "420791330",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "Nancy Cooper"
+        },
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "Charles Cooper"
+        }
+      ]
+    },
+    {
+      "name": "Kingston Boro Ward 04",
+      "map_id": "420791340",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "Samantha Ann Bovolick"
+        },
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "John Rooney"
+        }
+      ]
+    },
+    {
+      "name": "Kingston Boro Ward 05",
+      "map_id": "420791355",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "Roberta Rowlands"
+        },
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "Kathy Thompson"
+        }
+      ]
+    },
+    {
+      "name": "Kingston Boro Ward 06",
+      "map_id": "420791375",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "Al Littzi"
+        },
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "Jason Thompson"
+        }
+      ]
+    },
+    {
+      "name": "Kingston Boro Ward 07",
+      "map_id": "420791390",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "Ryan Joseph McGlynn"
+        },
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "Kristen Diana McGlynn"
+        }
+      ]
+    },
+    {
+      "name": "Kingston Boro Ward 08",
+      "map_id": "420791400",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "Rachel Spivack"
+        },
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "Gavi Shapiro"
+        }
+      ]
+    },
+    {
+      "name": "Kingston Township Dist 01",
+      "map_id": "420791282",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "Shirley A Moyer"
+        },
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "Joshua Morgan"
+        }
+      ]
+    },
+    {
+      "name": "Kingston Township Dist 02",
+      "map_id": "420791288",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "Sam Barbose"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Kingston Township Dist 03",
+      "map_id": "420791294",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "Walter L Griffith Jr"
+        },
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "Brian Langan"
+        }
+      ]
+    },
+    {
+      "name": "Kingston Township Dist 04",
+      "map_id": "420791296",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "Christopher Hetro"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Laflin Boro",
+      "map_id": "420791410",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "Christi Paul",
+          "source_url": "https://www.luzernecounty.org/DocumentCenter/View/43924/2024-Primary-Election-Results",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Lake Township",
+      "map_id": "420791420",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "Joseph George"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Larksville Boro Ward 01",
+      "map_id": "420791430",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Larksville Boro Ward 02",
+      "map_id": "420791445",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Larksville Boro Ward 03",
+      "map_id": "420791452",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Laurel Run Boro",
+      "map_id": "420791510",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Lehman Township Dist 01",
+      "map_id": "420791515",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Lehman Township Dist 02",
+      "map_id": "420791525",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "Mike Stash"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Lehman Township Dist 03",
+      "map_id": "420791531",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Luzerne Boro",
+      "map_id": "420791552",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "Joanna Martin",
+          "source_url": "https://www.luzernecounty.org/DocumentCenter/View/43924/2024-Primary-Election-Results",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Nanticoke City Ward 01",
+      "map_id": "420791590",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Nanticoke City Ward 02",
+      "map_id": "420791605",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "Jennifer Ziemba"
+        },
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "Ronald D Knapp"
+        }
+      ]
+    },
+    {
+      "name": "Nanticoke City Ward 03",
+      "map_id": "420791615",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Nanticoke City Ward 04",
+      "map_id": "420791625",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Nanticoke City Ward 05",
+      "map_id": "420791635",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Nanticoke City Ward 06",
+      "map_id": "420791645",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Nescopeck Boro",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Nescopeck Township",
+      "map_id": "420791750",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "Vivian Kreidler-Licina"
+        },
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "Robert J Licina Jr"
+        }
+      ]
+    },
+    {
+      "name": "New Columbus Boro",
+      "map_id": "420791760",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Newport Township Ward 01",
+      "map_id": "420791782",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Newport Township Ward 02",
+      "map_id": "420791786",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "TJ Fitzgerald"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Nuangola Boro",
+      "map_id": "420791830",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Penn Lake Park Boro",
+      "map_id": "420791840",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "Paul P Day"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Pittston City Ward 01",
+      "map_id": "420791852",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "Steven Smith"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Pittston City Ward 02",
+      "map_id": "420791862",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "John Lombardo"
+        },
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "Art Bobbouine"
+        }
+      ]
+    },
+    {
+      "name": "Pittston City Ward 03",
+      "map_id": "420791876",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "Joseph R Corcoran"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Pittston City Ward 04",
+      "map_id": "420791886",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Pittston Township 01",
+      "map_id": "420791995",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "James J Marotto"
+        },
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "Melanie Yozwiak"
+        }
+      ]
+    },
+    {
+      "name": "Pittston Township 02",
+      "map_id": "420792005",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "Tommy Hennigan"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Plains Township Ward 01",
+      "map_id": "420792025",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "Matt Mitchell"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Plains Township Ward 02",
+      "map_id": "420792035",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "Joseph D Granteed"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Plains Township Ward 03",
+      "map_id": "420792045",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "Donna M Walling"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Plains Township Ward 04",
+      "map_id": "420792055",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Plains Township Ward 05",
+      "map_id": "420792065",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "Natalia R Smith"
+        },
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "Damian Jeffrey Michael Smith"
+        }
+      ]
+    },
+    {
+      "name": "Plymouth Boro Ward 01",
+      "map_id": "420792142",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Plymouth Boro Ward 02",
+      "map_id": "420792156",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Plymouth Boro Ward 03",
+      "map_id": "420792166",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Plymouth Township",
+      "map_id": "420792122",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "Frank Handley"
+        },
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "Kathleen Handley"
+        }
+      ]
+    },
+    {
+      "name": "Pringle Boro",
+      "map_id": "420792275",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Rice Township Dist 01",
+      "map_id": "420792292",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "Michele Kollar"
+        },
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "David J Kollar"
+        }
+      ]
+    },
+    {
+      "name": "Rice Township Dist 02",
+      "map_id": "420792294",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Ross Township",
+      "map_id": "420792300",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "Mark Stransky"
+        },
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "Diane P Racemus"
+        }
+      ]
+    },
+    {
+      "name": "Salem Township Dist 01",
+      "map_id": "420792315",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "Maureen T Kishbaugh"
+        },
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "Stanley E Edwards Jr"
+        }
+      ]
+    },
+    {
+      "name": "Salem Township Dist 02",
+      "map_id": "420792325",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Shickshinny Boro",
+      "map_id": "420792345",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Slocum Township",
+      "map_id": "420792380",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "Norbert Dotzel Jr"
+        },
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "Charles R Herring"
+        }
+      ]
+    },
+    {
+      "name": "Sugar Notch Boro",
+      "map_id": "420792390",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Sugarloaf Township Dist 01",
+      "map_id": "420792402",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "Kimberly Platek"
+        },
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "Joseph A Disabella Sr"
+        }
+      ]
+    },
+    {
+      "name": "Sugarloaf Township Dist 02",
+      "map_id": "420792404",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "Robert Schnee"
+        },
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "Timothy McCormack"
+        }
+      ]
+    },
+    {
+      "name": "Sugarloaf Township Dist 03",
+      "map_id": "420792406",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "Gary J Busch"
+        },
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "Leann K Busch"
+        }
+      ]
+    },
+    {
+      "name": "Swoyersville Boro Ward 01",
+      "map_id": "420792425",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "Gregory Griffin"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Swoyersville Boro Ward 02",
+      "map_id": "420792445",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "Mary Sapack"
+        },
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "David Palovchak"
+        }
+      ]
+    },
+    {
+      "name": "Swoyersville Boro Ward 03",
+      "map_id": "420792460",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "Desiree C Edwards"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Union Township",
+      "map_id": "420792470",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Warrior Run Boro",
+      "map_id": "420792480",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "West Hazleton Boro Ward 01",
+      "map_id": "420792478",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "West Hazleton Boro Ward 02",
+      "map_id": "420792498",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "West Pittston Boro Ward 01",
+      "map_id": "420792540",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "Joseph C Valenti"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "West Pittston Boro Ward 02",
+      "map_id": "420792555",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "Ellen A Riddle"
+        },
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "Toni Valenti"
+        }
+      ]
+    },
+    {
+      "name": "West Pittston Boro Ward 03",
+      "map_id": "420792565",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "T Lynette Villano"
+        },
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "Leonard Pribula"
+        }
+      ]
+    },
+    {
+      "name": "West Wyoming Boro Ward 01",
+      "map_id": "420792595",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "Darlene Gubino"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "West Wyoming Boro Ward 02",
+      "map_id": "420792600",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "Richard Holzmann"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "White Haven Boro",
+      "map_id": "420792620",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Wilkes-Barre City Ward 01",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "Marie V Katsock"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Wilkes-Barre City Ward 02",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "Linda J Urban"
+        },
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "Sandra Miller"
+        }
+      ]
+    },
+    {
+      "name": "Wilkes-Barre City Ward 03",
+      "map_id": "420792685",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "Christopher Macking"
+        },
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "Racheal Macking"
+        }
+      ]
+    },
+    {
+      "name": "Wilkes-Barre City Ward 04",
+      "map_id": "420792700",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "Jerry Ryan"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Wilkes-Barre City Ward 05",
+      "map_id": "420792715",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "Alex S Partika"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Wilkes-Barre City Ward 06",
+      "map_id": "420792725",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Wilkes-Barre City Ward 07",
+      "map_id": "420792745",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "Martin L Dartoe"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Wilkes-Barre City Ward 08",
+      "map_id": "420792755",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Wilkes-Barre City Ward 09",
+      "map_id": "420792765",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "Gregory S Wolovich Sr"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Wilkes-Barre City Ward 10",
+      "map_id": "420792787",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Wilkes-Barre City Ward 11",
+      "map_id": "420792805",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "Peter Troyan"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Wilkes-Barre City Ward 12",
+      "map_id": "420792815",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Wilkes-Barre City Ward 13",
+      "map_id": "420792845",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "Tony Brooks"
+        },
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "Ian Cedric Kennedy"
+        }
+      ]
+    },
+    {
+      "name": "Wilkes-Barre City Ward 14",
+      "map_id": "420792885",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Wilkes-Barre City Ward 15",
+      "map_id": "420792935",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "Joseph M Jacobs"
+        },
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "Paul DeFabo"
+        }
+      ]
+    },
+    {
+      "name": "Wilkes-Barre City Ward 16",
+      "map_id": "420792985",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Wilkes-Barre City Ward 17",
+      "map_id": "420793015",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Wilkes-Barre City Ward 18",
+      "map_id": "420793020",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "David Garrity"
+        },
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "Susan G Bartholomew Palmer"
+        }
+      ]
+    },
+    {
+      "name": "Wilkes-Barre City Ward 19",
+      "map_id": "420793045",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "Linda Joseph"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Wilkes-Barre City Ward 20",
+      "map_id": "420793050",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "Harry L Cropp III"
+        },
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "Ryan F Cropp"
+        }
+      ]
+    },
+    {
+      "name": "Wilkes-Barre Township Ward 01",
+      "map_id": "420793075",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "Gary J Polakoski",
+          "source_url": "https://www.luzernecounty.org/DocumentCenter/View/43924/2024-Primary-Election-Results",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "Robert J Katarsky",
+          "source_url": "https://www.luzernecounty.org/DocumentCenter/View/43924/2024-Primary-Election-Results",
+          "source_checked_at": "2026-11-28"
+        }
+      ]
+    },
+    {
+      "name": "Wilkes-Barre Township Ward 02",
+      "map_id": "420792655",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "Billy Pickett",
+          "source_url": "https://www.luzernecounty.org/DocumentCenter/View/43924/2024-Primary-Election-Results",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "Billie C Fink Jr",
+          "source_url": "https://www.luzernecounty.org/DocumentCenter/View/43924/2024-Primary-Election-Results",
+          "source_checked_at": "2026-11-28"
+        }
+      ]
+    },
+    {
+      "name": "Wright Township Dist 01",
+      "map_id": "420793122",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "John A Monfiletto"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Wright Township Dist 02",
+      "map_id": "420793126",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "John Kowalski II"
+        },
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "Anna M Bibla"
+        }
+      ]
+    },
+    {
+      "name": "Wright Township Dist 03",
+      "map_id": "420793132",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "Richard Soto"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Wright Township Dist 04",
+      "map_id": "420793136",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Wyoming Boro Ward 01",
+      "map_id": "420793140",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Wyoming Boro Ward 02",
+      "map_id": "420793150",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Wyoming Boro Ward 03",
+      "map_id": "420793160",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "Tamara Holena"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Yatesville Boro",
+      "map_id": "420793170",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    }
+  ],
+  "totals": {
+    "precincts": 186,
+    "seats": 372,
+    "filled": 186,
+    "empty": 0,
+    "empty_no_filer": 0,
+    "unknown": 186
+  },
+  "notes": "Luzerne County Republicans elect county committee in presidential-year primaries: the 2026 primary results contain Democratic committeeman and committeewoman contests but no Republican county committee contests, so the latest evidence is the April 23, 2024 primary, more than two years old. Each of 186 precincts has one 'Member of the Republican County Committee' contest with Vote For 2 (counties.geojson lists 183 precincts). Status rules: filed candidate ranked inside the top two among filed candidates and named write-ins, with votes = filled (unknown on a cutoff tie or if unresolved write-ins exceeded that candidate); seats won by named write-ins are unknown because acceptance was not verified; open seats are unknown when write-in votes were cast and empty when none were. Vacancies filled or opened since 2024 are not reflected. The county results document does not say 'official' in its text; it was posted in the county's archive after certification. The county archive was rechecked 2026-11-28 and has no 2024 Republican county committee winner or acceptance list. Holder names come from the official results export: on each seat already counted as filled, the winning ballot candidate as printed (named write-ins are never used). Six previously unnamed filled ballot winners in Laflin, Luzerne Borough and Wilkes-Barre Township Wards 01–02 are named from the county-posted 2024 results report. This source does not verify current occupancy."
+}

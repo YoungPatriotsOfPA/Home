@@ -1,0 +1,307 @@
+{
+  "county": "Pierce County",
+  "checked_at": "2026-11-28",
+  "method": "seat_allocation",
+  "election": "2026 Wisconsin county party committee cycle; membership unverified",
+  "as_of": "2026-07-01",
+  "sources": [
+    {
+      "url": "https://docs.legis.wisconsin.gov/statutes/statutes/8/17",
+      "title": "Wisconsin Statutes § 8.17(1)(b), (5): one party representative per statutory election district",
+      "type": "rules",
+      "as_of": "2026-11-28"
+    },
+    {
+      "url": "https://docs.legis.wisconsin.gov/statutes/statutes/990/01/29",
+      "title": "Wisconsin Statutes § 990.01(29): population means the latest federal regular or special census",
+      "type": "rules",
+      "as_of": "2026-11-28"
+    },
+    {
+      "url": "https://doa.wi.gov/DIR/Final_Ests_MCD_2026.xlsx",
+      "title": "Wisconsin Department of Administration official 2026 minor civil divisions, with 2020 Census populations",
+      "type": "district_allocation",
+      "as_of": "2026-11-28",
+      "sha256": "9ca8d6282e927708f5018412422729f465fb3d7d69ea9da45cc88ae725b5cbac"
+    },
+    {
+      "url": "https://services1.arcgis.com/FDsAtKBk8Hy4cAH0/ArcGIS/rest/services/WI_Municipal_Wards_January/FeatureServer/0",
+      "title": "Wisconsin Legislative Technology Services Bureau January 2026 municipal wards, county-clerk submissions",
+      "type": "district_allocation",
+      "as_of": "2026-11-28",
+      "sha256": "0945f71f4c23839c18064a72bb370f8115fe9f51f5707f76fea6ce5010ab6395"
+    },
+    {
+      "url": "https://services1.arcgis.com/FDsAtKBk8Hy4cAH0/ArcGIS/rest/services/WI_Municipal_Wards_July/FeatureServer/0",
+      "title": "Wisconsin Legislative Technology Services Bureau July 2026 municipal wards, county-clerk submissions",
+      "type": "district_allocation",
+      "as_of": "2026-11-28",
+      "sha256": "b5d7826cf5bb8e83545c6d3d4c90d2b135dc0441f9d2ebcfaff06048caae3128"
+    },
+    {
+      "url": "https://rfcity.org/375/Elections",
+      "title": "City of River Falls 2026 elections page: current four aldermanic districts and ward groupings",
+      "type": "district_allocation",
+      "as_of": "2026-11-28"
+    },
+    {
+      "url": "https://www.rfcity.org/AgendaCenter/ViewFile/Agenda/_10262021-1089",
+      "title": "River Falls adopted ward and aldermanic district resolution: District 1 wards in St. Croix County; Districts 2-4 wards in Pierce County",
+      "type": "district_allocation",
+      "as_of": "2021-10-12"
+    }
+  ],
+  "precincts": [
+    {
+      "name": "Town of Clifton",
+      "seats": [
+        {
+          "seat": "Election-district committeeman or committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Town of Diamond Bluff",
+      "seats": [
+        {
+          "seat": "Election-district committeeman or committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Town of Ellsworth",
+      "seats": [
+        {
+          "seat": "Election-district committeeman or committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Town of El Paso",
+      "seats": [
+        {
+          "seat": "Election-district committeeman or committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Town of Gilman",
+      "seats": [
+        {
+          "seat": "Election-district committeeman or committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Town of Hartland",
+      "seats": [
+        {
+          "seat": "Election-district committeeman or committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Town of Isabelle",
+      "seats": [
+        {
+          "seat": "Election-district committeeman or committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Town of Maiden Rock",
+      "seats": [
+        {
+          "seat": "Election-district committeeman or committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Town of Martell",
+      "seats": [
+        {
+          "seat": "Election-district committeeman or committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Town of Oak Grove",
+      "seats": [
+        {
+          "seat": "Election-district committeeman or committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Town of River Falls",
+      "seats": [
+        {
+          "seat": "Election-district committeeman or committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Town of Rock Elm",
+      "seats": [
+        {
+          "seat": "Election-district committeeman or committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Town of Salem",
+      "seats": [
+        {
+          "seat": "Election-district committeeman or committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Town of Spring Lake",
+      "seats": [
+        {
+          "seat": "Election-district committeeman or committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Town of Trenton",
+      "seats": [
+        {
+          "seat": "Election-district committeeman or committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Town of Trimbelle",
+      "seats": [
+        {
+          "seat": "Election-district committeeman or committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Town of Union",
+      "seats": [
+        {
+          "seat": "Election-district committeeman or committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Village of Bay City",
+      "seats": [
+        {
+          "seat": "Election-district committeeman or committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Village of Ellsworth",
+      "seats": [
+        {
+          "seat": "Election-district committeeman or committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Village of Elmwood",
+      "seats": [
+        {
+          "seat": "Election-district committeeman or committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Village of Maiden Rock",
+      "seats": [
+        {
+          "seat": "Election-district committeeman or committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Village of Plum City",
+      "seats": [
+        {
+          "seat": "Election-district committeeman or committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "City of Prescott",
+      "seats": [
+        {
+          "seat": "Election-district committeeman or committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "City of River Falls Aldermanic District 2",
+      "seats": [
+        {
+          "seat": "Election-district committeeman or committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "City of River Falls Aldermanic District 3",
+      "seats": [
+        {
+          "seat": "Election-district committeeman or committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "City of River Falls Aldermanic District 4",
+      "seats": [
+        {
+          "seat": "Election-district committeeman or committeewoman",
+          "status": "unknown"
+        }
+      ]
+    }
+  ],
+  "totals": {
+    "precincts": 26,
+    "seats": 26,
+    "filled": 0,
+    "empty": 0,
+    "empty_no_filer": 0,
+    "unknown": 26
+  },
+  "coverage": "partial",
+  "coverage_note": "Lower bound: 26 Pierce County statutory districts are verified. This includes River Falls Aldermanic Districts 2, 3, and 4, wholly in Pierce County; its District 1 is in St. Croix County. The cross-county Village of Spring Valley remains unresolved. All member occupancy and vacancies are unverified.",
+  "notes": "Wis. Stat. § 8.17(1)(b) assigns one party committeeperson per statutory election district. The 2026 DOA municipality table and January/July LTSB ward snapshots were checked together. This partial record excludes every municipality marked as crossing a county line, any municipality unmatched in either ward snapshot, and towns/villages over 7,500 people whose combined-ward districts were not independently established. Cities over 7,500 are included only when their aldermanic district sets agree in both snapshots. The listed positions are a lower bound, not a countywide capacity or vacancy count. The City of River Falls adopted resolution assigns its aldermanic District 1 wards to St. Croix County and Districts 2-4 wards to Pierce County. Its current election page confirms all four districts, including Ward 19 in District 3. January and July 2026 LTSB snapshots show aldermanic IDs 02, 03 and 04 only in Pierce County. Those three district seats are included as unknown; the city is not counted as one citywide seat. Village of Spring Valley still crosses three counties, and the county committee assignment of its one statutory district seat is unverified.",
+  "omitted_municipalities": [
+    {
+      "municipality": "V Spring Valley",
+      "reason": "crosses a county line"
+    }
+  ]
+}

@@ -1,0 +1,2288 @@
+{
+  "county": "Beaver",
+  "checked_at": "2026-11-28",
+  "method": "election_results",
+  "election": "April 23, 2024 General Primary",
+  "as_of": "2024-05-09",
+  "sources": [
+    {
+      "url": "https://www.beavercountypa.gov/getmedia/2145b2e1-e2ae-4e76-a59e-7d5ceb30769d/April-2024-Summary-Report.pdf",
+      "title": "2024 General Primary Summary Results Report, Official Results including write-in votes (Beaver County Bureau of Elections, Electionware, generated 05/09/2024)",
+      "type": "results",
+      "as_of": "2024-05-09"
+    },
+    {
+      "url": "https://beavercountypa.gov/getmedia/e72824a5-d3a3-4ef7-ab27-43b3e8106f5c/2026-General-Primary-Beaver-County-Precinct-Report-Upload6_Certified.pdf",
+      "title": "2026 General Primary certified precinct report (checked: contains no Republican county committee contests)",
+      "type": "results",
+      "as_of": "2026-06-03",
+      "sha256": "6c6424da281de2bc12521ac6a158dbe9e5107d328320cd96c31c9a167d0ddc6e"
+    },
+    {
+      "url": "https://www.beavercountypa.gov/getmedia/2145b2e1-e2ae-4e76-a59e-7d5ceb30769d/April-2024-Summary-Report.pdf",
+      "title": "Official results export, used for holder names (results.pdf, generated 2024-05-09)",
+      "type": "results",
+      "as_of": "2024-05-09",
+      "sha256": "b684cc25b1728e4f5355f307e39fb78325f14e07c6aebcf1f1a860fc37817dbe"
+    }
+  ],
+  "precincts": [
+    {
+      "name": "ALIQUIPPA 1",
+      "map_id": "420070005",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "ALIQUIPPA 2",
+      "map_id": "420070015",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "ALIQUIPPA 3",
+      "map_id": "420070026",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "empty"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "empty"
+        }
+      ]
+    },
+    {
+      "name": "ALIQUIPPA 4",
+      "map_id": "420070036",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "ALIQUIPPA 5",
+      "map_id": "420070045",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "empty"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "empty"
+        }
+      ]
+    },
+    {
+      "name": "ALIQUIPPA 6",
+      "map_id": "420070055",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "ALIQUIPPA 7",
+      "map_id": "420070065",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "ALIQUIPPA 8",
+      "map_id": "420070075",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "ALIQUIPPA 9",
+      "map_id": "420070095",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "empty"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "empty"
+        }
+      ]
+    },
+    {
+      "name": "AMBRIDGE BORO 1",
+      "map_id": "420070155",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "AMBRIDGE BORO 2",
+      "map_id": "420070165",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "empty"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "empty"
+        }
+      ]
+    },
+    {
+      "name": "AMBRIDGE BORO 3",
+      "map_id": "420070175",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "AMBRIDGE BORO 4",
+      "map_id": "420070185",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "AMBRIDGE BORO 5",
+      "map_id": "420070195",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "BADEN BORO 1",
+      "map_id": "420070250",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "BADEN BORO 2",
+      "map_id": "420070265",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "filled",
+          "holder": "MICHAEL J GALLAGHER"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "filled",
+          "holder": "REBECCA GALLAGHER"
+        }
+      ]
+    },
+    {
+      "name": "BADEN BORO 3",
+      "map_id": "420070275",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "BEAVER BORO 1",
+      "map_id": "420070290",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "BEAVER BORO 2",
+      "map_id": "420070300",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "BEAVER BORO 3",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "BEAVER FALLS 1",
+      "map_id": "420070325",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "empty"
+        }
+      ]
+    },
+    {
+      "name": "BEAVER FALLS 2",
+      "map_id": "420070335",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "BEAVER FALLS 3",
+      "map_id": "420070345",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "empty"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "empty"
+        }
+      ]
+    },
+    {
+      "name": "BEAVER FALLS 4",
+      "map_id": "420070355",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "BEAVER FALLS 5",
+      "map_id": "420070365",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "BEAVER FALLS 6",
+      "map_id": "420070375",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "BIG BEAVER BORO",
+      "map_id": "420070405",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "VANPORT TWP",
+      "map_id": "420071535",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "filled",
+          "holder": "REGIS A COLLINS"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "BRIDGEWATER BORO",
+      "map_id": "420070420",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "filled",
+          "holder": "CRAIG R HOLDREN"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "filled",
+          "holder": "PENNY MORROW HOLDREN"
+        }
+      ]
+    },
+    {
+      "name": "BRIGHTON TWP 1",
+      "map_id": "420070435",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "BRIGHTON TWP 2",
+      "map_id": "420070440",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "BRIGHTON TWP 3",
+      "map_id": "420070450",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "BRIGHTON TWP 4",
+      "map_id": "420070460",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "filled",
+          "holder": "ANITA ALBERTI"
+        }
+      ]
+    },
+    {
+      "name": "BRIGHTON TWP 5",
+      "map_id": "420070465",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "CENTER TWP 1",
+      "map_id": "420070490",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "CENTER TWP 2",
+      "map_id": "420070500",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "CENTER TWP 3",
+      "map_id": "420070510",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "CENTER TWP 4",
+      "map_id": "420070520",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "CENTER TWP 5",
+      "map_id": "420070530",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "CENTER TWP 6",
+      "map_id": "420070540",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "CENTER TWP 7",
+      "map_id": "420070550",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "filled",
+          "holder": "AMY VORDERBRUEGGEN"
+        }
+      ]
+    },
+    {
+      "name": "CENTER TWP 8",
+      "map_id": "420070560",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "CHIPPEWA TWP 1",
+      "map_id": "420070570",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "CHIPPEWA TWP 2",
+      "map_id": "420070580",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "CHIPPEWA TWP 3",
+      "map_id": "420070590",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "CHIPPEWA TWP 4",
+      "map_id": "420070600",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "CONWAY BORO 1",
+      "map_id": "420070610",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "CONWAY BORO 2",
+      "map_id": "420070620",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "DARLINGTON BORO",
+      "map_id": "420070640",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "empty"
+        }
+      ]
+    },
+    {
+      "name": "DARLINGTON TWP",
+      "map_id": "420070630",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "filled",
+          "holder": "DAVE ANDERSON"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "DAUGHERTY TWP 1",
+      "map_id": "420070650",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "DAUGHERTY TWP 2",
+      "map_id": "420070660",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "EAST ROCHESTER BORO",
+      "map_id": "420070670",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "EASTVALE BORO",
+      "map_id": "420070680",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "ECONOMY BORO 1",
+      "map_id": "420070695",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "filled",
+          "holder": "Barb Harris",
+          "source_url": "https://www.beavercountypa.gov/getmedia/2145b2e1-e2ae-4e76-a59e-7d5ceb30769d/April-2024-Summary-Report.pdf",
+          "source_checked_at": "2026-11-28"
+        }
+      ]
+    },
+    {
+      "name": "ECONOMY BORO 2",
+      "map_id": "420070705",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "filled",
+          "holder": "TONI SHUPPE"
+        }
+      ]
+    },
+    {
+      "name": "ECONOMY BORO 3",
+      "map_id": "420070710",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "ECONOMY BORO 4",
+      "map_id": "420070720",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "ECONOMY BORO 5",
+      "map_id": "420070735",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "FALLSTON BORO",
+      "map_id": "420070750",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "empty"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "empty"
+        }
+      ]
+    },
+    {
+      "name": "FRANKFORT SPRINGS BORO",
+      "map_id": "420070760",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "empty"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "empty"
+        }
+      ]
+    },
+    {
+      "name": "FRANKLIN TWP 1",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "FRANKLIN TWP 2",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "FREEDOM BORO",
+      "map_id": "420070808",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "GEORGETOWN BORO",
+      "map_id": "420070820",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "empty"
+        }
+      ]
+    },
+    {
+      "name": "GLASGOW BORO",
+      "map_id": "420070830",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "empty"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "empty"
+        }
+      ]
+    },
+    {
+      "name": "GREENE TWP",
+      "map_id": "420070840",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "filled",
+          "holder": "CARMEN D SPARA"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "HANOVER TWP 1",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "HANOVER TWP 2",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "HARMONY TWP 1",
+      "map_id": "420070875",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "filled",
+          "holder": "MARY CHRISTINE WHIPPLE"
+        }
+      ]
+    },
+    {
+      "name": "HARMONY TWP 2",
+      "map_id": "420070885",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "filled",
+          "holder": "FABIOLA GERGERICH"
+        }
+      ]
+    },
+    {
+      "name": "HARMONY TWP 3",
+      "map_id": "420070905",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "HOMEWOOD BORO",
+      "map_id": "420070920",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "empty"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "empty"
+        }
+      ]
+    },
+    {
+      "name": "HOOKSTOWN BORO",
+      "map_id": "420070930",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "empty"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "empty"
+        }
+      ]
+    },
+    {
+      "name": "HOPEWELL TWP 1",
+      "map_id": "420070940",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "HOPEWELL TWP 2",
+      "map_id": "420070950",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "HOPEWELL TWP 3",
+      "map_id": "420070960",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "HOPEWELL TWP 4",
+      "map_id": "420070975",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "HOPEWELL TWP 5",
+      "map_id": "420070985",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "HOPEWELL TWP 6",
+      "map_id": "420070995",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "HOPEWELL TWP 7",
+      "map_id": "420071005",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "HOPEWELL TWP 8",
+      "map_id": "420071015",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "HOPEWELL TWP 9",
+      "map_id": "420071025",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "INDEPENDENCE TWP",
+      "map_id": "420071040",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "INDUSTRY BORO",
+      "map_id": "420071055",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "filled",
+          "holder": "JOHN ANTHONY FANTONE"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "filled",
+          "holder": "DEBRA LEE FANTONE"
+        }
+      ]
+    },
+    {
+      "name": "KOPPEL BORO",
+      "map_id": "420071070",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "MARION TWP",
+      "map_id": "420071080",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "filled",
+          "holder": "DAVID BARENSFELD"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "MIDLAND BORO 1",
+      "map_id": "420071095",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "MIDLAND BORO 2",
+      "map_id": "420071115",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "MIDLAND BORO 3",
+      "map_id": "420071125",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "MONACA BORO 1",
+      "map_id": "420071148",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "MONACA BORO 2",
+      "map_id": "420071165",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "MONACA BORO 3",
+      "map_id": "420071175",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "MONACA BORO 4",
+      "map_id": "420071185",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "MONACA BORO 5",
+      "map_id": "420071195",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "NEW BRIGHTON BORO 1",
+      "map_id": "420071200",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "NEW BRIGHTON BORO 2",
+      "map_id": "420071210",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "NEW BRIGHTON BORO 3",
+      "map_id": "420071220",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "NEW BRIGHTON BORO 4",
+      "map_id": "420071230",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "NEW BRIGHTON BORO 5",
+      "map_id": "420071240",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "NEW GALILEE BORO",
+      "map_id": "420071250",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "NEW SEWICKLEY TWP 1",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "filled",
+          "holder": "BARBARA BLAKE"
+        }
+      ]
+    },
+    {
+      "name": "NEW SEWICKLEY TWP 2",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "NEW SEWICKLEY TWP 3",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "NORTH SEWICKLEY TWP 1",
+      "map_id": "420071290",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "empty"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "empty"
+        }
+      ]
+    },
+    {
+      "name": "NORTH SEWICKLEY TWP 2",
+      "map_id": "420071300",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "NORTH SEWICKLEY TWP 3",
+      "map_id": "420071310",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "NORTH SEWICKLEY TWP 4",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "empty"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "NORTH SEWICKLEY TWP 5",
+      "map_id": "420071330",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "OHIOVILLE BORO 1",
+      "map_id": "420071340",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "OHIOVILLE BORO 2",
+      "map_id": "420071350",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "PATTERSON HEIGHTS BORO",
+      "map_id": "420071380",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "PATTERSON TWP 1",
+      "map_id": "420071360",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "PATTERSON TWP 2",
+      "map_id": "420071370",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "POTTER TWP",
+      "map_id": "420071390",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "PULASKI TWP",
+      "map_id": "420071400",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "RACCOON TWP 1",
+      "map_id": "420071410",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "filled",
+          "holder": "MARTIN E PLUTKO"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "RACCOON TWP 2",
+      "map_id": "420071420",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "ROCHESTER BORO 1",
+      "map_id": "420071460",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "ROCHESTER BORO 2",
+      "map_id": "420071470",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "empty"
+        }
+      ]
+    },
+    {
+      "name": "ROCHESTER BORO 3",
+      "map_id": "420071480",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "ROCHESTER BORO 4",
+      "map_id": "420071490",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "ROCHESTER TWP 1",
+      "map_id": "420071430",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "ROCHESTER TWP 2",
+      "map_id": "420071445",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "SHIPPINGPORT BORO",
+      "map_id": "420071500",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "SOUTH BEAVER TWP",
+      "map_id": "420071510",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "SOUTH HEIGHTS BORO",
+      "map_id": "420071520",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "WEST MAYFIELD BORO",
+      "map_id": "420071550",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "WHITE TWP",
+      "map_id": "420071560",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "At-Large — Beaver Borough",
+      "source_url": "https://www.beavercountypa.gov/getmedia/2145b2e1-e2ae-4e76-a59e-7d5ceb30769d/April-2024-Summary-Report.pdf",
+      "seats": [
+        {
+          "seat": "At-Large Member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "At-Large Member 2",
+          "status": "unknown"
+        },
+        {
+          "seat": "At-Large Member 3",
+          "status": "unknown"
+        }
+      ],
+      "unit_type": "at_large"
+    },
+    {
+      "name": "At-Large — Big Beaver Borough",
+      "source_url": "https://www.beavercountypa.gov/getmedia/2145b2e1-e2ae-4e76-a59e-7d5ceb30769d/April-2024-Summary-Report.pdf",
+      "seats": [
+        {
+          "seat": "At-Large Member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "At-Large Member 2",
+          "status": "unknown"
+        }
+      ],
+      "unit_type": "at_large"
+    },
+    {
+      "name": "At-Large — Center Twp.",
+      "source_url": "https://www.beavercountypa.gov/getmedia/2145b2e1-e2ae-4e76-a59e-7d5ceb30769d/April-2024-Summary-Report.pdf",
+      "seats": [
+        {
+          "seat": "At-Large Member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "At-Large Member 2",
+          "status": "unknown"
+        },
+        {
+          "seat": "At-Large Member 3",
+          "status": "unknown"
+        }
+      ],
+      "unit_type": "at_large"
+    },
+    {
+      "name": "At-Large — Brighton Twp. Brighton",
+      "source_url": "https://www.beavercountypa.gov/getmedia/2145b2e1-e2ae-4e76-a59e-7d5ceb30769d/April-2024-Summary-Report.pdf",
+      "seats": [
+        {
+          "seat": "At-Large Member 1",
+          "status": "filled",
+          "holder": "RICHARD A FALTENOVICH",
+          "source_url": "https://www.beavercountypa.gov/getmedia/2145b2e1-e2ae-4e76-a59e-7d5ceb30769d/April-2024-Summary-Report.pdf",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "At-Large Member 2",
+          "status": "unknown"
+        },
+        {
+          "seat": "At-Large Member 3",
+          "status": "unknown"
+        },
+        {
+          "seat": "At-Large Member 4",
+          "status": "unknown"
+        },
+        {
+          "seat": "At-Large Member 5",
+          "status": "unknown"
+        },
+        {
+          "seat": "At-Large Member 6",
+          "status": "unknown"
+        }
+      ],
+      "unit_type": "at_large"
+    },
+    {
+      "name": "At-Large — Chippewa Twp.",
+      "source_url": "https://www.beavercountypa.gov/getmedia/2145b2e1-e2ae-4e76-a59e-7d5ceb30769d/April-2024-Summary-Report.pdf",
+      "seats": [
+        {
+          "seat": "At-Large Member 1",
+          "status": "filled",
+          "holder": "DAVID J LOZIER",
+          "source_url": "https://www.beavercountypa.gov/getmedia/2145b2e1-e2ae-4e76-a59e-7d5ceb30769d/April-2024-Summary-Report.pdf",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "At-Large Member 2",
+          "status": "filled",
+          "holder": "JOHN HUPP",
+          "source_url": "https://www.beavercountypa.gov/getmedia/2145b2e1-e2ae-4e76-a59e-7d5ceb30769d/April-2024-Summary-Report.pdf",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "At-Large Member 3",
+          "status": "filled",
+          "holder": "PAMELA HUPP",
+          "source_url": "https://www.beavercountypa.gov/getmedia/2145b2e1-e2ae-4e76-a59e-7d5ceb30769d/April-2024-Summary-Report.pdf",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "At-Large Member 4",
+          "status": "unknown"
+        },
+        {
+          "seat": "At-Large Member 5",
+          "status": "unknown"
+        },
+        {
+          "seat": "At-Large Member 6",
+          "status": "unknown"
+        },
+        {
+          "seat": "At-Large Member 7",
+          "status": "unknown"
+        },
+        {
+          "seat": "At-Large Member 8",
+          "status": "unknown"
+        }
+      ],
+      "unit_type": "at_large"
+    },
+    {
+      "name": "At-Large — Darlington Twp.",
+      "source_url": "https://www.beavercountypa.gov/getmedia/2145b2e1-e2ae-4e76-a59e-7d5ceb30769d/April-2024-Summary-Report.pdf",
+      "seats": [
+        {
+          "seat": "At-Large Member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "At-Large Member 2",
+          "status": "unknown"
+        }
+      ],
+      "unit_type": "at_large"
+    },
+    {
+      "name": "At-Large — Daugherty Twp. Daughterty",
+      "source_url": "https://www.beavercountypa.gov/getmedia/2145b2e1-e2ae-4e76-a59e-7d5ceb30769d/April-2024-Summary-Report.pdf",
+      "seats": [
+        {
+          "seat": "At-Large Member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "At-Large Member 2",
+          "status": "unknown"
+        }
+      ],
+      "unit_type": "at_large"
+    },
+    {
+      "name": "At-Large — Economy Borough",
+      "source_url": "https://www.beavercountypa.gov/getmedia/2145b2e1-e2ae-4e76-a59e-7d5ceb30769d/April-2024-Summary-Report.pdf",
+      "seats": [
+        {
+          "seat": "At-Large Member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "At-Large Member 2",
+          "status": "unknown"
+        },
+        {
+          "seat": "At-Large Member 3",
+          "status": "unknown"
+        },
+        {
+          "seat": "At-Large Member 4",
+          "status": "unknown"
+        },
+        {
+          "seat": "At-Large Member 5",
+          "status": "unknown"
+        },
+        {
+          "seat": "At-Large Member 6",
+          "status": "unknown"
+        },
+        {
+          "seat": "At-Large Member 7",
+          "status": "unknown"
+        }
+      ],
+      "unit_type": "at_large"
+    },
+    {
+      "name": "At-Large — Franklin Twp.",
+      "source_url": "https://www.beavercountypa.gov/getmedia/2145b2e1-e2ae-4e76-a59e-7d5ceb30769d/April-2024-Summary-Report.pdf",
+      "seats": [
+        {
+          "seat": "At-Large Member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "At-Large Member 2",
+          "status": "unknown"
+        },
+        {
+          "seat": "At-Large Member 3",
+          "status": "unknown"
+        },
+        {
+          "seat": "At-Large Member 4",
+          "status": "unknown"
+        }
+      ],
+      "unit_type": "at_large"
+    },
+    {
+      "name": "At-Large — Greene Twp.",
+      "source_url": "https://www.beavercountypa.gov/getmedia/2145b2e1-e2ae-4e76-a59e-7d5ceb30769d/April-2024-Summary-Report.pdf",
+      "seats": [
+        {
+          "seat": "At-Large Member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "At-Large Member 2",
+          "status": "unknown"
+        },
+        {
+          "seat": "At-Large Member 3",
+          "status": "unknown"
+        }
+      ],
+      "unit_type": "at_large"
+    },
+    {
+      "name": "At-Large — Hanover Twp.",
+      "source_url": "https://www.beavercountypa.gov/getmedia/2145b2e1-e2ae-4e76-a59e-7d5ceb30769d/April-2024-Summary-Report.pdf",
+      "seats": [
+        {
+          "seat": "At-Large Member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "At-Large Member 2",
+          "status": "unknown"
+        },
+        {
+          "seat": "At-Large Member 3",
+          "status": "unknown"
+        }
+      ],
+      "unit_type": "at_large"
+    },
+    {
+      "name": "At-Large — Hopewell Twp.",
+      "source_url": "https://www.beavercountypa.gov/getmedia/2145b2e1-e2ae-4e76-a59e-7d5ceb30769d/April-2024-Summary-Report.pdf",
+      "seats": [
+        {
+          "seat": "At-Large Member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "At-Large Member 2",
+          "status": "unknown"
+        }
+      ],
+      "unit_type": "at_large"
+    },
+    {
+      "name": "At-Large — Independence Twp.",
+      "source_url": "https://www.beavercountypa.gov/getmedia/2145b2e1-e2ae-4e76-a59e-7d5ceb30769d/April-2024-Summary-Report.pdf",
+      "seats": [
+        {
+          "seat": "At-Large Member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "At-Large Member 2",
+          "status": "unknown"
+        },
+        {
+          "seat": "At-Large Member 3",
+          "status": "unknown"
+        }
+      ],
+      "unit_type": "at_large"
+    },
+    {
+      "name": "At-Large — Industry Borough Industry",
+      "source_url": "https://www.beavercountypa.gov/getmedia/2145b2e1-e2ae-4e76-a59e-7d5ceb30769d/April-2024-Summary-Report.pdf",
+      "seats": [
+        {
+          "seat": "At-Large Member 1",
+          "status": "unknown"
+        }
+      ],
+      "unit_type": "at_large"
+    },
+    {
+      "name": "At-Large — New Sewickley Twp.",
+      "source_url": "https://www.beavercountypa.gov/getmedia/2145b2e1-e2ae-4e76-a59e-7d5ceb30769d/April-2024-Summary-Report.pdf",
+      "seats": [
+        {
+          "seat": "At-Large Member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "At-Large Member 2",
+          "status": "unknown"
+        },
+        {
+          "seat": "At-Large Member 3",
+          "status": "unknown"
+        },
+        {
+          "seat": "At-Large Member 4",
+          "status": "unknown"
+        },
+        {
+          "seat": "At-Large Member 5",
+          "status": "unknown"
+        },
+        {
+          "seat": "At-Large Member 6",
+          "status": "unknown"
+        },
+        {
+          "seat": "At-Large Member 7",
+          "status": "unknown"
+        }
+      ],
+      "unit_type": "at_large"
+    },
+    {
+      "name": "At-Large — North Sewickley Twp.",
+      "source_url": "https://www.beavercountypa.gov/getmedia/2145b2e1-e2ae-4e76-a59e-7d5ceb30769d/April-2024-Summary-Report.pdf",
+      "seats": [
+        {
+          "seat": "At-Large Member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "At-Large Member 2",
+          "status": "unknown"
+        }
+      ],
+      "unit_type": "at_large"
+    },
+    {
+      "name": "At-Large — Ohioville Borough",
+      "source_url": "https://www.beavercountypa.gov/getmedia/2145b2e1-e2ae-4e76-a59e-7d5ceb30769d/April-2024-Summary-Report.pdf",
+      "seats": [
+        {
+          "seat": "At-Large Member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "At-Large Member 2",
+          "status": "unknown"
+        },
+        {
+          "seat": "At-Large Member 3",
+          "status": "unknown"
+        }
+      ],
+      "unit_type": "at_large"
+    },
+    {
+      "name": "At-Large — Patterson Twp.",
+      "source_url": "https://www.beavercountypa.gov/getmedia/2145b2e1-e2ae-4e76-a59e-7d5ceb30769d/April-2024-Summary-Report.pdf",
+      "seats": [
+        {
+          "seat": "At-Large Member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "At-Large Member 2",
+          "status": "unknown"
+        }
+      ],
+      "unit_type": "at_large"
+    },
+    {
+      "name": "At-Large — Raccoon Twp.",
+      "source_url": "https://www.beavercountypa.gov/getmedia/2145b2e1-e2ae-4e76-a59e-7d5ceb30769d/April-2024-Summary-Report.pdf",
+      "seats": [
+        {
+          "seat": "At-Large Member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "At-Large Member 2",
+          "status": "unknown"
+        }
+      ],
+      "unit_type": "at_large"
+    },
+    {
+      "name": "At-Large — South Beaver Twp.",
+      "source_url": "https://www.beavercountypa.gov/getmedia/2145b2e1-e2ae-4e76-a59e-7d5ceb30769d/April-2024-Summary-Report.pdf",
+      "seats": [
+        {
+          "seat": "At-Large Member 1",
+          "status": "filled",
+          "holder": "VIVIAN FUNKHOUSER",
+          "source_url": "https://www.beavercountypa.gov/getmedia/2145b2e1-e2ae-4e76-a59e-7d5ceb30769d/April-2024-Summary-Report.pdf",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "At-Large Member 2",
+          "status": "unknown"
+        },
+        {
+          "seat": "At-Large Member 3",
+          "status": "unknown"
+        },
+        {
+          "seat": "At-Large Member 4",
+          "status": "unknown"
+        }
+      ],
+      "unit_type": "at_large"
+    }
+  ],
+  "totals": {
+    "precincts": 129,
+    "seats": 327,
+    "filled": 23,
+    "empty": 27,
+    "empty_no_filer": 0,
+    "unknown": 277
+  },
+  "notes": "Beaver County Republicans elect county committee in presidential-year primaries; the certified May 19, 2026 primary report has Democratic committee contests but no Republican county committee contests, so the April 23, 2024 official results are the latest election evidence. Each of 129 precincts elects one Committeeman and one Committeewoman (vote for 1 each). 'filled' = a named ballot candidate received votes, or a named write-in candidate received more votes than all other write-ins combined in the official report; 'unknown' = no ballot candidate but unresolved write-in votes were cast (usually shown as 'Not Assigned'); 'empty' = no candidate and zero votes. Economy Boro 1 Committeewoman is counted as filled at the 2024 election source date: the official report credits Barb Harris with 34 write-in votes against 8 unassigned votes. The 2024 ballot also had 20 separate municipal 'Committee Member At-Large' contests electing 69 additional at-large positions; these are listed separately from precinct seats (5 named ballot winners, 64 unknown where write-in votes were cast). At-large positions have no single precinct map match. Appointments since May 2024 are not reflected; no public current roster was found. Holder names come from the official results export: on each seat already counted as filled, the winning ballot candidate as printed (the single decisive named write-in is explicitly identified and sourced)."
+}

@@ -1,0 +1,358 @@
+{
+  "county": "Rock County",
+  "checked_at": "2026-11-28",
+  "method": "seat_allocation",
+  "election": "2026 Wisconsin county party committee cycle; membership unverified",
+  "as_of": "2026-07-01",
+  "sources": [
+    {
+      "url": "https://docs.legis.wisconsin.gov/statutes/statutes/8/17",
+      "title": "Wisconsin Statutes § 8.17(1)(b), (5): one party representative per statutory election district",
+      "type": "rules",
+      "as_of": "2026-11-28"
+    },
+    {
+      "url": "https://docs.legis.wisconsin.gov/statutes/statutes/990/01/29",
+      "title": "Wisconsin Statutes § 990.01(29): population means the latest federal regular or special census",
+      "type": "rules",
+      "as_of": "2026-11-28"
+    },
+    {
+      "url": "https://doa.wi.gov/DIR/Final_Ests_MCD_2026.xlsx",
+      "title": "Wisconsin Department of Administration official 2026 minor civil divisions, with 2020 Census populations",
+      "type": "district_allocation",
+      "as_of": "2026-11-28",
+      "sha256": "9ca8d6282e927708f5018412422729f465fb3d7d69ea9da45cc88ae725b5cbac"
+    },
+    {
+      "url": "https://services1.arcgis.com/FDsAtKBk8Hy4cAH0/ArcGIS/rest/services/WI_Municipal_Wards_January/FeatureServer/0",
+      "title": "Wisconsin Legislative Technology Services Bureau January 2026 municipal wards, county-clerk submissions",
+      "type": "district_allocation",
+      "as_of": "2026-11-28",
+      "sha256": "0945f71f4c23839c18064a72bb370f8115fe9f51f5707f76fea6ce5010ab6395"
+    },
+    {
+      "url": "https://services1.arcgis.com/FDsAtKBk8Hy4cAH0/ArcGIS/rest/services/WI_Municipal_Wards_July/FeatureServer/0",
+      "title": "Wisconsin Legislative Technology Services Bureau July 2026 municipal wards, county-clerk submissions",
+      "type": "district_allocation",
+      "as_of": "2026-11-28",
+      "sha256": "b5d7826cf5bb8e83545c6d3d4c90d2b135dc0441f9d2ebcfaff06048caae3128"
+    },
+    {
+      "url": "https://rockgop.org/about-us/",
+      "title": "Republican Party of Rock County live About Us page naming eight executive committee leaders; checked November 28, 2026",
+      "type": "roster",
+      "as_of": "2026-11-28"
+    }
+  ],
+  "precincts": [
+    {
+      "name": "Town of Avon",
+      "seats": [
+        {
+          "seat": "Election-district committeeman or committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Town of Bradford",
+      "seats": [
+        {
+          "seat": "Election-district committeeman or committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Town of Center",
+      "seats": [
+        {
+          "seat": "Election-district committeeman or committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Town of Clinton",
+      "seats": [
+        {
+          "seat": "Election-district committeeman or committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Town of Fulton",
+      "seats": [
+        {
+          "seat": "Election-district committeeman or committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Town of Harmony",
+      "seats": [
+        {
+          "seat": "Election-district committeeman or committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Town of Janesville",
+      "seats": [
+        {
+          "seat": "Election-district committeeman or committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Town of Johnstown",
+      "seats": [
+        {
+          "seat": "Election-district committeeman or committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Town of La Prairie",
+      "seats": [
+        {
+          "seat": "Election-district committeeman or committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Town of Lima",
+      "seats": [
+        {
+          "seat": "Election-district committeeman or committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Town of Magnolia",
+      "seats": [
+        {
+          "seat": "Election-district committeeman or committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Town of Milton",
+      "seats": [
+        {
+          "seat": "Election-district committeeman or committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Town of Newark",
+      "seats": [
+        {
+          "seat": "Election-district committeeman or committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Town of Plymouth",
+      "seats": [
+        {
+          "seat": "Election-district committeeman or committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Town of Porter",
+      "seats": [
+        {
+          "seat": "Election-district committeeman or committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Town of Rock",
+      "seats": [
+        {
+          "seat": "Election-district committeeman or committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Town of Spring Valley",
+      "seats": [
+        {
+          "seat": "Election-district committeeman or committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Town of Turtle",
+      "seats": [
+        {
+          "seat": "Election-district committeeman or committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Town of Union",
+      "seats": [
+        {
+          "seat": "Election-district committeeman or committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Village of Clinton",
+      "seats": [
+        {
+          "seat": "Election-district committeeman or committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Village of Footville",
+      "seats": [
+        {
+          "seat": "Election-district committeeman or committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Village of Orfordville",
+      "seats": [
+        {
+          "seat": "Election-district committeeman or committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "City of Evansville",
+      "seats": [
+        {
+          "seat": "Election-district committeeman or committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "City of Milton",
+      "seats": [
+        {
+          "seat": "Election-district committeeman or committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Town of Beloit (at least one statutory election district)",
+      "seats": [
+        {
+          "seat": "Election-district committeeman or committeewoman",
+          "status": "unknown"
+        }
+      ]
+    }
+  ],
+  "totals": {
+    "precincts": 25,
+    "seats": 25,
+    "filled": 0,
+    "empty": 0,
+    "empty_no_filer": 0,
+    "unknown": 25
+  },
+  "coverage": "partial",
+  "coverage_note": "This is a lower bound: 25 statutory districts include 24 verified municipalities wholly within Rock County, plus one minimum unit in each of 1 large towns or villages. 5 municipality entries still need county-line or exact ward-group reconciliation. All member occupancy and vacancies are unverified. The party separately names eight executive committee leaders; their statutory district seat occupancy and any overlap with those positions are unverified.",
+  "notes": "Wis. Stat. § 8.17(1)(b) assigns one party committeeperson per statutory election district. The 2026 DOA municipality table and January/July LTSB ward snapshots were checked together. This partial record excludes every municipality marked as crossing a county line and any municipality unmatched in either ward snapshot. For each wholly in-county town or village over 7,500 people with unknown ward combinations, it includes one minimum unit; additional units remain unverified. Cities over 7,500 are included only when their aldermanic district sets agree in both snapshots. The listed positions are a lower bound, not a countywide capacity or vacancy count. The county party About Us page names eight executive committee leaders in an undated live list checked November 28, 2026. They are recorded as leadership, not added to the statutory district seat count or assigned to a district.",
+  "omitted_municipalities": [
+    {
+      "municipality": "T Beloit",
+      "reason": "additional large-town or village ward-group units, if any, unverified"
+    },
+    {
+      "municipality": "C Beloit",
+      "reason": "city aldermanic units differ or are incomplete"
+    },
+    {
+      "municipality": "C Brodhead",
+      "reason": "crosses a county line"
+    },
+    {
+      "municipality": "C Edgerton",
+      "reason": "crosses a county line"
+    },
+    {
+      "municipality": "C Janesville",
+      "reason": "city aldermanic units differ or are incomplete"
+    }
+  ],
+  "verified_leadership": [
+    {
+      "role": "County party chairwoman",
+      "name": "Leslie Hubert",
+      "source_url": "https://rockgop.org/about-us/",
+      "checked_at": "2026-11-28"
+    },
+    {
+      "role": "First vice chair",
+      "name": "Andreina Patilliet",
+      "source_url": "https://rockgop.org/about-us/",
+      "checked_at": "2026-11-28"
+    },
+    {
+      "role": "Second vice chair",
+      "name": "Dan Hubert",
+      "source_url": "https://rockgop.org/about-us/",
+      "checked_at": "2026-11-28"
+    },
+    {
+      "role": "Secretary",
+      "name": "April Whitledge",
+      "source_url": "https://rockgop.org/about-us/",
+      "checked_at": "2026-11-28"
+    },
+    {
+      "role": "Treasurer",
+      "name": "Eric Barbour",
+      "source_url": "https://rockgop.org/about-us/",
+      "checked_at": "2026-11-28"
+    },
+    {
+      "role": "Executive committee member at-large",
+      "name": "Kathy Schulz",
+      "source_url": "https://rockgop.org/about-us/",
+      "checked_at": "2026-11-28"
+    },
+    {
+      "role": "Executive committee member at-large",
+      "name": "Bruce Danielson",
+      "source_url": "https://rockgop.org/about-us/",
+      "checked_at": "2026-11-28"
+    },
+    {
+      "role": "Past chairman",
+      "name": "Theresa Allen-Hubka",
+      "source_url": "https://rockgop.org/about-us/",
+      "checked_at": "2026-11-28"
+    }
+  ]
+}

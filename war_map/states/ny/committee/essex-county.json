@@ -1,0 +1,483 @@
+{
+  "county": "Essex County",
+  "checked_at": "2026-11-28",
+  "method": "seat_allocation",
+  "election": "Dated GIS district minimum; current Republican committee cycle unverified",
+  "as_of": "2025-06-12",
+  "seats_per_precinct": 2,
+  "sources": [
+    {
+      "url": "https://publicreporting.elections.ny.gov/CountyBoardRoster/CountyBoardRoster",
+      "title": "New York State Board of Elections county board directory; contact directory only, not county committee seat evidence",
+      "type": "directory",
+      "as_of": "2026-11-28"
+    },
+    {
+      "url": "https://www.co.essex.ny.us/downloads/BOE/PetWebPost.pdf",
+      "title": "Essex County BOE Petitioners Report, May 29, 2026: Republican committee member filings by town; not certified winners or a full seat allocation",
+      "type": "candidate_listing",
+      "as_of": "2026-05-29"
+    },
+    {
+      "url": "https://essexcountyny.gov/board-of-elections/",
+      "title": "Essex County BOE source page linking 2026 petition report and election-district GIS download",
+      "type": "source_directory",
+      "as_of": "2026-11-28"
+    },
+    {
+      "url": "https://www.nysenate.gov/legislation/laws/ELN/2-104",
+      "title": "New York Election Law §2-104: at least two county committee members per election district",
+      "type": "rules",
+      "as_of": "2026-11-28"
+    },
+    {
+      "url": "https://services6.arcgis.com/EbVsqZ18sv1kVJ3k/ArcGIS/rest/services/NYS_Elections_Districts_and_Polling_Locations/FeatureServer/4",
+      "title": "NYS election-district GIS layer; district data described as of June 12, 2025",
+      "type": "seat_allocation",
+      "as_of": "2025-06-12",
+      "sha256": "26c6c1a6c759a513f4c8062d7efb7b855f9c8e825556922b58fdb932ca45cc0a"
+    }
+  ],
+  "precincts": [
+    {
+      "name": "CHESTERFIELD DISTRICT ONE",
+      "seats": [
+        {
+          "seat": "Minimum member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Minimum member 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "CHESTERFIELD DISTRICT TWO",
+      "seats": [
+        {
+          "seat": "Minimum member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Minimum member 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "CROWN POINT DISTRICT ONE",
+      "seats": [
+        {
+          "seat": "Minimum member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Minimum member 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "CROWN POINT DISTRICT TWO",
+      "seats": [
+        {
+          "seat": "Minimum member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Minimum member 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "ELIZABETHTOWN DISTRICT",
+      "seats": [
+        {
+          "seat": "Minimum member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Minimum member 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "ESSEX DISTRICT ONE",
+      "seats": [
+        {
+          "seat": "Minimum member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Minimum member 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "JAY DISTRICT ONE",
+      "seats": [
+        {
+          "seat": "Minimum member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Minimum member 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "JAY DISTRICT TWO",
+      "seats": [
+        {
+          "seat": "Minimum member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Minimum member 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "KEENE DISTRICT ONE",
+      "seats": [
+        {
+          "seat": "Minimum member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Minimum member 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "LEWIS DISTRICT",
+      "seats": [
+        {
+          "seat": "Minimum member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Minimum member 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "MINERVA DISTRICT",
+      "seats": [
+        {
+          "seat": "Minimum member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Minimum member 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "MORIAH DISTRICT ONE",
+      "seats": [
+        {
+          "seat": "Minimum member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Minimum member 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "MORIAH DISTRICT THREE",
+      "seats": [
+        {
+          "seat": "Minimum member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Minimum member 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "MORIAH DISTRICT TWO",
+      "seats": [
+        {
+          "seat": "Minimum member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Minimum member 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "NEWCOMB DISTRICT",
+      "seats": [
+        {
+          "seat": "Minimum member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Minimum member 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "NORTH ELBA DISTRICT FIVE",
+      "seats": [
+        {
+          "seat": "Minimum member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Minimum member 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "NORTH ELBA DISTRICT FOUR",
+      "seats": [
+        {
+          "seat": "Minimum member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Minimum member 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "NORTH ELBA DISTRICT ONE",
+      "seats": [
+        {
+          "seat": "Minimum member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Minimum member 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "NORTH ELBA DISTRICT SIX",
+      "seats": [
+        {
+          "seat": "Minimum member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Minimum member 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "NORTH ELBA DISTRICT THREE",
+      "seats": [
+        {
+          "seat": "Minimum member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Minimum member 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "NORTH ELBA DISTRICT TWO",
+      "seats": [
+        {
+          "seat": "Minimum member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Minimum member 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "NORTH HUDSON DISTRICT",
+      "seats": [
+        {
+          "seat": "Minimum member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Minimum member 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "SAINT ARMAND DISTRICT",
+      "seats": [
+        {
+          "seat": "Minimum member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Minimum member 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "SCHROON DISTRICT ONE",
+      "seats": [
+        {
+          "seat": "Minimum member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Minimum member 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "SCHROON DISTRICT TWO",
+      "seats": [
+        {
+          "seat": "Minimum member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Minimum member 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "TICONDEROGA DISTRICT FOUR",
+      "seats": [
+        {
+          "seat": "Minimum member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Minimum member 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "TICONDEROGA DISTRICT ONE",
+      "seats": [
+        {
+          "seat": "Minimum member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Minimum member 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "TICONDEROGA DISTRICT THREE",
+      "seats": [
+        {
+          "seat": "Minimum member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Minimum member 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "TICONDEROGA DISTRICT TWO",
+      "seats": [
+        {
+          "seat": "Minimum member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Minimum member 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "WESTPORT DISTRICT ONE",
+      "seats": [
+        {
+          "seat": "Minimum member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Minimum member 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "WILLSBORO DISTRICT ONE",
+      "seats": [
+        {
+          "seat": "Minimum member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Minimum member 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "WILLSBORO DISTRICT TWO",
+      "seats": [
+        {
+          "seat": "Minimum member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Minimum member 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "WILMINGTON DISTRICT",
+      "seats": [
+        {
+          "seat": "Minimum member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Minimum member 2",
+          "status": "unknown"
+        }
+      ]
+    }
+  ],
+  "totals": {
+    "precincts": 33,
+    "seats": 66,
+    "filled": 0,
+    "empty": 0,
+    "empty_no_filer": 0,
+    "unknown": 66
+  },
+  "coverage": "partial",
+  "coverage_note": "Dated minimum: 33 unique GIS election districts as of June 12, 2025, at least two GOP county committee positions each. Additional seats, later district changes, outcomes and current membership are unverified.",
+  "notes": "The county BOE's May 29, 2026 Petitioners Report has a Committee Member section with Republican filings by town and a two-year term. It is a filing report, not an election certification or current roster. Multiple people file within some towns, and the printed lines do not assign them to each election district. The linked GIS directory establishes voting geography, but not the county party's exact committee allocation. No filed candidate is marked filled, no missing filing is marked vacant, and all occupants and the complete current allocation remain unverified. The NYS election-district GIS layer describes its district data as of June 12, 2025. Duplicate polygon rows with the same municipality and district label are counted once. Election Law §2-104 requires at least two county committee members per district; the listed positions are a dated lower bound, not the complete current GOP party allocation. No certified winners, appointments or vacancies are inferred. This partial county is excluded from statewide seat totals."
+}

@@ -1,0 +1,3760 @@
+{
+  "county": "Lancaster",
+  "checked_at": "2026-11-28",
+  "method": "election_results",
+  "election": "May 19, 2026 General Primary",
+  "as_of": "2026-06-02",
+  "seats_per_precinct": 2,
+  "sources": [
+    {
+      "url": "https://electionresults.lancastercountypa.gov/cdn/results/01000000-0c90-bed5-2b89-08dc580b8c0e/Detailed%20Results_2b17c9e4-4bdc-46c9-8fac-fd472d371665.PDF",
+      "title": "Lancaster County 2026 Primary Election, Detailed Results Report (Precinct/District Results), official",
+      "type": "results",
+      "as_of": "2026-06-02"
+    },
+    {
+      "url": "https://electionresults.lancastercountypa.gov/results/public/lancaster-county-pa/elections/2026GeneralPrimary",
+      "title": "Lancaster County election results portal, 2026 Primary Election (marked official)",
+      "type": "results",
+      "as_of": "2026-06-02"
+    },
+    {
+      "url": "https://www.lancastercountypa.gov/DocumentCenter/View/20672",
+      "title": "Candidate Listing, May 2026 General Primary (Republican Committeeman/Committeewoman, 2-year term, vote for 1 each)",
+      "type": "candidate_listing",
+      "as_of": "2026-03-25"
+    },
+    {
+      "url": "https://electionresults.lancastercountypa.gov/cdn/results/01000000-0c90-bed5-2b89-08dc580b8c0e/Detailed%20Results_2b17c9e4-4bdc-46c9-8fac-fd472d371665.PDF",
+      "title": "Official results export, used for holder names (results.pdf, generated 2026-06-02)",
+      "type": "results",
+      "as_of": "2026-06-02",
+      "sha256": "d882b88083c5b8271cdf7dda51b1b2c5795d9979962fed39192bda2d3aaa54f3"
+    },
+    {
+      "url": "https://www.warwick-republicans.com/about",
+      "title": "Warwick Area Republican Committee public member roster (undated; checked 2026-11-28)",
+      "type": "roster",
+      "as_of": "2026-11-28",
+      "sha256": "87ebedd3bc726c7eac3f5bd9bb7a6773161bbf40cd3557d484eb4e13d16c59c3"
+    },
+    {
+      "url": "https://www.co.lancaster.pa.us/DocumentCenter/View/19895/2026-Nomination-Petition-Instructions-and-documents",
+      "title": "Lancaster County 2026 nomination petition packet: Republican Party Seat requires ten valid signatures",
+      "type": "rules",
+      "as_of": "2026-11-28",
+      "sha256": "52cc6bee0c1c887c1a448e03091671feb8c1ac518f2de2ab4d7dfff7f1576745"
+    },
+    {
+      "url": "https://lancasterrepublicans.com/wp-content/uploads/2016/10/RCLC-Rules-as-Adopted-2-14-17.pdf",
+      "title": "Republican Committee of Lancaster County 2017 bylaws, Article I §1(B): write-in member vote minimum equals petition signature minimum",
+      "type": "rules",
+      "as_of": "2017-02-14",
+      "sha256": "94b42ad2cabe1c8344bbc222a134f2aed1a6bb3cb911fc2da60d0d35be3414ff"
+    },
+    {
+      "url": "https://lancasterrepublicans.com/about/rclc-bylaws/",
+      "title": "Republican Committee of Lancaster County current posted bylaws (amended 2026), Article I §1(B)-(C): write-in vote minimum and two-year committee member term; checked 2026-11-28",
+      "type": "rules",
+      "as_of": "2026-11-28"
+    }
+  ],
+  "precincts": [
+    {
+      "name": "LANCASTER CITY 1-1",
+      "map_id": "42071-100 CITY OF LANCASTER 1 WARD",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "empty"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "empty"
+        }
+      ]
+    },
+    {
+      "name": "LANCASTER CITY 2-1",
+      "map_id": "42071-201 CITY OF LANCASTER 2 WARD",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "empty"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "filled",
+          "holder": "Kimberly A Rankin"
+        }
+      ]
+    },
+    {
+      "name": "LANCASTER CITY 2-2",
+      "map_id": "42071-202 CITY OF LANCASTER 2 WARD",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "empty"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "empty"
+        }
+      ]
+    },
+    {
+      "name": "LANCASTER CITY 3-1",
+      "map_id": "42071-300 CITY OF LANCASTER 3 WARD",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "empty"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "empty"
+        }
+      ]
+    },
+    {
+      "name": "LANCASTER CITY 4-1",
+      "map_id": "42071-401 CITY OF LANCASTER 4 WARD",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "empty"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "empty"
+        }
+      ]
+    },
+    {
+      "name": "LANCASTER CITY 4-2",
+      "map_id": "42071-402 CITY OF LANCASTER 4 WARD",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "empty"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "empty"
+        }
+      ]
+    },
+    {
+      "name": "LANCASTER CITY 5-1",
+      "map_id": "42071-501 CITY OF LANCASTER 5 WARD",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "empty"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "empty"
+        }
+      ]
+    },
+    {
+      "name": "LANCASTER CITY 5-2",
+      "map_id": "42071-502 CITY OF LANCASTER 5 WARD",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "empty"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "empty"
+        }
+      ]
+    },
+    {
+      "name": "LANCASTER CITY 5-3",
+      "map_id": "42071-503 CITY OF LANCASTER 5 WARD",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "empty"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "empty"
+        }
+      ]
+    },
+    {
+      "name": "LANCASTER CITY 6-1",
+      "map_id": "42071-601 CITY OF LANCASTER 6 WARD",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "filled",
+          "holder": "John E Barley"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "empty"
+        }
+      ]
+    },
+    {
+      "name": "LANCASTER CITY 6-2",
+      "map_id": "42071-602 CITY OF LANCASTER 6 WARD",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "empty"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "empty"
+        }
+      ]
+    },
+    {
+      "name": "LANCASTER CITY 6-3",
+      "map_id": "42071-603 CITY OF LANCASTER 6 WARD",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "filled",
+          "holder": "Ted Darcus"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "empty"
+        }
+      ]
+    },
+    {
+      "name": "LANCASTER CITY 6-4",
+      "map_id": "42071-604 CITY OF LANCASTER 6 WARD",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "empty"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "empty"
+        }
+      ]
+    },
+    {
+      "name": "LANCASTER CITY 6-5",
+      "map_id": "42071-605 CITY OF LANCASTER 6 WARD",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "empty"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "empty"
+        }
+      ]
+    },
+    {
+      "name": "LANCASTER CITY 6-6",
+      "map_id": "42071-606 CITY OF LANCASTER 6 WARD",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "empty"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "empty"
+        }
+      ]
+    },
+    {
+      "name": "LANCASTER CITY 6-7",
+      "map_id": "42071-607 CITY OF LANCASTER 6 WARD",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "filled",
+          "holder": "Anthony C Panzino"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "empty"
+        }
+      ]
+    },
+    {
+      "name": "LANCASTER CITY 6-8",
+      "map_id": "42071-608 CITY OF LANCASTER 6 WARD",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "filled",
+          "holder": "Lawrence Resh II"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "filled",
+          "holder": "Kimberly Kauffman"
+        }
+      ]
+    },
+    {
+      "name": "LANCASTER CITY 7-1",
+      "map_id": "42071-701 CITY OF LANCASTER 7 WARD",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "empty"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "empty"
+        }
+      ]
+    },
+    {
+      "name": "LANCASTER CITY 7-2",
+      "map_id": "42071-702 CITY OF LANCASTER 7 WARD",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "empty"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "empty"
+        }
+      ]
+    },
+    {
+      "name": "LANCASTER CITY 7-3",
+      "map_id": "42071-703 CITY OF LANCASTER 7 WARD",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "empty"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "empty"
+        }
+      ]
+    },
+    {
+      "name": "LANCASTER CITY 7-4",
+      "map_id": "42071-704 CITY OF LANCASTER 7 WARD",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "empty"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "empty"
+        }
+      ]
+    },
+    {
+      "name": "LANCASTER CITY 7-5",
+      "map_id": "42071-705 CITY OF LANCASTER 7 WARD",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "empty"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "empty"
+        }
+      ]
+    },
+    {
+      "name": "LANCASTER CITY 7-6",
+      "map_id": "42071-706 CITY OF LANCASTER 7 WARD",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "empty"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "empty"
+        }
+      ]
+    },
+    {
+      "name": "LANCASTER CITY 7-7",
+      "map_id": "42071-707 CITY OF LANCASTER 7 WARD",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "filled",
+          "holder": "Willie Borden Jr"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "empty"
+        }
+      ]
+    },
+    {
+      "name": "LANCASTER CITY 7-8",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "empty"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "empty"
+        }
+      ]
+    },
+    {
+      "name": "LANCASTER CITY 8-1",
+      "map_id": "42071-801 CITY OF LANCASTER 8 WARD",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "empty"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "empty"
+        }
+      ]
+    },
+    {
+      "name": "LANCASTER CITY 8-2",
+      "map_id": "42071-802 CITY OF LANCASTER 8 WARD",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "empty"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "empty"
+        }
+      ]
+    },
+    {
+      "name": "LANCASTER CITY 8-3",
+      "map_id": "42071-803 CITY OF LANCASTER 8 WARD",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "empty"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "empty"
+        }
+      ]
+    },
+    {
+      "name": "LANCASTER CITY 8-4",
+      "map_id": "42071-804 CITY OF LANCASTER 8 WARD",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "filled",
+          "holder": "Jonathan Mitchell"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "empty"
+        }
+      ]
+    },
+    {
+      "name": "LANCASTER CITY 8-5",
+      "map_id": "42071-805 CITY OF LANCASTER 8 WARD",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "empty"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "empty"
+        }
+      ]
+    },
+    {
+      "name": "LANCASTER CITY 8-6",
+      "map_id": "42071-806 CITY OF LANCASTER 8 WARD",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "empty"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "empty"
+        }
+      ]
+    },
+    {
+      "name": "LANCASTER CITY 8-7",
+      "map_id": "42071-807 CITY OF LANCASTER 8 WARD",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "empty"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "filled",
+          "holder": "Jami Rhynes"
+        }
+      ]
+    },
+    {
+      "name": "LANCASTER CITY 8-8",
+      "map_id": "42071-808 CITY OF LANCASTER 8 WARD",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "empty"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "empty"
+        }
+      ]
+    },
+    {
+      "name": "LANCASTER CITY 8-9",
+      "map_id": "42071-809 CITY OF LANCASTER 8 WARD",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "filled",
+          "holder": "Jacob Glensor"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "empty"
+        }
+      ]
+    },
+    {
+      "name": "LANCASTER CITY 9-1",
+      "map_id": "42071-901 CITY OF LANCASTER 9 WARD",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "filled",
+          "holder": "Christopher P Larsen"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "empty"
+        }
+      ]
+    },
+    {
+      "name": "LANCASTER CITY 9-2",
+      "map_id": "42071-902 CITY OF LANCASTER 9 WARD",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "empty"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "empty"
+        }
+      ]
+    },
+    {
+      "name": "LANCASTER CITY 9-3",
+      "map_id": "42071-903 CITY OF LANCASTER 9 WARD",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "empty"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "empty"
+        }
+      ]
+    },
+    {
+      "name": "LANCASTER CITY 9-4",
+      "map_id": "42071-904 CITY OF LANCASTER 9 WARD",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "empty"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "empty"
+        }
+      ]
+    },
+    {
+      "name": "LANCASTER CITY 9-5",
+      "map_id": "42071-905 CITY OF LANCASTER 9 WARD",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "empty"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "empty"
+        }
+      ]
+    },
+    {
+      "name": "ADAMSTOWN BOROUGH",
+      "map_id": "42071-1000 ADAMSTOWN BOROUGH ADAMSTOWN BOROUGH",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "filled",
+          "holder": "Steven Davis"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "filled",
+          "holder": "Cheryl L Davis"
+        }
+      ]
+    },
+    {
+      "name": "AKRON BOROUGH - East District",
+      "map_id": "42071-1101 AKRON BOROUGH EAST",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "filled",
+          "holder": "Ryan Cochran"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "filled",
+          "holder": "Angie Lehman"
+        }
+      ]
+    },
+    {
+      "name": "AKRON BOROUGH - West District",
+      "map_id": "42071-1102 AKRON BOROUGH WEST",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "filled",
+          "holder": "Glen G Beiler Jr"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "filled",
+          "holder": "Hope W Stayer"
+        }
+      ]
+    },
+    {
+      "name": "CHRISTIANA BOROUGH",
+      "map_id": "42071-1200 CHRISTIANA BOROUGH CHRISTIANA BOROUGH",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "filled",
+          "holder": "Robin Coffroth"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "filled",
+          "holder": "Brenda Shock"
+        }
+      ]
+    },
+    {
+      "name": "COLUMBIA BOROUGH 1",
+      "map_id": "42071-1301 COLUMBIA BOROUGH 1 WARD",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "empty"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "empty"
+        }
+      ]
+    },
+    {
+      "name": "COLUMBIA BOROUGH 4",
+      "map_id": "42071-1304 COLUMBIA BOROUGH 4 WARD",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "empty"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "empty"
+        }
+      ]
+    },
+    {
+      "name": "COLUMBIA BOROUGH 5",
+      "map_id": "42071-1305 COLUMBIA BOROUGH 5 WARD",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "empty"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "empty"
+        }
+      ]
+    },
+    {
+      "name": "COLUMBIA BOROUGH 6",
+      "map_id": "42071-1306 COLUMBIA BOROUGH 6 WARD",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "COLUMBIA BOROUGH 7",
+      "map_id": "42071-1307 COLUMBIA BOROUGH 7 WARD",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "empty"
+        }
+      ]
+    },
+    {
+      "name": "COLUMBIA BOROUGH 9",
+      "map_id": "42071-1309 COLUMBIA BOROUGH 9 WARD",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "empty"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "empty"
+        }
+      ]
+    },
+    {
+      "name": "DENVER BOROUGH",
+      "map_id": "42071-1400 DENVER BOROUGH DENVER BOROUGH",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "filled",
+          "holder": "Rodney Redcay"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "filled",
+          "holder": "Sunny Redcay"
+        }
+      ]
+    },
+    {
+      "name": "EAST PETERSBURG BOROUGH - North District",
+      "map_id": "42071-1500 EAST PETERSBURG BOROUGH NORTH",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "filled",
+          "holder": "Kevin Harley"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "filled",
+          "holder": "Christine R Kowalski",
+          "source_url": "https://electionresults.lancastercountypa.gov/cdn/results/01000000-0c90-bed5-2b89-08dc580b8c0e/Detailed%20Results_2b17c9e4-4bdc-46c9-8fac-fd472d371665.PDF",
+          "source_checked_at": "2026-11-28"
+        }
+      ]
+    },
+    {
+      "name": "EAST PETERSBURG BOROUGH - South District",
+      "map_id": "42071-1501 EAST PETERSBURG BOROUGH SOUTH",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "filled",
+          "holder": "Travis S Anderson"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "empty"
+        }
+      ]
+    },
+    {
+      "name": "EAST PETERSBURG BOROUGH - West District",
+      "map_id": "42071-1502 EAST PETERSBURG BOROUGH WEST",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "filled",
+          "holder": "Grant W Keener"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "ELIZABETHTOWN BOROUGH 1",
+      "map_id": "42071-1601 ELIZABETHTOWN BOROUGH 1 WARD",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "filled",
+          "holder": "Marlin Keller"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "filled",
+          "holder": "Carla Turner"
+        }
+      ]
+    },
+    {
+      "name": "ELIZABETHTOWN BOROUGH 2",
+      "map_id": "42071-1602 ELIZABETHTOWN BOROUGH 2 WARD",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "filled",
+          "holder": "Miguel Cruz"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "filled",
+          "holder": "Margaret Hayes"
+        }
+      ]
+    },
+    {
+      "name": "ELIZABETHTOWN BOROUGH 3-1",
+      "map_id": "42071-1603 ELIZABETHTOWN BOROUGH 3 WARD 1 PRECINCT",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "filled",
+          "holder": "Peter Ogilvie"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "filled",
+          "holder": "Sharon L Ogilvie"
+        }
+      ]
+    },
+    {
+      "name": "ELIZABETHTOWN BOROUGH 3-2",
+      "map_id": "42071-1604 ELIZABETHTOWN BOROUGH 3 WARD 2 PRECINCT",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "filled",
+          "holder": "Jeff Winterborne"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "filled",
+          "holder": "Emily Gallo"
+        }
+      ]
+    },
+    {
+      "name": "ELIZABETHTOWN BOROUGH 3-3",
+      "map_id": "42071-1605 ELIZABETHTOWN BOROUGH 3 WARD 3 PRECINCT",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "filled",
+          "holder": "Jason Harvey"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "filled",
+          "holder": "Laura Harvey"
+        }
+      ]
+    },
+    {
+      "name": "EPHRATA BOROUGH 1",
+      "map_id": "42071-1701 EPHRATA BOROUGH 1 WARD",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "filled",
+          "holder": "William Ives"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "filled",
+          "holder": "Emily Carper"
+        }
+      ]
+    },
+    {
+      "name": "EPHRATA BOROUGH 2",
+      "map_id": "42071-1702 EPHRATA BOROUGH 2 WARD",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "filled",
+          "holder": "Gregor Phillips"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "filled",
+          "holder": "Amanda Sell"
+        }
+      ]
+    },
+    {
+      "name": "EPHRATA BOROUGH 3",
+      "map_id": "42071-1703 EPHRATA BOROUGH 3 WARD",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "filled",
+          "holder": "Lydia Kovalchuk"
+        }
+      ]
+    },
+    {
+      "name": "EPHRATA BOROUGH 4",
+      "map_id": "42071-1704 EPHRATA BOROUGH 4 WARD",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "filled",
+          "holder": "Steven B Heffner"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "LITITZ BOROUGH 1-1",
+      "map_id": "42071-1801 LITITZ BOROUGH 1 WARD 1 PRECINCT",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "empty"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "empty"
+        }
+      ]
+    },
+    {
+      "name": "LITITZ BOROUGH 1-2",
+      "map_id": "42071-1802 LITITZ BOROUGH 1 WARD 2 PRECINCT",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "filled",
+          "holder": "Michael Brown"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "empty"
+        }
+      ]
+    },
+    {
+      "name": "LITITZ BOROUGH 2-1",
+      "map_id": "42071-1803 LITITZ BOROUGH 2 WARD 1 PRECINCT",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "filled",
+          "holder": "Jason Haddad"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "filled",
+          "holder": "Gina Sanguinetti"
+        }
+      ]
+    },
+    {
+      "name": "LITITZ BOROUGH 2-2",
+      "map_id": "42071-1804 LITITZ BOROUGH 2 WARD 2 PRECINCT",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "filled",
+          "holder": "Cody Hostetter",
+          "source_url": "https://www.warwick-republicans.com/about",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "filled",
+          "holder": "Tannia Carpenter"
+        }
+      ]
+    },
+    {
+      "name": "LITITZ BOROUGH 3-1",
+      "map_id": "42071-1805 LITITZ BOROUGH 3 WARD 1 PRECINCT",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "filled",
+          "holder": "Roger Trump",
+          "source_url": "https://www.warwick-republicans.com/about",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "LITITZ BOROUGH 3-2",
+      "map_id": "42071-1806 LITITZ BOROUGH 3 WARD 2 PRECINCT",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "filled",
+          "holder": "Kurt C Strenck"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "filled",
+          "holder": "Kelly Anne Smith"
+        }
+      ]
+    },
+    {
+      "name": "MANHEIM BOROUGH 1",
+      "map_id": "42071-1901 MANHEIM BOROUGH 1 WARD",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "filled",
+          "holder": "Brenden Wagner"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "filled",
+          "holder": "Mindy Fee"
+        }
+      ]
+    },
+    {
+      "name": "MANHEIM BOROUGH 2",
+      "map_id": "42071-1902 MANHEIM BOROUGH 2 WARD",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "filled",
+          "holder": "Andrew Dorman"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "filled",
+          "holder": "Diane E Dorman"
+        }
+      ]
+    },
+    {
+      "name": "MARIETTA BOROUGH 1",
+      "map_id": "42071-2001 MARIETTA BOROUGH 1",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "filled",
+          "holder": "Scott Nagle"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "filled",
+          "holder": "Margaret Schwenk"
+        }
+      ]
+    },
+    {
+      "name": "MARIETTA BOROUGH 2",
+      "map_id": "42071-2002 MARIETTA BOROUGH 2",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "filled",
+          "holder": "Justin Hess"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "filled",
+          "holder": "Erin M Snyder"
+        }
+      ]
+    },
+    {
+      "name": "MILLERSVILLE BOROUGH 1",
+      "map_id": "42071-2101 MILLERSVILLE BOROUGH 1",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "filled",
+          "holder": "Edward Hersh"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "filled",
+          "holder": "Stephanie Hersh"
+        }
+      ]
+    },
+    {
+      "name": "MILLERSVILLE BOROUGH 2",
+      "map_id": "42071-2102 MILLERSVILLE BOROUGH 2",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "filled",
+          "holder": "Jeffrey W Rambish"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "filled",
+          "holder": "Dorothy L Imel"
+        }
+      ]
+    },
+    {
+      "name": "MILLERSVILLE BOROUGH 3",
+      "map_id": "42071-2103 MILLERSVILLE BOROUGH 3",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "filled",
+          "holder": "John Michener"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "filled",
+          "holder": "Jill Hope"
+        }
+      ]
+    },
+    {
+      "name": "MILLERSVILLE BOROUGH 4",
+      "map_id": "42071-2104 MILLERSVILLE BOROUGH 4",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "empty"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "empty"
+        }
+      ]
+    },
+    {
+      "name": "MOUNT JOY BOROUGH - East Ward",
+      "map_id": "42071-2301 MOUNT JOY BOROUGH EAST",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "filled",
+          "holder": "Robin E Hess"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "filled",
+          "holder": "Marilyn J Hess"
+        }
+      ]
+    },
+    {
+      "name": "MOUNT JOY BOROUGH - Florin Ward",
+      "map_id": "42071-2302 MOUNT JOY BOROUGH FLORIN",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "filled",
+          "holder": "James D Yoder"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "MOUNT JOY BOROUGH - West Ward",
+      "map_id": "42071-2303 MOUNT JOY BOROUGH WEST",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "filled",
+          "holder": "Barry E Mowrer"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "filled",
+          "holder": "Corinne Clark"
+        }
+      ]
+    },
+    {
+      "name": "MOUNTVILLE BOROUGH",
+      "map_id": "42071-2400 MOUNTVILLE BOROUGH MOUNTVILLE BOROUGH",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "filled",
+          "holder": "Todd Williams"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "empty"
+        }
+      ]
+    },
+    {
+      "name": "NEW HOLLAND BOROUGH 1",
+      "map_id": "42071-2501 NEW HOLLAND BOROUGH 1",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "filled",
+          "holder": "Jason Kauffman"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "filled",
+          "holder": "Heather Kauffman"
+        }
+      ]
+    },
+    {
+      "name": "NEW HOLLAND BOROUGH 2",
+      "map_id": "42071-2502 NEW HOLLAND BOROUGH 2",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "NEW HOLLAND BOROUGH 3",
+      "map_id": "42071-2503 NEW HOLLAND BOROUGH 3",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "filled",
+          "holder": "Branden Downing"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "QUARRYVILLE BOROUGH",
+      "map_id": "42071-2600 QUARRYVILLE BOROUGH QUARRYVILLE BOROUGH",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "filled",
+          "holder": "John Riddell"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "filled",
+          "holder": "Kathy Sutherland"
+        }
+      ]
+    },
+    {
+      "name": "STRASBURG BOROUGH 1",
+      "map_id": "42071-2701 STRASBURG BOROUGH 1 WARD",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "filled",
+          "holder": "David L Felpel"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "filled",
+          "holder": "Amy Keller"
+        }
+      ]
+    },
+    {
+      "name": "STRASBURG BOROUGH 3",
+      "map_id": "42071-2703 STRASBURG BOROUGH 3 WARD",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "filled",
+          "holder": "Michael Chance"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "filled",
+          "holder": "Mary Beth Rohrer"
+        }
+      ]
+    },
+    {
+      "name": "TERRE HILL BOROUGH",
+      "map_id": "42071-2800 TERRE HILL BOROUGH TERRE HILL BOROUGH",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "filled",
+          "holder": "Joshua S Horst"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "BART TWP",
+      "map_id": "42071-2900 BART TOWNSHIP BART TOWNSHIP",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "filled",
+          "holder": "Sam Fisher"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "filled",
+          "holder": "Miriam Fisher"
+        }
+      ]
+    },
+    {
+      "name": "BRECKNOCK TWP - Bowmansville District",
+      "map_id": "42071-3001 BRECKNOCK TOWNSHIP BOWMANSVILLE",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "filled",
+          "holder": "Jeffrey Sauder"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "filled",
+          "holder": "Heidi Sauder"
+        }
+      ]
+    },
+    {
+      "name": "BRECKNOCK TWP - Muddy Creek District",
+      "map_id": "42071-3002 BRECKNOCK TOWNSHIP MUDDY CREEK",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "filled",
+          "holder": "Shawn Eberly"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "filled",
+          "holder": "Priscilla Eberly"
+        }
+      ]
+    },
+    {
+      "name": "CAERNARVON TWP",
+      "map_id": "42071-3100 CAERNARVON TOWNSHIP CAENARVON TOWNSHIP",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "filled",
+          "holder": "Linford L Weaver"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "filled",
+          "holder": "Katie Walker"
+        }
+      ]
+    },
+    {
+      "name": "CLAY TWP - North District",
+      "map_id": "42071-3201 CLAY TOWNSHIP CLAY TOWNSHIP - NORTH",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "filled",
+          "holder": "Paul E Breneman"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "filled",
+          "holder": "Janice R Breneman"
+        }
+      ]
+    },
+    {
+      "name": "CLAY TWP - South District",
+      "map_id": "42071-3202 CLAY TOWNSHIP CLAY TOWNSHIP - SOUTH",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "filled",
+          "holder": "Tristan Hurst"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "filled",
+          "holder": "Beverly Hoffman"
+        }
+      ]
+    },
+    {
+      "name": "EAST COCALICO TWP Smokestown District",
+      "map_id": "42071-3301 EAST COCALICO TOWNSHIP SMOKESTOWN",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "filled",
+          "holder": "Donald Groff"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "filled",
+          "holder": "Randi Shober"
+        }
+      ]
+    },
+    {
+      "name": "EAST COCALICO TWP Swartzville District",
+      "map_id": "42071-3302 EAST COCALICO TOWNSHIP SWARTZVILLE",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "filled",
+          "holder": "JamesOwen Cutts"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "filled",
+          "holder": "Desiree L Wagner"
+        }
+      ]
+    },
+    {
+      "name": "EAST COCALICO TWP Stevens District",
+      "map_id": "42071-3303 EAST COCALICO TOWNSHIP STEVENS",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "filled",
+          "holder": "Steve Brubaker"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "filled",
+          "holder": "Lorraine Kulp"
+        }
+      ]
+    },
+    {
+      "name": "EAST COCALICO TWP Reamstown District",
+      "map_id": "42071-3304 EAST COCALICO TOWNSHIP REAMSTOWN",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "filled",
+          "holder": "Ronald Forsyth"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "filled",
+          "holder": "Betty Weaver"
+        }
+      ]
+    },
+    {
+      "name": "WEST COCALICO TWP Reinholds District",
+      "map_id": "42071-3401 WEST COCALICO TOWNSHIP REINHOLDS",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "filled",
+          "holder": "James Cage"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "filled",
+          "holder": "Dawn Cage"
+        }
+      ]
+    },
+    {
+      "name": "WEST COCALICO TWP Schoeneck District",
+      "map_id": "42071-3402 WEST COCALICO TOWNSHIP SCHONECK",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "filled",
+          "holder": "Brian L Weiland"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "filled",
+          "holder": "Aubri Weiland"
+        }
+      ]
+    },
+    {
+      "name": "COLERAIN TWP",
+      "map_id": "42071-3500 COLERAIN TOWNSHIP COLERAIN TOWNSHIP",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "filled",
+          "holder": "Scott Dombach"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "filled",
+          "holder": "Robin W Church"
+        }
+      ]
+    },
+    {
+      "name": "CONESTOGA TWP",
+      "map_id": "42071-3600 CONESTOGA TOWNSHIP CONESTOGA TOWNSHIP",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "filled",
+          "holder": "Donald Connelly"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "filled",
+          "holder": "Christine Connelly"
+        }
+      ]
+    },
+    {
+      "name": "CONOY TWP",
+      "map_id": "42071-3700 CONOY TOWNSHIP CONOY TOWNSHIP",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "filled",
+          "holder": "Steve Mohr"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "filled",
+          "holder": "Kelly Heisey"
+        }
+      ]
+    },
+    {
+      "name": "EAST DONEGAL TWP Maytown District",
+      "map_id": "42071-3801 EAST DONEGAL TOWNSHIP MAYTOWN",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "filled",
+          "holder": "Darren R Miller"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "filled",
+          "holder": "Sarah Slobozien"
+        }
+      ]
+    },
+    {
+      "name": "EAST DONEGAL TWP Springville District",
+      "map_id": "42071-3802 EAST DONEGAL TOWNSHIP SPRINGVILLE",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "filled",
+          "holder": "Christopher Dorr"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "filled",
+          "holder": "Lydia Dorr"
+        }
+      ]
+    },
+    {
+      "name": "EAST DONEGAL TWP Maytown West District",
+      "map_id": "42071-3803 EAST DONEGAL TOWNSHIP MAYTOWN WEST",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "filled",
+          "holder": "Tom Jones"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "filled",
+          "holder": "Rochelle Jones"
+        }
+      ]
+    },
+    {
+      "name": "WEST DONEGAL TWP 1",
+      "map_id": "42071-3901 WEST DONEGAL TOWNSHIP 1",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "filled",
+          "holder": "Jon Brandt"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "filled",
+          "holder": "Ginger L Wayde"
+        }
+      ]
+    },
+    {
+      "name": "WEST DONEGAL TWP 2",
+      "map_id": "42071-3902 WEST DONEGAL TOWNSHIP 2",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "filled",
+          "holder": "Dale Aungst"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "filled",
+          "holder": "Diana Focht"
+        }
+      ]
+    },
+    {
+      "name": "WEST DONEGAL TWP 3",
+      "map_id": "42071-3903 WEST DONEGAL TOWNSHIP 3",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "filled",
+          "holder": "Daniel Slade"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "filled",
+          "holder": "Stephanie Slade"
+        }
+      ]
+    },
+    {
+      "name": "WEST DONEGAL TWP 4",
+      "map_id": "42071-3904 WEST DONEGAL TOWNSHIP 4",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "filled",
+          "holder": "Don Lamb"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "filled",
+          "holder": "Nanette Lamb"
+        }
+      ]
+    },
+    {
+      "name": "DRUMORE TWP",
+      "map_id": "42071-4000 DRUMORE TOWNSHIP DRUMORE TOWNSHIP",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "filled",
+          "holder": "Bryan D Cutler"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "filled",
+          "holder": "Cheyanne M Cutler"
+        }
+      ]
+    },
+    {
+      "name": "EAST DRUMORE TWP",
+      "map_id": "42071-4100 EAST DRUMORE TOWNSHIP EAST DRUMORE TOWNSHIP",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "filled",
+          "holder": "Thomas J Whitehill"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "filled",
+          "holder": "Tara J Welch"
+        }
+      ]
+    },
+    {
+      "name": "EARL TWP - Martindale District",
+      "map_id": "42071-4201 EARL TOWNSHIP MARTINDALE",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "filled",
+          "holder": "Leon Hurst"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "filled",
+          "holder": "Diane Hurst"
+        }
+      ]
+    },
+    {
+      "name": "EARL TWP - New Holland District",
+      "map_id": "42071-4202 EARL TOWNSHIP NEW HOLLAND BOROUGH",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "filled",
+          "holder": "Bob Winegardner"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "filled",
+          "holder": "Valerie A Spelman"
+        }
+      ]
+    },
+    {
+      "name": "EAST EARL TWP Blue Ball District",
+      "map_id": "42071-4301 EAST EARL TOWNSHIP BLUE BALL",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "filled",
+          "holder": "James Shirk"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "filled",
+          "holder": "Anita C Yoder"
+        }
+      ]
+    },
+    {
+      "name": "EAST EARL TWP Terre Hill District",
+      "map_id": "42071-4302 EAST EARL TOWNSHIP TERRE HILL",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "filled",
+          "holder": "Justin Sauder"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "filled",
+          "holder": "Karen Sauder"
+        }
+      ]
+    },
+    {
+      "name": "WEST EARL TWP Earlville District",
+      "map_id": "42071-4401 WEST EARL TOWNSHIP EARLVILLE",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "filled",
+          "holder": "Steven Schulz"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "empty"
+        }
+      ]
+    },
+    {
+      "name": "WEST EARL TWP Farmersville District",
+      "map_id": "42071-4402 WEST EARL TOWNSHIP FARMERSVILLE",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "filled",
+          "holder": "Michael T Greiner"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "filled",
+          "holder": "Natale Benigno"
+        }
+      ]
+    },
+    {
+      "name": "WEST EARL TWP North District",
+      "map_id": "42071-4403 WEST EARL TOWNSHIP WEST EARL NORTH",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "filled",
+          "holder": "David Thornton"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "empty"
+        }
+      ]
+    },
+    {
+      "name": "EDEN TWP",
+      "map_id": "42071-4500 EDEN TOWNSHIP EDEN TOWNSHIP",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "filled",
+          "holder": "Dustin Giffing"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "filled",
+          "holder": "Christina Giffing"
+        }
+      ]
+    },
+    {
+      "name": "ELIZABETH TWP",
+      "map_id": "42071-4600 ELIZABETH TOWNSHIP ELIZABETH TOWNSHIP",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "filled",
+          "holder": "Gary Shenk"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "filled",
+          "holder": "Theresa A Diehl"
+        }
+      ]
+    },
+    {
+      "name": "EPHRATA TWP - Lincoln District",
+      "map_id": "42071-4701 EPHRATA TOWNSHIP LINCOLN",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "filled",
+          "holder": "Shawn M Landis"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "empty"
+        }
+      ]
+    },
+    {
+      "name": "EPHRATA TWP - Murrell District",
+      "map_id": "42071-4702 EPHRATA TOWNSHIP MURREL",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "filled",
+          "holder": "Rob Rohrbach"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "filled",
+          "holder": "Marjorie Hornberger"
+        }
+      ]
+    },
+    {
+      "name": "EPHRATA TWP - Trout Run District",
+      "map_id": "42071-4703 EPHRATA TOWNSHIP TROUT RUN",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "filled",
+          "holder": "Jack F Peters"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "filled",
+          "holder": "Brenda Peters"
+        }
+      ]
+    },
+    {
+      "name": "FULTON TWP",
+      "map_id": "42071-4800 FULTON TOWNSHIP FULTON TOWNSHIP",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "filled",
+          "holder": "Leon J Ressler"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "filled",
+          "holder": "Louann Ressler"
+        }
+      ]
+    },
+    {
+      "name": "EAST HEMPFIELD TWP Barrcrest District",
+      "map_id": "42071-4901 EAST HEMPFIELD TOWNSHIP BARRCREST",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "filled",
+          "holder": "Jason D Smith"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "filled",
+          "holder": "Jennifer Poletti"
+        }
+      ]
+    },
+    {
+      "name": "EAST HEMPFIELD TWP Centerville District",
+      "map_id": "42071-4902 EAST HEMPFIELD TOWNSHIP CENTERVILLE",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "filled",
+          "holder": "Dylan T Bard"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "filled",
+          "holder": "Wendy Voulopos"
+        }
+      ]
+    },
+    {
+      "name": "EAST HEMPFIELD TWP Cherry Hill District",
+      "map_id": "42071-4903 EAST HEMPFIELD TOWNSHIP CHERRY HILL",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "filled",
+          "holder": "Mitchell J Barnes"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "empty"
+        }
+      ]
+    },
+    {
+      "name": "EAST HEMPFIELD TWP Chestnut Ridge District",
+      "map_id": "42071-4904 EAST HEMPFIELD TOWNSHIP CHESTNUT RIDGE",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "filled",
+          "holder": "Brett R Miller"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "filled",
+          "holder": "Jennifer L Miller",
+          "source_url": "https://electionresults.lancastercountypa.gov/cdn/results/01000000-0c90-bed5-2b89-08dc580b8c0e/Detailed%20Results_2b17c9e4-4bdc-46c9-8fac-fd472d371665.PDF",
+          "source_checked_at": "2026-11-28"
+        }
+      ]
+    },
+    {
+      "name": "EAST HEMPFIELD TWP Friendly District",
+      "map_id": "42071-4905 EAST HEMPFIELD TOWNSHIP FRIENDLY",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "filled",
+          "holder": "Daniel C White"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "empty"
+        }
+      ]
+    },
+    {
+      "name": "EAST HEMPFIELD TWP Spring District",
+      "map_id": "42071-4906 EAST HEMPFIELD TOWNSHIP SPRING",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "filled",
+          "holder": "Adam T Aloisi"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "empty"
+        }
+      ]
+    },
+    {
+      "name": "EAST HEMPFIELD TWP Hempland District",
+      "map_id": "42071-4907 EAST HEMPFIELD TOWNSHIP HEMPLAND",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "filled",
+          "holder": "Ed Pfursich"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "filled",
+          "holder": "Jacquelyn Pfursich"
+        }
+      ]
+    },
+    {
+      "name": "EAST HEMPFIELD TWP Indian Springs District",
+      "map_id": "42071-4908 EAST HEMPFIELD TOWNSHIP INDIAN SPRINGS",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "empty"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "empty"
+        }
+      ]
+    },
+    {
+      "name": "EAST HEMPFIELD TWP Kings District",
+      "map_id": "42071-4909 EAST HEMPFIELD TOWNSHIP KINGS",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "filled",
+          "holder": "Guy G Borghi"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "filled",
+          "holder": "Janet L Borghi"
+        }
+      ]
+    },
+    {
+      "name": "EAST HEMPFIELD TWP Landisville District",
+      "map_id": "42071-4911 EAST HEMPFIELD TOWNSHIP LANDISVILLE",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "empty"
+        }
+      ]
+    },
+    {
+      "name": "EAST HEMPFIELD TWP Millcreek District",
+      "map_id": "42071-4912 EAST HEMPFIELD TOWNSHIP MILLCREEK",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "filled",
+          "holder": "Scott Wiglesworth"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "filled",
+          "holder": "Melissa Montgomery-Woolfolk"
+        }
+      ]
+    },
+    {
+      "name": "EAST HEMPFIELD TWP Petersburg District",
+      "map_id": "42071-4913 EAST HEMPFIELD TOWNSHIP PETERSBURG",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "empty"
+        }
+      ]
+    },
+    {
+      "name": "EAST HEMPFIELD TWP Pleasant View District",
+      "map_id": "42071-4914 EAST HEMPFIELD TOWNSHIP PLEASANT VIEW",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "filled",
+          "holder": "Douglas Brubaker"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "filled",
+          "holder": "Thelma J McEvoy"
+        }
+      ]
+    },
+    {
+      "name": "EAST HEMPFIELD TWP Rohrerstown District",
+      "map_id": "42071-4915 EAST HEMPFIELD TOWNSHIP ROHRERSTOWN",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "filled",
+          "holder": "Michael Tallarico"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "filled",
+          "holder": "Mary Anne Richards"
+        }
+      ]
+    },
+    {
+      "name": "EAST HEMPFIELD TWP Scotland District",
+      "map_id": "42071-4916 EAST HEMPFIELD TOWNSHIP SCOTLAND",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "filled",
+          "holder": "Alex D Tran"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "WEST HEMPFIELD TWP Chestnut Hill District",
+      "map_id": "42071-5001 WEST HEMPFIELD TOWNSHIP CHESTNUT HILL",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "filled",
+          "holder": "Terry Trego"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "filled",
+          "holder": "Holly Trego"
+        }
+      ]
+    },
+    {
+      "name": "WEST HEMPFIELD TWP Farmdale District",
+      "map_id": "42071-5002 WEST HEMPFIELD TOWNSHIP FARMDALE",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "filled",
+          "holder": "Matthew Frigm"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "filled",
+          "holder": "Carol A Frigm"
+        }
+      ]
+    },
+    {
+      "name": "WEST HEMPFIELD TWP Ironville District",
+      "map_id": "42071-5003 WEST HEMPFIELD TOWNSHIP IRONVILLE",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "WEST HEMPFIELD TWP Silver Spring District",
+      "map_id": "42071-5004 WEST HEMPFIELD TOWNSHIP SILVER SPRINGS",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "filled",
+          "holder": "Ed Fisher"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "filled",
+          "holder": "Debra Bixler"
+        }
+      ]
+    },
+    {
+      "name": "WEST HEMPFIELD TWP Oyster Point District",
+      "map_id": "42071-5005 WEST HEMPFIELD TOWNSHIP OYSTER POINT",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "filled",
+          "holder": "Brent N Smith"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "filled",
+          "holder": "Elen O'Donnell"
+        }
+      ]
+    },
+    {
+      "name": "WEST HEMPFIELD TWP Highland Park District",
+      "map_id": "42071-5006 WEST HEMPFIELD TOWNSHIP HIGHLAND PARK",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "empty"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "empty"
+        }
+      ]
+    },
+    {
+      "name": "WEST HEMPFIELD TWP Salunga District",
+      "map_id": "42071-5007 WEST HEMPFIELD TOWNSHIP SALUNGA",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "filled",
+          "holder": "David M Dumeyer"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "filled",
+          "holder": "Trudy Kay Lapp"
+        }
+      ]
+    },
+    {
+      "name": "EAST LAMPETER TWP 1",
+      "map_id": "42071-5101 EAST LAMPETER TOWNSHIP 5101",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "filled",
+          "holder": "Luke Weaver"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "empty"
+        }
+      ]
+    },
+    {
+      "name": "EAST LAMPETER TWP 2",
+      "map_id": "42071-5102 EAST LAMPETER TOWNSHIP 5102",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "filled",
+          "holder": "Robert B Hayward Jr"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "filled",
+          "holder": "Denise Zabala"
+        }
+      ]
+    },
+    {
+      "name": "EAST LAMPETER TWP 3",
+      "map_id": "42071-5103 EAST LAMPETER TOWNSHIP 5103",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "filled",
+          "holder": "Neal A Rice"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "filled",
+          "holder": "Melissa S Rice"
+        }
+      ]
+    },
+    {
+      "name": "EAST LAMPETER TWP 4",
+      "map_id": "42071-5104 EAST LAMPETER TOWNSHIP 5104",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "empty"
+        }
+      ]
+    },
+    {
+      "name": "EAST LAMPETER TWP 5",
+      "map_id": "42071-5105 EAST LAMPETER TOWNSHIP 5105",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "empty"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "filled",
+          "holder": "Marilynn R Davison"
+        }
+      ]
+    },
+    {
+      "name": "EAST LAMPETER TWP 6",
+      "map_id": "42071-5106 EAST LAMPETER TOWNSHIP 5106",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "filled",
+          "holder": "David L Reath"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "filled",
+          "holder": "Gina L Reath"
+        }
+      ]
+    },
+    {
+      "name": "EAST LAMPETER TWP 7",
+      "map_id": "42071-5107 EAST LAMPETER TOWNSHIP 5107",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "filled",
+          "holder": "Merv Smucker"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "filled",
+          "holder": "Kathy S Smucker"
+        }
+      ]
+    },
+    {
+      "name": "EAST LAMPETER TWP 8",
+      "map_id": "42071-5108 EAST LAMPETER TOWNSHIP 5108",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "empty"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "empty"
+        }
+      ]
+    },
+    {
+      "name": "WEST LAMPETER TWP Lampeter District",
+      "map_id": "42071-5201 WEST LAMPETER TOWNSHIP LAMPETER",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "filled",
+          "holder": "Ray D'Agostino"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "filled",
+          "holder": "Elaine T Benner"
+        }
+      ]
+    },
+    {
+      "name": "WEST LAMPETER TWP Lyndon District",
+      "map_id": "42071-5202 WEST LAMPETER TOWNSHIP LYNDON",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "filled",
+          "holder": "Immo Sulyok"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "filled",
+          "holder": "Cindy Smucker"
+        }
+      ]
+    },
+    {
+      "name": "WEST LAMPETER TWP Willow Street District",
+      "map_id": "42071-5203 WEST LAMPETER TOWNSHIP WILLOW",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "filled",
+          "holder": "Eric Bieber"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "WEST LAMPETER TWP Locust District",
+      "map_id": "42071-5204 WEST LAMPETER TOWNSHIP LOCUST",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "filled",
+          "holder": "Hilmar L Fricke"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "filled",
+          "holder": "Fay Snyder"
+        }
+      ]
+    },
+    {
+      "name": "WEST LAMPETER TWP Millport District",
+      "map_id": "42071-5205 WEST LAMPETER TOWNSHIP MILLPORT",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "filled",
+          "holder": "Dustin A Dommel"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "filled",
+          "holder": "Angie Eichelberger"
+        }
+      ]
+    },
+    {
+      "name": "WEST LAMPETER TWP Lakes District",
+      "map_id": "42071-5206 WEST LAMPETER TOWNSHIP LAKES",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "filled",
+          "holder": "Marc Frampton"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "filled",
+          "holder": "Jean Maher"
+        }
+      ]
+    },
+    {
+      "name": "WEST LAMPETER TWP Windy Hill District",
+      "map_id": "42071-5207 WEST LAMPETER TOWNSHIP WINDYHILL",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "filled",
+          "holder": "Geoffrey Beers"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "filled",
+          "holder": "Jennifer Beers"
+        }
+      ]
+    },
+    {
+      "name": "LANCASTER TWP 1",
+      "map_id": "42071-5301 LANCASTER TOWNSHIP 1",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "filled",
+          "holder": "Jake Sudderth"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "filled",
+          "holder": "Anne Rivers"
+        }
+      ]
+    },
+    {
+      "name": "LANCASTER TWP 2",
+      "map_id": "42071-5302 LANCASTER TOWNSHIP 2",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "empty"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "empty"
+        }
+      ]
+    },
+    {
+      "name": "LANCASTER TWP 3",
+      "map_id": "42071-5303 LANCASTER TOWNSHIP 3",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "empty"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "empty"
+        }
+      ]
+    },
+    {
+      "name": "LANCASTER TWP 4",
+      "map_id": "42071-5304 LANCASTER TOWNSHIP 4",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "empty"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "empty"
+        }
+      ]
+    },
+    {
+      "name": "LANCASTER TWP 5",
+      "map_id": "42071-5305 LANCASTER TOWNSHIP 5",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "empty"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "empty"
+        }
+      ]
+    },
+    {
+      "name": "LANCASTER TWP 6",
+      "map_id": "42071-5306 LANCASTER TOWNSHIP 6",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "filled",
+          "holder": "Max Anater"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "LANCASTER TWP 7",
+      "map_id": "42071-5307 LANCASTER TOWNSHIP 7",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "empty"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "empty"
+        }
+      ]
+    },
+    {
+      "name": "LANCASTER TWP 8",
+      "map_id": "42071-5308 LANCASTER TOWNSHIP 8",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "LANCASTER TWP 9",
+      "map_id": "42071-5309 LANCASTER TOWNSHIP 9",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "empty"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "empty"
+        }
+      ]
+    },
+    {
+      "name": "LEACOCK TWP",
+      "map_id": "42071-5400 LEACOCK TOWNSHIP LEACOCK TOWNSHIP",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "filled",
+          "holder": "Lee Esh"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "UPPER LEACOCK TWP - Bareville District",
+      "map_id": "42071-5501 UPPER LEACOCK TOWNSHIP BAREVILLE",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "filled",
+          "holder": "Lee Stoltzfus"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "filled",
+          "holder": "Darlene Stoltzfus"
+        }
+      ]
+    },
+    {
+      "name": "UPPER LEACOCK TWP - Leacock District",
+      "map_id": "42071-5502 UPPER LEACOCK TOWNSHIP LEACOCK",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "filled",
+          "holder": "Keith J Greiner"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "filled",
+          "holder": "Dawn C Bomberger"
+        }
+      ]
+    },
+    {
+      "name": "UPPER LEACOCK TWP - Leola District",
+      "map_id": "42071-5503 UPPER LEACOCK TOWNSHIP LEOLA",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "filled",
+          "holder": "Eric D W Reath"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "filled",
+          "holder": "Jenna I Reath"
+        }
+      ]
+    },
+    {
+      "name": "LITTLE BRITAIN TWP",
+      "map_id": "42071-5600 LITTLE BRITAIN TOWNSHIP LITTLE BRITAIN TOWNSHIP",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "filled",
+          "holder": "Timothy Osborne"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "filled",
+          "holder": "Kristy Osborne"
+        }
+      ]
+    },
+    {
+      "name": "MANHEIM TWP 1",
+      "map_id": "42071-5701 MANHEIM TOWNSHIP 1",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "filled",
+          "holder": "Tyler Hochstetler"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "filled",
+          "holder": "Duffy Johnson"
+        }
+      ]
+    },
+    {
+      "name": "MANHEIM TWP 2",
+      "map_id": "42071-5702 MANHEIM TOWNSHIP 2",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "filled",
+          "holder": "Jon Kabel"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "MANHEIM TWP 3",
+      "map_id": "42071-5703 MANHEIM TOWNSHIP 3",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "filled",
+          "holder": "R Larson Lundquist"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "filled",
+          "holder": "Sara Irvine"
+        }
+      ]
+    },
+    {
+      "name": "MANHEIM TWP 4",
+      "map_id": "42071-5704 MANHEIM TOWNSHIP 4",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "filled",
+          "holder": "Allen Wesley Carr Jr"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "filled",
+          "holder": "Julia A Livingston"
+        }
+      ]
+    },
+    {
+      "name": "MANHEIM TWP 5",
+      "map_id": "42071-5705 MANHEIM TOWNSHIP 5",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "filled",
+          "holder": "Roy E Baldwin"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "filled",
+          "holder": "Margaret B Barranger"
+        }
+      ]
+    },
+    {
+      "name": "MANHEIM TWP 6",
+      "map_id": "42071-5706 MANHEIM TOWNSHIP 6",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "filled",
+          "holder": "Mark Stanavage"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "empty"
+        }
+      ]
+    },
+    {
+      "name": "MANHEIM TWP 7",
+      "map_id": "42071-5707 MANHEIM TOWNSHIP 7",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "empty"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "empty"
+        }
+      ]
+    },
+    {
+      "name": "MANHEIM TWP 8",
+      "map_id": "42071-5708 MANHEIM TOWNSHIP 8",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "empty"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "filled",
+          "holder": "Beverly J Martin"
+        }
+      ]
+    },
+    {
+      "name": "MANHEIM TWP 9",
+      "map_id": "42071-5709 MANHEIM TOWNSHIP 9",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "empty"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "filled",
+          "holder": "Barbara Green"
+        }
+      ]
+    },
+    {
+      "name": "MANHEIM TWP 10",
+      "map_id": "42071-5710 MANHEIM TOWNSHIP 10",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "filled",
+          "holder": "Michael Rudisill"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "filled",
+          "holder": "Julie Brooks Rudisill"
+        }
+      ]
+    },
+    {
+      "name": "MANHEIM TWP 11",
+      "map_id": "42071-5711 MANHEIM TOWNSHIP 11",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "empty"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "empty"
+        }
+      ]
+    },
+    {
+      "name": "MANHEIM TWP 12",
+      "map_id": "42071-5712 MANHEIM TOWNSHIP 12",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "empty"
+        }
+      ]
+    },
+    {
+      "name": "MANHEIM TWP 13",
+      "map_id": "42071-5713 MANHEIM TOWNSHIP 13",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "filled",
+          "holder": "Wendell Huyard"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "filled",
+          "holder": "Mary Jo Huyard"
+        }
+      ]
+    },
+    {
+      "name": "MANHEIM TWP 14",
+      "map_id": "42071-5714 MANHEIM TOWNSHIP 14",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "filled",
+          "holder": "Cathy Kambouroglos"
+        }
+      ]
+    },
+    {
+      "name": "MANHEIM TWP 15",
+      "map_id": "42071-5715 MANHEIM TOWNSHIP 15",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "filled",
+          "holder": "Eric Beezer"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "filled",
+          "holder": "Valerie Harnish"
+        }
+      ]
+    },
+    {
+      "name": "MANHEIM TWP 16",
+      "map_id": "42071-5716 MANHEIM TOWNSHIP 16",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "filled",
+          "holder": "Nathan Van Name"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "filled",
+          "holder": "Corie Adams"
+        }
+      ]
+    },
+    {
+      "name": "MANHEIM TWP 17",
+      "map_id": "42071-5717 MANHEIM TOWNSHIP 17",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "filled",
+          "holder": "Stephen Ferich"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "MANHEIM TWP 18",
+      "map_id": "42071-5718 MANHEIM TOWNSHIP 18",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "filled",
+          "holder": "Kevin L Lapp"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "empty"
+        }
+      ]
+    },
+    {
+      "name": "MANHEIM TWP 19",
+      "map_id": "42071-5719 MANHEIM TOWNSHIP 19",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "empty"
+        }
+      ]
+    },
+    {
+      "name": "MANHEIM TWP 20",
+      "map_id": "42071-5720 MANHEIM TOWNSHIP 20",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "filled",
+          "holder": "Nathan Geesey"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "filled",
+          "holder": "Anne L Cooper"
+        }
+      ]
+    },
+    {
+      "name": "MANHEIM TWP 21",
+      "map_id": "42071-5721 MANHEIM TOWNSHIP 21",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "MANHEIM TWP 22",
+      "map_id": "42071-5722 MANHEIM TOWNSHIP 22",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "empty"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "filled",
+          "holder": "Devon Musser"
+        }
+      ]
+    },
+    {
+      "name": "MANHEIM TWP 23",
+      "map_id": "42071-5723 MANHEIM TOWNSHIP 23",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "filled",
+          "holder": "Michael E Zimmerman"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "filled",
+          "holder": "Lisa L Buckwalter"
+        }
+      ]
+    },
+    {
+      "name": "MANOR TWP - Bethel District",
+      "map_id": "42071-5800 MANOR TOWNSHIP BETHEL",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "filled",
+          "holder": "Victor Knight"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "filled",
+          "holder": "Michelle Knight"
+        }
+      ]
+    },
+    {
+      "name": "MANOR TWP - Hambright District",
+      "map_id": "42071-5801 MANOR TOWNSHIP HAMBRIGHT",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "filled",
+          "holder": "Michael K Leaman"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "filled",
+          "holder": "Lori J Leaman"
+        }
+      ]
+    },
+    {
+      "name": "MANOR TWP - Indiantown District",
+      "map_id": "42071-5802 MANOR TOWNSHIP INDIANTOWN",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "filled",
+          "holder": "Mark A Harris"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "filled",
+          "holder": "Denise R Harris"
+        }
+      ]
+    },
+    {
+      "name": "MANOR TWP - Leisure District",
+      "map_id": "42071-5803 MANOR TOWNSHIP LEISURE",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "filled",
+          "holder": "Jim Keck"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "filled",
+          "holder": "Stephanie A Keck"
+        }
+      ]
+    },
+    {
+      "name": "MANOR TWP - Manor New District",
+      "map_id": "42071-5804 MANOR TOWNSHIP MANOR NEW",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "filled",
+          "holder": "S Frederick Herr"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "filled",
+          "holder": "Martha Fiffer Raush"
+        }
+      ]
+    },
+    {
+      "name": "MANOR TWP - Washington Boro District",
+      "map_id": "42071-5805 MANOR TOWNSHIP WASHINGTON BOROUGH",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "filled",
+          "holder": "Rolland King"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "MANOR TWP - West Lancaster District",
+      "map_id": "42071-5806 MANOR TOWNSHIP W. Lancaster",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "filled",
+          "holder": "Matthew B Reever"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "filled",
+          "holder": "Janet E Purcell"
+        }
+      ]
+    },
+    {
+      "name": "MANOR TWP - Manor New East District",
+      "map_id": "42071-5807 MANOR TOWNSHIP MANOR NEW EAST",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "filled",
+          "holder": "Carlton Lee Rintz"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "filled",
+          "holder": "Cathy E Rintz"
+        }
+      ]
+    },
+    {
+      "name": "MANOR TWP - Hershey Mill District",
+      "map_id": "42071-5808 MANOR TOWNSHIP HERSHEY MILL",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "filled",
+          "holder": "Jeffrey Weinman"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "empty"
+        }
+      ]
+    },
+    {
+      "name": "MARTIC TWP - Marticville District",
+      "map_id": "42071-5900 MARTIC TOWNSHIP MARTICVILLE",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "filled",
+          "holder": "Keith Edward Kauffman"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "filled",
+          "holder": "Kathleen Trevino"
+        }
+      ]
+    },
+    {
+      "name": "MARTIC TWP - Holtwood District",
+      "map_id": "42071-5901 MARTIC TOWNSHIP HOLTWOOD",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "filled",
+          "holder": "Mike Hall"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "filled",
+          "holder": "Amber Martin"
+        }
+      ]
+    },
+    {
+      "name": "MOUNT JOY TWP - Milton Grove District",
+      "map_id": "42071-6001 MOUNT JOY TOWNSHIP MILTON GROVE",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "filled",
+          "holder": "Alan Spoonhour"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "filled",
+          "holder": "Marcia Spoonhour"
+        }
+      ]
+    },
+    {
+      "name": "MOUNT JOY TWP - Fairview District",
+      "map_id": "42071-6002 MOUNT JOY TOWNSHIP FAIRVIEW",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "filled",
+          "holder": "James Gilles"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "filled",
+          "holder": "Lori S Longenecker"
+        }
+      ]
+    },
+    {
+      "name": "MOUNT JOY TWP - Cloverleaf District",
+      "map_id": "42071-6003 MOUNT JOY TOWNSHIP CLOVERLEAF",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "filled",
+          "holder": "James Shrum"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "filled",
+          "holder": "Nicky Woods"
+        }
+      ]
+    },
+    {
+      "name": "MOUNT JOY TWP - Hershey Road District",
+      "map_id": "42071-6004 MOUNT JOY TOWNSHIP HERSHEY ROAD",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "filled",
+          "holder": "Paul T Mummau Jr"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "filled",
+          "holder": "Donna Coble"
+        }
+      ]
+    },
+    {
+      "name": "PARADISE TWP",
+      "map_id": "42071-6100 PARADISE TOWNSHIP PARADISE TOWNSHIP",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "filled",
+          "holder": "Raymond Stoltzfus"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "filled",
+          "holder": "Emily Stoltzfus"
+        }
+      ]
+    },
+    {
+      "name": "PENN TWP - Junction District",
+      "map_id": "42071-6201 PENN TOWNSHIP JUNCTION",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "filled",
+          "holder": "Lonnel J Swarr"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "filled",
+          "holder": "Carrie Swarr"
+        }
+      ]
+    },
+    {
+      "name": "PENN TWP - South Penn District",
+      "map_id": "42071-6202 PENN TOWNSHIP SOUTH PENN",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "empty"
+        }
+      ]
+    },
+    {
+      "name": "PENN TWP - Penryn District",
+      "map_id": "42071-6203 PENN TOWNSHIP PENRYN",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "filled",
+          "holder": "Thomas Walsh"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "filled",
+          "holder": "Loretta J Radanovic"
+        }
+      ]
+    },
+    {
+      "name": "PEQUEA TWP - West Willow District",
+      "map_id": "42071-6300 PEQUEA TOWNSHIP WEST WILLOW",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "empty"
+        }
+      ]
+    },
+    {
+      "name": "PEQUEA TWP - New Danville District",
+      "map_id": "42071-6301 PEQUEA TOWNSHIP NEW DANVILLE",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "filled",
+          "holder": "Michael D Novak"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "filled",
+          "holder": "Beth V Novak"
+        }
+      ]
+    },
+    {
+      "name": "PROVIDENCE TWP - East District",
+      "map_id": "42071-6400 PROVIDENCE TOWNSHIP EAST",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "filled",
+          "holder": "John Schroeder"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "filled",
+          "holder": "Jill Schroeder"
+        }
+      ]
+    },
+    {
+      "name": "PROVIDENCE TWP - West District",
+      "map_id": "42071-6401 PROVIDENCE TOWNSHIP WEST",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "filled",
+          "holder": "Brent A Siegrist"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "filled",
+          "holder": "Esther Smoker"
+        }
+      ]
+    },
+    {
+      "name": "RAPHO TWP - Sporting Hill District",
+      "map_id": "42071-6501 RAPHO TOWNSHIP SPORTING HILL",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "filled",
+          "holder": "Timothy J Ryan"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "filled",
+          "holder": "Tina Mummau Dagen"
+        }
+      ]
+    },
+    {
+      "name": "RAPHO TWP - Elm Tree I District",
+      "map_id": "42071-6502 RAPHO TOWNSHIP ELM TREE 1",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "filled",
+          "holder": "Robert D Kettering"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "filled",
+          "holder": "Nancy Sprowls"
+        }
+      ]
+    },
+    {
+      "name": "RAPHO TWP - Union Square District",
+      "map_id": "42071-6503 RAPHO TOWNSHIP UNION SQUARE",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "filled",
+          "holder": "Ken Kowalski"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "filled",
+          "holder": "Sara Shenk"
+        }
+      ]
+    },
+    {
+      "name": "RAPHO TWP - Elm Tree II District",
+      "map_id": "42071-6504 RAPHO TOWNSHIP ELM TREE 2",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "filled",
+          "holder": "Mark E Erb"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "filled",
+          "holder": "Ann M Hess"
+        }
+      ]
+    },
+    {
+      "name": "RAPHO TWP - Willow Creek District",
+      "map_id": "42071-6505 RAPHO TOWNSHIP WILLOW CREEK",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "filled",
+          "holder": "Judy Mills"
+        }
+      ]
+    },
+    {
+      "name": "SADSBURY TWP",
+      "map_id": "42071-6600 SADSBURY TOWNSHIP SADSBURY TOWNSHIP",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "filled",
+          "holder": "Kyle Linardo"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "filled",
+          "holder": "Lil Nissley"
+        }
+      ]
+    },
+    {
+      "name": "SALISBURY TWP - Cambridge District",
+      "map_id": "42071-6701 SALISBURY TOWNSHIP CAMBRIDGE",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "filled",
+          "holder": "Matt Wanner"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "filled",
+          "holder": "Tamara Wanner"
+        }
+      ]
+    },
+    {
+      "name": "SALISBURY TWP - Gap District",
+      "map_id": "42071-6702 SALISBURY TOWNSHIP GAP",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "filled",
+          "holder": "Robert L Beiler"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "filled",
+          "holder": "Teri Stoltzfus"
+        }
+      ]
+    },
+    {
+      "name": "SALISBURY TWP - White Horse District",
+      "map_id": "42071-6703 SALISBURY TOWNSHIP WHITE HORSE",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "filled",
+          "holder": "Benjamin L Ingles"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "filled",
+          "holder": "Denise Byler"
+        }
+      ]
+    },
+    {
+      "name": "STRASBURG TWP",
+      "map_id": "42071-6800 STRASBURG TOWNSHIP STRASBURG TOWNSHIP",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "filled",
+          "holder": "John Stoltzfus"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "filled",
+          "holder": "Kelly Osborne"
+        }
+      ]
+    },
+    {
+      "name": "WARWICK TWP - Brunnerville District",
+      "map_id": "42071-6901 WARWICK TOWNSHIP BRUNNERVILLE",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "filled",
+          "holder": "Rich Mellott"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "filled",
+          "holder": "Dale Keeney"
+        }
+      ]
+    },
+    {
+      "name": "WARWICK TWP - Kissel Hill District",
+      "map_id": "42071-6902 WARWICK TOWNSHIP KISSEL HILL",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "filled",
+          "holder": "Jerry Steinman"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "filled",
+          "holder": "Kristy Kroeck",
+          "source_url": "https://www.warwick-republicans.com/about",
+          "source_checked_at": "2026-11-28"
+        }
+      ]
+    },
+    {
+      "name": "WARWICK TWP - Rothsville District",
+      "map_id": "42071-6903 WARWICK TOWNSHIP ROTHSVILLE",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "filled",
+          "holder": "Randall L Wenger"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "filled",
+          "holder": "Christina Ovalle"
+        }
+      ]
+    },
+    {
+      "name": "WARWICK TWP - Woodcrest District",
+      "map_id": "42071-6904 WARWICK TOWNSHIP WOODCREST",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "empty"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "empty"
+        }
+      ]
+    },
+    {
+      "name": "WARWICK TWP - Clay Newport District",
+      "map_id": "42071-6905 WARWICK TOWNSHIP CLAY NEWPORT",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "filled",
+          "holder": "Ryan Armstrong"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "filled",
+          "holder": "Angelea Lingo"
+        }
+      ]
+    },
+    {
+      "name": "WARWICK TWP - Hilltop Manor District",
+      "map_id": "42071-6906 WARWICK TOWNSHIP HILLTOP MANOR",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "filled",
+          "holder": "Scott Felty"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "filled",
+          "holder": "Jessica Musser"
+        }
+      ]
+    },
+    {
+      "name": "WARWICK TWP - Millport District",
+      "map_id": "42071-6908 WARWICK TOWNSHIP MILLPORT",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "filled",
+          "holder": "Justin Kratzer"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "filled",
+          "holder": "Stephanie Hill"
+        }
+      ]
+    },
+    {
+      "name": "WARWICK TWP - Newport West District",
+      "map_id": "42071-6909 WARWICK TOWNSHIP NEWPORT WEST",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "filled",
+          "holder": "Andrew E Spade"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "filled",
+          "holder": "Nicole Weaver"
+        }
+      ]
+    },
+    {
+      "name": "WARWICK TWP - Southwest District",
+      "map_id": "42071-6910 WARWICK TOWNSHIP SOUTHWEST",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "filled",
+          "holder": "Rick Rhinier"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "filled",
+          "holder": "Jean Kelley"
+        }
+      ]
+    }
+  ],
+  "totals": {
+    "precincts": 240,
+    "seats": 480,
+    "filled": 318,
+    "empty": 128,
+    "empty_no_filer": 0,
+    "unknown": 34
+  },
+  "notes": "Seat status from official precinct results for the REPUBLICAN COMMITTEEMAN and REPUBLICAN COMMITTEEWOMAN contests (vote for 1 each; the county candidate listing shows a 2-year term, so these seats are elected every even-year primary). filled = a ballot candidate received votes (no write-in total exceeded the ballot candidate anywhere). empty = no ballot candidate and zero votes cast. unknown = no ballot candidate but write-in votes were cast (including named write-ins), so a write-in may have won and accepted; the public report does not say. Precinct names are the contest titles printed in the results (Committeeman contest title used for both seats; Committeewoman titles in East Petersburg and two Hempfield districts omit the word 'District'). The results report has 241 reporting sections because Lancaster City 7-8 (0708) is reported in two parts (0708-2 CV and 0708-3 LS); their votes were combined into one 7-8 precinct, giving 240 committee districts and 480 seats. Appointments made after the primary are not captured. Holder names come from the official results export: on each seat already counted as filled, the winning ballot candidate as printed (named write-ins are never used). Warwick Area Republican Committee's public roster was checked 2026-11-28; its named members add evidence for filled seats in 16 Lancaster precincts. Its page is undated and 'VACANT' labels are not treated as verified vacancies. Different names on seats already filled by election results are retained for review; this roster may reflect later appointments or changes. The party bylaws, also present in the 2017 edition, require write-in committee members to receive at least the nomination-petition signature minimum; the county 2026 petition packet sets this at ten for a Republican Party Seat. In 91 previously unknown contests with no filed candidate, the certified report has one to nine total votes, so no write-in could qualify. Those seats are empty at the 2026 election date; appointments since then are unverified. The other 34 unresolved write-in seats remain unknown. Two previously unnamed filled committeewoman seats in East Petersburg North and East Hempfield Chestnut Ridge are named from their exact certified June 2, 2026 contest rows. Later membership changes are unknown."
+}

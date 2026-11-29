@@ -1,0 +1,629 @@
+{
+  "county": "Tioga",
+  "checked_at": "2026-11-28",
+  "method": "election_results",
+  "election": "May 19, 2026 General Primary",
+  "as_of": "2026-06-11",
+  "seats_per_precinct": 2,
+  "sources": [
+    {
+      "url": "https://tiogacountypa.us/getmedia/323fceeb-bb07-486c-9912-75a93b4bae7b/Official-Primary-Election-Results-2026.pdf",
+      "title": "Tioga County General Primary May 19 2026 - Official Results (Summary Results Report)",
+      "type": "results",
+      "as_of": "2026-06-11"
+    },
+    {
+      "url": "https://tiogacountypa.us/getmedia/323fceeb-bb07-486c-9912-75a93b4bae7b/Official-Primary-Election-Results-2026.pdf",
+      "title": "Official results export, used for holder names (results.pdf, generated 2026-06-11)",
+      "type": "results",
+      "as_of": "2026-06-11",
+      "sha256": "baeca86078e0e3a61ce4340975b0daf6840917b21c82ecb38f7a6aa52c3ebb4c"
+    },
+    {
+      "url": "https://www.tiogacountypa.gop/about-us",
+      "title": "Tioga County Republican Committee precinct member roster (undated page; checked 2026-11-28, appointed members in Morris and Ward Townships)",
+      "type": "roster",
+      "as_of": "2026-11-28"
+    }
+  ],
+  "precincts": [
+    {
+      "name": "Blossburg Borough",
+      "map_id": "421170020",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Elkland Borough",
+      "map_id": "421170150",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Knoxville Borough",
+      "map_id": "421170200",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "empty"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "empty"
+        }
+      ]
+    },
+    {
+      "name": "Lawrenceville Borough",
+      "map_id": "421170220",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Liberty Borough",
+      "map_id": "421170240",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "empty"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "empty"
+        }
+      ]
+    },
+    {
+      "name": "Mansfield Borough",
+      "map_id": "421170251",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Roseville Borough",
+      "map_id": "421170330",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "empty"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "empty"
+        }
+      ]
+    },
+    {
+      "name": "Tioga Borough",
+      "map_id": "421170380",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "empty"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "empty"
+        }
+      ]
+    },
+    {
+      "name": "Wellsboro Boro Ward 1",
+      "map_id": "421170420",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Wellsboro Boro Ward 2",
+      "map_id": "421170430",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Westfield Borough",
+      "map_id": "421170460",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "empty"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "empty"
+        }
+      ]
+    },
+    {
+      "name": "Bloss Township",
+      "map_id": "421170010",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "empty"
+        }
+      ]
+    },
+    {
+      "name": "Brookfield township",
+      "map_id": "421170030",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "empty"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Charleston Township",
+      "map_id": "421170045",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "filled",
+          "holder": "Gary Wilson"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "filled",
+          "holder": "Pamela J. English"
+        }
+      ]
+    },
+    {
+      "name": "Chatham Township",
+      "map_id": "421170060",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "filled",
+          "holder": "Joseph Slomian"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "filled",
+          "holder": "JoAnne Slomian"
+        }
+      ]
+    },
+    {
+      "name": "Clymer Township",
+      "map_id": "421170070",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "filled",
+          "holder": "Margaret Carol Druck"
+        }
+      ]
+    },
+    {
+      "name": "Covington Township",
+      "map_id": "421170080",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Deerfield Township",
+      "map_id": "421170090",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Delmar Township N",
+      "map_id": "421170100",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "filled",
+          "holder": "Marc Rice"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "filled",
+          "holder": "Chelsie Martin"
+        }
+      ]
+    },
+    {
+      "name": "Delmar Township S",
+      "map_id": "421170110",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Duncan Township",
+      "map_id": "421170120",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Elk Township",
+      "map_id": "421170130",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Farmington Township",
+      "map_id": "421170160",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Gaines Township",
+      "map_id": "421170170",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "filled",
+          "holder": "Sandra L. Stevens"
+        }
+      ]
+    },
+    {
+      "name": "Hamilton Township",
+      "map_id": "421170180",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "empty"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "empty"
+        }
+      ]
+    },
+    {
+      "name": "Jackson Township",
+      "map_id": "421170190",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Lawrence Township",
+      "map_id": "421170210",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "empty"
+        }
+      ]
+    },
+    {
+      "name": "Liberty Township",
+      "map_id": "421170230",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "filled",
+          "holder": "Donald O Norman"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Middlebury Township",
+      "map_id": "421170270",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "filled",
+          "holder": "Joy Childs"
+        }
+      ]
+    },
+    {
+      "name": "Morris Township",
+      "map_id": "421170280",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "filled"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "filled",
+          "holder": "Lauren Owlett"
+        }
+      ]
+    },
+    {
+      "name": "Nelson Township",
+      "map_id": "421170291",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Osceola Township",
+      "map_id": "421170300",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "empty"
+        }
+      ]
+    },
+    {
+      "name": "Putnam Township",
+      "map_id": "421170310",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "empty"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "empty"
+        }
+      ]
+    },
+    {
+      "name": "Richmond Township",
+      "map_id": "421170320",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "filled",
+          "holder": "Charles Caswell"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "filled",
+          "holder": "Vanessa A. Caswell"
+        }
+      ]
+    },
+    {
+      "name": "Rutland Township",
+      "map_id": "421170340",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Shippen Township",
+      "map_id": "421170350",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "filled",
+          "holder": "William V. West"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Sullivan Township",
+      "map_id": "421170360",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Tioga Township",
+      "map_id": "421170370",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Union Township",
+      "map_id": "421170392",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Ward Township",
+      "map_id": "421170410",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "filled"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "filled"
+        }
+      ]
+    },
+    {
+      "name": "Westfield Township",
+      "map_id": "421170445",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "filled",
+          "holder": "Paul Zelinka"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "unknown"
+        }
+      ]
+    }
+  ],
+  "totals": {
+    "precincts": 41,
+    "seats": 82,
+    "filled": 18,
+    "empty": 18,
+    "empty_no_filer": 0,
+    "unknown": 46
+  },
+  "notes": "Tioga County listed a REP COMM MAN and a REP COMM WOMAN contest (Vote For 1 each) for all 41 precincts. Counts use the 30-page Election Summary section of the official report; the precinct pages later in the same PDF repeat the same contests and were not counted again. The county printed three precincts under slightly different names on the man and woman contests (Lawrenceville Boro/Borough, Wellsboro Ward 1/Boro Ward 1, Wellsboro Ward 2/Boro Ward 2); they are merged under the committeeman spelling. A named candidate who received votes is filled; seats with only write-in votes are unknown because the report does not show whether a write-in qualified or accepted; seats with zero votes are empty. The party roster explicitly lists one appointed member in Morris Township, where the woman seat was already filled, and two appointed members in Ward Township; these three seats are counted filled without assigning names to gender-labeled seats. The roster page is undated, and other vacancy statements there are not used to override the election results. Later occupancy changes may not be reflected. Holder names on ballot-candidate seats come from the official results report; appointed members are counted without storing names."
+}

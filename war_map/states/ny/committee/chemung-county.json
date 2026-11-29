@@ -1,0 +1,1199 @@
+{
+  "county": "Chemung County",
+  "checked_at": "2026-11-28",
+  "method": "seat_allocation",
+  "election": "Dated GIS district minimum; current Republican committee cycle unverified",
+  "as_of": "2025-06-12",
+  "seats_per_precinct": 2,
+  "sources": [
+    {
+      "url": "https://publicreporting.elections.ny.gov/CountyBoardRoster/CountyBoardRoster",
+      "title": "New York State Board of Elections county board directory; contact directory only, not county committee seat evidence",
+      "type": "directory",
+      "as_of": "2026-11-28"
+    },
+    {
+      "url": "https://www.nysenate.gov/legislation/laws/ELN/2-104",
+      "title": "New York Election Law §2-104: at least two county committee members per election district",
+      "type": "rules",
+      "as_of": "2026-11-28"
+    },
+    {
+      "url": "https://services6.arcgis.com/EbVsqZ18sv1kVJ3k/ArcGIS/rest/services/NYS_Elections_Districts_and_Polling_Locations/FeatureServer/4",
+      "title": "NYS election-district GIS layer; district data described as of June 12, 2025",
+      "type": "seat_allocation",
+      "as_of": "2025-06-12",
+      "sha256": "26c6c1a6c759a513f4c8062d7efb7b855f9c8e825556922b58fdb932ca45cc0a"
+    }
+  ],
+  "precincts": [
+    {
+      "name": "Ashland 1501",
+      "seats": [
+        {
+          "seat": "Minimum member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Minimum member 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Baldwin 0601",
+      "seats": [
+        {
+          "seat": "Minimum member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Minimum member 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Big Flats 0201",
+      "seats": [
+        {
+          "seat": "Minimum member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Minimum member 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Big Flats 0202",
+      "seats": [
+        {
+          "seat": "Minimum member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Minimum member 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Big Flats 0203",
+      "seats": [
+        {
+          "seat": "Minimum member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Minimum member 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Big Flats 0204",
+      "seats": [
+        {
+          "seat": "Minimum member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Minimum member 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Big Flats 0205",
+      "seats": [
+        {
+          "seat": "Minimum member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Minimum member 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Big Flats 0206",
+      "seats": [
+        {
+          "seat": "Minimum member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Minimum member 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Big Flats 0405",
+      "seats": [
+        {
+          "seat": "Minimum member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Minimum member 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Big Flats 0706",
+      "seats": [
+        {
+          "seat": "Minimum member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Minimum member 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Catlin 0101",
+      "seats": [
+        {
+          "seat": "Minimum member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Minimum member 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Catlin 0105",
+      "seats": [
+        {
+          "seat": "Minimum member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Minimum member 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Chemung 0602",
+      "seats": [
+        {
+          "seat": "Minimum member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Minimum member 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Chemung 0606",
+      "seats": [
+        {
+          "seat": "Minimum member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Minimum member 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Elmira 0701",
+      "seats": [
+        {
+          "seat": "Minimum member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Minimum member 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Elmira 0702",
+      "seats": [
+        {
+          "seat": "Minimum member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Minimum member 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Elmira 0703",
+      "seats": [
+        {
+          "seat": "Minimum member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Minimum member 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Elmira 0704",
+      "seats": [
+        {
+          "seat": "Minimum member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Minimum member 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Elmira 0705",
+      "seats": [
+        {
+          "seat": "Minimum member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Minimum member 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Elmira 0804",
+      "seats": [
+        {
+          "seat": "Minimum member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Minimum member 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Elmira 0901",
+      "seats": [
+        {
+          "seat": "Minimum member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Minimum member 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Elmira 0902",
+      "seats": [
+        {
+          "seat": "Minimum member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Minimum member 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Elmira 0903",
+      "seats": [
+        {
+          "seat": "Minimum member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Minimum member 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Elmira 0904",
+      "seats": [
+        {
+          "seat": "Minimum member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Minimum member 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Elmira 0905",
+      "seats": [
+        {
+          "seat": "Minimum member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Minimum member 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Elmira 0906",
+      "seats": [
+        {
+          "seat": "Minimum member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Minimum member 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Elmira 0907",
+      "seats": [
+        {
+          "seat": "Minimum member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Minimum member 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Elmira 0908",
+      "seats": [
+        {
+          "seat": "Minimum member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Minimum member 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Elmira 1001",
+      "seats": [
+        {
+          "seat": "Minimum member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Minimum member 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Elmira 1002",
+      "seats": [
+        {
+          "seat": "Minimum member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Minimum member 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Elmira 1003",
+      "seats": [
+        {
+          "seat": "Minimum member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Minimum member 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Elmira 1004",
+      "seats": [
+        {
+          "seat": "Minimum member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Minimum member 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Elmira 1005",
+      "seats": [
+        {
+          "seat": "Minimum member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Minimum member 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Elmira 1006",
+      "seats": [
+        {
+          "seat": "Minimum member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Minimum member 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Elmira 1007",
+      "seats": [
+        {
+          "seat": "Minimum member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Minimum member 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Elmira 1101",
+      "seats": [
+        {
+          "seat": "Minimum member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Minimum member 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Elmira 1102",
+      "seats": [
+        {
+          "seat": "Minimum member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Minimum member 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Elmira 1103",
+      "seats": [
+        {
+          "seat": "Minimum member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Minimum member 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Elmira 1104",
+      "seats": [
+        {
+          "seat": "Minimum member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Minimum member 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Elmira 1105",
+      "seats": [
+        {
+          "seat": "Minimum member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Minimum member 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Elmira 1106",
+      "seats": [
+        {
+          "seat": "Minimum member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Minimum member 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Elmira 1201",
+      "seats": [
+        {
+          "seat": "Minimum member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Minimum member 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Elmira 1202",
+      "seats": [
+        {
+          "seat": "Minimum member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Minimum member 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Elmira 1203",
+      "seats": [
+        {
+          "seat": "Minimum member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Minimum member 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Elmira 1204",
+      "seats": [
+        {
+          "seat": "Minimum member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Minimum member 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Elmira 1205",
+      "seats": [
+        {
+          "seat": "Minimum member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Minimum member 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Elmira 1206",
+      "seats": [
+        {
+          "seat": "Minimum member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Minimum member 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Elmira 1301",
+      "seats": [
+        {
+          "seat": "Minimum member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Minimum member 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Elmira 1302",
+      "seats": [
+        {
+          "seat": "Minimum member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Minimum member 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Elmira 1303",
+      "seats": [
+        {
+          "seat": "Minimum member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Minimum member 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Elmira 1304",
+      "seats": [
+        {
+          "seat": "Minimum member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Minimum member 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Elmira 1305",
+      "seats": [
+        {
+          "seat": "Minimum member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Minimum member 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Erin 0503",
+      "seats": [
+        {
+          "seat": "Minimum member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Minimum member 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Erin 0604",
+      "seats": [
+        {
+          "seat": "Minimum member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Minimum member 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Horseheads 0301",
+      "seats": [
+        {
+          "seat": "Minimum member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Minimum member 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Horseheads 0302",
+      "seats": [
+        {
+          "seat": "Minimum member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Minimum member 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Horseheads 0303",
+      "seats": [
+        {
+          "seat": "Minimum member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Minimum member 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Horseheads 0304",
+      "seats": [
+        {
+          "seat": "Minimum member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Minimum member 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Horseheads 0401",
+      "seats": [
+        {
+          "seat": "Minimum member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Minimum member 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Horseheads 0402",
+      "seats": [
+        {
+          "seat": "Minimum member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Minimum member 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Horseheads 0403",
+      "seats": [
+        {
+          "seat": "Minimum member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Minimum member 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Horseheads 0404",
+      "seats": [
+        {
+          "seat": "Minimum member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Minimum member 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Horseheads 0406",
+      "seats": [
+        {
+          "seat": "Minimum member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Minimum member 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Horseheads 0407",
+      "seats": [
+        {
+          "seat": "Minimum member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Minimum member 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Horseheads 0408",
+      "seats": [
+        {
+          "seat": "Minimum member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Minimum member 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Horseheads 0501",
+      "seats": [
+        {
+          "seat": "Minimum member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Minimum member 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Horseheads 0502",
+      "seats": [
+        {
+          "seat": "Minimum member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Minimum member 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Horseheads 0504",
+      "seats": [
+        {
+          "seat": "Minimum member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Minimum member 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Horseheads 0801",
+      "seats": [
+        {
+          "seat": "Minimum member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Minimum member 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Horseheads 0802",
+      "seats": [
+        {
+          "seat": "Minimum member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Minimum member 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Horseheads 0803",
+      "seats": [
+        {
+          "seat": "Minimum member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Minimum member 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Horseheads 0805",
+      "seats": [
+        {
+          "seat": "Minimum member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Minimum member 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Southport 1207",
+      "seats": [
+        {
+          "seat": "Minimum member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Minimum member 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Southport 1306",
+      "seats": [
+        {
+          "seat": "Minimum member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Minimum member 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Southport 1401",
+      "seats": [
+        {
+          "seat": "Minimum member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Minimum member 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Southport 1402",
+      "seats": [
+        {
+          "seat": "Minimum member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Minimum member 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Southport 1403",
+      "seats": [
+        {
+          "seat": "Minimum member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Minimum member 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Southport 1404",
+      "seats": [
+        {
+          "seat": "Minimum member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Minimum member 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Southport 1405",
+      "seats": [
+        {
+          "seat": "Minimum member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Minimum member 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Southport 1406",
+      "seats": [
+        {
+          "seat": "Minimum member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Minimum member 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Southport 1502",
+      "seats": [
+        {
+          "seat": "Minimum member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Minimum member 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Southport 1503",
+      "seats": [
+        {
+          "seat": "Minimum member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Minimum member 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Southport 1504",
+      "seats": [
+        {
+          "seat": "Minimum member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Minimum member 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Southport 1505",
+      "seats": [
+        {
+          "seat": "Minimum member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Minimum member 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Southport 1506",
+      "seats": [
+        {
+          "seat": "Minimum member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Minimum member 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Van Etten 0605",
+      "seats": [
+        {
+          "seat": "Minimum member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Minimum member 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Veteran 0102",
+      "seats": [
+        {
+          "seat": "Minimum member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Minimum member 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Veteran 0103",
+      "seats": [
+        {
+          "seat": "Minimum member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Minimum member 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Veteran 0104",
+      "seats": [
+        {
+          "seat": "Minimum member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Minimum member 2",
+          "status": "unknown"
+        }
+      ]
+    }
+  ],
+  "totals": {
+    "precincts": 89,
+    "seats": 178,
+    "filled": 0,
+    "empty": 0,
+    "empty_no_filer": 0,
+    "unknown": 178
+  },
+  "coverage": "partial",
+  "coverage_note": "Dated minimum: 89 unique GIS election districts as of June 12, 2025, at least two GOP county committee positions each. Additional seats, later district changes, outcomes and current membership are unverified.",
+  "notes": "No official county committee filing list, certified results, or party roster was verified for this county. The linked New York State Board of Elections page is a county board contact directory only; it does not establish committee seats or occupancy. The county map index lists voting units, but party committee seats per unit and the current committee election cycle were not confirmed. No complete current seat inventory is counted statewide; current allocation and occupants remain unverified. The NYS election-district GIS layer describes its district data as of June 12, 2025. Duplicate polygon rows with the same municipality and district label are counted once. Election Law §2-104 requires at least two county committee members per district; the listed positions are a dated lower bound, not the complete current GOP party allocation. No certified winners, appointments or vacancies are inferred. This partial county is excluded from statewide seat totals."
+}

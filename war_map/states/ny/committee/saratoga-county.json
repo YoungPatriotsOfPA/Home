@@ -1,0 +1,2700 @@
+{
+  "county": "Saratoga County",
+  "checked_at": "2026-11-28",
+  "method": "seat_allocation",
+  "election": "Dated GIS district minimum; current Republican committee cycle unverified",
+  "as_of": "2025-06-12",
+  "seats_per_precinct": 2,
+  "sources": [
+    {
+      "url": "https://www.saratogacountyny.gov/departments/board-of-elections/offices-candidates-to-be-elected/",
+      "title": "Saratoga County BOE Offices/Candidates to be Elected page (no county committee filing list found)",
+      "type": "rules",
+      "as_of": "2026-11-27"
+    },
+    {
+      "url": "https://www.saratogacountyny.gov/wp/wp-content/uploads/2026/07/BoE-PrimaryElection-Results-2026.pdf",
+      "title": "Saratoga County BOE District Level Results, Primary Election 2026 (no county committee contests)",
+      "type": "results",
+      "as_of": "2026-07"
+    },
+    {
+      "url": "https://www.nysenate.gov/legislation/laws/ELN/2-104",
+      "title": "New York Election Law §2-104: at least two county committee members per election district",
+      "type": "rules",
+      "as_of": "2026-11-28"
+    },
+    {
+      "url": "https://services6.arcgis.com/EbVsqZ18sv1kVJ3k/ArcGIS/rest/services/NYS_Elections_Districts_and_Polling_Locations/FeatureServer/4",
+      "title": "NYS election-district GIS layer; district data described as of June 12, 2025",
+      "type": "seat_allocation",
+      "as_of": "2025-06-12",
+      "sha256": "26c6c1a6c759a513f4c8062d7efb7b855f9c8e825556922b58fdb932ca45cc0a"
+    }
+  ],
+  "precincts": [
+    {
+      "name": "Ballston 1",
+      "seats": [
+        {
+          "seat": "Minimum member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Minimum member 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Ballston 2",
+      "seats": [
+        {
+          "seat": "Minimum member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Minimum member 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Ballston 3",
+      "seats": [
+        {
+          "seat": "Minimum member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Minimum member 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Ballston 4",
+      "seats": [
+        {
+          "seat": "Minimum member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Minimum member 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Ballston 5",
+      "seats": [
+        {
+          "seat": "Minimum member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Minimum member 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Ballston 6",
+      "seats": [
+        {
+          "seat": "Minimum member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Minimum member 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Ballston 7",
+      "seats": [
+        {
+          "seat": "Minimum member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Minimum member 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Ballston 8",
+      "seats": [
+        {
+          "seat": "Minimum member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Minimum member 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Ballston 9",
+      "seats": [
+        {
+          "seat": "Minimum member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Minimum member 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Charlton 1",
+      "seats": [
+        {
+          "seat": "Minimum member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Minimum member 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Charlton 2",
+      "seats": [
+        {
+          "seat": "Minimum member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Minimum member 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Charlton 3",
+      "seats": [
+        {
+          "seat": "Minimum member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Minimum member 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Charlton 4",
+      "seats": [
+        {
+          "seat": "Minimum member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Minimum member 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Clifton Park 1",
+      "seats": [
+        {
+          "seat": "Minimum member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Minimum member 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Clifton Park 10",
+      "seats": [
+        {
+          "seat": "Minimum member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Minimum member 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Clifton Park 11",
+      "seats": [
+        {
+          "seat": "Minimum member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Minimum member 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Clifton Park 12",
+      "seats": [
+        {
+          "seat": "Minimum member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Minimum member 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Clifton Park 13",
+      "seats": [
+        {
+          "seat": "Minimum member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Minimum member 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Clifton Park 14",
+      "seats": [
+        {
+          "seat": "Minimum member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Minimum member 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Clifton Park 15",
+      "seats": [
+        {
+          "seat": "Minimum member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Minimum member 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Clifton Park 16",
+      "seats": [
+        {
+          "seat": "Minimum member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Minimum member 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Clifton Park 17",
+      "seats": [
+        {
+          "seat": "Minimum member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Minimum member 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Clifton Park 18",
+      "seats": [
+        {
+          "seat": "Minimum member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Minimum member 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Clifton Park 19",
+      "seats": [
+        {
+          "seat": "Minimum member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Minimum member 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Clifton Park 2",
+      "seats": [
+        {
+          "seat": "Minimum member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Minimum member 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Clifton Park 20",
+      "seats": [
+        {
+          "seat": "Minimum member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Minimum member 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Clifton Park 21",
+      "seats": [
+        {
+          "seat": "Minimum member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Minimum member 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Clifton Park 22",
+      "seats": [
+        {
+          "seat": "Minimum member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Minimum member 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Clifton Park 23",
+      "seats": [
+        {
+          "seat": "Minimum member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Minimum member 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Clifton Park 24",
+      "seats": [
+        {
+          "seat": "Minimum member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Minimum member 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Clifton Park 25",
+      "seats": [
+        {
+          "seat": "Minimum member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Minimum member 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Clifton Park 26",
+      "seats": [
+        {
+          "seat": "Minimum member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Minimum member 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Clifton Park 27",
+      "seats": [
+        {
+          "seat": "Minimum member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Minimum member 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Clifton Park 28",
+      "seats": [
+        {
+          "seat": "Minimum member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Minimum member 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Clifton Park 29",
+      "seats": [
+        {
+          "seat": "Minimum member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Minimum member 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Clifton Park 3",
+      "seats": [
+        {
+          "seat": "Minimum member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Minimum member 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Clifton Park 30",
+      "seats": [
+        {
+          "seat": "Minimum member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Minimum member 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Clifton Park 31",
+      "seats": [
+        {
+          "seat": "Minimum member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Minimum member 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Clifton Park 32",
+      "seats": [
+        {
+          "seat": "Minimum member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Minimum member 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Clifton Park 33",
+      "seats": [
+        {
+          "seat": "Minimum member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Minimum member 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Clifton Park 34",
+      "seats": [
+        {
+          "seat": "Minimum member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Minimum member 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Clifton Park 4",
+      "seats": [
+        {
+          "seat": "Minimum member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Minimum member 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Clifton Park 5",
+      "seats": [
+        {
+          "seat": "Minimum member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Minimum member 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Clifton Park 6",
+      "seats": [
+        {
+          "seat": "Minimum member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Minimum member 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Clifton Park 7",
+      "seats": [
+        {
+          "seat": "Minimum member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Minimum member 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Clifton Park 8",
+      "seats": [
+        {
+          "seat": "Minimum member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Minimum member 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Clifton Park 9",
+      "seats": [
+        {
+          "seat": "Minimum member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Minimum member 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Corinth 1",
+      "seats": [
+        {
+          "seat": "Minimum member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Minimum member 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Corinth 2",
+      "seats": [
+        {
+          "seat": "Minimum member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Minimum member 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Corinth 3",
+      "seats": [
+        {
+          "seat": "Minimum member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Minimum member 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Corinth 4",
+      "seats": [
+        {
+          "seat": "Minimum member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Minimum member 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Corinth 5",
+      "seats": [
+        {
+          "seat": "Minimum member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Minimum member 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Day 1",
+      "seats": [
+        {
+          "seat": "Minimum member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Minimum member 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Edinburg 1",
+      "seats": [
+        {
+          "seat": "Minimum member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Minimum member 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Galway 1",
+      "seats": [
+        {
+          "seat": "Minimum member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Minimum member 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Galway 2",
+      "seats": [
+        {
+          "seat": "Minimum member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Minimum member 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Galway 3",
+      "seats": [
+        {
+          "seat": "Minimum member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Minimum member 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Greenfield 1",
+      "seats": [
+        {
+          "seat": "Minimum member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Minimum member 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Greenfield 2",
+      "seats": [
+        {
+          "seat": "Minimum member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Minimum member 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Greenfield 3",
+      "seats": [
+        {
+          "seat": "Minimum member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Minimum member 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Greenfield 4",
+      "seats": [
+        {
+          "seat": "Minimum member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Minimum member 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Greenfield 5",
+      "seats": [
+        {
+          "seat": "Minimum member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Minimum member 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Greenfield 6",
+      "seats": [
+        {
+          "seat": "Minimum member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Minimum member 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Greenfield 7",
+      "seats": [
+        {
+          "seat": "Minimum member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Minimum member 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Greenfield 8",
+      "seats": [
+        {
+          "seat": "Minimum member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Minimum member 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Hadley 1",
+      "seats": [
+        {
+          "seat": "Minimum member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Minimum member 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Hadley 2",
+      "seats": [
+        {
+          "seat": "Minimum member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Minimum member 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Halfmoon 1",
+      "seats": [
+        {
+          "seat": "Minimum member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Minimum member 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Halfmoon 10",
+      "seats": [
+        {
+          "seat": "Minimum member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Minimum member 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Halfmoon 11",
+      "seats": [
+        {
+          "seat": "Minimum member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Minimum member 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Halfmoon 12",
+      "seats": [
+        {
+          "seat": "Minimum member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Minimum member 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Halfmoon 13",
+      "seats": [
+        {
+          "seat": "Minimum member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Minimum member 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Halfmoon 14",
+      "seats": [
+        {
+          "seat": "Minimum member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Minimum member 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Halfmoon 15",
+      "seats": [
+        {
+          "seat": "Minimum member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Minimum member 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Halfmoon 16",
+      "seats": [
+        {
+          "seat": "Minimum member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Minimum member 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Halfmoon 17",
+      "seats": [
+        {
+          "seat": "Minimum member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Minimum member 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Halfmoon 18",
+      "seats": [
+        {
+          "seat": "Minimum member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Minimum member 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Halfmoon 19",
+      "seats": [
+        {
+          "seat": "Minimum member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Minimum member 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Halfmoon 2",
+      "seats": [
+        {
+          "seat": "Minimum member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Minimum member 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Halfmoon 3",
+      "seats": [
+        {
+          "seat": "Minimum member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Minimum member 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Halfmoon 4",
+      "seats": [
+        {
+          "seat": "Minimum member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Minimum member 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Halfmoon 5",
+      "seats": [
+        {
+          "seat": "Minimum member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Minimum member 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Halfmoon 6",
+      "seats": [
+        {
+          "seat": "Minimum member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Minimum member 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Halfmoon 7",
+      "seats": [
+        {
+          "seat": "Minimum member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Minimum member 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Halfmoon 8",
+      "seats": [
+        {
+          "seat": "Minimum member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Minimum member 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Halfmoon 9",
+      "seats": [
+        {
+          "seat": "Minimum member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Minimum member 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Malta 1",
+      "seats": [
+        {
+          "seat": "Minimum member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Minimum member 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Malta 10",
+      "seats": [
+        {
+          "seat": "Minimum member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Minimum member 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Malta 11",
+      "seats": [
+        {
+          "seat": "Minimum member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Minimum member 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Malta 12",
+      "seats": [
+        {
+          "seat": "Minimum member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Minimum member 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Malta 2",
+      "seats": [
+        {
+          "seat": "Minimum member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Minimum member 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Malta 3",
+      "seats": [
+        {
+          "seat": "Minimum member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Minimum member 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Malta 4",
+      "seats": [
+        {
+          "seat": "Minimum member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Minimum member 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Malta 5",
+      "seats": [
+        {
+          "seat": "Minimum member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Minimum member 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Malta 6",
+      "seats": [
+        {
+          "seat": "Minimum member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Minimum member 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Malta 7",
+      "seats": [
+        {
+          "seat": "Minimum member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Minimum member 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Malta 8",
+      "seats": [
+        {
+          "seat": "Minimum member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Minimum member 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Malta 9",
+      "seats": [
+        {
+          "seat": "Minimum member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Minimum member 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Mechanicville 1",
+      "seats": [
+        {
+          "seat": "Minimum member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Minimum member 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Mechanicville 2",
+      "seats": [
+        {
+          "seat": "Minimum member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Minimum member 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Mechanicville 3",
+      "seats": [
+        {
+          "seat": "Minimum member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Minimum member 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Mechanicville 4",
+      "seats": [
+        {
+          "seat": "Minimum member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Minimum member 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Mechanicville 5",
+      "seats": [
+        {
+          "seat": "Minimum member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Minimum member 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Mechanicville 6",
+      "seats": [
+        {
+          "seat": "Minimum member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Minimum member 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Milton 1",
+      "seats": [
+        {
+          "seat": "Minimum member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Minimum member 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Milton 10",
+      "seats": [
+        {
+          "seat": "Minimum member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Minimum member 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Milton 11",
+      "seats": [
+        {
+          "seat": "Minimum member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Minimum member 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Milton 12",
+      "seats": [
+        {
+          "seat": "Minimum member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Minimum member 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Milton 13",
+      "seats": [
+        {
+          "seat": "Minimum member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Minimum member 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Milton 14",
+      "seats": [
+        {
+          "seat": "Minimum member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Minimum member 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Milton 2",
+      "seats": [
+        {
+          "seat": "Minimum member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Minimum member 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Milton 3",
+      "seats": [
+        {
+          "seat": "Minimum member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Minimum member 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Milton 4",
+      "seats": [
+        {
+          "seat": "Minimum member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Minimum member 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Milton 5",
+      "seats": [
+        {
+          "seat": "Minimum member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Minimum member 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Milton 6",
+      "seats": [
+        {
+          "seat": "Minimum member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Minimum member 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Milton 7",
+      "seats": [
+        {
+          "seat": "Minimum member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Minimum member 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Milton 8",
+      "seats": [
+        {
+          "seat": "Minimum member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Minimum member 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Milton 9",
+      "seats": [
+        {
+          "seat": "Minimum member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Minimum member 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Moreau 1",
+      "seats": [
+        {
+          "seat": "Minimum member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Minimum member 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Moreau 10",
+      "seats": [
+        {
+          "seat": "Minimum member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Minimum member 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Moreau 11",
+      "seats": [
+        {
+          "seat": "Minimum member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Minimum member 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Moreau 2",
+      "seats": [
+        {
+          "seat": "Minimum member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Minimum member 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Moreau 3",
+      "seats": [
+        {
+          "seat": "Minimum member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Minimum member 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Moreau 4",
+      "seats": [
+        {
+          "seat": "Minimum member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Minimum member 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Moreau 5",
+      "seats": [
+        {
+          "seat": "Minimum member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Minimum member 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Moreau 6",
+      "seats": [
+        {
+          "seat": "Minimum member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Minimum member 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Moreau 7",
+      "seats": [
+        {
+          "seat": "Minimum member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Minimum member 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Moreau 8",
+      "seats": [
+        {
+          "seat": "Minimum member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Minimum member 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Moreau 9",
+      "seats": [
+        {
+          "seat": "Minimum member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Minimum member 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Northumberland 1",
+      "seats": [
+        {
+          "seat": "Minimum member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Minimum member 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Northumberland 2",
+      "seats": [
+        {
+          "seat": "Minimum member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Minimum member 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Northumberland 3",
+      "seats": [
+        {
+          "seat": "Minimum member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Minimum member 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Northumberland 4",
+      "seats": [
+        {
+          "seat": "Minimum member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Minimum member 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Providence 1",
+      "seats": [
+        {
+          "seat": "Minimum member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Minimum member 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Providence 2",
+      "seats": [
+        {
+          "seat": "Minimum member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Minimum member 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Saratoga 1",
+      "seats": [
+        {
+          "seat": "Minimum member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Minimum member 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Saratoga 2",
+      "seats": [
+        {
+          "seat": "Minimum member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Minimum member 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Saratoga 3",
+      "seats": [
+        {
+          "seat": "Minimum member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Minimum member 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Saratoga 4",
+      "seats": [
+        {
+          "seat": "Minimum member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Minimum member 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Saratoga 5",
+      "seats": [
+        {
+          "seat": "Minimum member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Minimum member 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Saratoga Springs 1",
+      "seats": [
+        {
+          "seat": "Minimum member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Minimum member 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Saratoga Springs 10",
+      "seats": [
+        {
+          "seat": "Minimum member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Minimum member 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Saratoga Springs 11",
+      "seats": [
+        {
+          "seat": "Minimum member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Minimum member 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Saratoga Springs 12",
+      "seats": [
+        {
+          "seat": "Minimum member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Minimum member 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Saratoga Springs 13",
+      "seats": [
+        {
+          "seat": "Minimum member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Minimum member 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Saratoga Springs 14",
+      "seats": [
+        {
+          "seat": "Minimum member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Minimum member 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Saratoga Springs 15",
+      "seats": [
+        {
+          "seat": "Minimum member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Minimum member 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Saratoga Springs 16",
+      "seats": [
+        {
+          "seat": "Minimum member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Minimum member 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Saratoga Springs 17",
+      "seats": [
+        {
+          "seat": "Minimum member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Minimum member 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Saratoga Springs 18",
+      "seats": [
+        {
+          "seat": "Minimum member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Minimum member 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Saratoga Springs 19",
+      "seats": [
+        {
+          "seat": "Minimum member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Minimum member 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Saratoga Springs 2",
+      "seats": [
+        {
+          "seat": "Minimum member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Minimum member 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Saratoga Springs 20",
+      "seats": [
+        {
+          "seat": "Minimum member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Minimum member 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Saratoga Springs 21",
+      "seats": [
+        {
+          "seat": "Minimum member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Minimum member 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Saratoga Springs 22",
+      "seats": [
+        {
+          "seat": "Minimum member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Minimum member 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Saratoga Springs 23",
+      "seats": [
+        {
+          "seat": "Minimum member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Minimum member 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Saratoga Springs 24",
+      "seats": [
+        {
+          "seat": "Minimum member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Minimum member 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Saratoga Springs 25",
+      "seats": [
+        {
+          "seat": "Minimum member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Minimum member 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Saratoga Springs 3",
+      "seats": [
+        {
+          "seat": "Minimum member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Minimum member 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Saratoga Springs 4",
+      "seats": [
+        {
+          "seat": "Minimum member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Minimum member 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Saratoga Springs 5",
+      "seats": [
+        {
+          "seat": "Minimum member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Minimum member 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Saratoga Springs 6",
+      "seats": [
+        {
+          "seat": "Minimum member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Minimum member 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Saratoga Springs 7",
+      "seats": [
+        {
+          "seat": "Minimum member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Minimum member 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Saratoga Springs 8",
+      "seats": [
+        {
+          "seat": "Minimum member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Minimum member 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Saratoga Springs 9",
+      "seats": [
+        {
+          "seat": "Minimum member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Minimum member 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Stillwater 1",
+      "seats": [
+        {
+          "seat": "Minimum member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Minimum member 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Stillwater 2",
+      "seats": [
+        {
+          "seat": "Minimum member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Minimum member 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Stillwater 3",
+      "seats": [
+        {
+          "seat": "Minimum member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Minimum member 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Stillwater 4",
+      "seats": [
+        {
+          "seat": "Minimum member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Minimum member 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Stillwater 5",
+      "seats": [
+        {
+          "seat": "Minimum member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Minimum member 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Stillwater 6",
+      "seats": [
+        {
+          "seat": "Minimum member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Minimum member 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Stillwater 7",
+      "seats": [
+        {
+          "seat": "Minimum member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Minimum member 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Stillwater 8",
+      "seats": [
+        {
+          "seat": "Minimum member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Minimum member 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Waterford 1",
+      "seats": [
+        {
+          "seat": "Minimum member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Minimum member 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Waterford 2",
+      "seats": [
+        {
+          "seat": "Minimum member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Minimum member 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Waterford 3",
+      "seats": [
+        {
+          "seat": "Minimum member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Minimum member 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Waterford 4",
+      "seats": [
+        {
+          "seat": "Minimum member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Minimum member 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Waterford 5",
+      "seats": [
+        {
+          "seat": "Minimum member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Minimum member 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Waterford 6",
+      "seats": [
+        {
+          "seat": "Minimum member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Minimum member 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Waterford 7",
+      "seats": [
+        {
+          "seat": "Minimum member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Minimum member 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Waterford 8",
+      "seats": [
+        {
+          "seat": "Minimum member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Minimum member 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Wilton 1",
+      "seats": [
+        {
+          "seat": "Minimum member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Minimum member 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Wilton 10",
+      "seats": [
+        {
+          "seat": "Minimum member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Minimum member 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Wilton 11",
+      "seats": [
+        {
+          "seat": "Minimum member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Minimum member 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Wilton 12",
+      "seats": [
+        {
+          "seat": "Minimum member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Minimum member 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Wilton 13",
+      "seats": [
+        {
+          "seat": "Minimum member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Minimum member 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Wilton 14",
+      "seats": [
+        {
+          "seat": "Minimum member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Minimum member 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Wilton 15",
+      "seats": [
+        {
+          "seat": "Minimum member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Minimum member 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Wilton 16",
+      "seats": [
+        {
+          "seat": "Minimum member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Minimum member 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Wilton 17",
+      "seats": [
+        {
+          "seat": "Minimum member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Minimum member 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Wilton 18",
+      "seats": [
+        {
+          "seat": "Minimum member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Minimum member 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Wilton 19",
+      "seats": [
+        {
+          "seat": "Minimum member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Minimum member 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Wilton 2",
+      "seats": [
+        {
+          "seat": "Minimum member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Minimum member 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Wilton 20",
+      "seats": [
+        {
+          "seat": "Minimum member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Minimum member 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Wilton 21",
+      "seats": [
+        {
+          "seat": "Minimum member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Minimum member 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Wilton 22",
+      "seats": [
+        {
+          "seat": "Minimum member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Minimum member 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Wilton 23",
+      "seats": [
+        {
+          "seat": "Minimum member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Minimum member 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Wilton 3",
+      "seats": [
+        {
+          "seat": "Minimum member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Minimum member 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Wilton 4",
+      "seats": [
+        {
+          "seat": "Minimum member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Minimum member 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Wilton 5",
+      "seats": [
+        {
+          "seat": "Minimum member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Minimum member 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Wilton 6",
+      "seats": [
+        {
+          "seat": "Minimum member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Minimum member 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Wilton 7",
+      "seats": [
+        {
+          "seat": "Minimum member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Minimum member 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Wilton 8",
+      "seats": [
+        {
+          "seat": "Minimum member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Minimum member 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Wilton 9",
+      "seats": [
+        {
+          "seat": "Minimum member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Minimum member 2",
+          "status": "unknown"
+        }
+      ]
+    }
+  ],
+  "totals": {
+    "precincts": 204,
+    "seats": 408,
+    "filled": 0,
+    "empty": 0,
+    "empty_no_filer": 0,
+    "unknown": 408
+  },
+  "notes": "No list of Republican county committee filers, committee roster, or committee results was found on the Saratoga County Board of Elections website. The 2026 primary district-level results contain no county committee contests; whether Saratoga Republicans elected county committee in 2025 or 2026 (uncontested seats never appear on the ballot) was not confirmed. No current county-specific ED list was retrieved; the dated NYS GIS minimum is now listed. Seat status is unknown for the whole county. The NYS election-district GIS layer describes its district data as of June 12, 2025. Duplicate polygon rows with the same municipality and district label are counted once. Election Law §2-104 requires at least two county committee members per district; the listed positions are a dated lower bound, not the complete current GOP party allocation. No certified winners, appointments or vacancies are inferred. This partial county is excluded from statewide seat totals.",
+  "coverage": "partial",
+  "coverage_note": "Dated minimum: 204 unique GIS election districts as of June 12, 2025, at least two GOP county committee positions each. Additional seats, later district changes, outcomes and current membership are unverified."
+}

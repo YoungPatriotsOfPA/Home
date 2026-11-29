@@ -1,0 +1,675 @@
+{
+  "county": "Kent County",
+  "checked_at": "2026-11-28",
+  "method": "roster",
+  "election": "2026 Rhode Island town committee cycle",
+  "as_of": "2026-11-05",
+  "seats_per_precinct": null,
+  "sources": [
+    {
+      "url": "https://www.eastgreenwichri.gov/DocumentCenter/View/1415/Boards-and-Commissions-Membership-November-5-2026-PDF?bidId=",
+      "title": "East Greenwich Town Clerk boards and commissions membership, updated November 5, 2026; Republican Town Committee pages 26–29 list 26 members",
+      "type": "roster",
+      "as_of": "2026-11-05",
+      "sha256": "e1c4a1c2f0881091e5a91309da4019b50d52fc1d619e3b3393ce0d8abc953cc9"
+    },
+    {
+      "url": "https://www.ri.gov/towns/view/east_greenwich/",
+      "title": "Rhode Island government town directory places East Greenwich in Kent County",
+      "type": "directory",
+      "as_of": "2026-11-28"
+    },
+    {
+      "url": "https://vote.sos.ri.gov/Forms/elections/Reports/Candidates.xlsx",
+      "title": "Rhode Island Secretary of State 2026 Candidates workbook, checked November 28, 2026; Republican House district committee rows explicitly marked W.P=Yes. Workbook internal metadata says modified July 30, 2026; that is not treated as an election or certification date",
+      "type": "candidate_results_export",
+      "as_of": "2026-11-28",
+      "sha256": "a843550e1d5130bb8298ec6d226f57d63008f3b77d1500750397456a0e445b80"
+    },
+    {
+      "url": "https://webserver.rilegislature.gov/Statutes/TITLE17/17-15/17-15-11.htm",
+      "title": "R.I. Gen. Laws § 17-15-11: uncontested local party committee candidates are declared elected without a ballot contest",
+      "type": "rules",
+      "as_of": "2026-11-28"
+    },
+    {
+      "url": "https://vote.sos.ri.gov/Forms/Elections/Guides/2026RunforOffice.pdf",
+      "title": "Rhode Island Department of State 2026 Run for Office Guide, page 15: party-office candidates are automatically elected when qualified candidates do not exceed seats",
+      "type": "rules",
+      "as_of": "2026-11-28"
+    },
+    {
+      "url": "https://webserver.rilegislature.gov/Statutes/TITLE42/42-3/42-3-5.htm",
+      "title": "R.I. Gen. Laws § 42-3-5: Kent County municipalities",
+      "type": "county_mapping",
+      "as_of": "2026-11-28"
+    },
+    {
+      "url": "https://webserver.rilegislature.gov/Statutes/TITLE17/17-12/17-12-7.htm",
+      "title": "R.I. Gen. Laws § 17-12-7: three House committee seats for one-town districts, five for multi-town districts",
+      "type": "rules",
+      "as_of": "2026-11-28"
+    },
+    {
+      "url": "https://www.rilegislature.gov/pressrelease/PDF_Docs/2026%20Elected%20Officials%20List.pdf",
+      "title": "Rhode Island General Assembly 2025–2026 elected officials list; House district municipality assignments",
+      "type": "district_geography",
+      "as_of": "2026-11-28"
+    },
+    {
+      "url": "https://webserver.rilegislature.gov/Statutes/TITLE22/22-2/22-2-2.htm",
+      "title": "R.I. Gen. Laws § 22-2-2: enacted House district boundaries; House 27 is Coventry and West Warwick",
+      "type": "district_geography",
+      "as_of": "2026-11-28"
+    }
+  ],
+  "precincts": [
+    {
+      "name": "Coventry Republican Town Committee",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "AIMEE M DEGREGORY",
+          "source_url": "https://vote.sos.ri.gov/Forms/elections/Reports/Candidates.xlsx",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "CARL L MATTSON JR",
+          "source_url": "https://vote.sos.ri.gov/Forms/elections/Reports/Candidates.xlsx",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "CYNTHIA A FAGAN-PERRY",
+          "source_url": "https://vote.sos.ri.gov/Forms/elections/Reports/Candidates.xlsx",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "GEORGE A NARDONE",
+          "source_url": "https://vote.sos.ri.gov/Forms/elections/Reports/Candidates.xlsx",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "GEORGE L GLOVER III",
+          "source_url": "https://vote.sos.ri.gov/Forms/elections/Reports/Candidates.xlsx",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "GREGORY JOHN RICE",
+          "source_url": "https://vote.sos.ri.gov/Forms/elections/Reports/Candidates.xlsx",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "JAMES P PIERSON",
+          "source_url": "https://vote.sos.ri.gov/Forms/elections/Reports/Candidates.xlsx",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "JOEL G JOHNSON",
+          "source_url": "https://vote.sos.ri.gov/Forms/elections/Reports/Candidates.xlsx",
+          "source_checked_at": "2026-11-28"
+        }
+      ]
+    },
+    {
+      "name": "East Greenwich Republican Town Committee",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "Beilei Young",
+          "source_url": "https://www.eastgreenwichri.gov/DocumentCenter/View/1415/Boards-and-Commissions-Membership-November-5-2026-PDF?bidId=",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "Catherine Rodgers",
+          "source_url": "https://www.eastgreenwichri.gov/DocumentCenter/View/1415/Boards-and-Commissions-Membership-November-5-2026-PDF?bidId=",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "Chris Lamendola",
+          "source_url": "https://www.eastgreenwichri.gov/DocumentCenter/View/1415/Boards-and-Commissions-Membership-November-5-2026-PDF?bidId=",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "Dr. Elliot Larson",
+          "source_url": "https://www.eastgreenwichri.gov/DocumentCenter/View/1415/Boards-and-Commissions-Membership-November-5-2026-PDF?bidId=",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "Dr. Peter Soukas",
+          "source_url": "https://www.eastgreenwichri.gov/DocumentCenter/View/1415/Boards-and-Commissions-Membership-November-5-2026-PDF?bidId=",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "Dr. Richard Sayegh",
+          "source_url": "https://www.eastgreenwichri.gov/DocumentCenter/View/1415/Boards-and-Commissions-Membership-November-5-2026-PDF?bidId=",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "Geeta Chougule",
+          "source_url": "https://www.eastgreenwichri.gov/DocumentCenter/View/1415/Boards-and-Commissions-Membership-November-5-2026-PDF?bidId=",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "Glenn Valentine",
+          "source_url": "https://www.eastgreenwichri.gov/DocumentCenter/View/1415/Boards-and-Commissions-Membership-November-5-2026-PDF?bidId=",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "Jennifer Mignanelli",
+          "source_url": "https://www.eastgreenwichri.gov/DocumentCenter/View/1415/Boards-and-Commissions-Membership-November-5-2026-PDF?bidId=",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "Jocelyn Hartman",
+          "source_url": "https://www.eastgreenwichri.gov/DocumentCenter/View/1415/Boards-and-Commissions-Membership-November-5-2026-PDF?bidId=",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "Justin Cahir",
+          "source_url": "https://www.eastgreenwichri.gov/DocumentCenter/View/1415/Boards-and-Commissions-Membership-November-5-2026-PDF?bidId=",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "Kurt Hamel",
+          "source_url": "https://www.eastgreenwichri.gov/DocumentCenter/View/1415/Boards-and-Commissions-Membership-November-5-2026-PDF?bidId=",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "Lisa Pomeroy",
+          "source_url": "https://www.eastgreenwichri.gov/DocumentCenter/View/1415/Boards-and-Commissions-Membership-November-5-2026-PDF?bidId=",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "Lynn Solitro",
+          "source_url": "https://www.eastgreenwichri.gov/DocumentCenter/View/1415/Boards-and-Commissions-Membership-November-5-2026-PDF?bidId=",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "Marty Larson",
+          "source_url": "https://www.eastgreenwichri.gov/DocumentCenter/View/1415/Boards-and-Commissions-Membership-November-5-2026-PDF?bidId=",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "Mary Ellen Winters",
+          "source_url": "https://www.eastgreenwichri.gov/DocumentCenter/View/1415/Boards-and-Commissions-Membership-November-5-2026-PDF?bidId=",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "Michael Solitro",
+          "source_url": "https://www.eastgreenwichri.gov/DocumentCenter/View/1415/Boards-and-Commissions-Membership-November-5-2026-PDF?bidId=",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "Patricia Colgan",
+          "source_url": "https://www.eastgreenwichri.gov/DocumentCenter/View/1415/Boards-and-Commissions-Membership-November-5-2026-PDF?bidId=",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "Peter Carney",
+          "source_url": "https://www.eastgreenwichri.gov/DocumentCenter/View/1415/Boards-and-Commissions-Membership-November-5-2026-PDF?bidId=",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "Peter Rodgers",
+          "source_url": "https://www.eastgreenwichri.gov/DocumentCenter/View/1415/Boards-and-Commissions-Membership-November-5-2026-PDF?bidId=",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "Peter Saakov",
+          "source_url": "https://www.eastgreenwichri.gov/DocumentCenter/View/1415/Boards-and-Commissions-Membership-November-5-2026-PDF?bidId=",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "Robert Young",
+          "source_url": "https://www.eastgreenwichri.gov/DocumentCenter/View/1415/Boards-and-Commissions-Membership-November-5-2026-PDF?bidId=",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "Ross Hartman",
+          "source_url": "https://www.eastgreenwichri.gov/DocumentCenter/View/1415/Boards-and-Commissions-Membership-November-5-2026-PDF?bidId=",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "Shawn Streeter",
+          "source_url": "https://www.eastgreenwichri.gov/DocumentCenter/View/1415/Boards-and-Commissions-Membership-November-5-2026-PDF?bidId=",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "Suzanne McGee Cienki",
+          "source_url": "https://www.eastgreenwichri.gov/DocumentCenter/View/1415/Boards-and-Commissions-Membership-November-5-2026-PDF?bidId=",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "Victoria Sheahan-Nguyen",
+          "source_url": "https://www.eastgreenwichri.gov/DocumentCenter/View/1415/Boards-and-Commissions-Membership-November-5-2026-PDF?bidId=",
+          "source_checked_at": "2026-11-28"
+        }
+      ]
+    },
+    {
+      "name": "House District 21 Republican District Committee",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "DOROTHY GRIFFIN",
+          "source_url": "https://vote.sos.ri.gov/Forms/elections/Reports/Candidates.xlsx",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "NICHOLAS ONEPPO",
+          "source_url": "https://vote.sos.ri.gov/Forms/elections/Reports/Candidates.xlsx",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "STEVEN HOPKINS",
+          "source_url": "https://vote.sos.ri.gov/Forms/elections/Reports/Candidates.xlsx",
+          "source_checked_at": "2026-11-28"
+        }
+      ]
+    },
+    {
+      "name": "House District 27 Republican District Committee",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "GREGORY JOHN RICE",
+          "source_url": "https://vote.sos.ri.gov/Forms/elections/Reports/Candidates.xlsx",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "JUSTIN K LAKE",
+          "source_url": "https://vote.sos.ri.gov/Forms/elections/Reports/Candidates.xlsx",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "KENNETH ROBERT NAYLOR JR",
+          "source_url": "https://vote.sos.ri.gov/Forms/elections/Reports/Candidates.xlsx",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "MARK EDWARD DENNISON",
+          "source_url": "https://vote.sos.ri.gov/Forms/elections/Reports/Candidates.xlsx",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Warwick Ward 2 Republican Ward Committee",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "SANTOS J PEREZ",
+          "source_url": "https://vote.sos.ri.gov/Forms/elections/Reports/Candidates.xlsx",
+          "source_checked_at": "2026-11-28"
+        }
+      ]
+    },
+    {
+      "name": "Warwick Ward 3 Republican Ward Committee",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "DANA JAMES TRAVERSIE",
+          "source_url": "https://vote.sos.ri.gov/Forms/elections/Reports/Candidates.xlsx",
+          "source_checked_at": "2026-11-28"
+        }
+      ]
+    },
+    {
+      "name": "Warwick Ward 4 Republican Ward Committee",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "MARIE A HOPKINS",
+          "source_url": "https://vote.sos.ri.gov/Forms/elections/Reports/Candidates.xlsx",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "STEVEN HOPKINS",
+          "source_url": "https://vote.sos.ri.gov/Forms/elections/Reports/Candidates.xlsx",
+          "source_checked_at": "2026-11-28"
+        }
+      ]
+    },
+    {
+      "name": "Warwick Ward 6 Republican Ward Committee",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "BETH LANE ITALIANE",
+          "source_url": "https://vote.sos.ri.gov/Forms/elections/Reports/Candidates.xlsx",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "KEVEEN J OLEA",
+          "source_url": "https://vote.sos.ri.gov/Forms/elections/Reports/Candidates.xlsx",
+          "source_checked_at": "2026-11-28"
+        }
+      ]
+    },
+    {
+      "name": "Warwick Ward 7 Republican Ward Committee",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "RAYMOND T MCKAY",
+          "source_url": "https://vote.sos.ri.gov/Forms/elections/Reports/Candidates.xlsx",
+          "source_checked_at": "2026-11-28"
+        }
+      ]
+    },
+    {
+      "name": "Warwick Ward 9 Republican Ward Committee",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "ARMAND T LUSI",
+          "source_url": "https://vote.sos.ri.gov/Forms/elections/Reports/Candidates.xlsx",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "JONATHAN MARTIN",
+          "source_url": "https://vote.sos.ri.gov/Forms/elections/Reports/Candidates.xlsx",
+          "source_checked_at": "2026-11-28"
+        }
+      ]
+    },
+    {
+      "name": "West Greenwich Republican Town Committee",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "ALEXANDER L VENTURA",
+          "source_url": "https://vote.sos.ri.gov/Forms/elections/Reports/Candidates.xlsx",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "APRIL M. PICOZZI",
+          "source_url": "https://vote.sos.ri.gov/Forms/elections/Reports/Candidates.xlsx",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "BRENDA L JACOB",
+          "source_url": "https://vote.sos.ri.gov/Forms/elections/Reports/Candidates.xlsx",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "ELAINE M ECCLESTON",
+          "source_url": "https://vote.sos.ri.gov/Forms/elections/Reports/Candidates.xlsx",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "JOHN M RUZZO",
+          "source_url": "https://vote.sos.ri.gov/Forms/elections/Reports/Candidates.xlsx",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "KATHLEEN A SWANN",
+          "source_url": "https://vote.sos.ri.gov/Forms/elections/Reports/Candidates.xlsx",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "KEVIN A BREENE",
+          "source_url": "https://vote.sos.ri.gov/Forms/elections/Reports/Candidates.xlsx",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "LEE KEVIN KISSINGER",
+          "source_url": "https://vote.sos.ri.gov/Forms/elections/Reports/Candidates.xlsx",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "MARGARET M. GARTELMAN",
+          "source_url": "https://vote.sos.ri.gov/Forms/elections/Reports/Candidates.xlsx",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "SHERRY L ROBERTS",
+          "source_url": "https://vote.sos.ri.gov/Forms/elections/Reports/Candidates.xlsx",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "SHERYL R GREEN",
+          "source_url": "https://vote.sos.ri.gov/Forms/elections/Reports/Candidates.xlsx",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "STEPHEN SALISBURY",
+          "source_url": "https://vote.sos.ri.gov/Forms/elections/Reports/Candidates.xlsx",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "STEPHEN ST ONGE",
+          "source_url": "https://vote.sos.ri.gov/Forms/elections/Reports/Candidates.xlsx",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "THOMAS E MULCAHEY",
+          "source_url": "https://vote.sos.ri.gov/Forms/elections/Reports/Candidates.xlsx",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "THOMAS J. KILDAY JR.",
+          "source_url": "https://vote.sos.ri.gov/Forms/elections/Reports/Candidates.xlsx",
+          "source_checked_at": "2026-11-28"
+        }
+      ]
+    },
+    {
+      "name": "West Warwick Republican Town Committee",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "ALAN G PALAZZO",
+          "source_url": "https://vote.sos.ri.gov/Forms/elections/Reports/Candidates.xlsx",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "AUSTIN M PAOLANTONIO",
+          "source_url": "https://vote.sos.ri.gov/Forms/elections/Reports/Candidates.xlsx",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "DANIEL MICHAEL SKORSKI",
+          "source_url": "https://vote.sos.ri.gov/Forms/elections/Reports/Candidates.xlsx",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "DONALD J COTE",
+          "source_url": "https://vote.sos.ri.gov/Forms/elections/Reports/Candidates.xlsx",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "JEFFREY W FISHER",
+          "source_url": "https://vote.sos.ri.gov/Forms/elections/Reports/Candidates.xlsx",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "JUSTIN K LAKE",
+          "source_url": "https://vote.sos.ri.gov/Forms/elections/Reports/Candidates.xlsx",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "KAYLA A JAYCOX",
+          "source_url": "https://vote.sos.ri.gov/Forms/elections/Reports/Candidates.xlsx",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "KENNETH ROBERT NAYLOR JR",
+          "source_url": "https://vote.sos.ri.gov/Forms/elections/Reports/Candidates.xlsx",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "MARK EDWARD DENNISON",
+          "source_url": "https://vote.sos.ri.gov/Forms/elections/Reports/Candidates.xlsx",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "PATRICIA L MORGAN",
+          "source_url": "https://vote.sos.ri.gov/Forms/elections/Reports/Candidates.xlsx",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "SCOTT RIKER DEUTSCH",
+          "source_url": "https://vote.sos.ri.gov/Forms/elections/Reports/Candidates.xlsx",
+          "source_checked_at": "2026-11-28"
+        }
+      ]
+    }
+  ],
+  "totals": {
+    "precincts": 12,
+    "seats": 77,
+    "filled": 76,
+    "empty": 0,
+    "empty_no_filer": 0,
+    "unknown": 1
+  },
+  "coverage": "partial",
+  "coverage_note": "The November 5, 2026 East Greenwich town clerk roster lists 26 current members; it does not establish the authorized seat count or vacancies. Other Kent County committees are represented where the official workbook identifies qualified candidates; their full capacities remain unverified. 43 additional September 2026 automatically elected members are identified in 9 town/ward lists. Authorized capacities, unlisted municipalities, and subsequent membership changes are unverified; no vacancy is inferred. Added county-contained 2026 Republican House district committees 21 (Warwick), 27 (Coventry/West Warwick): 7 named winners and 1 occupancy-unknown authorized seats. District committees are separate from town and ward committees; later appointments are unverified.",
+  "notes": "Members are transcribed from the four Republican Town Committee pages in the dated town clerk report (8, 8, 8, and 2 listed members). Names only; contact details are omitted. This is a current roster as of November 5, 2026, not proof of authorized seats or later changes. The pinned July 30 SOS workbook has QBP=Yes, On P.B=No, W.P blank for these named local party-office candidates. R.I. Gen. Laws § 17-15-11 and the 2026 Department of State candidate guide establish automatic election in an uncontested race. This is a September election snapshot, not a later clerk membership roster. The pinned SOS workbook explicitly marks the district committee candidates W.P=Yes. R.I. Gen. Laws § 17-12-7 supplies three or five seats depending on whether a House district lies in one or multiple municipalities. Unlisted seats are unknown, not asserted vacant."
+}

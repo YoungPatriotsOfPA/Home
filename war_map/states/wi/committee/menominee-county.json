@@ -1,0 +1,41 @@
+{
+  "county": "Menominee County",
+  "checked_at": "2026-11-28",
+  "method": "seat_allocation",
+  "election": "2026 Wisconsin partisan-primary county committee cycle; organization results unverified",
+  "as_of": "2026-11-28",
+  "sources": [
+    {
+      "url": "https://docs.legis.wisconsin.gov/statutes/statutes/8/17",
+      "title": "Wisconsin Statutes § 8.17(1)(b), (5): one party committeeman or committeewoman per defined election district",
+      "type": "rules",
+      "as_of": "2026-11-28"
+    },
+    {
+      "url": "https://www.revenue.wi.gov/slfreportscotvc/2025fdcred.pdf",
+      "title": "Wisconsin Department of Revenue 2026 municipality table: Menominee County has one listed municipality, Town of Menominee, code 72001",
+      "type": "rules",
+      "as_of": "2026-11-28",
+      "sha256": "f97f261cbd5538c54e26c97c1381181a0e78aa61d8218c91e8afa9bbb1bb36cf"
+    },
+    {
+      "url": "https://www.co.menominee.wi.us/departments/?department=5f693b0aa604",
+      "title": "Menominee County and Town government page, Town of Menominee",
+      "type": "directory",
+      "as_of": "2026-11-28"
+    },
+    {
+      "url": "https://www.census.gov/quickfacts/fact/table/menomineecountywisconsin/HSG495223",
+      "title": "U.S. Census Bureau 2020 Census: Menominee County population 4,255, below the § 8.17 municipality threshold of more than 7,500",
+      "type": "rules",
+      "as_of": "2020-04-01"
+    }
+  ],
+  "precincts": [
+    {"name": "Town of Menominee", "seats": [{"seat": "Election-district committeeman or committeewoman", "status": "unknown"}]}
+  ],
+  "totals": {"precincts": 1, "seats": 1, "filled": 0, "empty": 0, "empty_no_filer": 0, "unknown": 1},
+  "coverage": "full",
+  "coverage_note": "The single 2026 Menominee County municipality yields one statutory party election-district position; no 2026 county party election return, party organization record, or current member roster was verified. Its occupant remains unknown. Separate officer roles are excluded.",
+  "notes": "Wis. Stat. § 8.17(1)(b) makes each town, village, and city one party election district unless its population exceeds 7,500. Menominee County's 2020 census population was 4,255, so its sole municipality cannot exceed that threshold. The Department of Revenue's 2026 public municipality table lists only code 72001 Town of Menominee for the county; the county government site confirms the town. Section 8.17(5)(a) defines the county committee as elected and appointed election-district representatives. This is a statutory position count, not proof that the county party currently has an elected or appointed representative. The verification script war_map/tools/verify-menominee-wi-districts.py checks the state table against this record."
+}

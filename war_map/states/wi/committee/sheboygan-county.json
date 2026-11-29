@@ -1,0 +1,519 @@
+{
+  "county": "Sheboygan County",
+  "checked_at": "2026-11-28",
+  "method": "seat_allocation",
+  "election": "2026 Wisconsin county party committee cycle; membership unverified",
+  "as_of": "2026-07-01",
+  "sources": [
+    {
+      "url": "https://docs.legis.wisconsin.gov/statutes/statutes/8/17",
+      "title": "Wisconsin Statutes § 8.17(1)(b), (5): one party representative per statutory election district",
+      "type": "rules",
+      "as_of": "2026-11-28"
+    },
+    {
+      "url": "https://docs.legis.wisconsin.gov/statutes/statutes/990/01/29",
+      "title": "Wisconsin Statutes § 990.01(29): population means the latest federal regular or special census",
+      "type": "rules",
+      "as_of": "2026-11-28"
+    },
+    {
+      "url": "https://doa.wi.gov/DIR/Final_Ests_MCD_2026.xlsx",
+      "title": "Wisconsin Department of Administration official 2026 minor civil divisions, with 2020 Census populations",
+      "type": "district_allocation",
+      "as_of": "2026-11-28",
+      "sha256": "9ca8d6282e927708f5018412422729f465fb3d7d69ea9da45cc88ae725b5cbac"
+    },
+    {
+      "url": "https://services1.arcgis.com/FDsAtKBk8Hy4cAH0/ArcGIS/rest/services/WI_Municipal_Wards_January/FeatureServer/0",
+      "title": "Wisconsin Legislative Technology Services Bureau January 2026 municipal wards, county-clerk submissions",
+      "type": "district_allocation",
+      "as_of": "2026-11-28",
+      "sha256": "0945f71f4c23839c18064a72bb370f8115fe9f51f5707f76fea6ce5010ab6395"
+    },
+    {
+      "url": "https://services1.arcgis.com/FDsAtKBk8Hy4cAH0/ArcGIS/rest/services/WI_Municipal_Wards_July/FeatureServer/0",
+      "title": "Wisconsin Legislative Technology Services Bureau July 2026 municipal wards, county-clerk submissions",
+      "type": "district_allocation",
+      "as_of": "2026-11-28",
+      "sha256": "b5d7826cf5bb8e83545c6d3d4c90d2b135dc0441f9d2ebcfaff06048caae3128"
+    },
+    {
+      "url": "https://www.census.gov/quickfacts/fact/table/sheboygantownsheboygancountywisconsin/RHI325224",
+      "title": "U.S. Census Bureau 2020 census population for Town of Sheboygan: 8,136; exceeds §8.17 large-town threshold",
+      "type": "district_allocation",
+      "as_of": "2020-04-01"
+    },
+    {
+      "url": "https://cms5.revize.com/revize/sheboyganwi/Notice%20of%20Location%20and%20Hours%20of%20Polling%20Place%20Spring%20Election%204.1.2025.pdf",
+      "title": "Town of Sheboygan April 1, 2025 polling-place notice: wards 1–11 at Town Hall Community Center",
+      "type": "district_allocation",
+      "as_of": "2025-04-01"
+    },
+    {
+      "url": "https://www.sheboygancounty.com/home/showpublisheddocument/20818/639112427645300000",
+      "title": "Sheboygan County April 7, 2026 spring election report: PDF title says Certification Report but contents say Unofficial Election Results; Town wards 1–11 grouped, April 15 polling-place count unverified",
+      "type": "district_allocation",
+      "as_of": "2026-04-07"
+    },
+    {
+      "url": "https://www.townofsheboyganwi.gov/services/elections/index.php",
+      "title": "Town of Sheboygan 2026 elections page: election day is at the Community Center; formal April 15 ward combinations are not listed",
+      "type": "source_directory",
+      "as_of": "2026-11-28"
+    },
+    {
+      "url": "https://republicanpartyofsheboygancounty.com/about/",
+      "title": "Republican Party of Sheboygan County live About Us page naming executive committee leaders; checked November 28, 2026",
+      "type": "roster",
+      "as_of": "2026-11-28"
+    }
+  ],
+  "precincts": [
+    {
+      "name": "Town of Greenbush",
+      "seats": [
+        {
+          "seat": "Election-district committeeman or committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Town of Herman",
+      "seats": [
+        {
+          "seat": "Election-district committeeman or committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Town of Holland",
+      "seats": [
+        {
+          "seat": "Election-district committeeman or committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Town of Lima",
+      "seats": [
+        {
+          "seat": "Election-district committeeman or committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Town of Lyndon",
+      "seats": [
+        {
+          "seat": "Election-district committeeman or committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Town of Mitchell",
+      "seats": [
+        {
+          "seat": "Election-district committeeman or committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Town of Mosel",
+      "seats": [
+        {
+          "seat": "Election-district committeeman or committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Town of Plymouth",
+      "seats": [
+        {
+          "seat": "Election-district committeeman or committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Town of Rhine",
+      "seats": [
+        {
+          "seat": "Election-district committeeman or committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Town of Russell",
+      "seats": [
+        {
+          "seat": "Election-district committeeman or committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Town of Scott",
+      "seats": [
+        {
+          "seat": "Election-district committeeman or committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Town of Sheboygan Falls",
+      "seats": [
+        {
+          "seat": "Election-district committeeman or committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Town of Sherman",
+      "seats": [
+        {
+          "seat": "Election-district committeeman or committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Town of Wilson",
+      "seats": [
+        {
+          "seat": "Election-district committeeman or committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Village of Adell",
+      "seats": [
+        {
+          "seat": "Election-district committeeman or committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Village of Cascade",
+      "seats": [
+        {
+          "seat": "Election-district committeeman or committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Village of Cedar Grove",
+      "seats": [
+        {
+          "seat": "Election-district committeeman or committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Village of Elkhart Lake",
+      "seats": [
+        {
+          "seat": "Election-district committeeman or committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Village of Glenbeulah",
+      "seats": [
+        {
+          "seat": "Election-district committeeman or committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Village of Howards Grove",
+      "seats": [
+        {
+          "seat": "Election-district committeeman or committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Village of Kohler",
+      "seats": [
+        {
+          "seat": "Election-district committeeman or committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Village of Oostburg",
+      "seats": [
+        {
+          "seat": "Election-district committeeman or committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Village of Random Lake",
+      "seats": [
+        {
+          "seat": "Election-district committeeman or committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Village of Waldo",
+      "seats": [
+        {
+          "seat": "Election-district committeeman or committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "City of Plymouth Aldermanic District 01",
+      "seats": [
+        {
+          "seat": "Election-district committeeman or committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "City of Plymouth Aldermanic District 02",
+      "seats": [
+        {
+          "seat": "Election-district committeeman or committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "City of Plymouth Aldermanic District 03",
+      "seats": [
+        {
+          "seat": "Election-district committeeman or committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "City of Plymouth Aldermanic District 04",
+      "seats": [
+        {
+          "seat": "Election-district committeeman or committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "City of Sheboygan Aldermanic District 01",
+      "seats": [
+        {
+          "seat": "Election-district committeeman or committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "City of Sheboygan Aldermanic District 02",
+      "seats": [
+        {
+          "seat": "Election-district committeeman or committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "City of Sheboygan Aldermanic District 03",
+      "seats": [
+        {
+          "seat": "Election-district committeeman or committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "City of Sheboygan Aldermanic District 04",
+      "seats": [
+        {
+          "seat": "Election-district committeeman or committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "City of Sheboygan Aldermanic District 05",
+      "seats": [
+        {
+          "seat": "Election-district committeeman or committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "City of Sheboygan Aldermanic District 06",
+      "seats": [
+        {
+          "seat": "Election-district committeeman or committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "City of Sheboygan Aldermanic District 07",
+      "seats": [
+        {
+          "seat": "Election-district committeeman or committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "City of Sheboygan Aldermanic District 08",
+      "seats": [
+        {
+          "seat": "Election-district committeeman or committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "City of Sheboygan Aldermanic District 09",
+      "seats": [
+        {
+          "seat": "Election-district committeeman or committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "City of Sheboygan Aldermanic District 10",
+      "seats": [
+        {
+          "seat": "Election-district committeeman or committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "City of Sheboygan Falls Aldermanic District 01",
+      "seats": [
+        {
+          "seat": "Election-district committeeman or committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "City of Sheboygan Falls Aldermanic District 02",
+      "seats": [
+        {
+          "seat": "Election-district committeeman or committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "City of Sheboygan Falls Aldermanic District 03",
+      "seats": [
+        {
+          "seat": "Election-district committeeman or committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Town of Sheboygan (at least one statutory election district)",
+      "seats": [
+        {
+          "seat": "Election-district committeeman or committeewoman",
+          "status": "unknown"
+        }
+      ]
+    }
+  ],
+  "totals": {
+    "precincts": 42,
+    "seats": 42,
+    "filled": 0,
+    "empty": 0,
+    "empty_no_filer": 0,
+    "unknown": 42
+  },
+  "coverage": "partial",
+  "coverage_note": "This is a lower bound: 42 statutory districts are verified in 28 municipalities wholly within Sheboygan County. Town of Sheboygan contributes at least one; any additional §8.17 units on April 15, 2026 remain unverified. All member occupancy and vacancies are unverified. The county party separately names eight executive committee leaders; the vice chair is listed TBA, which is not a verified vacancy. Leadership overlap with statutory district seats is unknown.",
+  "notes": "Wis. Stat. § 8.17(1)(b) assigns one party committeeperson per statutory election district. The 2026 DOA municipality table and January/July LTSB ward snapshots were checked together. This partial record excludes every municipality marked as crossing a county line and any municipality unmatched in either ward snapshot. Large towns and villages are excluded unless a separately documented minimum unit is included; the Town of Sheboygan contributes one such lower-bound unit. Cities over 7,500 are included only when their aldermanic district sets agree in both snapshots. The listed positions are a lower bound, not a countywide capacity or vacancy count. Town of Sheboygan had 8,136 residents in the 2020 Census, so § 8.17 uses each ward or formally combined-ward polling-place group on April 15. Its 2025 municipal notice listed wards 1–11 at one polling place, the county reported those wards together on April 7, 2026, and the town’s current elections page says election day is always at the Community Center. That county report labels its results unofficial. A shared physical polling location or grouped result does not itself prove a formal § 5.15(6)(b) ward combination. These sources establish at least one town unit, not the exact April 15 number or member occupancy. The county party About Us page names eight executive committee leaders in an undated live list checked November 28, 2026. Its vice chair is labeled TBA, not classified as vacant. These names are recorded separately from statutory election-district seats, and no district occupancy is inferred.",
+  "omitted_municipalities": [
+    {
+      "municipality": "T Sheboygan",
+      "reason": "additional large-town combined-ward units, if any, unverified on April 15, 2026"
+    }
+  ],
+  "verified_leadership": [
+    {
+      "role": "County party chairperson",
+      "name": "Micah Pearce",
+      "source_url": "https://republicanpartyofsheboygancounty.com/about/",
+      "checked_at": "2026-11-28"
+    },
+    {
+      "role": "Secretary",
+      "name": "Ruth M. Luedtke",
+      "source_url": "https://republicanpartyofsheboygancounty.com/about/",
+      "checked_at": "2026-11-28"
+    },
+    {
+      "role": "Treasurer",
+      "name": "Judy VanWattingen",
+      "source_url": "https://republicanpartyofsheboygancounty.com/about/",
+      "checked_at": "2026-11-28"
+    },
+    {
+      "role": "Membership chair",
+      "name": "Dennis Gasper",
+      "source_url": "https://republicanpartyofsheboygancounty.com/about/",
+      "checked_at": "2026-11-28"
+    },
+    {
+      "role": "Campaign chair",
+      "name": "Tyler Welsch",
+      "source_url": "https://republicanpartyofsheboygancounty.com/about/",
+      "checked_at": "2026-11-28"
+    },
+    {
+      "role": "Electronic communications chair",
+      "name": "Carrie Stuckmann",
+      "source_url": "https://republicanpartyofsheboygancounty.com/about/",
+      "checked_at": "2026-11-28"
+    },
+    {
+      "role": "Events chair",
+      "name": "Haley Pearce",
+      "source_url": "https://republicanpartyofsheboygancounty.com/about/",
+      "checked_at": "2026-11-28"
+    },
+    {
+      "role": "Finance chair",
+      "name": "Andrew Servin",
+      "source_url": "https://republicanpartyofsheboygancounty.com/about/",
+      "checked_at": "2026-11-28"
+    }
+  ]
+}

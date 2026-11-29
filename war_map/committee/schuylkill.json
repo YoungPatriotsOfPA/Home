@@ -1,0 +1,1296 @@
+{
+  "county": "Schuylkill",
+  "checked_at": "2026-11-28",
+  "method": "election_results",
+  "election": "May 19, 2026 General Primary",
+  "as_of": "2026-06-08",
+  "seats_per_precinct": 1,
+  "sources": [
+    {
+      "url": "https://www.schuylkillcountypa.gov/departments/election_bureau/election_results.php",
+      "title": "Schuylkill County Election Bureau: Election Results",
+      "type": "results",
+      "as_of": "2026-11-24"
+    },
+    {
+      "url": "https://www.schuylkillcountypa.gov/Document_Center/Departments/Election%20Bureau/2026/Primary/Election%20Results/2026%20Primary%20Official%20Final%20Results.pdf",
+      "title": "Schuylkill County Election Bureau 2026 Primary Official Final Results, election summary, generated June 8, 2026",
+      "type": "results",
+      "as_of": "2026-06-08",
+      "sha256": "659d00515980888e53fcb6517833fbcb27e52a40cd15cc1458269825c866e74a"
+    }
+  ],
+  "precincts": [
+    {
+      "name": "002 Ashland Borough 1st",
+      "map_id": "421070015",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "005 Ashland Borough 2nd",
+      "map_id": "421070025",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "006 Blythe Township",
+      "map_id": "421070085",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "008 Branch Township",
+      "map_id": "421070105",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "Seth Hubler"
+        }
+      ]
+    },
+    {
+      "name": "010 Butler Township Englewood",
+      "map_id": "421070120",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "011 Butler Township Fort Springs",
+      "map_id": "421070135",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "013 Butler Township Lavelle",
+      "map_id": "421070155",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "014 Butler Township Northeast",
+      "map_id": "421070160",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "015 Cass Township North",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "016 Cass Township South",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "018 Delano Township",
+      "map_id": "421070260",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "019 East Norwegian Township",
+      "map_id": "421070285",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "021 Frackville Borough North",
+      "map_id": "421070375",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "022 Frackville Borough Middle",
+      "map_id": "421070355",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "024 Frackville Borough South",
+      "map_id": "421070385",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "027 Gilberton Borough",
+      "map_id": "421070415",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "028 Girardville Borough",
+      "map_id": "421070435",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "Mary Beth Dougherty"
+        }
+      ]
+    },
+    {
+      "name": "031 Gordon Borough",
+      "map_id": "421070460",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "032 Mahanoy City Borough 1st",
+      "map_id": "421070550",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "033 Mahanoy City Borough 2nd",
+      "map_id": "421070565",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "036 Mahanoy City Borough 3rd",
+      "map_id": "421070575",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "037 Mahanoy City Borough 4th",
+      "map_id": "421070585",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "039 Mahanoy Township",
+      "map_id": "421070535",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "041 Middleport Borough",
+      "map_id": "421070670",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "empty"
+        }
+      ]
+    },
+    {
+      "name": "042 Minersville Borough 1st",
+      "map_id": "421070695",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "043 Minersville Borough 2nd",
+      "map_id": "421070705",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "044 Minersville Borough 3rd",
+      "map_id": "421070715",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "045 Minersville Borough 4th",
+      "map_id": "421070725",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "048 New Castle Township",
+      "map_id": "421070750",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "empty"
+        }
+      ]
+    },
+    {
+      "name": "049 New Philadelphia Borough",
+      "map_id": "421070765",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "051 Norwegian Township Currans",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "Christopher Smith"
+        }
+      ]
+    },
+    {
+      "name": "052 Norwegian Township Marlin",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "053 Palo Alto Borough 1st Ward",
+      "map_id": "421070870",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "Mark W. Schreader"
+        }
+      ]
+    },
+    {
+      "name": "054 Palo Alto Borough 2nd Ward",
+      "map_id": "421070880",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "055 Port Carbon Borough 1st",
+      "map_id": "421070940",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "Jim McBreen"
+        }
+      ]
+    },
+    {
+      "name": "056 Port Carbon Borough 2nd",
+      "map_id": "421070950",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "057 Reilly Township",
+      "map_id": "421071200",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "058 Ryan Township",
+      "map_id": "421071260",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "Clyde Champ Holman"
+        }
+      ]
+    },
+    {
+      "name": "060 St Clair Borough Middle",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "Michael A. DiBaggio"
+        }
+      ]
+    },
+    {
+      "name": "061 St Clair Borough South",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "063 St Clair Borough North",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "Richard E. Tomko"
+        }
+      ]
+    },
+    {
+      "name": "064 Shenandoah Borough 1st",
+      "map_id": "421071335",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "empty"
+        }
+      ]
+    },
+    {
+      "name": "065 Shenandoah Borough 2nd",
+      "map_id": "421071345",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "Michael Zeckie Uholik"
+        }
+      ]
+    },
+    {
+      "name": "069 Shenandoah Borough 3rd",
+      "map_id": "421071355",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "070 Shenandoah Borough 4th",
+      "map_id": "421071365",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "072 Shenandoah Borough 5th",
+      "map_id": "421071375",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "074 Shenandoah Borough 6th",
+      "map_id": "421071385",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "075 West Mahanoy Township Altamont",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "Dorothy Fetterolf"
+        }
+      ]
+    },
+    {
+      "name": "076 West Mahanoy Township 2nd",
+      "map_id": "421071735",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "079 West Mahanoy Township 1st",
+      "map_id": "421071725",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "080 Auburn Borough",
+      "map_id": "421070060",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "081 Coaldale Borough East",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "Scott Gerber"
+        }
+      ]
+    },
+    {
+      "name": "083 Coaldale Borough West",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "084 Deer Lake Borough",
+      "map_id": "421070250",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "Joseph D. Sterns"
+        }
+      ]
+    },
+    {
+      "name": "085 East Brunswick Township",
+      "map_id": "421070270",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "Robert J. Bylone Jr."
+        }
+      ]
+    },
+    {
+      "name": "088 East Union Township",
+      "map_id": "421070305",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "Jonathan E. Biros"
+        }
+      ]
+    },
+    {
+      "name": "089 Kline Township",
+      "map_id": "421070505",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "Jerry Notaro"
+        }
+      ]
+    },
+    {
+      "name": "091 Landingville Borough",
+      "map_id": "421070520",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "092 McAdoo Borough 1st",
+      "map_id": "421070625",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "Mary A. Labert"
+        }
+      ]
+    },
+    {
+      "name": "093 McAdoo Borough 2nd",
+      "map_id": "421070645",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "Joseph A. Madochick"
+        }
+      ]
+    },
+    {
+      "name": "096 New Ringgold Borough",
+      "map_id": "421070780",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "Larry Padora"
+        }
+      ]
+    },
+    {
+      "name": "097 North Union Township",
+      "map_id": "421070815",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "099 Port Clinton Borough",
+      "map_id": "421070960",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "empty"
+        }
+      ]
+    },
+    {
+      "name": "100 Ringtown Borough",
+      "map_id": "421071210",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "101 Rush Township East",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "Dave Argall"
+        }
+      ]
+    },
+    {
+      "name": "102 Rush Township West",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "103 Rush Township Elixir",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "105 Schuylkill Township",
+      "map_id": "421071275",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "Gary Feathers"
+        }
+      ]
+    },
+    {
+      "name": "107 Tamaqua Borough 1st",
+      "map_id": "421071505",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "Brian Connely"
+        }
+      ]
+    },
+    {
+      "name": "109 Tamaqua Borough 2nd",
+      "map_id": "421071515",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "Mary Linkevich"
+        }
+      ]
+    },
+    {
+      "name": "111 Tamaqua Borough 3rd",
+      "map_id": "421071525",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "Robert Coombe"
+        }
+      ]
+    },
+    {
+      "name": "112 Tamaqua Borough 4th",
+      "map_id": "421071535",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "Matthew Matukonis"
+        }
+      ]
+    },
+    {
+      "name": "113 Union Township",
+      "map_id": "421071610",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "Barron Boots Hetherington"
+        }
+      ]
+    },
+    {
+      "name": "114 Walker Township",
+      "map_id": "421071640",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "Nicholas Boyle"
+        }
+      ]
+    },
+    {
+      "name": "115 West Brunswick Township North",
+      "map_id": "421071690",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "Sheila M. Smith"
+        }
+      ]
+    },
+    {
+      "name": "116 West Brunswick Township South",
+      "map_id": "421071700",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "117 West Penn Township 2nd",
+      "map_id": "421071766",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "Larry Wittig"
+        }
+      ]
+    },
+    {
+      "name": "118 West Penn Township 1st",
+      "map_id": "421071762",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "Tony Prudenti"
+        }
+      ]
+    },
+    {
+      "name": "119 Barry Township",
+      "map_id": "421070070",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "120 Cressona Borough",
+      "map_id": "421070235",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "122 Eldred Township",
+      "map_id": "421070330",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "123 Foster Township",
+      "map_id": "421070340",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "124 Frailey Township",
+      "map_id": "421070400",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "125 Hegins Township East",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "126 Hegins Township West",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "127 Hubley Township",
+      "map_id": "421070490",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "128 Mechanicsville Borough",
+      "map_id": "421070660",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "129 Mount Carbon Borough",
+      "map_id": "421070740",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "empty"
+        }
+      ]
+    },
+    {
+      "name": "130 North Manheim Township 3rd",
+      "map_id": "421070802",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "131 North Manheim Township 2nd",
+      "map_id": "421070796",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "132 Orwigsburg Borough 1st",
+      "map_id": "421070850",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "133 Orwigsburg Borough 2nd",
+      "map_id": "421070860",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "134 Pine Grove Borough North",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "136 Pine Grove Borough South",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "137 Pine Grove Township 1st",
+      "map_id": "421070890",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "138 Pine Grove Township 2nd",
+      "map_id": "421070900",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "Ron Boltz"
+        }
+      ]
+    },
+    {
+      "name": "139 Porter Township East",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "140 Porter Township West",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "Gary Bender"
+        }
+      ]
+    },
+    {
+      "name": "141 City of Pottsville 1st",
+      "map_id": "421070995",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "144 City of Pottsville 2nd",
+      "map_id": "421071015",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "146 City of Pottsville 3-2",
+      "map_id": "421071055",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "147 City of Pottsville 3-1",
+      "map_id": "421071035",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "148 City of Pottsville 3-3",
+      "map_id": "421071040",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "150 City of Pottsville 4th",
+      "map_id": "421071075",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "David Merrick"
+        }
+      ]
+    },
+    {
+      "name": "153 City of Pottsville 5-1",
+      "map_id": "421071105",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "Philip McClintock"
+        }
+      ]
+    },
+    {
+      "name": "155 City of Pottsville 5-2",
+      "map_id": "421071115",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "157 City of Pottsville 6th",
+      "map_id": "421071145",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "159 City of Pottsville 7-1",
+      "map_id": "421071165",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "161 City of Pottsville 7-2",
+      "map_id": "421071175",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "162 Schuylkill Haven Borough North",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "163 Schuylkill Haven Borough East",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "164 Schuylkill Haven Borough South",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "165 Schuylkill Haven Borough West",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "166 South Manheim Township",
+      "map_id": "421071440",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "Christy Joy"
+        }
+      ]
+    },
+    {
+      "name": "167 Tower City Borough",
+      "map_id": "421071565",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "169 Tremont Borough",
+      "map_id": "421071595",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "171 Tremont Township",
+      "map_id": "421071580",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "172 Upper Mahantongo Township",
+      "map_id": "421071625",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "174 Washington Township North",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "175 Washington Township South",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "176 Wayne Township 1st",
+      "map_id": "421071672",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "Theresa Santai Gaffney"
+        }
+      ]
+    },
+    {
+      "name": "177 Wayne Township 2nd",
+      "map_id": "421071678",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "178 North Manheim Township 1st",
+      "map_id": "421070792",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "179 West Penn Township 3rd",
+      "map_id": "421071772",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "Bryan Miller"
+        }
+      ]
+    },
+    {
+      "name": "180 Wayne Township 3rd",
+      "map_id": "421071682",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "Linda Gallo Yeich"
+        }
+      ]
+    }
+  ],
+  "totals": {
+    "precincts": 125,
+    "seats": 125,
+    "filled": 37,
+    "empty": 5,
+    "empty_no_filer": 0,
+    "unknown": 83
+  },
+  "notes": "The official final June 8, 2026 county report contains one Vote For 1 Republican county committee contest in each of 125 precincts. Thirty-seven named ballot candidates received votes and are recorded as filled at the source date; five contests have no candidate and zero votes and are recorded as empty at the source date. The other 83 contests have write-in votes without a separately certified accepted winner, so occupancy remains unknown. Even named write-in vote recipients are not assumed to have qualified or accepted. Later appointments are not reflected. The party rule behind the single seat per precinct was not located."
+}

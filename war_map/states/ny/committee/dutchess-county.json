@@ -1,0 +1,2082 @@
+{
+  "county": "Dutchess County",
+  "checked_at": "2026-11-28",
+  "method": "seat_allocation",
+  "election": "Dated GIS district minimum; current Republican committee cycle unverified",
+  "as_of": "2025-06-12",
+  "seats_per_precinct": 2,
+  "sources": [
+    {
+      "url": "https://elections.dutchessny.gov/wp-content/uploads/2025/04/UltimatePetitionReport-4.17.25.pdf",
+      "title": "Dutchess County BOE Ultimate Petition Report, valid petitions, 4/17/2025 (includes 295 valid Republican county committee candidacies for PE25; does not show seats per ED)",
+      "type": "candidate_listing",
+      "as_of": "2025-04-17"
+    },
+    {
+      "url": "https://elections.dutchessny.gov/wp-content/uploads/2025/03/3.31.25-Petition-Report.pdf",
+      "title": "Dutchess County BOE Ultimate Candidate Report, 3/31/2025 (first-day filings only; shows Republican county committee \"Vote For\" of 2, 3 or 4 depending on the ED)",
+      "type": "candidate_listing",
+      "as_of": "2025-03-31"
+    },
+    {
+      "url": "https://elections.dutchessny.gov/wp-content/uploads/2025/06/PE25-Candidate-Notice.pdf",
+      "title": "Dutchess County BOE legal notice of candidates, Primary Election June 24, 2025 (contested races)",
+      "type": "candidate_listing",
+      "as_of": "2025-06"
+    },
+    {
+      "url": "https://www.nysenate.gov/legislation/laws/ELN/2-104",
+      "title": "New York Election Law §2-104: at least two county committee members per election district",
+      "type": "rules",
+      "as_of": "2026-11-28"
+    },
+    {
+      "url": "https://services6.arcgis.com/EbVsqZ18sv1kVJ3k/ArcGIS/rest/services/NYS_Elections_Districts_and_Polling_Locations/FeatureServer/4",
+      "title": "NYS election-district GIS layer; district data described as of June 12, 2025",
+      "type": "seat_allocation",
+      "as_of": "2025-06-12",
+      "sha256": "26c6c1a6c759a513f4c8062d7efb7b855f9c8e825556922b58fdb932ca45cc0a"
+    }
+  ],
+  "precincts": [
+    {
+      "name": "Amenia 1",
+      "seats": [
+        {
+          "seat": "Minimum member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Minimum member 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Amenia 2",
+      "seats": [
+        {
+          "seat": "Minimum member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Minimum member 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Beekman 1",
+      "seats": [
+        {
+          "seat": "Minimum member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Minimum member 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Beekman 10",
+      "seats": [
+        {
+          "seat": "Minimum member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Minimum member 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Beekman 2",
+      "seats": [
+        {
+          "seat": "Minimum member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Minimum member 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Beekman 3",
+      "seats": [
+        {
+          "seat": "Minimum member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Minimum member 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Beekman 4",
+      "seats": [
+        {
+          "seat": "Minimum member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Minimum member 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Beekman 5",
+      "seats": [
+        {
+          "seat": "Minimum member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Minimum member 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Beekman 6",
+      "seats": [
+        {
+          "seat": "Minimum member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Minimum member 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Beekman 7",
+      "seats": [
+        {
+          "seat": "Minimum member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Minimum member 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Beekman 8",
+      "seats": [
+        {
+          "seat": "Minimum member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Minimum member 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Beekman 9",
+      "seats": [
+        {
+          "seat": "Minimum member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Minimum member 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "City of Beacon Ward 1 ED 1",
+      "seats": [
+        {
+          "seat": "Minimum member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Minimum member 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "City of Beacon Ward 1 ED 2",
+      "seats": [
+        {
+          "seat": "Minimum member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Minimum member 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "City of Beacon Ward 2 ED 1",
+      "seats": [
+        {
+          "seat": "Minimum member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Minimum member 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "City of Beacon Ward 2 ED 2",
+      "seats": [
+        {
+          "seat": "Minimum member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Minimum member 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "City of Beacon Ward 3 ED 1",
+      "seats": [
+        {
+          "seat": "Minimum member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Minimum member 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "City of Beacon Ward 3 ED 2",
+      "seats": [
+        {
+          "seat": "Minimum member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Minimum member 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "City of Beacon Ward 4 ED 1",
+      "seats": [
+        {
+          "seat": "Minimum member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Minimum member 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "City of Beacon Ward 4 ED 2",
+      "seats": [
+        {
+          "seat": "Minimum member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Minimum member 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "City of Poughkeepsie Ward 1 ED 1",
+      "seats": [
+        {
+          "seat": "Minimum member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Minimum member 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "City of Poughkeepsie Ward 1 ED 2",
+      "seats": [
+        {
+          "seat": "Minimum member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Minimum member 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "City of Poughkeepsie Ward 2 ED 1",
+      "seats": [
+        {
+          "seat": "Minimum member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Minimum member 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "City of Poughkeepsie Ward 2 ED 2",
+      "seats": [
+        {
+          "seat": "Minimum member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Minimum member 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "City of Poughkeepsie Ward 3 ED 1",
+      "seats": [
+        {
+          "seat": "Minimum member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Minimum member 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "City of Poughkeepsie Ward 4 ED 1",
+      "seats": [
+        {
+          "seat": "Minimum member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Minimum member 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "City of Poughkeepsie Ward 4 ED 2",
+      "seats": [
+        {
+          "seat": "Minimum member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Minimum member 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "City of Poughkeepsie Ward 5 ED 1",
+      "seats": [
+        {
+          "seat": "Minimum member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Minimum member 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "City of Poughkeepsie Ward 6 ED 1",
+      "seats": [
+        {
+          "seat": "Minimum member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Minimum member 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "City of Poughkeepsie Ward 6 ED 2",
+      "seats": [
+        {
+          "seat": "Minimum member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Minimum member 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "City of Poughkeepsie Ward 6 ED 3",
+      "seats": [
+        {
+          "seat": "Minimum member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Minimum member 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "City of Poughkeepsie Ward 7 ED 1",
+      "seats": [
+        {
+          "seat": "Minimum member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Minimum member 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "City of Poughkeepsie Ward 7 ED 2",
+      "seats": [
+        {
+          "seat": "Minimum member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Minimum member 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "City of Poughkeepsie Ward 7 ED 3",
+      "seats": [
+        {
+          "seat": "Minimum member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Minimum member 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "City of Poughkeepsie Ward 8 ED 1",
+      "seats": [
+        {
+          "seat": "Minimum member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Minimum member 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "City of Poughkeepsie Ward 8 ED 2",
+      "seats": [
+        {
+          "seat": "Minimum member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Minimum member 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Clinton 1",
+      "seats": [
+        {
+          "seat": "Minimum member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Minimum member 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Clinton 2",
+      "seats": [
+        {
+          "seat": "Minimum member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Minimum member 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Dover 1",
+      "seats": [
+        {
+          "seat": "Minimum member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Minimum member 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Dover 2",
+      "seats": [
+        {
+          "seat": "Minimum member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Minimum member 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Dover 3",
+      "seats": [
+        {
+          "seat": "Minimum member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Minimum member 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Dover 4",
+      "seats": [
+        {
+          "seat": "Minimum member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Minimum member 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "East Fishkill 1",
+      "seats": [
+        {
+          "seat": "Minimum member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Minimum member 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "East Fishkill 10",
+      "seats": [
+        {
+          "seat": "Minimum member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Minimum member 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "East Fishkill 11",
+      "seats": [
+        {
+          "seat": "Minimum member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Minimum member 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "East Fishkill 12",
+      "seats": [
+        {
+          "seat": "Minimum member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Minimum member 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "East Fishkill 13",
+      "seats": [
+        {
+          "seat": "Minimum member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Minimum member 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "East Fishkill 2",
+      "seats": [
+        {
+          "seat": "Minimum member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Minimum member 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "East Fishkill 3",
+      "seats": [
+        {
+          "seat": "Minimum member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Minimum member 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "East Fishkill 4",
+      "seats": [
+        {
+          "seat": "Minimum member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Minimum member 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "East Fishkill 5",
+      "seats": [
+        {
+          "seat": "Minimum member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Minimum member 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "East Fishkill 6",
+      "seats": [
+        {
+          "seat": "Minimum member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Minimum member 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "East Fishkill 7",
+      "seats": [
+        {
+          "seat": "Minimum member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Minimum member 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "East Fishkill 8",
+      "seats": [
+        {
+          "seat": "Minimum member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Minimum member 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "East Fishkill 9",
+      "seats": [
+        {
+          "seat": "Minimum member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Minimum member 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Fishkill 1",
+      "seats": [
+        {
+          "seat": "Minimum member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Minimum member 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Fishkill 10",
+      "seats": [
+        {
+          "seat": "Minimum member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Minimum member 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Fishkill 2",
+      "seats": [
+        {
+          "seat": "Minimum member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Minimum member 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Fishkill 3",
+      "seats": [
+        {
+          "seat": "Minimum member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Minimum member 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Fishkill 4",
+      "seats": [
+        {
+          "seat": "Minimum member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Minimum member 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Fishkill 5",
+      "seats": [
+        {
+          "seat": "Minimum member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Minimum member 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Fishkill 6",
+      "seats": [
+        {
+          "seat": "Minimum member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Minimum member 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Fishkill 7",
+      "seats": [
+        {
+          "seat": "Minimum member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Minimum member 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Fishkill 8",
+      "seats": [
+        {
+          "seat": "Minimum member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Minimum member 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Fishkill 9",
+      "seats": [
+        {
+          "seat": "Minimum member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Minimum member 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Hyde Park Ward 1 ED 1",
+      "seats": [
+        {
+          "seat": "Minimum member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Minimum member 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Hyde Park Ward 1 ED 2",
+      "seats": [
+        {
+          "seat": "Minimum member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Minimum member 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Hyde Park Ward 2 ED 1",
+      "seats": [
+        {
+          "seat": "Minimum member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Minimum member 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Hyde Park Ward 2 ED 2",
+      "seats": [
+        {
+          "seat": "Minimum member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Minimum member 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Hyde Park Ward 3 ED 1",
+      "seats": [
+        {
+          "seat": "Minimum member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Minimum member 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Hyde Park Ward 3 ED 2",
+      "seats": [
+        {
+          "seat": "Minimum member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Minimum member 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Hyde Park Ward 3 ED 3",
+      "seats": [
+        {
+          "seat": "Minimum member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Minimum member 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Hyde Park Ward 4 ED 1",
+      "seats": [
+        {
+          "seat": "Minimum member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Minimum member 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Hyde Park Ward 4 ED 2",
+      "seats": [
+        {
+          "seat": "Minimum member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Minimum member 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Hyde Park Ward 4 ED 3",
+      "seats": [
+        {
+          "seat": "Minimum member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Minimum member 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "LaGrange 1",
+      "seats": [
+        {
+          "seat": "Minimum member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Minimum member 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "LaGrange 2",
+      "seats": [
+        {
+          "seat": "Minimum member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Minimum member 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "LaGrange 3",
+      "seats": [
+        {
+          "seat": "Minimum member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Minimum member 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "LaGrange 4",
+      "seats": [
+        {
+          "seat": "Minimum member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Minimum member 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "LaGrange 5",
+      "seats": [
+        {
+          "seat": "Minimum member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Minimum member 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "LaGrange 6",
+      "seats": [
+        {
+          "seat": "Minimum member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Minimum member 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "LaGrange 7",
+      "seats": [
+        {
+          "seat": "Minimum member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Minimum member 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Milan 1",
+      "seats": [
+        {
+          "seat": "Minimum member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Minimum member 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Northeast 1",
+      "seats": [
+        {
+          "seat": "Minimum member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Minimum member 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Northeast 2",
+      "seats": [
+        {
+          "seat": "Minimum member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Minimum member 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Pawling 1",
+      "seats": [
+        {
+          "seat": "Minimum member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Minimum member 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Pawling 2",
+      "seats": [
+        {
+          "seat": "Minimum member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Minimum member 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Pawling 3",
+      "seats": [
+        {
+          "seat": "Minimum member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Minimum member 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Pawling 4",
+      "seats": [
+        {
+          "seat": "Minimum member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Minimum member 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Pine Plains 1",
+      "seats": [
+        {
+          "seat": "Minimum member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Minimum member 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Pleasant Valley 1",
+      "seats": [
+        {
+          "seat": "Minimum member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Minimum member 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Pleasant Valley 2",
+      "seats": [
+        {
+          "seat": "Minimum member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Minimum member 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Pleasant Valley 3",
+      "seats": [
+        {
+          "seat": "Minimum member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Minimum member 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Pleasant Valley 4",
+      "seats": [
+        {
+          "seat": "Minimum member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Minimum member 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Pleasant Valley 5",
+      "seats": [
+        {
+          "seat": "Minimum member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Minimum member 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Pleasant Valley 6",
+      "seats": [
+        {
+          "seat": "Minimum member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Minimum member 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Red Hook 1",
+      "seats": [
+        {
+          "seat": "Minimum member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Minimum member 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Red Hook 2",
+      "seats": [
+        {
+          "seat": "Minimum member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Minimum member 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Red Hook 3",
+      "seats": [
+        {
+          "seat": "Minimum member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Minimum member 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Red Hook 4",
+      "seats": [
+        {
+          "seat": "Minimum member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Minimum member 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Red Hook 5",
+      "seats": [
+        {
+          "seat": "Minimum member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Minimum member 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Red Hook 6",
+      "seats": [
+        {
+          "seat": "Minimum member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Minimum member 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Rhinebeck 1",
+      "seats": [
+        {
+          "seat": "Minimum member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Minimum member 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Rhinebeck 2",
+      "seats": [
+        {
+          "seat": "Minimum member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Minimum member 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Rhinebeck 3",
+      "seats": [
+        {
+          "seat": "Minimum member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Minimum member 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Rhinebeck 4",
+      "seats": [
+        {
+          "seat": "Minimum member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Minimum member 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Rhinebeck 5",
+      "seats": [
+        {
+          "seat": "Minimum member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Minimum member 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Stanford 1",
+      "seats": [
+        {
+          "seat": "Minimum member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Minimum member 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Stanford 2",
+      "seats": [
+        {
+          "seat": "Minimum member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Minimum member 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Town of Poughkeepsie Ward 1 ED 1",
+      "seats": [
+        {
+          "seat": "Minimum member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Minimum member 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Town of Poughkeepsie Ward 1 ED 2",
+      "seats": [
+        {
+          "seat": "Minimum member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Minimum member 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Town of Poughkeepsie Ward 1 ED 3",
+      "seats": [
+        {
+          "seat": "Minimum member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Minimum member 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Town of Poughkeepsie Ward 1 ED 4",
+      "seats": [
+        {
+          "seat": "Minimum member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Minimum member 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Town of Poughkeepsie Ward 2 ED 1",
+      "seats": [
+        {
+          "seat": "Minimum member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Minimum member 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Town of Poughkeepsie Ward 2 ED 2",
+      "seats": [
+        {
+          "seat": "Minimum member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Minimum member 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Town of Poughkeepsie Ward 2 ED 3",
+      "seats": [
+        {
+          "seat": "Minimum member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Minimum member 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Town of Poughkeepsie Ward 2 ED 4",
+      "seats": [
+        {
+          "seat": "Minimum member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Minimum member 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Town of Poughkeepsie Ward 3 ED 1",
+      "seats": [
+        {
+          "seat": "Minimum member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Minimum member 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Town of Poughkeepsie Ward 3 ED 2",
+      "seats": [
+        {
+          "seat": "Minimum member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Minimum member 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Town of Poughkeepsie Ward 3 ED 3",
+      "seats": [
+        {
+          "seat": "Minimum member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Minimum member 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Town of Poughkeepsie Ward 3 ED 4",
+      "seats": [
+        {
+          "seat": "Minimum member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Minimum member 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Town of Poughkeepsie Ward 4 ED 1",
+      "seats": [
+        {
+          "seat": "Minimum member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Minimum member 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Town of Poughkeepsie Ward 4 ED 2",
+      "seats": [
+        {
+          "seat": "Minimum member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Minimum member 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Town of Poughkeepsie Ward 4 ED 3",
+      "seats": [
+        {
+          "seat": "Minimum member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Minimum member 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Town of Poughkeepsie Ward 4 ED 4",
+      "seats": [
+        {
+          "seat": "Minimum member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Minimum member 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Town of Poughkeepsie Ward 5 ED 1",
+      "seats": [
+        {
+          "seat": "Minimum member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Minimum member 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Town of Poughkeepsie Ward 5 ED 2",
+      "seats": [
+        {
+          "seat": "Minimum member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Minimum member 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Town of Poughkeepsie Ward 5 ED 3",
+      "seats": [
+        {
+          "seat": "Minimum member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Minimum member 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Town of Poughkeepsie Ward 6 ED 1",
+      "seats": [
+        {
+          "seat": "Minimum member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Minimum member 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Town of Poughkeepsie Ward 6 ED 2",
+      "seats": [
+        {
+          "seat": "Minimum member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Minimum member 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Town of Poughkeepsie Ward 6 ED 3",
+      "seats": [
+        {
+          "seat": "Minimum member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Minimum member 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Town of Poughkeepsie Ward 6 ED 4",
+      "seats": [
+        {
+          "seat": "Minimum member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Minimum member 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Town of Poughkeepsie Ward 6 ED 5",
+      "seats": [
+        {
+          "seat": "Minimum member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Minimum member 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Town of Poughkeepsie Ward 6 ED 6",
+      "seats": [
+        {
+          "seat": "Minimum member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Minimum member 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Unionvale 1",
+      "seats": [
+        {
+          "seat": "Minimum member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Minimum member 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Unionvale 2",
+      "seats": [
+        {
+          "seat": "Minimum member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Minimum member 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Wappinger Ward 1 ED 1",
+      "seats": [
+        {
+          "seat": "Minimum member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Minimum member 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Wappinger Ward 1 ED 2",
+      "seats": [
+        {
+          "seat": "Minimum member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Minimum member 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Wappinger Ward 1 ED 3",
+      "seats": [
+        {
+          "seat": "Minimum member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Minimum member 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Wappinger Ward 1 ED 4",
+      "seats": [
+        {
+          "seat": "Minimum member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Minimum member 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Wappinger Ward 2 ED 1",
+      "seats": [
+        {
+          "seat": "Minimum member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Minimum member 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Wappinger Ward 2 ED 2",
+      "seats": [
+        {
+          "seat": "Minimum member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Minimum member 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Wappinger Ward 2 ED 3",
+      "seats": [
+        {
+          "seat": "Minimum member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Minimum member 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Wappinger Ward 3 ED 1",
+      "seats": [
+        {
+          "seat": "Minimum member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Minimum member 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Wappinger Ward 3 ED 2",
+      "seats": [
+        {
+          "seat": "Minimum member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Minimum member 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Wappinger Ward 3 ED 3",
+      "seats": [
+        {
+          "seat": "Minimum member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Minimum member 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Wappinger Ward 3 ED 4",
+      "seats": [
+        {
+          "seat": "Minimum member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Minimum member 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Wappinger Ward 3 ED 5",
+      "seats": [
+        {
+          "seat": "Minimum member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Minimum member 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Wappinger Ward 3 ED 6",
+      "seats": [
+        {
+          "seat": "Minimum member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Minimum member 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Wappinger Ward 4 ED 1",
+      "seats": [
+        {
+          "seat": "Minimum member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Minimum member 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Wappinger Ward 4 ED 2",
+      "seats": [
+        {
+          "seat": "Minimum member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Minimum member 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Wappinger Ward 4 ED 3",
+      "seats": [
+        {
+          "seat": "Minimum member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Minimum member 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Wappinger Ward 4 ED 4",
+      "seats": [
+        {
+          "seat": "Minimum member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Minimum member 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Washington 1",
+      "seats": [
+        {
+          "seat": "Minimum member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Minimum member 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Washington 2",
+      "seats": [
+        {
+          "seat": "Minimum member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Minimum member 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Washington 3",
+      "seats": [
+        {
+          "seat": "Minimum member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Minimum member 2",
+          "status": "unknown"
+        }
+      ]
+    }
+  ],
+  "totals": {
+    "precincts": 156,
+    "seats": 312,
+    "filled": 0,
+    "empty": 0,
+    "empty_no_filer": 0,
+    "unknown": 312
+  },
+  "notes": "Dutchess County Republicans elected county committee at the June 24, 2025 primary (Republican county committee designations for PE25 appear in the BOE petition reports, and none appear for 2026). The BOE 4/17/2025 report lists valid Republican county committee candidates, but the number of seats differs by ED: the 3/31/2025 report shows Republican \"Vote For\" values of 2, 3 and 4 in different EDs. No source giving the Republican seat allocation for every ED (including EDs with no filer) was found, so empty seats cannot be counted and no complete party-specific ED allocation or occupancy is published here. This county could be documented if the Dutchess County Republican Committee's seat allocation by ED, or a complete PE25 candidate report with \"Vote For\" values, is found. Seat status is unknown for the whole county. The NYS election-district GIS layer describes its district data as of June 12, 2025. Duplicate polygon rows with the same municipality and district label are counted once. Election Law §2-104 requires at least two county committee members per district; the listed positions are a dated lower bound, not the complete current GOP party allocation. No certified winners, appointments or vacancies are inferred. This partial county is excluded from statewide seat totals.",
+  "coverage": "partial",
+  "coverage_note": "Dated minimum: 156 unique GIS election districts as of June 12, 2025, at least two GOP county committee positions each. Additional seats, later district changes, outcomes and current membership are unverified."
+}

@@ -1,0 +1,338 @@
+{
+  "county": "Brown County",
+  "checked_at": "2026-11-28",
+  "method": "seat_allocation",
+  "election": "2026 Wisconsin county party committee cycle; membership unverified",
+  "as_of": "2026-07-01",
+  "sources": [
+    {
+      "url": "https://docs.legis.wisconsin.gov/statutes/statutes/8/17",
+      "title": "Wisconsin Statutes § 8.17(1)(b), (5): one party representative per statutory election district",
+      "type": "rules",
+      "as_of": "2026-11-28"
+    },
+    {
+      "url": "https://docs.legis.wisconsin.gov/statutes/statutes/990/01/29",
+      "title": "Wisconsin Statutes § 990.01(29): population means the latest federal regular or special census",
+      "type": "rules",
+      "as_of": "2026-11-28"
+    },
+    {
+      "url": "https://doa.wi.gov/DIR/Final_Ests_MCD_2026.xlsx",
+      "title": "Wisconsin Department of Administration official 2026 minor civil divisions, with 2020 Census populations",
+      "type": "district_allocation",
+      "as_of": "2026-11-28",
+      "sha256": "9ca8d6282e927708f5018412422729f465fb3d7d69ea9da45cc88ae725b5cbac"
+    },
+    {
+      "url": "https://services1.arcgis.com/FDsAtKBk8Hy4cAH0/ArcGIS/rest/services/WI_Municipal_Wards_January/FeatureServer/0",
+      "title": "Wisconsin Legislative Technology Services Bureau January 2026 municipal wards, county-clerk submissions",
+      "type": "district_allocation",
+      "as_of": "2026-11-28",
+      "sha256": "0945f71f4c23839c18064a72bb370f8115fe9f51f5707f76fea6ce5010ab6395"
+    },
+    {
+      "url": "https://services1.arcgis.com/FDsAtKBk8Hy4cAH0/ArcGIS/rest/services/WI_Municipal_Wards_July/FeatureServer/0",
+      "title": "Wisconsin Legislative Technology Services Bureau July 2026 municipal wards, county-clerk submissions",
+      "type": "district_allocation",
+      "as_of": "2026-11-28",
+      "sha256": "b5d7826cf5bb8e83545c6d3d4c90d2b135dc0441f9d2ebcfaff06048caae3128"
+    },
+    {
+      "url": "https://www.bcrepublicans.net/contact",
+      "title": "Republican Party of Brown County contact page: executive committee officers and at-large members; no statutory election-district member assignments",
+      "type": "source_directory",
+      "as_of": "2026-11-28"
+    }
+  ],
+  "precincts": [
+    {
+      "name": "Town of Eaton",
+      "seats": [
+        {
+          "seat": "Election-district committeeman or committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Town of Glenmore",
+      "seats": [
+        {
+          "seat": "Election-district committeeman or committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Town of Green Bay",
+      "seats": [
+        {
+          "seat": "Election-district committeeman or committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Town of Holland",
+      "seats": [
+        {
+          "seat": "Election-district committeeman or committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Town of Humboldt",
+      "seats": [
+        {
+          "seat": "Election-district committeeman or committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Town of Lawrence",
+      "seats": [
+        {
+          "seat": "Election-district committeeman or committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Town of Morrison",
+      "seats": [
+        {
+          "seat": "Election-district committeeman or committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Town of New Denmark",
+      "seats": [
+        {
+          "seat": "Election-district committeeman or committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Town of Pittsfield",
+      "seats": [
+        {
+          "seat": "Election-district committeeman or committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Town of Rockland",
+      "seats": [
+        {
+          "seat": "Election-district committeeman or committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Town of Scott",
+      "seats": [
+        {
+          "seat": "Election-district committeeman or committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Town of Wrightstown",
+      "seats": [
+        {
+          "seat": "Election-district committeeman or committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Village of Denmark",
+      "seats": [
+        {
+          "seat": "Election-district committeeman or committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Town of Ledgeview (at least one statutory election district)",
+      "seats": [
+        {
+          "seat": "Election-district committeeman or committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Village of Allouez (at least one statutory election district)",
+      "seats": [
+        {
+          "seat": "Election-district committeeman or committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Village of Ashwaubenon (at least one statutory election district)",
+      "seats": [
+        {
+          "seat": "Election-district committeeman or committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Village of Bellevue (at least one statutory election district)",
+      "seats": [
+        {
+          "seat": "Election-district committeeman or committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Village of Hobart (at least one statutory election district)",
+      "seats": [
+        {
+          "seat": "Election-district committeeman or committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Village of Suamico (at least one statutory election district)",
+      "seats": [
+        {
+          "seat": "Election-district committeeman or committeewoman",
+          "status": "unknown"
+        }
+      ]
+    }
+  ],
+  "totals": {
+    "precincts": 19,
+    "seats": 19,
+    "filled": 0,
+    "empty": 0,
+    "empty_no_filer": 0,
+    "unknown": 19
+  },
+  "coverage": "partial",
+  "coverage_note": "This is a lower bound: 19 statutory districts include 13 verified municipalities wholly within Brown County, plus one minimum unit in each of 6 large towns or villages. 12 municipality entries still need county-line or exact ward-group reconciliation. All member occupancy and vacancies are unverified. The county party separately publishes nine executive committee names, but none are tied to a statutory election district in that source.",
+  "notes": "Wis. Stat. § 8.17(1)(b) assigns one party committeeperson per statutory election district. The 2026 DOA municipality table and January/July LTSB ward snapshots were checked together. This partial record excludes every municipality marked as crossing a county line and any municipality unmatched in either ward snapshot. For each wholly in-county town or village over 7,500 people with unknown ward combinations, it includes one minimum unit; additional units remain unverified. Cities over 7,500 are included only when their aldermanic district sets agree in both snapshots. The listed positions are a lower bound, not a countywide capacity or vacancy count. The Brown County Republican Party contact page lists five executive officers and four at-large members; it does not identify which, if any, of the statutory district seats they occupy. Therefore no statutory member status changes were made.",
+  "omitted_municipalities": [
+    {
+      "municipality": "T Ledgeview",
+      "reason": "additional large-town or village ward-group units, if any, unverified"
+    },
+    {
+      "municipality": "V Allouez",
+      "reason": "additional large-town or village ward-group units, if any, unverified"
+    },
+    {
+      "municipality": "V Ashwaubenon",
+      "reason": "additional large-town or village ward-group units, if any, unverified"
+    },
+    {
+      "municipality": "V Bellevue",
+      "reason": "additional large-town or village ward-group units, if any, unverified"
+    },
+    {
+      "municipality": "V Greenleaf1",
+      "reason": "not matched in both 2026 ward snapshots"
+    },
+    {
+      "municipality": "V Hobart",
+      "reason": "additional large-town or village ward-group units, if any, unverified"
+    },
+    {
+      "municipality": "V Howard",
+      "reason": "crosses a county line"
+    },
+    {
+      "municipality": "V Pulaski",
+      "reason": "crosses a county line"
+    },
+    {
+      "municipality": "V Suamico",
+      "reason": "additional large-town or village ward-group units, if any, unverified"
+    },
+    {
+      "municipality": "V Wrightstown",
+      "reason": "crosses a county line"
+    },
+    {
+      "municipality": "C De Pere",
+      "reason": "city aldermanic units differ or are incomplete"
+    },
+    {
+      "municipality": "C Green Bay",
+      "reason": "city aldermanic units differ or are incomplete"
+    }
+  ],
+  "verified_leadership": [
+    {
+      "role": "Brown County Chairman",
+      "name": "Douglas Reich",
+      "source_url": "https://www.bcrepublicans.net/contact",
+      "checked_at": "2026-11-28"
+    },
+    {
+      "role": "Brown County First Vice Chair",
+      "name": "Matt Roeser",
+      "source_url": "https://www.bcrepublicans.net/contact",
+      "checked_at": "2026-11-28"
+    },
+    {
+      "role": "Brown County Second Vice Chair",
+      "name": "Dixon Wolfe",
+      "source_url": "https://www.bcrepublicans.net/contact",
+      "checked_at": "2026-11-28"
+    },
+    {
+      "role": "Brown County Secretary",
+      "name": "Robin Saldana",
+      "source_url": "https://www.bcrepublicans.net/contact",
+      "checked_at": "2026-11-28"
+    },
+    {
+      "role": "Brown County Treasurer",
+      "name": "Jeffrey Edgecombe",
+      "source_url": "https://www.bcrepublicans.net/contact",
+      "checked_at": "2026-11-28"
+    },
+    {
+      "role": "Brown County Member at Large 1",
+      "name": "Myra Geraldson",
+      "source_url": "https://www.bcrepublicans.net/contact",
+      "checked_at": "2026-11-28"
+    },
+    {
+      "role": "Brown County Member at Large 2",
+      "name": "Franklin Pride",
+      "source_url": "https://www.bcrepublicans.net/contact",
+      "checked_at": "2026-11-28"
+    },
+    {
+      "role": "Brown County Member at Large 3",
+      "name": "Steven Graham",
+      "source_url": "https://www.bcrepublicans.net/contact",
+      "checked_at": "2026-11-28"
+    },
+    {
+      "role": "Brown County Member at Large 4",
+      "name": "Chris Wery",
+      "source_url": "https://www.bcrepublicans.net/contact",
+      "checked_at": "2026-11-28"
+    }
+  ]
+}

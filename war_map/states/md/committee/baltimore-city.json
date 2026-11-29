@@ -1,0 +1,299 @@
+{
+ "county": "Baltimore City",
+ "checked_at": "2026-11-28",
+ "method": "roster",
+ "election": "June 23, 2026 Gubernatorial Primary Election",
+ "as_of": "2026-11-24",
+ "seats_per_precinct": null,
+ "sources": [
+  {
+   "url": "https://elections.maryland.gov/elections/2026/primary_results/gen_results_2026_by_county_3.html",
+   "title": "Maryland State Board of Elections: Official 2026 Gubernatorial Primary Election Results for Baltimore City",
+   "type": "results",
+   "as_of": "2026-07-23"
+  },
+  {
+   "url": "https://www.msa.maryland.gov/msa/mdmanual/40party/html/repl.html",
+   "title": "Maryland State Archives: Republican local central committees",
+   "type": "roster",
+   "as_of": "2026-11-24"
+  },
+  {
+   "url": "https://mgaleg.maryland.gov/2026RS/Statute_Web/gel/4-203.pdf",
+   "title": "Maryland Election Law §4-203(b)(2): two Republican central committee members from each Baltimore City councilmanic district",
+   "type": "seat_allocation",
+   "as_of": "2026-11-28"
+  },
+  {
+   "url": "https://boe.baltimorecity.gov/sites/default/files/2025-11-17-COUNCIL%20DISTRICTS.pdf",
+   "title": "Baltimore City Board of Elections November 17, 2025 council district/precinct report enumerates Council Districts 1–14",
+   "type": "district_allocation",
+   "as_of": "2025-11-17"
+  }
+ ],
+ "precincts": [
+  {
+   "name": "District 1",
+   "seats": [
+    {
+     "seat": "Member 1",
+     "status": "filled",
+     "holder": "Blanca E. Tapahuasco",
+     "source_url": "https://www.msa.maryland.gov/msa/mdmanual/40party/html/repl.html",
+     "source_checked_at": "2026-11-28"
+    },
+    {
+     "seat": "Member 2",
+     "status": "empty",
+     "source_url": "https://www.msa.maryland.gov/msa/mdmanual/40party/html/repl.html",
+     "source_checked_at": "2026-11-28"
+    }
+   ]
+  },
+  {
+   "name": "District 2",
+   "seats": [
+    {
+     "seat": "Member 1",
+     "status": "filled",
+     "holder": "Toria White",
+     "source_url": "https://www.msa.maryland.gov/msa/mdmanual/40party/html/repl.html",
+     "source_checked_at": "2026-11-28"
+    },
+    {
+     "seat": "Member 2",
+     "status": "filled",
+     "holder": "Andy Zipay",
+     "source_url": "https://www.msa.maryland.gov/msa/mdmanual/40party/html/repl.html",
+     "source_checked_at": "2026-11-28"
+    }
+   ]
+  },
+  {
+   "name": "District 3",
+   "seats": [
+    {
+     "seat": "Member 1",
+     "status": "unknown"
+    },
+    {
+     "seat": "Member 2",
+     "status": "unknown"
+    }
+   ]
+  },
+  {
+   "name": "District 4",
+   "seats": [
+    {
+     "seat": "Member 1",
+     "status": "filled",
+     "holder": "Megan Hicks",
+     "source_url": "https://www.msa.maryland.gov/msa/mdmanual/40party/html/repl.html",
+     "source_checked_at": "2026-11-28"
+    },
+    {
+     "seat": "Member 2",
+     "status": "empty",
+     "source_url": "https://www.msa.maryland.gov/msa/mdmanual/40party/html/repl.html",
+     "source_checked_at": "2026-11-28"
+    }
+   ]
+  },
+  {
+   "name": "District 5",
+   "seats": [
+    {
+     "seat": "Member 1",
+     "status": "filled",
+     "holder": "Michael Carney",
+     "source_url": "https://www.msa.maryland.gov/msa/mdmanual/40party/html/repl.html",
+     "source_checked_at": "2026-11-28"
+    },
+    {
+     "seat": "Member 2",
+     "status": "filled",
+     "holder": "Lasandra D. Hart",
+     "source_url": "https://www.msa.maryland.gov/msa/mdmanual/40party/html/repl.html",
+     "source_checked_at": "2026-11-28"
+    }
+   ]
+  },
+  {
+   "name": "District 6",
+   "seats": [
+    {
+     "seat": "Member 1",
+     "status": "filled",
+     "holder": "Mekkah X. Mohammed",
+     "source_url": "https://www.msa.maryland.gov/msa/mdmanual/40party/html/repl.html",
+     "source_checked_at": "2026-11-28"
+    },
+    {
+     "seat": "Member 2",
+     "status": "empty",
+     "source_url": "https://www.msa.maryland.gov/msa/mdmanual/40party/html/repl.html",
+     "source_checked_at": "2026-11-28"
+    }
+   ]
+  },
+  {
+   "name": "District 7",
+   "seats": [
+    {
+     "seat": "Member 1",
+     "status": "filled",
+     "holder": "Christopher M. Anderson",
+     "source_url": "https://www.msa.maryland.gov/msa/mdmanual/40party/html/repl.html",
+     "source_checked_at": "2026-11-28"
+    },
+    {
+     "seat": "Member 2",
+     "status": "filled",
+     "holder": "William J. Hellman",
+     "source_url": "https://www.msa.maryland.gov/msa/mdmanual/40party/html/repl.html",
+     "source_checked_at": "2026-11-28"
+    }
+   ]
+  },
+  {
+   "name": "District 8",
+   "seats": [
+    {
+     "seat": "Member 1",
+     "status": "filled",
+     "holder": "Dennis Betzel",
+     "source_url": "https://www.msa.maryland.gov/msa/mdmanual/40party/html/repl.html",
+     "source_checked_at": "2026-11-28"
+    },
+    {
+     "seat": "Member 2",
+     "status": "filled",
+     "holder": "Brian Michael Robertson",
+     "source_url": "https://www.msa.maryland.gov/msa/mdmanual/40party/html/repl.html",
+     "source_checked_at": "2026-11-28"
+    }
+   ]
+  },
+  {
+   "name": "District 9",
+   "seats": [
+    {
+     "seat": "Member 1",
+     "status": "filled",
+     "holder": "Victor Clark, Jr",
+     "source_url": "https://www.msa.maryland.gov/msa/mdmanual/40party/html/repl.html",
+     "source_checked_at": "2026-11-28"
+    },
+    {
+     "seat": "Member 2",
+     "status": "empty",
+     "source_url": "https://www.msa.maryland.gov/msa/mdmanual/40party/html/repl.html",
+     "source_checked_at": "2026-11-28"
+    }
+   ]
+  },
+  {
+   "name": "District 10",
+   "seats": [
+    {
+     "seat": "Member 1",
+     "status": "filled",
+     "holder": "Emmanuel Digman",
+     "source_url": "https://www.msa.maryland.gov/msa/mdmanual/40party/html/repl.html",
+     "source_checked_at": "2026-11-28"
+    },
+    {
+     "seat": "Member 2",
+     "status": "filled",
+     "holder": "Tim Neubauer",
+     "source_url": "https://www.msa.maryland.gov/msa/mdmanual/40party/html/repl.html",
+     "source_checked_at": "2026-11-28"
+    }
+   ]
+  },
+  {
+   "name": "District 11",
+   "seats": [
+    {
+     "seat": "Member 1",
+     "status": "filled",
+     "holder": "Lawrence R. Herman",
+     "source_url": "https://www.msa.maryland.gov/msa/mdmanual/40party/html/repl.html",
+     "source_checked_at": "2026-11-28"
+    },
+    {
+     "seat": "Member 2",
+     "status": "filled",
+     "holder": "Tom Kennedy",
+     "source_url": "https://www.msa.maryland.gov/msa/mdmanual/40party/html/repl.html",
+     "source_checked_at": "2026-11-28"
+    }
+   ]
+  },
+  {
+   "name": "District 12",
+   "seats": [
+    {
+     "seat": "Member 1",
+     "status": "unknown"
+    },
+    {
+     "seat": "Member 2",
+     "status": "unknown"
+    }
+   ]
+  },
+  {
+   "name": "District 13",
+   "seats": [
+    {
+     "seat": "Member 1",
+     "status": "unknown"
+    },
+    {
+     "seat": "Member 2",
+     "status": "unknown"
+    }
+   ]
+  },
+  {
+   "name": "District 14",
+   "seats": [
+    {
+     "seat": "Member 1",
+     "status": "filled",
+     "holder": "Angela Dudley",
+     "source_url": "https://www.msa.maryland.gov/msa/mdmanual/40party/html/repl.html",
+     "source_checked_at": "2026-11-28"
+    },
+    {
+     "seat": "Member 2",
+     "status": "filled",
+     "holder": "Jeffrey A. Schoenborn",
+     "source_url": "https://www.msa.maryland.gov/msa/mdmanual/40party/html/repl.html",
+     "source_checked_at": "2026-11-28"
+    }
+   ]
+  }
+ ],
+ "totals": {
+  "precincts": 14,
+  "seats": 28,
+  "filled": 18,
+  "empty": 4,
+  "empty_no_filer": 0,
+  "unknown": 6
+ },
+ "coverage": "full",
+ "coverage_note": "Full 28-seat statutory election allocation across 14 council districts. The State Archives names 18 members and explicitly marks four vacancies in 11 districts; six positions in Districts 3, 12, and 13 are occupancy-unknown because the roster and 2026 result page omit those contests. Omission is not a vacancy finding.",
+ "notes": "Maryland Election Law §4-203(b)(2) requires two Republican central committee positions in each Baltimore City councilmanic district. The Baltimore City Board of Elections enumerates 14 council districts, so the authorized elected-seat inventory is 28. The 2026 primary results and Maryland State Archives roster list 11 districts but omit Districts 3, 12, and 13 entirely. Those six statutory positions are included with unknown occupancy; missing contests and missing roster rows do not establish vacancies. In the other 11 districts, only named State Archives members are filled and only its explicit vacancy labels are empty at the source date. The named chair is leadership, not an added seat. Listed units are central committee constituencies, not presidential-map precincts.",
+ "verified_leadership": [
+  {
+   "role": "Chair",
+   "name": "Dennis Betzel",
+   "source_url": "https://www.msa.maryland.gov/msa/mdmanual/40party/html/repl.html",
+   "checked_at": "2026-11-28"
+  }
+ ]
+}

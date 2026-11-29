@@ -1,0 +1,751 @@
+{
+  "county": "Perry",
+  "checked_at": "2026-11-28",
+  "method": "election_results",
+  "election": "April 23, 2024 General Primary",
+  "as_of": "2024-05-02",
+  "seats_per_precinct": null,
+  "sources": [
+    {
+      "url": "https://perryco.org/wp-content/uploads/2025/04/Statement-of-Votes-Cast-by-Precincts-for-PA_Perry_2024P_Official-198.pdf",
+      "title": "Perry County Statement of Votes Cast by Precinct, PA_Perry_2024P Official (April 23, 2024 primary; report dated 2024-05-02)",
+      "type": "results",
+      "as_of": "2024-05-02"
+    },
+    {
+      "url": "https://perryco.org/departments/elections-voter-registration/historical-election-results/",
+      "title": "Perry County Historical Election Results page",
+      "type": "results",
+      "as_of": "2026-11-24"
+    },
+    {
+      "url": "https://perryco.org/wp-content/uploads/2025/04/Statement-of-Votes-Cast-by-Precincts-for-PA_Perry_2024P_Official-198.pdf",
+      "title": "Official results export, used for holder names (results.pdf)",
+      "type": "results",
+      "as_of": "2024-05-02",
+      "sha256": "db022001cade535c1603eefa8776dd97069bc251bafa83b1576a0726a7e00237"
+    },
+    {
+      "url": "https://perryco.org/wp-content/uploads/2026/04/5-19-2026-proclamation-PRIMARY-ELECTION-FOR-AD.pdf",
+      "title": "Perry County official May 19, 2026 primary proclamation: Democratic county committee on ballot; Republican ballot lists only state committee",
+      "type": "rules",
+      "as_of": "2026-05-19"
+    }
+  ],
+  "precincts": [
+    {
+      "name": "GREENWOOD",
+      "map_id": "420990080",
+      "seats": [
+        {
+          "seat": "Member 1",
+          "status": "filled",
+          "holder": "KAREN L GOCHENAUR"
+        },
+        {
+          "seat": "Member 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "LIVERPOOL BORO",
+      "map_id": "420990140",
+      "seats": [
+        {
+          "seat": "Member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "NEW BUFFALO",
+      "map_id": "420990180",
+      "seats": [
+        {
+          "seat": "Member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "SPRING",
+      "map_id": "420990270",
+      "seats": [
+        {
+          "seat": "Member 1",
+          "status": "filled",
+          "holder": "PATTI L MCLAUGHLIN"
+        },
+        {
+          "seat": "Member 2",
+          "status": "filled",
+          "holder": "STEVEN J WILT"
+        },
+        {
+          "seat": "Member 3",
+          "status": "filled",
+          "holder": "LEEANN MCLAUGHLIN"
+        },
+        {
+          "seat": "Member 4",
+          "status": "filled",
+          "holder": "LILY GUTHRIE"
+        },
+        {
+          "seat": "Member 5",
+          "status": "filled",
+          "holder": "KENNETH \"NEMO\" NIEMANN"
+        },
+        {
+          "seat": "Member 6",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "TOBOYNE 1ST",
+      "map_id": "420990280",
+      "seats": [
+        {
+          "seat": "Member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "BLAIN",
+      "map_id": "420990010",
+      "seats": [
+        {
+          "seat": "Member 1",
+          "status": "empty"
+        },
+        {
+          "seat": "Member 2",
+          "status": "empty"
+        }
+      ]
+    },
+    {
+      "name": "BLOOMFIELD",
+      "map_id": "420990020",
+      "seats": [
+        {
+          "seat": "Member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "BUFFALO",
+      "map_id": "420990030",
+      "seats": [
+        {
+          "seat": "Member 1",
+          "status": "filled",
+          "holder": "STEVEN C BARLUP"
+        },
+        {
+          "seat": "Member 2",
+          "status": "filled",
+          "holder": "TIMOTHY MOENCH"
+        },
+        {
+          "seat": "Member 3",
+          "status": "filled",
+          "holder": "TRICIA MOENCH"
+        }
+      ]
+    },
+    {
+      "name": "CARROLL",
+      "map_id": "420990040",
+      "seats": [
+        {
+          "seat": "Member 1",
+          "status": "filled",
+          "holder": "DENNIS W SHAMBAUGH"
+        },
+        {
+          "seat": "Member 2",
+          "status": "filled",
+          "holder": "THERESA RESSLER"
+        },
+        {
+          "seat": "Member 3",
+          "status": "filled",
+          "holder": "WILLIAM E WALLENMEYER"
+        },
+        {
+          "seat": "Member 4",
+          "status": "filled",
+          "holder": "SHERYL LUCAS"
+        },
+        {
+          "seat": "Member 5",
+          "status": "filled",
+          "holder": "DAVID J LANZA"
+        },
+        {
+          "seat": "Member 6",
+          "status": "filled",
+          "holder": "ANDREW M LUCAS"
+        },
+        {
+          "seat": "Member 7",
+          "status": "filled",
+          "holder": "DOUGLAS G DAVEY"
+        },
+        {
+          "seat": "Member 8",
+          "status": "filled",
+          "holder": "JENNIFER L BIDOLI"
+        },
+        {
+          "seat": "Member 9",
+          "status": "filled",
+          "holder": "JAMES LUCAS"
+        },
+        {
+          "seat": "Member 10",
+          "status": "filled",
+          "holder": "ROBERT B KEITH"
+        },
+        {
+          "seat": "Member 11",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member 12",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member 13",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member 14",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member 15",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "CENTRE",
+      "map_id": "420990050",
+      "seats": [
+        {
+          "seat": "Member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member 2",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member 3",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member 4",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member 5",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member 6",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member 7",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "DUNCANNON",
+      "map_id": "420990065",
+      "seats": [
+        {
+          "seat": "Member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member 2",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member 3",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "HOWE",
+      "map_id": "420990090",
+      "seats": [
+        {
+          "seat": "Member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "JACKSON",
+      "map_id": "420990100",
+      "seats": [
+        {
+          "seat": "Member 1",
+          "status": "filled",
+          "holder": "DANNY E RICE"
+        },
+        {
+          "seat": "Member 2",
+          "status": "empty"
+        }
+      ]
+    },
+    {
+      "name": "JUNIATA",
+      "map_id": "420990110",
+      "seats": [
+        {
+          "seat": "Member 1",
+          "status": "filled",
+          "holder": "CHRISTINE KERKENDALL"
+        },
+        {
+          "seat": "Member 2",
+          "status": "filled",
+          "holder": "KRYSTAL HEATH"
+        },
+        {
+          "seat": "Member 3",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "LANDISBURG",
+      "map_id": "420990120",
+      "seats": [
+        {
+          "seat": "Member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "LIVERPOOL TOWNSHIP",
+      "map_id": "420990130",
+      "seats": [
+        {
+          "seat": "Member 1",
+          "status": "filled",
+          "holder": "DONALD N MCCLURE JR"
+        },
+        {
+          "seat": "Member 2",
+          "status": "filled",
+          "holder": "DAVID C PUNDOCK"
+        }
+      ]
+    },
+    {
+      "name": "MADISON",
+      "seats": [
+        {
+          "seat": "Member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "MARYSVILLE",
+      "map_id": "420990150",
+      "seats": [
+        {
+          "seat": "Member 1",
+          "status": "filled",
+          "holder": "KELLY R WETZEL"
+        },
+        {
+          "seat": "Member 2",
+          "status": "filled",
+          "holder": "LEIGH ANN M URBAN"
+        },
+        {
+          "seat": "Member 3",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member 4",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member 5",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member 6",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "MILLER",
+      "map_id": "420990160",
+      "seats": [
+        {
+          "seat": "Member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "MILLERSTOWN",
+      "map_id": "420990170",
+      "seats": [
+        {
+          "seat": "Member 1",
+          "status": "filled",
+          "holder": "HOLLY E CABELL"
+        },
+        {
+          "seat": "Member 2",
+          "status": "filled",
+          "holder": "THOMAS A SWEGER"
+        }
+      ]
+    },
+    {
+      "name": "NEWPORT",
+      "map_id": "420990191",
+      "seats": [
+        {
+          "seat": "Member 1",
+          "status": "filled",
+          "holder": "HARVA OWINGS BAUGHMAN"
+        },
+        {
+          "seat": "Member 2",
+          "status": "filled",
+          "holder": "CAROL J THORN"
+        }
+      ]
+    },
+    {
+      "name": "OLIVER",
+      "seats": [
+        {
+          "seat": "Member 1",
+          "status": "filled",
+          "holder": "STEPHEN F PETERS JR"
+        },
+        {
+          "seat": "Member 2",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member 3",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member 4",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "PENN",
+      "map_id": "420990230",
+      "seats": [
+        {
+          "seat": "Member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member 2",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member 3",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member 4",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member 5",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member 6",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member 7",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member 8",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "RYE",
+      "map_id": "420990240",
+      "seats": [
+        {
+          "seat": "Member 1",
+          "status": "filled",
+          "holder": "LAURA FEDDER"
+        },
+        {
+          "seat": "Member 2",
+          "status": "filled",
+          "holder": "CARRIE L LINGLE"
+        },
+        {
+          "seat": "Member 3",
+          "status": "filled",
+          "holder": "EMMA M LINGLE"
+        },
+        {
+          "seat": "Member 4",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member 5",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member 6",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member 7",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "SANDY",
+      "seats": [
+        {
+          "seat": "Member 1",
+          "status": "filled",
+          "holder": "CLYDE S MCMILLEN"
+        },
+        {
+          "seat": "Member 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "SAVILLE",
+      "map_id": "420990250",
+      "seats": [
+        {
+          "seat": "Member 1",
+          "status": "filled",
+          "holder": "RUBY F VILLARREAL"
+        },
+        {
+          "seat": "Member 2",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member 3",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member 4",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member 5",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member 6",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member 7",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "TOBOYNE 2ND",
+      "map_id": "420990290",
+      "seats": [
+        {
+          "seat": "Member 1",
+          "status": "empty"
+        },
+        {
+          "seat": "Member 2",
+          "status": "empty"
+        }
+      ]
+    },
+    {
+      "name": "TUSCARORA",
+      "map_id": "420990300",
+      "seats": [
+        {
+          "seat": "Member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member 2",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member 3",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "TYRONE",
+      "map_id": "420990310",
+      "seats": [
+        {
+          "seat": "Member 1",
+          "status": "filled",
+          "holder": "ROBERT MYERS"
+        },
+        {
+          "seat": "Member 2",
+          "status": "filled",
+          "holder": "JAMES W HAMILTON III"
+        },
+        {
+          "seat": "Member 3",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member 4",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "WATTS",
+      "map_id": "420990320",
+      "seats": [
+        {
+          "seat": "Member 1",
+          "status": "filled",
+          "holder": "PATRICIA A GUTHEIL"
+        },
+        {
+          "seat": "Member 2",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member 3",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "WHEATFIELD",
+      "map_id": "420990330",
+      "seats": [
+        {
+          "seat": "Member 1",
+          "status": "filled",
+          "holder": "DAVE WILSON"
+        },
+        {
+          "seat": "Member 2",
+          "status": "filled",
+          "holder": "JAMES L FULLER"
+        },
+        {
+          "seat": "Member 3",
+          "status": "filled",
+          "holder": "LINDA L FULLER"
+        },
+        {
+          "seat": "Member 4",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member 5",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member 6",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member 7",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member 8",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member 9",
+          "status": "unknown"
+        }
+      ]
+    }
+  ],
+  "totals": {
+    "precincts": 31,
+    "seats": 120,
+    "filled": 42,
+    "empty": 5,
+    "empty_no_filer": 0,
+    "unknown": 73
+  },
+  "notes": "Perry County Republicans elected '<precinct> REPUBLICAN COMMITTEE PERSONS' in the April 23, 2024 primary, with 2 to 15 seats per precinct (120 total across 31 precincts), so seats_per_precinct is null and seats are labelled Member 1..N. The 2025 primary had no Republican committee contest. The county's official May 19, 2026 primary proclamation lists Democratic county committee contests but no Republican county committee contest, so the 2024 primary remains the latest Republican committee election identified. A later appointment roster has not been found, so occupancy after 2024 remains unverified. The report lists each write-in recipient as an unnamed 'Write-in' line. Seats are filled in order of votes: a ballot candidate with votes = filled; a place held by a write-in recipient = unknown; a tie across the cutoff = unknown; leftover seats with no votes at all = empty. Precinct names are as printed in the contest titles (municipality names; e.g. 'LIVERPOOL BORO', 'TOBOYNE 1ST'). The county-wide section of the report was used, since page breaks garble some precinct-section blocks. Appointments since 2024 are not captured. Holder names come from the official results export: on each seat already counted as filled, the winning ballot candidate as printed (named write-ins are never used)."
+}

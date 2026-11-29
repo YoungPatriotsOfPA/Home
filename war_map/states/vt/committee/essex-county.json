@@ -1,0 +1,344 @@
+{
+  "county": "Essex County",
+  "checked_at": "2026-11-28",
+  "method": "seat_allocation",
+  "election": "2025 biennial party reorganization; county outcome unverified",
+  "as_of": "2026-11-28",
+  "sources": [
+    {
+      "url": "https://sos.vermont.gov/elections/election-info-resources/parties",
+      "title": "Vermont Secretary of State party-organization directory; statewide guidance, not a county roster",
+      "type": "source_directory",
+      "as_of": "2026-11-28"
+    },
+    {
+      "url": "https://legislature.vermont.gov/statutes/fullchapter/17/045",
+      "title": "Vermont Title 17 chapter 45: town and county committee organization; no county-specific allocation",
+      "type": "rules",
+      "as_of": "2026-11-28"
+    },
+    {
+      "url": "https://legislature.vermont.gov/statutes/section/17/045/02308",
+      "title": "17 V.S.A. § 2308(a): each town caucus may elect at least two county committee delegates; actual apportionment set by state committee",
+      "type": "rules",
+      "as_of": "2026-11-28"
+    },
+    {
+      "url": "https://legislature.vermont.gov/statutes/section/24/001/00006",
+      "title": "24 V.S.A. § 6: Essex County contains 13 named towns plus gores, a grant, and unorganized townships",
+      "type": "district_allocation",
+      "as_of": "2026-11-28"
+    },
+    {
+      "url": "https://airtable.com/app6qGaoCvvrdli4i/shrJ8hgfxqLHNlMjG",
+      "title": "VTGOP public 2025 caucus-results table: max county delegation including town chair for 3 completed Essex municipalities; CSV edition SHA-256 31790424935ff09b7a08fb32b3a12c95b72a1503b6828c7dc081b60b7cdc589c",
+      "type": "district_allocation",
+      "as_of": "2025-11-04"
+    },
+    {
+      "url": "https://vtgop.org/party-rules/",
+      "title": "VTGOP rules updated August 16, 2025, Rule 13: town chair joins county committee, plus two delegates and additional delegates based on Republican governor votes",
+      "type": "rules",
+      "as_of": "2025-08-16"
+    },
+    {
+      "url": "https://electionarchive.vermont.gov/contest/160972",
+      "title": "Vermont Secretary of State official 2024 governor Results CSV: Phil Scott votes by all 247 towns; Rule 13(b) capacity calculation",
+      "type": "district_allocation",
+      "as_of": "2024-11-05",
+      "sha256": "a83325cca5c41633c1d6c4aff4dd4bda93e176ce13d6caafd34fef9192e0a102"
+    }
+  ],
+  "precincts": [
+    {
+      "name": "Bloomfield town caucus",
+      "seats": [
+        {
+          "seat": "Town chair serving on county committee",
+          "status": "unknown"
+        },
+        {
+          "seat": "County committee delegate 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "County committee delegate 2",
+          "status": "unknown"
+        }
+      ],
+      "allocation_source_url": "https://electionarchive.vermont.gov/contest/160972",
+      "allocation_as_of": "2024-11-05"
+    },
+    {
+      "name": "Brighton town caucus",
+      "seats": [
+        {
+          "seat": "Town chair serving on county committee",
+          "status": "unknown"
+        },
+        {
+          "seat": "County committee delegate 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "County committee delegate 2",
+          "status": "unknown"
+        },
+        {
+          "seat": "County committee delegate 3",
+          "status": "unknown"
+        },
+        {
+          "seat": "County committee delegate 4",
+          "status": "unknown"
+        }
+      ],
+      "allocation_source_url": "https://electionarchive.vermont.gov/contest/160972",
+      "allocation_as_of": "2024-11-05"
+    },
+    {
+      "name": "Brunswick town caucus",
+      "seats": [
+        {
+          "seat": "Town chair serving on county committee",
+          "status": "unknown"
+        },
+        {
+          "seat": "County committee delegate 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "County committee delegate 2",
+          "status": "unknown"
+        }
+      ],
+      "allocation_source_url": "https://electionarchive.vermont.gov/contest/160972",
+      "allocation_as_of": "2024-11-05"
+    },
+    {
+      "name": "Canaan town caucus",
+      "seats": [
+        {
+          "seat": "Town chair serving on county committee",
+          "status": "unknown"
+        },
+        {
+          "seat": "County committee delegate 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "County committee delegate 2",
+          "status": "unknown"
+        },
+        {
+          "seat": "County committee delegate 3",
+          "status": "unknown"
+        }
+      ],
+      "allocation_source_url": "https://electionarchive.vermont.gov/contest/160972",
+      "allocation_as_of": "2024-11-05"
+    },
+    {
+      "name": "Concord town caucus",
+      "seats": [
+        {
+          "seat": "Town chair serving on county committee",
+          "status": "unknown"
+        },
+        {
+          "seat": "County committee delegate 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "County committee delegate 2",
+          "status": "unknown"
+        },
+        {
+          "seat": "County committee delegate 3",
+          "status": "unknown"
+        },
+        {
+          "seat": "County committee delegate 4",
+          "status": "unknown"
+        }
+      ],
+      "allocation_source_url": "https://electionarchive.vermont.gov/contest/160972",
+      "allocation_as_of": "2024-11-05"
+    },
+    {
+      "name": "East Haven town caucus",
+      "seats": [
+        {
+          "seat": "Town chair serving on county committee",
+          "status": "unknown"
+        },
+        {
+          "seat": "County committee delegate 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "County committee delegate 2",
+          "status": "unknown"
+        }
+      ],
+      "allocation_source_url": "https://electionarchive.vermont.gov/contest/160972",
+      "allocation_as_of": "2024-11-05"
+    },
+    {
+      "name": "Granby town caucus",
+      "seats": [
+        {
+          "seat": "Town chair serving on county committee",
+          "status": "unknown"
+        },
+        {
+          "seat": "County committee delegate 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "County committee delegate 2",
+          "status": "unknown"
+        }
+      ],
+      "allocation_source_url": "https://airtable.com/app6qGaoCvvrdli4i/shrJ8hgfxqLHNlMjG",
+      "allocation_as_of": "2025-10-24"
+    },
+    {
+      "name": "Guildhall town caucus",
+      "seats": [
+        {
+          "seat": "Town chair serving on county committee",
+          "status": "unknown"
+        },
+        {
+          "seat": "County committee delegate 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "County committee delegate 2",
+          "status": "unknown"
+        },
+        {
+          "seat": "County committee delegate 3",
+          "status": "unknown"
+        }
+      ],
+      "allocation_source_url": "https://airtable.com/app6qGaoCvvrdli4i/shrJ8hgfxqLHNlMjG",
+      "allocation_as_of": "2025-11-04"
+    },
+    {
+      "name": "Lemington town caucus",
+      "seats": [
+        {
+          "seat": "Town chair serving on county committee",
+          "status": "unknown"
+        },
+        {
+          "seat": "County committee delegate 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "County committee delegate 2",
+          "status": "unknown"
+        }
+      ],
+      "allocation_source_url": "https://electionarchive.vermont.gov/contest/160972",
+      "allocation_as_of": "2024-11-05"
+    },
+    {
+      "name": "Lunenburg town caucus",
+      "seats": [
+        {
+          "seat": "Town chair serving on county committee",
+          "status": "unknown"
+        },
+        {
+          "seat": "County committee delegate 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "County committee delegate 2",
+          "status": "unknown"
+        },
+        {
+          "seat": "County committee delegate 3",
+          "status": "unknown"
+        },
+        {
+          "seat": "County committee delegate 4",
+          "status": "unknown"
+        }
+      ],
+      "allocation_source_url": "https://airtable.com/app6qGaoCvvrdli4i/shrJ8hgfxqLHNlMjG",
+      "allocation_as_of": "2025-09-17"
+    },
+    {
+      "name": "Maidstone town caucus",
+      "seats": [
+        {
+          "seat": "Town chair serving on county committee",
+          "status": "unknown"
+        },
+        {
+          "seat": "County committee delegate 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "County committee delegate 2",
+          "status": "unknown"
+        }
+      ],
+      "allocation_source_url": "https://electionarchive.vermont.gov/contest/160972",
+      "allocation_as_of": "2024-11-05"
+    },
+    {
+      "name": "Norton town caucus",
+      "seats": [
+        {
+          "seat": "Town chair serving on county committee",
+          "status": "unknown"
+        },
+        {
+          "seat": "County committee delegate 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "County committee delegate 2",
+          "status": "unknown"
+        }
+      ],
+      "allocation_source_url": "https://electionarchive.vermont.gov/contest/160972",
+      "allocation_as_of": "2024-11-05"
+    },
+    {
+      "name": "Victory town caucus",
+      "seats": [
+        {
+          "seat": "Town chair serving on county committee",
+          "status": "unknown"
+        },
+        {
+          "seat": "County committee delegate 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "County committee delegate 2",
+          "status": "unknown"
+        }
+      ],
+      "allocation_source_url": "https://electionarchive.vermont.gov/contest/160972",
+      "allocation_as_of": "2024-11-05"
+    }
+  ],
+  "totals": {
+    "precincts": 13,
+    "seats": 47,
+    "filled": 0,
+    "empty": 0,
+    "empty_no_filer": 0,
+    "unknown": 47
+  },
+  "coverage": "partial",
+  "coverage_note": "Twenty-six statutory minimum delegate positions are listed across 13 named towns. The GOP state committee may allocate more; caucus outcomes, current occupancy, officers, and vacancies remain unverified. Gores, the grant, and unorganized townships are not counted without a verified caucus allocation. VTGOP public 2025 caucus results verify a maximum county-committee delegation including the town chair for 3 completed municipalities in this county; the table does not list member names or certify current occupancy. All 2025-cycle town delegation capacities now follow Rule 13(b) and official 2024 governor votes; elected members and any Rule 13(c) additions are unverified. Town chairs already listed in separate local committee units are not double-counted.",
+  "notes": "17 V.S.A. § 2308(a) entitles each town caucus to at least two county committee delegates. 24 V.S.A. § 6 lists 13 named towns in Essex County, yielding a 26-position lower bound. The statute also names three gores or grants and three unorganized townships; no separate caucus allocation was verified for those territories, so none is inferred. This is not a full GOP allocation or evidence that the town caucuses met. Every listed position is occupancy-unknown. Sources checked November 28, 2026."
+}

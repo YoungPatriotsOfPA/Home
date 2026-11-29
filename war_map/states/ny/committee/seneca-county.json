@@ -1,0 +1,417 @@
+{
+  "county": "Seneca County",
+  "checked_at": "2026-11-28",
+  "method": "seat_allocation",
+  "election": "2025–2027 Republican county committee cycle; allocated seats verified, occupants unverified",
+  "as_of": "2025-06-12",
+  "seats_per_precinct": 2,
+  "sources": [
+    {
+      "url": "https://publicreporting.elections.ny.gov/CountyBoardRoster/CountyBoardRoster",
+      "title": "New York State Board of Elections county board directory; contact directory only, not county committee seat evidence",
+      "type": "directory",
+      "as_of": "2026-11-28"
+    },
+    {
+      "url": "https://www.nysenate.gov/legislation/laws/ELN/2-104",
+      "title": "New York Election Law §2-104: at least two county committee members per election district",
+      "type": "rules",
+      "as_of": "2026-11-28"
+    },
+    {
+      "url": "https://senecagop.com/committees/by-laws/",
+      "title": "Seneca County GOP currently posted bylaws, revised September 19, 2011, Article II: exactly two county committee members elected per election district; checked November 28, 2026",
+      "type": "rules",
+      "as_of": "2011-09-19"
+    },
+    {
+      "url": "https://senecagop.com/committees/",
+      "title": "Seneca County GOP committee member list explicitly dated November 4, 2019; historical only, not evidence of current occupancy",
+      "type": "historical_roster",
+      "as_of": "2019-11-04"
+    },
+    {
+      "url": "https://www.senecacountyny.gov/167/2025-Primary-Election-Results",
+      "title": "Seneca County BOE public 2025 primary results page; reports only a Seneca Falls town council contest, not a county committee canvass",
+      "type": "results_index",
+      "as_of": "2025-06-24"
+    },
+    {
+      "url": "https://services6.arcgis.com/EbVsqZ18sv1kVJ3k/ArcGIS/rest/services/NYS_Elections_Districts_and_Polling_Locations/FeatureServer/4",
+      "title": "NYS election-district GIS layer; district data described as of June 12, 2025",
+      "type": "seat_allocation",
+      "as_of": "2025-06-12",
+      "sha256": "26c6c1a6c759a513f4c8062d7efb7b855f9c8e825556922b58fdb932ca45cc0a"
+    },
+    {
+      "url": "https://www.senecacountyny.gov/163/Board-of-Elections",
+      "title": "Seneca County Board of Elections 2026 general results page: 27 of 27 precincts reported countywide on November 3, 2026 (unofficial election returns; used for district count only)",
+      "type": "district_allocation",
+      "as_of": "2026-11-03"
+    }
+  ],
+  "precincts": [
+    {
+      "name": "Covert 1",
+      "seats": [
+        {
+          "seat": "Member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Covert 2",
+      "seats": [
+        {
+          "seat": "Member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Fayette 1",
+      "seats": [
+        {
+          "seat": "Member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Fayette 2",
+      "seats": [
+        {
+          "seat": "Member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Fayette 3",
+      "seats": [
+        {
+          "seat": "Member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Junius 1",
+      "seats": [
+        {
+          "seat": "Member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Lodi 1",
+      "seats": [
+        {
+          "seat": "Member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Ovid 1",
+      "seats": [
+        {
+          "seat": "Member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Ovid 2",
+      "seats": [
+        {
+          "seat": "Member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Romulus 1",
+      "seats": [
+        {
+          "seat": "Member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Romulus 2",
+      "seats": [
+        {
+          "seat": "Member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Romulus 3",
+      "seats": [
+        {
+          "seat": "Member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Seneca Falls 1",
+      "seats": [
+        {
+          "seat": "Member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Seneca Falls 2",
+      "seats": [
+        {
+          "seat": "Member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Seneca Falls 3",
+      "seats": [
+        {
+          "seat": "Member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Seneca Falls 4",
+      "seats": [
+        {
+          "seat": "Member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Seneca Falls 5",
+      "seats": [
+        {
+          "seat": "Member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Seneca Falls 6",
+      "seats": [
+        {
+          "seat": "Member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Seneca Falls 7",
+      "seats": [
+        {
+          "seat": "Member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Seneca Falls 8",
+      "seats": [
+        {
+          "seat": "Member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Tyre 1",
+      "seats": [
+        {
+          "seat": "Member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Varick 1",
+      "seats": [
+        {
+          "seat": "Member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Waterloo 1",
+      "seats": [
+        {
+          "seat": "Member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Waterloo 2",
+      "seats": [
+        {
+          "seat": "Member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Waterloo 3",
+      "seats": [
+        {
+          "seat": "Member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Waterloo 4",
+      "seats": [
+        {
+          "seat": "Member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Waterloo 5",
+      "seats": [
+        {
+          "seat": "Member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member 2",
+          "status": "unknown"
+        }
+      ]
+    }
+  ],
+  "totals": {
+    "precincts": 27,
+    "seats": 54,
+    "filled": 0,
+    "empty": 0,
+    "empty_no_filer": 0,
+    "unknown": 54
+  },
+  "coverage": "partial",
+  "coverage_note": "The county GOP’s currently posted Article II bylaws establish exactly two elected county committee seats in each of 27 2025 GIS election districts (54 district seats), and the county BOE reported 27 precincts in November 2026. The same bylaws make resident State Committee members ex-officio County Committee members; their current number and overlap with district seat-holders are unverified. Thus 54 is the complete district-elected allocation but not a verified full county committee membership inventory. Occupancy and intervening district-label changes remain unverified.",
+  "notes": "The county GOP currently posts bylaws revised September 19, 2011 that specify exactly two county committee members elected per election district in odd-numbered years. The June 12, 2025 NYS election-district GIS layer, compiled from county BOE data, lists 27 unique Seneca County districts after duplicate polygon rows are collapsed. The county BOE reported 27 of 27 precincts in its November 3, 2026 general results, corroborating the countywide count; those results are marked unofficial and are used only for the count, not committee winners. This establishes all 54 district-elected seats for the 2025-2027 committee cycle using the party’s currently posted rule and 2025 district labels, but not the full membership inventory. The 2019 party member list is historical, and the 2025 public primary results page does not publish committee winners; all occupant and vacancy statuses remain unknown. An intervening district-label change cannot be ruled out by the 2026 countywide count alone and should be checked against the next BOE district list. The same bylaws separately recognize State Committee members residing in Seneca County as ex-officio county committee members. Such members are distinct from district-elected positions, although an individual could hold both roles; their current number and any overlap are unverified. The county therefore remains partial and its 54 district-elected seats are excluded from statewide complete-inventory totals."
+}

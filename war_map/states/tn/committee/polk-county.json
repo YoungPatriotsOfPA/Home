@@ -1,0 +1,65 @@
+{
+ "county": "Polk County",
+ "checked_at": "2026-11-28",
+ "method": "roster",
+ "as_of": "2026-11-28",
+ "sources": [
+  {
+   "url": "https://tngop.org/find-your-county-gop",
+   "title": "Tennessee Republican Party county GOP directory, Polk County entry (checked 2026-11-28)",
+   "type": "source_directory",
+   "as_of": "2026-11-28",
+   "sha256": "b58b5a980f9915214b87d4ec5473f40fa0e238ee74a9abb4af350d5459e401b1"
+  },
+  {
+   "url": "https://tngop.org/tngop-bylaws-",
+   "title": "Tennessee Republican Party bylaws, Article VIII: county executive committee structure",
+   "type": "rules",
+   "as_of": "2026-11-28"
+  },
+  {
+   "url": "https://tngop.org/state-executive-committee",
+   "title": "Tennessee Republican Party current State Executive Committee roster: John Pullias and Cindy Hatcher, District 2; checked November 28, 2026",
+   "type": "roster",
+   "as_of": "2026-11-28"
+  },
+  {
+   "url": "https://wapp.capitol.tn.gov/apps/LegislatorInfo/Member?district=S02",
+   "title": "Tennessee General Assembly current Senate District 2 county list includes all of Polk County; checked November 28, 2026",
+   "type": "district_allocation",
+   "as_of": "2026-11-28"
+  }
+ ],
+ "precincts": [
+  {
+   "name": "State Executive Committee representatives for District 2",
+   "seats": [
+    {
+     "seat": "State Executive Committee member 1",
+     "status": "filled",
+     "holder": "John Pullias",
+     "source_url": "https://tngop.org/state-executive-committee",
+     "source_checked_at": "2026-11-28"
+    },
+    {
+     "seat": "State Executive Committee member 2",
+     "status": "filled",
+     "holder": "Cindy Hatcher",
+     "source_url": "https://tngop.org/state-executive-committee",
+     "source_checked_at": "2026-11-28"
+    }
+   ]
+  }
+ ],
+ "totals": {
+  "precincts": 1,
+  "seats": 2,
+  "filled": 2,
+  "empty": 0,
+  "empty_no_filer": 0,
+  "unknown": 0
+ },
+ "coverage": "partial",
+ "coverage_note": "No county-specific approved CEC bylaws, complete seat allocation, dated roster, or certified vacancy list was verified. Zero listed seats means no verified inventory, not zero committee positions. The state GOP roster also names two District 2 SEC representatives; the General Assembly lists Polk County only in that district. Full CEC capacity, other occupants, and vacancies remain unverified.",
+ "notes": "The state GOP directory identifies a county contact, not a current County Executive Committee seat allocation or roster. No committee member or vacancy is inferred from that contact. Tennessee GOP bylaws Article VIII Section 3 include SEC members representing a county in its CEC. The General Assembly lists Polk County only in Senate District 2; the state GOP roster, checked November 28, 2026, names John Pullias and Cindy Hatcher for that district. These are separate listed roles and do not establish the complete CEC capacity. The 33-district county mapping is checked by war_map/tools/verify-tennessee-sec-county-mapping.py."
+}

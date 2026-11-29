@@ -1,0 +1,932 @@
+{
+  "county": "Crawford",
+  "checked_at": "2026-11-28",
+  "method": "election_results",
+  "election": "May 19, 2026 General Primary",
+  "as_of": "2026-08-14",
+  "seats_per_precinct": 2,
+  "sources": [
+    {
+      "url": "https://results.enr.clarityelections.com/PA/Crawford/126362/web.345435/#/summary",
+      "title": "Crawford County Complete 2026 Official Online Primary Results (Clarity; precinct detail XML, timestamp 8/14/2026)",
+      "type": "results",
+      "as_of": "2026-08-14"
+    },
+    {
+      "url": "https://crawfordcountypa.net/government/election-result-archives/",
+      "title": "Crawford County election result archives (links the 2026 official primary results)",
+      "type": "results",
+      "as_of": "2026-11-24"
+    },
+    {
+      "url": "https://crawfordcountypa.net/wp-content/uploads/2026/04/2026-Primary-UMOVA-Notice.pdf",
+      "title": "Crawford County 2026 Primary notice: Republican County Committee, four-year term, not more than two committee people per precinct without distinction of gender",
+      "type": "rules",
+      "as_of": "2026-04"
+    },
+    {
+      "url": "https://results.enr.clarityelections.com/PA/Crawford/126362/378478/reports/summary.zip",
+      "title": "Summary CSV export of the official results, used for holder names (summary.zip, generated 2026-08-14)",
+      "type": "results",
+      "as_of": "2026-08-14",
+      "sha256": "c85ed06627d9a609140b5ed0e24924505778ff2c0051b73921912d7540f6ff4c"
+    },
+    {
+      "url": "https://crawfordcountypa.net/wp-content/uploads/2026/02/final-signing-Republican-Local-Races.pdf",
+      "title": "Crawford County General Certificate of Result, 2026 Republican primary local races; names three write-in committee winners and records zero votes in Conneautville Borough",
+      "type": "results",
+      "as_of": "2026-06-04",
+      "sha256": "413f7c0f423a3f05dfcf22ff9c4ae96f1ca23fb6e8b1dec02cd4c072b432e608"
+    }
+  ],
+  "precincts": [
+    {
+      "name": "Athens Twp",
+      "map_id": "420390010",
+      "seats": [
+        {
+          "seat": "Committee Person",
+          "status": "filled",
+          "holder": "JACK C POST"
+        },
+        {
+          "seat": "Committee Person",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Beaver Twp",
+      "map_id": "420390020",
+      "seats": [
+        {
+          "seat": "Committee Person",
+          "status": "filled",
+          "holder": "MARSHA D HOLOWELL"
+        },
+        {
+          "seat": "Committee Person",
+          "status": "filled",
+          "holder": "PAUL W BURGESS"
+        }
+      ]
+    },
+    {
+      "name": "Bloomfield Twp",
+      "map_id": "420390030",
+      "seats": [
+        {
+          "seat": "Committee Person",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committee Person",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Blooming Valley Boro",
+      "map_id": "420390040",
+      "seats": [
+        {
+          "seat": "Committee Person",
+          "status": "filled",
+          "holder": "Bonnie Zilhaver",
+          "source_url": "https://crawfordcountypa.net/wp-content/uploads/2026/02/final-signing-Republican-Local-Races.pdf",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Committee Person",
+          "status": "filled",
+          "holder": "Charley Zilhaver",
+          "source_url": "https://crawfordcountypa.net/wp-content/uploads/2026/02/final-signing-Republican-Local-Races.pdf",
+          "source_checked_at": "2026-11-28"
+        }
+      ]
+    },
+    {
+      "name": "Cambridge Springs Boro",
+      "map_id": "420390060",
+      "seats": [
+        {
+          "seat": "Committee Person",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committee Person",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Cambridge Twp",
+      "map_id": "420390050",
+      "seats": [
+        {
+          "seat": "Committee Person",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committee Person",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Centerville Boro",
+      "map_id": "420390070",
+      "seats": [
+        {
+          "seat": "Committee Person",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committee Person",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Cochranton Boro",
+      "map_id": "420390080",
+      "seats": [
+        {
+          "seat": "Committee Person",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committee Person",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Conneaut Lake Boro",
+      "map_id": "420390100",
+      "seats": [
+        {
+          "seat": "Committee Person",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committee Person",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Conneaut Twp",
+      "map_id": "420390090",
+      "seats": [
+        {
+          "seat": "Committee Person",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committee Person",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Conneautville Boro",
+      "map_id": "420390110",
+      "seats": [
+        {
+          "seat": "Committee Person",
+          "status": "empty",
+          "source_url": "https://crawfordcountypa.net/wp-content/uploads/2026/02/final-signing-Republican-Local-Races.pdf",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Committee Person",
+          "status": "empty",
+          "source_url": "https://crawfordcountypa.net/wp-content/uploads/2026/02/final-signing-Republican-Local-Races.pdf",
+          "source_checked_at": "2026-11-28"
+        }
+      ]
+    },
+    {
+      "name": "Cussewago Twp",
+      "map_id": "420390120",
+      "seats": [
+        {
+          "seat": "Committee Person",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committee Person",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "East Fairfield Twp",
+      "map_id": "420390130",
+      "seats": [
+        {
+          "seat": "Committee Person",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committee Person",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "East Fallowfield Twp",
+      "map_id": "420390140",
+      "seats": [
+        {
+          "seat": "Committee Person",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committee Person",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "East Mead Twp",
+      "map_id": "420390150",
+      "seats": [
+        {
+          "seat": "Committee Person",
+          "status": "filled",
+          "holder": "DAVID VALESKY"
+        },
+        {
+          "seat": "Committee Person",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Fairfield Twp",
+      "map_id": "420390160",
+      "seats": [
+        {
+          "seat": "Committee Person",
+          "status": "filled",
+          "holder": "FRANCIS F WEIDERSPAHN JR"
+        },
+        {
+          "seat": "Committee Person",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Greenwood Twp",
+      "map_id": "420390170",
+      "seats": [
+        {
+          "seat": "Committee Person",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committee Person",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Hayfield Twp",
+      "map_id": "420390180",
+      "seats": [
+        {
+          "seat": "Committee Person",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committee Person",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Hydetown Boro",
+      "map_id": "420390190",
+      "seats": [
+        {
+          "seat": "Committee Person",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committee Person",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Linesville Boro",
+      "map_id": "420390200",
+      "seats": [
+        {
+          "seat": "Committee Person",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committee Person",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Meadville 1-1",
+      "map_id": "420390210",
+      "seats": [
+        {
+          "seat": "Committee Person",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committee Person",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Meadville 1-2",
+      "map_id": "420390220",
+      "seats": [
+        {
+          "seat": "Committee Person",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committee Person",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Meadville 2-1",
+      "map_id": "420390230",
+      "seats": [
+        {
+          "seat": "Committee Person",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committee Person",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Meadville 2-2",
+      "map_id": "420390240",
+      "seats": [
+        {
+          "seat": "Committee Person",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committee Person",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Meadville 2-3",
+      "map_id": "420390250",
+      "seats": [
+        {
+          "seat": "Committee Person",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committee Person",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Meadville 3-1",
+      "map_id": "420390260",
+      "seats": [
+        {
+          "seat": "Committee Person",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committee Person",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "North Shenango Twp",
+      "map_id": "420390300",
+      "seats": [
+        {
+          "seat": "Committee Person",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committee Person",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Oil Creek Twp",
+      "map_id": "420390310",
+      "seats": [
+        {
+          "seat": "Committee Person",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committee Person",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Pine Twp",
+      "map_id": "420390320",
+      "seats": [
+        {
+          "seat": "Committee Person",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committee Person",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Randolph Twp",
+      "map_id": "420390330",
+      "seats": [
+        {
+          "seat": "Committee Person",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committee Person",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Richmond Twp",
+      "map_id": "420390340",
+      "seats": [
+        {
+          "seat": "Committee Person",
+          "status": "filled",
+          "holder": "LUIGI DEFRANCESCO"
+        },
+        {
+          "seat": "Committee Person",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Rockdale Twp",
+      "map_id": "420390350",
+      "seats": [
+        {
+          "seat": "Committee Person",
+          "status": "filled",
+          "holder": "DANIEL HEALY"
+        },
+        {
+          "seat": "Committee Person",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Rome Twp",
+      "map_id": "420390360",
+      "seats": [
+        {
+          "seat": "Committee Person",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committee Person",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Sadsbury Twp",
+      "map_id": "420390370",
+      "seats": [
+        {
+          "seat": "Committee Person",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committee Person",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Saegertown Boro",
+      "map_id": "420390380",
+      "seats": [
+        {
+          "seat": "Committee Person",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committee Person",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "South Shenango Twp",
+      "map_id": "420390390",
+      "seats": [
+        {
+          "seat": "Committee Person",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committee Person",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Sparta Twp",
+      "map_id": "420390400",
+      "seats": [
+        {
+          "seat": "Committee Person",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committee Person",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Spartansburg Boro",
+      "map_id": "420390410",
+      "seats": [
+        {
+          "seat": "Committee Person",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committee Person",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Spring Twp",
+      "map_id": "420390420",
+      "seats": [
+        {
+          "seat": "Committee Person",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committee Person",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Springboro Boro",
+      "map_id": "420390430",
+      "seats": [
+        {
+          "seat": "Committee Person",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committee Person",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Steuben Twp",
+      "map_id": "420390440",
+      "seats": [
+        {
+          "seat": "Committee Person",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committee Person",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Summerhill Twp",
+      "map_id": "420390450",
+      "seats": [
+        {
+          "seat": "Committee Person",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committee Person",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Summit Twp",
+      "map_id": "420390460",
+      "seats": [
+        {
+          "seat": "Committee Person",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committee Person",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Titusville 1",
+      "map_id": "420390470",
+      "seats": [
+        {
+          "seat": "Committee Person",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committee Person",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Titusville 2",
+      "map_id": "420390490",
+      "seats": [
+        {
+          "seat": "Committee Person",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committee Person",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Titusville 3",
+      "map_id": "420390510",
+      "seats": [
+        {
+          "seat": "Committee Person",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committee Person",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Townville Boro",
+      "map_id": "420390540",
+      "seats": [
+        {
+          "seat": "Committee Person",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committee Person",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Troy Twp",
+      "map_id": "420390550",
+      "seats": [
+        {
+          "seat": "Committee Person",
+          "status": "filled",
+          "holder": "STACEY A HOLZER"
+        },
+        {
+          "seat": "Committee Person",
+          "status": "filled",
+          "holder": "LANNY WILLIAMS"
+        }
+      ]
+    },
+    {
+      "name": "Union Twp",
+      "map_id": "420390560",
+      "seats": [
+        {
+          "seat": "Committee Person",
+          "status": "filled",
+          "holder": "MIKE FORBES"
+        },
+        {
+          "seat": "Committee Person",
+          "status": "filled",
+          "holder": "BETH FORBES"
+        }
+      ]
+    },
+    {
+      "name": "Venango Boro",
+      "map_id": "420390580",
+      "seats": [
+        {
+          "seat": "Committee Person",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committee Person",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Venango Twp",
+      "map_id": "420390570",
+      "seats": [
+        {
+          "seat": "Committee Person",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committee Person",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Vernon 1",
+      "map_id": "420390590",
+      "seats": [
+        {
+          "seat": "Committee Person",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committee Person",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Vernon 2",
+      "map_id": "420390602",
+      "seats": [
+        {
+          "seat": "Committee Person",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committee Person",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Vernon 3",
+      "map_id": "420390608",
+      "seats": [
+        {
+          "seat": "Committee Person",
+          "status": "filled",
+          "holder": "PATRICK W MCHENRY"
+        },
+        {
+          "seat": "Committee Person",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Wayne Twp",
+      "map_id": "420390610",
+      "seats": [
+        {
+          "seat": "Committee Person",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committee Person",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "West Fallowfield Twp",
+      "map_id": "420390620",
+      "seats": [
+        {
+          "seat": "Committee Person",
+          "status": "filled",
+          "holder": "Diane Helbig",
+          "source_url": "https://crawfordcountypa.net/wp-content/uploads/2026/02/final-signing-Republican-Local-Races.pdf",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Committee Person",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "West Mead 1",
+      "map_id": "420390630",
+      "seats": [
+        {
+          "seat": "Committee Person",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committee Person",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "West Mead 2",
+      "map_id": "420390640",
+      "seats": [
+        {
+          "seat": "Committee Person",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committee Person",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "West Shenango Twp",
+      "map_id": "420390650",
+      "seats": [
+        {
+          "seat": "Committee Person",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committee Person",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Woodcock Boro",
+      "map_id": "420390670",
+      "seats": [
+        {
+          "seat": "Committee Person",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committee Person",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Woodcock Twp",
+      "map_id": "420390660",
+      "seats": [
+        {
+          "seat": "Committee Person",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committee Person",
+          "status": "unknown"
+        }
+      ]
+    }
+  ],
+  "totals": {
+    "precincts": 61,
+    "seats": 122,
+    "filled": 15,
+    "empty": 2,
+    "empty_no_filer": 0,
+    "unknown": 105
+  },
+  "notes": "Crawford elects two Republican committee people per precinct without gender distinction for four-year terms. The official 2026 primary certificate names 15 winners, including three write-ins in Blooming Valley Borough and West Fallowfield Township; those 15 positions are classified filled as of the election. Conneautville Borough's certificate records no named candidate and zero scattered write-in votes, so its two positions are classified empty as of the election. Other precincts with scattered write-in votes have unknown remaining occupancy because the certificate does not identify a winner for those votes. Later appointments or resignations are not verified."
+}

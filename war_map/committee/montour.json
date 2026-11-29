@@ -1,0 +1,233 @@
+{
+  "county": "Montour",
+  "checked_at": "2026-11-24",
+  "method": "election_results",
+  "election": "May 19, 2026 General Primary",
+  "as_of": "2026-05-27",
+  "seats_per_precinct": 2,
+  "sources": [
+    {
+      "url": "https://montourcounty.gov/getmedia/95249aa6-64cd-4f46-b216-4e94692e4604/19-May-2026-Official-Election-Summary.pdf",
+      "title": "Montour County May 19, 2026 General Primary - Official Election Summary",
+      "type": "results",
+      "as_of": "2026-05-27"
+    },
+    {
+      "url": "https://montourcounty.gov/getmedia/95249aa6-64cd-4f46-b216-4e94692e4604/19-May-2026-Official-Election-Summary.pdf",
+      "title": "Official results export, used for holder names (results.pdf, generated 2026-05-27)",
+      "type": "results",
+      "as_of": "2026-05-27",
+      "sha256": "51c1afad4e21658679a5a45724499a8d27941fb889cc458b6d7cd06810fc6408"
+    }
+  ],
+  "precincts": [
+    {
+      "name": "ANTHONY TOWNSHIP",
+      "map_id": "420930010",
+      "seats": [
+        {
+          "seat": "Committeeperson",
+          "status": "filled",
+          "holder": "RANDALL H WATTS"
+        },
+        {
+          "seat": "Committeeperson",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "COOPER TOWNSHIP",
+      "map_id": "420930020",
+      "seats": [
+        {
+          "seat": "Committeeperson",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committeeperson",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "DANVILLE BOROUGH - FIRST WARD",
+      "map_id": "420930030",
+      "seats": [
+        {
+          "seat": "Committeeperson",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committeeperson",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "DANVILLE BOROUGH - SECOND WARD",
+      "map_id": "420930040",
+      "seats": [
+        {
+          "seat": "Committeeperson",
+          "status": "filled",
+          "holder": "CAROL DEROBA"
+        },
+        {
+          "seat": "Committeeperson",
+          "status": "empty"
+        }
+      ]
+    },
+    {
+      "name": "DANVILLE BOROUGH - THIRD WARD",
+      "map_id": "420930050",
+      "seats": [
+        {
+          "seat": "Committeeperson",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committeeperson",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "DANVILLE BOROUGH - FOURTH WARD",
+      "map_id": "420930060",
+      "seats": [
+        {
+          "seat": "Committeeperson",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committeeperson",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "DERRY TOWNSHIP",
+      "map_id": "420930070",
+      "seats": [
+        {
+          "seat": "Committeeperson",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committeeperson",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "LIBERTY TOWNSHIP",
+      "map_id": "420930080",
+      "seats": [
+        {
+          "seat": "Committeeperson",
+          "status": "filled",
+          "holder": "TERRY B BROWN"
+        },
+        {
+          "seat": "Committeeperson",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "LIMESTONE TOWNSHIP",
+      "map_id": "420930090",
+      "seats": [
+        {
+          "seat": "Committeeperson",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committeeperson",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "MAHONING TWP",
+      "seats": [
+        {
+          "seat": "Committeeperson",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committeeperson",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "MAYBERRY TOWNSHIP",
+      "map_id": "420930120",
+      "seats": [
+        {
+          "seat": "Committeeperson",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committeeperson",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "VALLEY TOWNSHIP",
+      "map_id": "420930130",
+      "seats": [
+        {
+          "seat": "Committeeperson",
+          "status": "filled",
+          "holder": "DONALD KUZIAK"
+        },
+        {
+          "seat": "Committeeperson",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "WASHINGTONVILLE BOROUGH",
+      "map_id": "420930140",
+      "seats": [
+        {
+          "seat": "Committeeperson",
+          "status": "empty"
+        },
+        {
+          "seat": "Committeeperson",
+          "status": "empty"
+        }
+      ]
+    },
+    {
+      "name": "WEST HEMLOCK TOWNSHIP",
+      "map_id": "420930150",
+      "seats": [
+        {
+          "seat": "Committeeperson",
+          "status": "empty"
+        },
+        {
+          "seat": "Committeeperson",
+          "status": "empty"
+        }
+      ]
+    }
+  ],
+  "totals": {
+    "precincts": 14,
+    "seats": 28,
+    "filled": 4,
+    "empty": 5,
+    "empty_no_filer": 0,
+    "unknown": 19
+  },
+  "notes": "Montour County lists one REP COMMITTEEPERSON contest per precinct (14 precincts, Vote For 2, seats not designated by gender). A named ballot candidate who received votes is filled; seats with only write-in votes are unknown, including where the report names individual write-in recipients, because it does not show whether a write-in qualified or accepted; seats with no candidate and zero write-in votes are empty. Appointments after the primary are not captured. The map file counts 15 precincts; the county report lists 14. Holder names come from the official results export: on each seat already counted as filled, the winning ballot candidate as printed (named write-ins are never used)."
+}

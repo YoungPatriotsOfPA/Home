@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="A sourced Pennsylvania guide to K–12 scholarships, education tax credits, home education and school property taxes.">
+  <title>Education choices in Pennsylvania | Young Patriots of Pennsylvania</title>
+  <link rel="icon" type="image/x-icon" href="favicon.ico?v=20261128-logo">
+  <link rel="stylesheet" href="theme.css">
+  <style>
+    *{box-sizing:border-box}
+    body{margin:0;background:#f3f6f7;color:#183047;font:1rem/1.6 var(--font-body,system-ui,sans-serif)}
+    a{color:#14567a}a:focus-visible{outline:3px solid #c6923c;outline-offset:3px}
+    .wrap{width:min(1160px,90%);margin:auto}
+    .site-head{background:#102a43;color:#fff;border-bottom:4px solid #b98b4b}
+    .site-head .wrap{display:flex;align-items:center;flex-wrap:wrap;gap:1rem 2rem;padding:1rem 0}
+    .brand{color:#fff;text-decoration:none;font-weight:800;line-height:1.15;letter-spacing:.04em;font-size:.82rem;display:flex;align-items:center;gap:.7rem}
+    .brand img{width:42px;height:42px;border-radius:50%}
+    nav{display:flex;flex-wrap:wrap;gap:.5rem 1.3rem;margin-left:auto}
+    nav a{color:#fff;text-decoration:none;border-bottom:2px solid transparent}
+    nav a:hover,nav a[aria-current="page"]{border-color:#d9ad5e}
+    .hero{background:linear-gradient(110deg,#102a43,#194763);color:#fff;padding:3.2rem 0 3.5rem}
+    .eyebrow{color:#ebc879;text-transform:uppercase;font-weight:800;letter-spacing:.14em;font-size:.78rem}
+    h1,h2,h3{font-family:Georgia,serif;line-height:1.17}
+    h1{font-size:clamp(2.5rem,5vw,4.1rem);margin:.55rem 0 .8rem;max-width:800px}
+    .hero p{max-width:760px;color:#e1ebf2;font-size:1.13rem;margin:0}
+    .quick{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1rem;margin:-1.7rem auto 2.5rem;position:relative}
+    .quick article,.card,.note{background:#fff;border:1px solid #d6e1e6;border-radius:10px;box-shadow:0 4px 14px #1531490d}
+    .quick article{padding:1.2rem 1.3rem}
+    .quick strong{display:block;color:#143a58;font:700 1.55rem Georgia,serif}
+    .quick span{display:block;font-size:.88rem;color:#4d6172;margin-top:.35rem}
+    .guide-intro{display:grid;grid-template-columns:minmax(0,1fr) 260px;gap:1rem;align-items:stretch;margin-bottom:2.4rem}
+    .guide-intro>div,.guide-intro>aside{background:#fff;border:1px solid #d6e1e6;border-radius:10px;padding:1.2rem 1.3rem}
+    .guide-intro h2{font-size:1.6rem;margin:0 0 .4rem;color:#143a58}
+    .guide-intro p{margin:.35rem 0 .9rem;color:#4d6172}
+    .guide-intro .plan-link{display:inline-block;background:#143a58;color:#fff;text-decoration:none;border-radius:.4rem;padding:.6rem .85rem;font-weight:750}
+    .guide-intro .video-frame{aspect-ratio:16/9;background:#102a43;border-radius:.3rem;overflow:hidden;margin:.5rem 0}
+    .guide-intro iframe{border:0;width:100%;height:100%}
+    .guide-intro aside p{font-size:.77rem;margin:.3rem 0}
+    main section{margin:0 auto 2.5rem}
+    .section-head{margin-bottom:1rem}
+    .section-head h2{font-size:clamp(1.7rem,3vw,2.3rem);margin:0 0 .35rem}
+    .section-head p{margin:0;color:#516679;max-width:780px}
+    .grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1rem}
+    .card{padding:1.3rem 1.4rem}
+    .card h3{font-size:1.43rem;margin:.25rem 0 .7rem}
+    .card p{margin:.6rem 0}
+    .card ul{padding-left:1.3rem;margin:.6rem 0}
+    .card li{margin:.3rem 0}
+    .tag{display:inline-block;background:#e6eef3;color:#234761;border-radius:999px;padding:.2rem .6rem;font-size:.76rem;font-weight:800;text-transform:uppercase;letter-spacing:.05em}
+    .tag.future{background:#f8efd9;color:#74500d}
+    .tag.verify{background:#f6e8e7;color:#813c32}
+    .source{border-top:1px solid #dce5e9;padding-top:.7rem;font-size:.88rem;color:#526578}
+    .source a{font-weight:700}
+    .note{padding:1.15rem 1.35rem;border-left:5px solid #b98b4b}
+    .note p{margin:.4rem 0}
+    .steps{counter-reset:step;list-style:none;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1rem}
+    .steps li{counter-increment:step;background:#fff;border:1px solid #d6e1e6;border-radius:10px;padding:1.2rem}
+    .steps li:before{content:counter(step);display:block;width:1.8rem;height:1.8rem;border-radius:50%;background:#143a58;color:#fff;text-align:center;font-weight:800;line-height:1.8rem;margin-bottom:.7rem}
+    .steps strong{display:block;color:#163a56}
+    .footer{background:#102a43;color:#dbe6ed;padding:1.8rem 0;margin-top:3rem;font-size:.9rem}
+    .footer a{color:#fff}
+    @media(max-width:760px){.quick,.grid,.steps,.guide-intro{grid-template-columns:1fr}.quick{margin-top:-1rem}.site-head nav{margin-left:0}.guide-intro .video-frame{max-width:320px}}
+  </style>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to education guide</a>
+  <header class="site-head"><div class="wrap">
+    <a class="brand" href="index.html"><img src="assets/pa-badge.png" alt=""><span>YOUNG PATRIOTS<br>OF PENNSYLVANIA</span></a>
+    <nav aria-label="Main navigation"><a href="index.html">County atlas</a><a href="war_map/">War Map</a><a href="church-map.html">Churches</a><a href="education.html" aria-current="page">Education</a><a href="trends.html">PA trends</a></nav>
+  </div></header>
+  <div class="hero"><div class="wrap"><div class="eyebrow">Pennsylvania family guide</div><h1>Education choices, with the rules attached.</h1><p>Scholarships, tax credits, home education, and school taxes are different programs. Start with what applies to your family, then check the agency source before you contribute or apply.</p></div></div>
+  <main class="wrap" id="main">
+    <div class="quick" aria-label="At a glance">
+      <article><strong>2027</strong><span>First year for the new federal scholarship donation credit.</span></article>
+      <article><strong>$1,700</strong><span>Maximum federal credit per eligible donor; up to $3,400 for a jointly filing couple.</span></article>
+      <article><strong>PA status</strong><span>Not on the IRS participating-state list dated November 13, 2026.</span></article>
+    </div>
+    <div class="guide-intro"><div><h2>Try the Pennsylvania education planner</h2><p>Start with a prefilled one-child example, adjust the costs, browse school locations, find state scholarship organizations by county, and follow the home education filing steps.</p><a class="plan-link" href="education-tool.html">Open the planner and map →</a></div><aside><strong>Watch a short explainer</strong><div class="video-frame"><iframe src="https://www.youtube-nocookie.com/embed/yVdPaqfrh2I" title="CatholicVote video about the federal education tax credit" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div><p><a href="https://www.youtube.com/watch?v=yVdPaqfrh2I">CatholicVote video featuring Dave Ramsey</a>. Its title says “refund”; §25F is a nonrefundable credit. Check the IRS rules below.</p></aside></div>
+
+    <section aria-labelledby="federal-title">
+      <div class="section-head"><h2 id="federal-title">Federal Scholarship Tax Credit (§25F)</h2><p>Also called the Education Freedom Tax Credit. The credit belongs to a qualifying donor; scholarship eligibility is a separate question.</p></div>
+      <div class="grid">
+        <article class="card"><span class="tag future">Starts January 2027</span><h3>For donors</h3><p>An individual who makes a qualified cash contribution to a federally eligible Scholarship Granting Organization (SGO) may claim a <strong>nonrefundable federal credit up to $1,700</strong>. Married taxpayers filing jointly may each qualify, for up to $3,400 combined.</p><p>A state tax credit for the same contribution reduces the federal credit. The credited amount cannot also be claimed as a charitable deduction. An unused credit may generally be carried forward for up to five years.</p><p class="source"><a href="https://www.irs.gov/credits-deductions/individuals/federal-scholarship-tax-credit-fstc-for-individuals">IRS donor guide</a> · <a href="https://www.irs.gov/irb/2026-48_irb">IRS regulations and examples</a></p></article>
+        <article class="card"><span class="tag verify">PA participation pending</span><h3>For Pennsylvania families</h3><p>Pennsylvania is absent from the IRS list of states that had elected to participate for 2027 <strong>as of November 13, 2026</strong>. A Pennsylvania resident can still donate to an approved SGO in a participating state and potentially claim the federal credit. Pennsylvania students cannot receive this program's scholarships through a Pennsylvania SGO unless the state elects to participate and submits approved organizations.</p><p>The IRS plans to post its approved SGO list on December 31, 2026. Verify an organization before giving; a cash contribution made in 2026 does not qualify for the 2027 credit.</p><p class="source"><a href="https://www.irs.gov/government-entities/federal-state-local-governments/federal-scholarship-tax-credit-fstc-participating-states">IRS participating states</a> · <a href="https://www.irs.gov/government-entities/federal-state-local-governments/federal-scholarship-tax-credit-fstc">IRS program rules</a></p></article>
+      </div>
+      <div class="note" style="margin-top:1rem"><strong>Home education question:</strong> Federal scholarship expenses must fit the tax code's K–12 school enrollment or attendance rules. The IRS says further guidance on what counts as a “school” and a qualified expense is forthcoming. We cannot yet present §25F as a guaranteed homeschool supply or parent-teaching credit. <a href="https://www.irs.gov/irb/2026-48_irb">Read the IRS discussion</a>.</div>
+    </section>
+
+    <section aria-labelledby="pa-title">
+      <div class="section-head"><h2 id="pa-title">What Pennsylvania offers now</h2><p>These programs operate separately from the new federal donor credit.</p></div>
+      <div class="grid">
+        <article class="card"><span class="tag">Scholarship route</span><h3>EITC scholarships</h3><p>Under the Educational Improvement Tax Credit program, eligible <strong>businesses</strong> receive Pennsylvania credits for contributions to approved scholarship or educational improvement organizations. Families seek scholarships through an organization, based on its rules and current income limits. Parents do not receive the EITC business credit for paying their own tuition.</p><p class="source"><a href="https://dced.pa.gov/programs/educational-improvement-tax-credit-program-eitc/">PA DCED program and organization lists</a> · <a href="https://www.pa.gov/agencies/revenue/business-tax-credits-and-economic-development-programs/business-tax-credits-and-incentives/educational-tax-credits">PA Revenue overview</a></p></article>
+        <article class="card"><span class="tag">Scholarship route</span><h3>OSTC scholarships</h3><p>The Opportunity Scholarship Tax Credit program also uses business-funded organizations. Its student eligibility includes residence within the attendance boundary of a state-designated low-achieving school and a household income limit. Families apply through an approved opportunity scholarship organization.</p><p class="source"><a href="https://dced.pa.gov/opportunity-scholarship-tax-credit-program-faq/">PA DCED family FAQ</a> · <a href="https://dced.pa.gov/opportunity-scholarship-organizations/">Approved organizations</a></p></article>
+        <article class="card"><span class="tag">Savings account</span><h3>PA 529 for K–12 expenses</h3><p>PA 529 permits up to <strong>$20,000 per beneficiary per year</strong> in qualified K–12 withdrawals for expenses connected to enrollment or attendance at an elementary or secondary public, private, or religious school. Listed expenses include tuition, curriculum, instructional materials, certain tutoring, tests and disability therapies. This is a savings and tax-benefit route, not a credit for teaching at home.</p><p>The PA 529 FAQ does not explicitly say that a home education program qualifies as a “school.” Confirm your specific use with PA 529 before withdrawing.</p><p class="source"><a href="https://www.pa529.com/faqs/">Official PA 529 FAQ</a> · <a href="https://www.pa.gov/agencies/revenue/forms-and-publications/pa-personal-income-tax-guide/deductions-and-credits">PA contribution deduction rules</a></p></article>
+        <article class="card"><span class="tag">Home education</span><h3>Curriculum and district access</h3><p>Pennsylvania's home education law lets a supervisor request to <strong>borrow the district's planned courses, textbooks, and other age-appropriate curriculum materials</strong>. Home educated students can also participate in specified district activities, courses, and career or technical programs under state rules.</p><p>The official Pennsylvania guidance does not identify a general state personal tax credit for a parent teaching their own child or buying homeschool supplies.</p><p class="source"><a href="https://www.pa.gov/agencies/education/resources/policies-acts-and-laws/basic-education-circulars-becs/purdons-statutes/home-education-program">PA Department of Education home education guidance</a> · <a href="https://www.pa.gov/agencies/revenue/forms-and-publications/pa-personal-income-tax-guide/deductions-and-credits">PA personal tax credits</a></p></article>
+      </div>
+    </section>
+
+    <section aria-labelledby="tax-title"><div class="section-head"><h2 id="tax-title">Can school property taxes pay private tuition?</h2></div><div class="note"><p><strong>No Pennsylvania option identified to redirect an individual property-tax bill to a chosen private school.</strong> Pennsylvania's school property tax relief is a separate homestead, farmstead, or rebate system. Its EITC and OSTC scholarships are funded through qualifying business contributions, not an assignment of a homeowner's school tax payment.</p><p><a href="https://www.pa.gov/agencies/education/programs-and-services/schools/grants-and-funding/property-tax-relief">PA Department of Education property tax relief</a> · <a href="https://www.pa.gov/agencies/revenue/business-tax-credits-and-economic-development-programs/business-tax-credits-and-incentives/educational-tax-credits">PA education tax credit programs</a></p></div></section>
+
+    <section aria-labelledby="steps-title"><div class="section-head"><h2 id="steps-title">Choose your next step</h2></div><ol class="steps"><li><strong>Seeking a scholarship?</strong> Check the <a href="https://dced.pa.gov/programs/educational-improvement-tax-credit-program-eitc/">EITC</a> and <a href="https://dced.pa.gov/opportunity-scholarship-tax-credit-program-faq/">OSTC</a> family rules and contact an approved organization.</li><li><strong>Teaching at home?</strong> Start with the <a href="https://www.pa.gov/agencies/education/resources/policies-acts-and-laws/basic-education-circulars-becs/purdons-statutes/home-education-program">state home education guide</a> and ask your district for eligible curriculum loans.</li><li><strong>Considering a 2027 donation?</strong> Check the <a href="https://www.irs.gov/government-entities/federal-state-local-governments/federal-scholarship-tax-credit-fstc-participating-states">participating-state list</a> and the IRS approved SGO listing when it becomes available.</li></ol></section>
+    <p style="font-size:.85rem;color:#526578">Sources checked November 28, 2026. Program status, income thresholds, and IRS guidance can change; use the linked agency pages when taking action.</p>
+  </main>
+  <footer class="footer"><div class="wrap">Young Patriots of Pennsylvania · <a href="index.html">County atlas</a> · <a href="https://github.com/YoungPatriotsOfPA/Home">Suggest a correction</a></div></footer>
+</body>
+</html>

@@ -1,0 +1,394 @@
+{
+  "county": "Fond du Lac County",
+  "checked_at": "2026-11-28",
+  "method": "seat_allocation",
+  "election": "2026 Wisconsin county party committee cycle; membership unverified",
+  "as_of": "2026-07-01",
+  "sources": [
+    {
+      "url": "https://docs.legis.wisconsin.gov/statutes/statutes/8/17",
+      "title": "Wisconsin Statutes § 8.17(1)(b), (5): one party representative per statutory election district",
+      "type": "rules",
+      "as_of": "2026-11-28"
+    },
+    {
+      "url": "https://docs.legis.wisconsin.gov/statutes/statutes/990/01/29",
+      "title": "Wisconsin Statutes § 990.01(29): population means the latest federal regular or special census",
+      "type": "rules",
+      "as_of": "2026-11-28"
+    },
+    {
+      "url": "https://doa.wi.gov/DIR/Final_Ests_MCD_2026.xlsx",
+      "title": "Wisconsin Department of Administration official 2026 minor civil divisions, with 2020 Census populations",
+      "type": "district_allocation",
+      "as_of": "2026-11-28",
+      "sha256": "9ca8d6282e927708f5018412422729f465fb3d7d69ea9da45cc88ae725b5cbac"
+    },
+    {
+      "url": "https://services1.arcgis.com/FDsAtKBk8Hy4cAH0/ArcGIS/rest/services/WI_Municipal_Wards_January/FeatureServer/0",
+      "title": "Wisconsin Legislative Technology Services Bureau January 2026 municipal wards, county-clerk submissions",
+      "type": "district_allocation",
+      "as_of": "2026-11-28",
+      "sha256": "0945f71f4c23839c18064a72bb370f8115fe9f51f5707f76fea6ce5010ab6395"
+    },
+    {
+      "url": "https://services1.arcgis.com/FDsAtKBk8Hy4cAH0/ArcGIS/rest/services/WI_Municipal_Wards_July/FeatureServer/0",
+      "title": "Wisconsin Legislative Technology Services Bureau July 2026 municipal wards, county-clerk submissions",
+      "type": "district_allocation",
+      "as_of": "2026-11-28",
+      "sha256": "b5d7826cf5bb8e83545c6d3d4c90d2b135dc0441f9d2ebcfaff06048caae3128"
+    },
+    {
+      "url": "https://www.fdlcountyrepublicanparty.com/leadership-team",
+      "title": "Republican Party of Fond du Lac County leadership team: four officers and four at-large members; undated page checked November 28, 2026",
+      "type": "roster",
+      "as_of": "2026-11-28"
+    }
+  ],
+  "precincts": [
+    {
+      "name": "Town of Alto",
+      "seats": [
+        {
+          "seat": "Election-district committeeman or committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Town of Ashford",
+      "seats": [
+        {
+          "seat": "Election-district committeeman or committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Town of Auburn",
+      "seats": [
+        {
+          "seat": "Election-district committeeman or committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Town of Byron",
+      "seats": [
+        {
+          "seat": "Election-district committeeman or committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Town of Calumet",
+      "seats": [
+        {
+          "seat": "Election-district committeeman or committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Town of Eden",
+      "seats": [
+        {
+          "seat": "Election-district committeeman or committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Town of Eldorado",
+      "seats": [
+        {
+          "seat": "Election-district committeeman or committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Town of Empire",
+      "seats": [
+        {
+          "seat": "Election-district committeeman or committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Town of Fond du Lac",
+      "seats": [
+        {
+          "seat": "Election-district committeeman or committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Town of Forest",
+      "seats": [
+        {
+          "seat": "Election-district committeeman or committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Town of Friendship",
+      "seats": [
+        {
+          "seat": "Election-district committeeman or committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Town of Lamartine",
+      "seats": [
+        {
+          "seat": "Election-district committeeman or committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Town of Marshfield",
+      "seats": [
+        {
+          "seat": "Election-district committeeman or committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Town of Metomen",
+      "seats": [
+        {
+          "seat": "Election-district committeeman or committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Town of Oakfield",
+      "seats": [
+        {
+          "seat": "Election-district committeeman or committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Town of Osceola",
+      "seats": [
+        {
+          "seat": "Election-district committeeman or committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Town of Ripon",
+      "seats": [
+        {
+          "seat": "Election-district committeeman or committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Town of Rosendale",
+      "seats": [
+        {
+          "seat": "Election-district committeeman or committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Town of Springvale",
+      "seats": [
+        {
+          "seat": "Election-district committeeman or committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Town of Taycheedah",
+      "seats": [
+        {
+          "seat": "Election-district committeeman or committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Town of Waupun",
+      "seats": [
+        {
+          "seat": "Election-district committeeman or committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Village of Brandon",
+      "seats": [
+        {
+          "seat": "Election-district committeeman or committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Village of Campbellsport",
+      "seats": [
+        {
+          "seat": "Election-district committeeman or committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Village of Eden",
+      "seats": [
+        {
+          "seat": "Election-district committeeman or committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Village of Fairwater",
+      "seats": [
+        {
+          "seat": "Election-district committeeman or committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Village of Mount Calvary",
+      "seats": [
+        {
+          "seat": "Election-district committeeman or committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Village of North Fond du Lac",
+      "seats": [
+        {
+          "seat": "Election-district committeeman or committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Village of Oakfield",
+      "seats": [
+        {
+          "seat": "Election-district committeeman or committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Village of Rosendale",
+      "seats": [
+        {
+          "seat": "Election-district committeeman or committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Village of St. Cloud",
+      "seats": [
+        {
+          "seat": "Election-district committeeman or committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "City of Ripon Aldermanic District 01",
+      "seats": [
+        {
+          "seat": "Election-district committeeman or committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "City of Ripon Aldermanic District 02",
+      "seats": [
+        {
+          "seat": "Election-district committeeman or committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "City of Ripon Aldermanic District 03",
+      "seats": [
+        {
+          "seat": "Election-district committeeman or committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "City of Ripon Aldermanic District 04",
+      "seats": [
+        {
+          "seat": "Election-district committeeman or committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "County party leadership team",
+      "seats": [
+        {"seat": "Chair", "status": "filled", "holder": "Luke Dretske", "source_url": "https://www.fdlcountyrepublicanparty.com/leadership-team", "source_checked_at": "2026-11-28"},
+        {"seat": "Vice Chair", "status": "filled", "holder": "Ian McMerrill", "source_url": "https://www.fdlcountyrepublicanparty.com/leadership-team", "source_checked_at": "2026-11-28"},
+        {"seat": "Treasurer", "status": "filled", "holder": "Mike Dudzinski", "source_url": "https://www.fdlcountyrepublicanparty.com/leadership-team", "source_checked_at": "2026-11-28"},
+        {"seat": "Secretary", "status": "filled", "holder": "Lisa Frieberg", "source_url": "https://www.fdlcountyrepublicanparty.com/leadership-team", "source_checked_at": "2026-11-28"},
+        {"seat": "At-large member 1", "status": "filled", "holder": "Jeff Montsma", "source_url": "https://www.fdlcountyrepublicanparty.com/leadership-team", "source_checked_at": "2026-11-28"},
+        {"seat": "At-large member 2", "status": "filled", "holder": "Rohn Bishop", "source_url": "https://www.fdlcountyrepublicanparty.com/leadership-team", "source_checked_at": "2026-11-28"},
+        {"seat": "At-large member 3", "status": "filled", "holder": "Andy Huebschmann", "source_url": "https://www.fdlcountyrepublicanparty.com/leadership-team", "source_checked_at": "2026-11-28"},
+        {"seat": "At-large member 4", "status": "filled", "holder": "Sanna Huebschmann", "source_url": "https://www.fdlcountyrepublicanparty.com/leadership-team", "source_checked_at": "2026-11-28"}
+      ]
+    }
+  ],
+  "totals": {
+    "precincts": 35,
+    "seats": 42,
+    "filled": 8,
+    "empty": 0,
+    "empty_no_filer": 0,
+    "unknown": 34
+  },
+  "coverage": "partial",
+  "coverage_note": "This is a partial inventory: 34 statutory districts are verified in 31 municipalities wholly within Fond du Lac County and stable in both 2026 ward snapshots; all district occupants remain unknown. The party separately names eight leadership roles. Three other municipality entries are omitted because county-line, ward, or large town/village rules need reconciliation. Current vacancies are unverified.",
+  "notes": "Wis. Stat. § 8.17(1)(b) assigns one party committeeperson per statutory election district. The 2026 DOA municipality table and January/July LTSB ward snapshots were checked together. This partial record excludes every municipality marked as crossing a county line, any municipality unmatched in either ward snapshot, and towns/villages over 7,500 people whose combined-ward districts were not independently established. Cities over 7,500 are included only when their aldermanic district sets agree in both snapshots. The county party's undated leadership page names four officers and four at-large members as posted at the November 28, 2026 check; their roles are counted separately from district representative positions and do not assert eight additional distinct people beyond the committee. The 42 listed roles are a lower bound, not a countywide capacity or vacancy count.",
+  "omitted_municipalities": [
+    {
+      "municipality": "V Kewaskum",
+      "reason": "crosses a county line"
+    },
+    {
+      "municipality": "C Fond du Lac",
+      "reason": "city aldermanic units differ or are incomplete"
+    },
+    {
+      "municipality": "C Waupun",
+      "reason": "crosses a county line"
+    }
+  ]
+}

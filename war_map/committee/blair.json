@@ -1,0 +1,1512 @@
+{
+  "county": "Blair",
+  "checked_at": "2026-11-28",
+  "method": "election_results",
+  "election": "May 20, 2025 Municipal Primary",
+  "as_of": "2025-06-02",
+  "seats_per_precinct": 2,
+  "sources": [
+    {
+      "url": "https://www.blaircountypa.gov/getmedia/d0d60212-69ad-4f36-af9d-7c26e2319bc4/Official-Summary-Results-Report.pdf",
+      "title": "Blair County 2025 Primary Election - Official Summary Results Report",
+      "type": "results",
+      "as_of": "2025-06-02"
+    },
+    {
+      "url": "https://www.blaircountypa.gov/departments/elections-voter-registration/election-results/2025-primary",
+      "title": "Blair County Election Results - 2025 Primary Election",
+      "type": "results",
+      "as_of": "2026-11-24"
+    },
+    {
+      "url": "https://www.blaircountypa.gov/getmedia/06b3fbef-4fc1-4420-beb7-52a64ef0a171/Official-Precinct-Summary-Results-Report.pdf",
+      "title": "Blair County 2026 Primary - Official Precinct Summary Results Report (no Republican county committee contests on 2026 ballot)",
+      "type": "results",
+      "as_of": "2026-06-03"
+    },
+    {
+      "url": "https://www.blaircountypa.gov/getmedia/d0d60212-69ad-4f36-af9d-7c26e2319bc4/Official-Summary-Results-Report.pdf",
+      "title": "Official results export, used for holder names (results.pdf, generated 2025-06-02)",
+      "type": "results",
+      "as_of": "2025-06-02",
+      "sha256": "97d10bb9377cbe1053b886c8d4249e5273f7a6f85376a0e92dfcf1500f399d2a"
+    },
+    {
+      "url": "https://www.blaircogop.com/_files/ugd/bade8e_d77f2eb32bd745fc99474ea83045f15a.pdf",
+      "title": "Blair County Republican Committee 2025 Committee List; five-page party roster (PDF created November 17, 2025)",
+      "type": "roster",
+      "as_of": "2025-11-17",
+      "sha256": "c7ed6b3a6591f1d984eac596bdd43b702a762fe370bf4e0cc17d09c2fb9d8631"
+    }
+  ],
+  "precincts": [
+    {
+      "name": "Altoona Ward 1",
+      "map_id": "420130051",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Altoona Ward 2, Precinct 1",
+      "map_id": "420130070",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Altoona Ward 2, Precinct 2",
+      "map_id": "420130080",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "Christopher Bearer",
+          "source_url": "https://www.blaircogop.com/_files/ugd/bade8e_d77f2eb32bd745fc99474ea83045f15a.pdf",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "Crystal Bearer",
+          "source_url": "https://www.blaircogop.com/_files/ugd/bade8e_d77f2eb32bd745fc99474ea83045f15a.pdf",
+          "source_checked_at": "2026-11-28"
+        }
+      ]
+    },
+    {
+      "name": "Altoona Ward 3, Precinct 1",
+      "map_id": "420130090",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Altoona Ward 3, Precinct 2",
+      "map_id": "420130100",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Altoona Ward 4, Precinct 1",
+      "map_id": "420130110",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Altoona Ward 4, Precinct 2",
+      "map_id": "420130120",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "CHERYL RUPP"
+        },
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "DAVID F SERVELLO SR"
+        }
+      ]
+    },
+    {
+      "name": "Altoona Ward 5, Precinct 1",
+      "map_id": "420130130",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Altoona Ward 5, Precinct 2",
+      "map_id": "420130140",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "ANNA MARIE RODKEY"
+        },
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "JOSEPH F RODKEY"
+        }
+      ]
+    },
+    {
+      "name": "Altoona Ward 5, Precinct 3",
+      "map_id": "420130150",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "Taylor Carini",
+          "source_url": "https://www.blaircogop.com/_files/ugd/bade8e_d77f2eb32bd745fc99474ea83045f15a.pdf",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "Michael Haire",
+          "source_url": "https://www.blaircogop.com/_files/ugd/bade8e_d77f2eb32bd745fc99474ea83045f15a.pdf",
+          "source_checked_at": "2026-11-28"
+        }
+      ]
+    },
+    {
+      "name": "Altoona Ward 6, Precinct 1",
+      "map_id": "420130161",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "PAUL HEAD"
+        },
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "NANCY E HEAD"
+        }
+      ]
+    },
+    {
+      "name": "Altoona Ward 6, Precinct 2",
+      "map_id": "420130171",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "LAWRENCE J BILOTTO"
+        },
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "Stephen Port",
+          "source_url": "https://www.blaircogop.com/_files/ugd/bade8e_d77f2eb32bd745fc99474ea83045f15a.pdf",
+          "source_checked_at": "2026-11-28"
+        }
+      ]
+    },
+    {
+      "name": "Altoona Ward 6, Precinct 3",
+      "map_id": "420130181",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "SHELLEY R CLINICH"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Altoona Ward 6, Precinct 4",
+      "map_id": "420130191",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Altoona Ward 7",
+      "map_id": "420130210",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Altoona Ward 8, Precinct 1",
+      "map_id": "420130220",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Altoona Ward 8, Precinct 2",
+      "map_id": "420130230",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Altoona Ward 9",
+      "map_id": "420130240",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "MICHELE M DIETZEL"
+        },
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "JACK E DIETZEL"
+        }
+      ]
+    },
+    {
+      "name": "Altoona Ward 10, Precinct 1",
+      "map_id": "420130251",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "Charles Gillespie",
+          "source_url": "https://www.blaircogop.com/_files/ugd/bade8e_d77f2eb32bd745fc99474ea83045f15a.pdf",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "Dave Ellis",
+          "source_url": "https://www.blaircogop.com/_files/ugd/bade8e_d77f2eb32bd745fc99474ea83045f15a.pdf",
+          "source_checked_at": "2026-11-28"
+        }
+      ]
+    },
+    {
+      "name": "Altoona Ward 10, Precinct 2",
+      "map_id": "420130261",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "CHARLES GILLESPIE"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Altoona Ward 11, Precinct 1",
+      "map_id": "420130291",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "Linda Neugebauer",
+          "source_url": "https://www.blaircogop.com/_files/ugd/bade8e_d77f2eb32bd745fc99474ea83045f15a.pdf",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "William Neugebauer",
+          "source_url": "https://www.blaircogop.com/_files/ugd/bade8e_d77f2eb32bd745fc99474ea83045f15a.pdf",
+          "source_checked_at": "2026-11-28"
+        }
+      ]
+    },
+    {
+      "name": "Altoona Ward 11, Precinct 2",
+      "map_id": "420130301",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "RON BEATTY"
+        },
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "KATHIE BEATTY"
+        }
+      ]
+    },
+    {
+      "name": "Altoona Ward 12, Precinct 1",
+      "map_id": "420130321",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "DAVID W BUTTERBAUGH JR"
+        },
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "JASON M EBERSOLE"
+        }
+      ]
+    },
+    {
+      "name": "Altoona Ward 12, Precinct 2",
+      "map_id": "420130330",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Altoona Ward 12, Precinct 3",
+      "map_id": "420130340",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Altoona Ward 12, Precinct 4",
+      "map_id": "420130350",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "PATTY SWIRES"
+        },
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "Matt Zupon",
+          "source_url": "https://www.blaircogop.com/_files/ugd/bade8e_d77f2eb32bd745fc99474ea83045f15a.pdf",
+          "source_checked_at": "2026-11-28"
+        }
+      ]
+    },
+    {
+      "name": "Altoona Ward 13, Precinct 1",
+      "map_id": "420130370",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "DAVID WOLESLAGLE"
+        },
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "Tammy Woleslagle",
+          "source_url": "https://www.blaircogop.com/_files/ugd/bade8e_d77f2eb32bd745fc99474ea83045f15a.pdf",
+          "source_checked_at": "2026-11-28"
+        }
+      ]
+    },
+    {
+      "name": "Altoona Ward 13, Precinct 2",
+      "map_id": "420130380",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "Erik Cagle",
+          "source_url": "https://www.blaircogop.com/_files/ugd/bade8e_d77f2eb32bd745fc99474ea83045f15a.pdf",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Altoona Ward 13, Precinct 3",
+      "map_id": "420130390",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "J MICHAEL SANDERS III"
+        },
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "NITA L SANDERS"
+        }
+      ]
+    },
+    {
+      "name": "Altoona Ward 13, Precinct 4",
+      "map_id": "420130400",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Altoona Ward 14, Precinct 1",
+      "map_id": "420130411",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "AUGUST C STICKEL IV"
+        },
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "BABETTE N GOTTSHALL"
+        }
+      ]
+    },
+    {
+      "name": "Altoona Ward 14, Precinct 2",
+      "map_id": "420130421",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "TERRY L FIGART"
+        },
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "Sue Sidney",
+          "source_url": "https://www.blaircogop.com/_files/ugd/bade8e_d77f2eb32bd745fc99474ea83045f15a.pdf",
+          "source_checked_at": "2026-11-28"
+        }
+      ]
+    },
+    {
+      "name": "Altoona Ward 14, Precinct 3",
+      "map_id": "420130431",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "BARRY BRADFIELD"
+        },
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "Mark Stephens",
+          "source_url": "https://www.blaircogop.com/_files/ugd/bade8e_d77f2eb32bd745fc99474ea83045f15a.pdf",
+          "source_checked_at": "2026-11-28"
+        }
+      ]
+    },
+    {
+      "name": "Allegheny Township, District 1",
+      "map_id": "420130010",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "HELEN V EHGARTNER"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Allegheny Township, District 2",
+      "map_id": "420130020",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "KAREN Y BUBIER"
+        },
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "DAVID E BURCHFIELD JR"
+        }
+      ]
+    },
+    {
+      "name": "Allegheny Township, District 3",
+      "map_id": "420130030",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "JOSEPH ORICKO"
+        },
+        {
+          "seat": "Member",
+          "status": "empty"
+        }
+      ]
+    },
+    {
+      "name": "Allegheny Township, District 4",
+      "map_id": "420130040",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "MICHAEL LUTHER"
+        },
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "MANNY NICHOLS"
+        }
+      ]
+    },
+    {
+      "name": "Antis Township, District 1",
+      "map_id": "420130450",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "Jake Bollinger",
+          "source_url": "https://www.blaircogop.com/_files/ugd/bade8e_d77f2eb32bd745fc99474ea83045f15a.pdf",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "CJ Caracciolo",
+          "source_url": "https://www.blaircogop.com/_files/ugd/bade8e_d77f2eb32bd745fc99474ea83045f15a.pdf",
+          "source_checked_at": "2026-11-28"
+        }
+      ]
+    },
+    {
+      "name": "Antis Township, District 2",
+      "map_id": "420130460",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Antis Township, District 3",
+      "map_id": "420130470",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "CHRISTOPHER A FORSHEY"
+        },
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "BENJAMIN HORNBERGER"
+        }
+      ]
+    },
+    {
+      "name": "Bellwood Borough",
+      "map_id": "420130480",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Blair Township, District 1",
+      "map_id": "420130492",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "JIM FOREMAN"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Blair Township, District 2",
+      "map_id": "420130494",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "RICK MADARA"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Blair Township, District 3",
+      "map_id": "420130496",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "JACOB WIBLE"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Catharine Township",
+      "map_id": "420130510",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "CHARLOTTE COCHRANE"
+        },
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "JOHN S LEAR"
+        }
+      ]
+    },
+    {
+      "name": "Duncansville Borough",
+      "map_id": "420130520",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Frankstown Twp, District 1",
+      "map_id": "420130532",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "SCOTT BARGER"
+        },
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "BETH BARGER"
+        }
+      ]
+    },
+    {
+      "name": "Frankstown Twp, District 2",
+      "map_id": "420130542",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "SONYA VONADA"
+        },
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "Robert Hess",
+          "source_url": "https://www.blaircogop.com/_files/ugd/bade8e_d77f2eb32bd745fc99474ea83045f15a.pdf",
+          "source_checked_at": "2026-11-28"
+        }
+      ]
+    },
+    {
+      "name": "Frankstown Twp, District 3",
+      "map_id": "420130552",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "VICTORIA S COLLINS"
+        },
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "SANDRA NEWFIELD"
+        }
+      ]
+    },
+    {
+      "name": "Frankstown Twp, District 4",
+      "map_id": "420130554",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "MELISSA MCHUGH"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Frankstown Twp, District 5",
+      "map_id": "420130556",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Freedom Twp, District 1",
+      "map_id": "420130560",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "PHILLIP J MENTZER"
+        },
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "STEVE MUELLER"
+        }
+      ]
+    },
+    {
+      "name": "Freedom Twp, District 2",
+      "map_id": "420130570",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "AMANDA WALKER"
+        },
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "KATHY GASSLER"
+        }
+      ]
+    },
+    {
+      "name": "Greenfield Twp, District 1",
+      "map_id": "420130580",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "RAY S BENTON"
+        },
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "KIMBERLY J BENTON"
+        }
+      ]
+    },
+    {
+      "name": "Greenfield Twp, District 2",
+      "map_id": "420130590",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Greenfield Twp, District 3",
+      "map_id": "420130600",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "ED FIGART"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Hollidaysburg Boro, Ward 1",
+      "map_id": "420130610",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "Dwain Key",
+          "source_url": "https://www.blaircogop.com/_files/ugd/bade8e_d77f2eb32bd745fc99474ea83045f15a.pdf",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Hollidaysburg Boro, Ward 2",
+      "map_id": "420130620",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "Sean Woleslagle",
+          "source_url": "https://www.blaircogop.com/_files/ugd/bade8e_d77f2eb32bd745fc99474ea83045f15a.pdf",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Hollidaysburg Boro, Ward 3",
+      "map_id": "420130630",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Hollidaysburg Boro, Ward 4",
+      "map_id": "420130640",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "JAMES R HUFF II"
+        },
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "Dawn Harpster",
+          "source_url": "https://www.blaircogop.com/_files/ugd/bade8e_d77f2eb32bd745fc99474ea83045f15a.pdf",
+          "source_checked_at": "2026-11-28"
+        }
+      ]
+    },
+    {
+      "name": "Hollidaysburg Boro, Ward 5",
+      "map_id": "420130650",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "KATHRYN ERB MATHIAS"
+        },
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "DAVID GORMAN"
+        }
+      ]
+    },
+    {
+      "name": "Hollidaysburg Boro, Ward 6",
+      "map_id": "420130660",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "Joel Seelye",
+          "source_url": "https://www.blaircogop.com/_files/ugd/bade8e_d77f2eb32bd745fc99474ea83045f15a.pdf",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "Damian Williams",
+          "source_url": "https://www.blaircogop.com/_files/ugd/bade8e_d77f2eb32bd745fc99474ea83045f15a.pdf",
+          "source_checked_at": "2026-11-28"
+        }
+      ]
+    },
+    {
+      "name": "Hollidaysburg Boro, Ward 7",
+      "map_id": "420130670",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "AMY WEBSTER"
+        },
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "JOE ADDINK"
+        }
+      ]
+    },
+    {
+      "name": "Huston Township",
+      "map_id": "420130680",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "STACEY Y KENSINGER"
+        },
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "Denise Stayer",
+          "source_url": "https://www.blaircogop.com/_files/ugd/bade8e_d77f2eb32bd745fc99474ea83045f15a.pdf",
+          "source_checked_at": "2026-11-28"
+        }
+      ]
+    },
+    {
+      "name": "Juniata Township",
+      "map_id": "420130690",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "ALLAN R STOMBAUGH"
+        },
+        {
+          "seat": "Member",
+          "status": "empty"
+        }
+      ]
+    },
+    {
+      "name": "Logan Twp, District 1",
+      "map_id": "420130700",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Logan Twp, District 2",
+      "map_id": "420130710",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "RON HELLER"
+        },
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "JACK L RAWLINGS"
+        }
+      ]
+    },
+    {
+      "name": "Logan Twp, District 3",
+      "map_id": "420130720",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "HELEN P SCHMITT"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Logan Twp, District 4",
+      "map_id": "420130730",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Logan Twp, District 5",
+      "map_id": "420130740",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "JAMIE L SCARANGELLA"
+        },
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "ROY A STEWARD JR"
+        }
+      ]
+    },
+    {
+      "name": "Logan Twp, District 6",
+      "map_id": "420130750",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "Devin Spradling",
+          "source_url": "https://www.blaircogop.com/_files/ugd/bade8e_d77f2eb32bd745fc99474ea83045f15a.pdf",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Logan Twp, District 7",
+      "map_id": "420130760",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "ED FRONTINO"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Martinsburg Boro, District 1",
+      "map_id": "420130770",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Martinsburg Boro, District 2",
+      "map_id": "420130780",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Newry Borough",
+      "map_id": "420130790",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "North Woodbury Township",
+      "map_id": "420130800",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "KEVIN L SMITH"
+        },
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "LISA KEIM SMITH"
+        }
+      ]
+    },
+    {
+      "name": "Roaring Spring Boro 1",
+      "map_id": "420130810",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Roaring Spring Boro 2",
+      "map_id": "420130820",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "KRISTY D OAKES"
+        },
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "RICK BOSTON"
+        }
+      ]
+    },
+    {
+      "name": "Roaring Spring Boro 3",
+      "map_id": "420130830",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "RODNEY GREEN"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Snyder Twp, District 1",
+      "map_id": "420130840",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Snyder Twp, District 2",
+      "map_id": "420130850",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "SUSAN R BONSELL"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Taylor Twp",
+      "map_id": "420130860",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "William Wigman",
+          "source_url": "https://www.blaircogop.com/_files/ugd/bade8e_d77f2eb32bd745fc99474ea83045f15a.pdf",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Tyrone Boro, Ward 1",
+      "map_id": "420130890",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Tyrone Boro, Ward 2",
+      "map_id": "420130900",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "LINDA C DANIELS"
+        },
+        {
+          "seat": "Member",
+          "status": "empty"
+        }
+      ]
+    },
+    {
+      "name": "Tyrone Boro, Ward 3",
+      "map_id": "420130910",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Tyrone Boro, Ward 4",
+      "map_id": "420130920",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "Chris Harpster",
+          "source_url": "https://www.blaircogop.com/_files/ugd/bade8e_d77f2eb32bd745fc99474ea83045f15a.pdf",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Tyrone Boro, Ward 5",
+      "map_id": "420130930",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Tyrone Boro, Ward 6",
+      "map_id": "420130940",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Tyrone Boro, Ward 7",
+      "map_id": "420130950",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "DEBRA L WESTON"
+        },
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "JOHN P STEPHENS SR"
+        }
+      ]
+    },
+    {
+      "name": "Tyrone Twp, District 1",
+      "map_id": "420130870",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "J GRANT HORMELL"
+        },
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "SHANE M FEDELI"
+        }
+      ]
+    },
+    {
+      "name": "Tyrone Twp, District 2",
+      "map_id": "420130880",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Williamsburg Borough",
+      "map_id": "420130960",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "KARYN SHAW"
+        },
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "Karissa Nevitt",
+          "source_url": "https://www.blaircogop.com/_files/ugd/bade8e_d77f2eb32bd745fc99474ea83045f15a.pdf",
+          "source_checked_at": "2026-11-28"
+        }
+      ]
+    },
+    {
+      "name": "Woodbury Township",
+      "map_id": "420130970",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "GAIL C NEVITT"
+        },
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "JUDITH M SCHNARRS"
+        }
+      ]
+    }
+  ],
+  "totals": {
+    "precincts": 93,
+    "seats": 186,
+    "filled": 103,
+    "empty": 3,
+    "empty_no_filer": 0,
+    "unknown": 80
+  },
+  "notes": "Blair County Republican committee members appear on the ballot in odd-year municipal primaries: the 2025 municipal primary listed one REP COUNTY COMMITTEE contest per precinct (93 contests, Vote For 2, seats not designated by gender), and the May 19, 2026 primary had none. Status is derived from the official 2025 summary report: a named candidate who received votes and could not be overtaken by pooled write-ins is filled; seats left with only scattered write-in votes are unknown (the report does not show whether a write-in qualified or accepted); seats with no candidate and zero write-in votes are empty. Appointments after the election are captured only where the November 2025 party roster names an occupant. The old blairco.org document links now redirect to blaircountypa.gov. Election-result holder names are the winning ballot candidates as printed; 27 additional occupant names come from the November 2025 party roster. The county party's 2025 Committee List, created November 17, 2025, adds 27 named occupants to election-unresolved seats. Blank rows are not treated as vacancies. These roster occupants are evidence as of the roster date; later departures and appointments are unverified."
+}

@@ -1,0 +1,514 @@
+{
+  "county": "Potter",
+  "checked_at": "2026-11-28",
+  "method": "election_results",
+  "election": "May 19, 2026 General Primary; Republican committeeman and committeewoman contests",
+  "as_of": "2026-06-03",
+  "seats_per_precinct": 2,
+  "sources": [
+    {
+      "url": "https://www.pa.gov/content/dam/copapwp-pagov/en/dos/resources/voting-and-elections/reports/2026-postprimary-election-reports/potter-2-percent-statistical-sample.pdf",
+      "title": "Pennsylvania Department of State Potter 2026 postprimary statistical sample: Republican committeeman and committeewoman ballot rows; sample is not a countywide certified winner roster",
+      "type": "results",
+      "as_of": "2026-06-12"
+    },
+    {
+      "url": "https://pottercountypa.gov/Documents/Departments/Voter%20Registration%20and%20Elections/2026/Summary_Potter_Official_Results.pdf?t=202606041042480",
+      "title": "Potter County official May 19, 2026 primary summary, generated June 3; all 64 Republican committee contests reviewed from indexed PDF text",
+      "type": "results",
+      "as_of": "2026-06-03"
+    },
+    {
+      "url": "https://pottercountypa.gov/Documents/Departments/Voter%20Registration%20and%20Elections/2024%20Primary%20Election%20-%20Summary.pdf",
+      "title": "Potter County Summary Results Report, Primary Election April 23, 2024, Official Results (Election Summary 05/09/2024)",
+      "type": "results",
+      "as_of": "2024-05-09"
+    },
+    {
+      "url": "https://pottercountypa.gov/departments/voter_registration_and_elections.php",
+      "title": "Potter County Voter Registration and Elections page (results links)",
+      "type": "results",
+      "as_of": "2026-11-24"
+    }
+  ],
+  "precincts": [
+    {
+      "name": "Abbott Township",
+      "map_id": "421050010",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Allegany Township",
+      "map_id": "421050020",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "filled",
+          "holder": "Lillian Cowburn",
+          "source_url": "https://pottercountypa.gov/Documents/Departments/Voter%20Registration%20and%20Elections/2026/Summary_Potter_Official_Results.pdf?t=202606041042480",
+          "source_checked_at": "2026-11-28"
+        }
+      ]
+    },
+    {
+      "name": "Austin Borough",
+      "map_id": "421050030",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Bingham Township",
+      "map_id": "421050040",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Clara Township",
+      "map_id": "421050050",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Coudersport Borough Ward 1",
+      "map_id": "421050060",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Coudersport Borough Ward 2",
+      "map_id": "421050070",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Eulalia Township",
+      "map_id": "421050090",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "filled",
+          "holder": "James Smith",
+          "source_url": "https://pottercountypa.gov/Documents/Departments/Voter%20Registration%20and%20Elections/2026/Summary_Potter_Official_Results.pdf?t=202606041042480",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "filled",
+          "holder": "Kimberly A Kudrick",
+          "source_url": "https://pottercountypa.gov/Documents/Departments/Voter%20Registration%20and%20Elections/2026/Summary_Potter_Official_Results.pdf?t=202606041042480",
+          "source_checked_at": "2026-11-28"
+        }
+      ]
+    },
+    {
+      "name": "Galeton Borough Ward 1",
+      "map_id": "421050100",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Galeton Borough Ward 2",
+      "map_id": "421050110",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Genesee Township",
+      "map_id": "421050120",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Harrison Township",
+      "map_id": "421050130",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Hebron Township",
+      "map_id": "421050140",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Hector Township",
+      "map_id": "421050150",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Homer Township",
+      "map_id": "421050160",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Keating Township",
+      "map_id": "421050170",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "filled",
+          "holder": "Alvie O Fourness",
+          "source_url": "https://pottercountypa.gov/Documents/Departments/Voter%20Registration%20and%20Elections/2026/Summary_Potter_Official_Results.pdf?t=202606041042480",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Oswayo Borough",
+      "map_id": "421050190",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Oswayo Township",
+      "map_id": "421050180",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Pike Township",
+      "map_id": "421050200",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Pleasant Valley Township",
+      "map_id": "421050210",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "empty",
+          "source_url": "https://pottercountypa.gov/Documents/Departments/Voter%20Registration%20and%20Elections/2026/Summary_Potter_Official_Results.pdf?t=202606041042480",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "empty",
+          "source_url": "https://pottercountypa.gov/Documents/Departments/Voter%20Registration%20and%20Elections/2026/Summary_Potter_Official_Results.pdf?t=202606041042480",
+          "source_checked_at": "2026-11-28"
+        }
+      ]
+    },
+    {
+      "name": "Portage Township",
+      "map_id": "421050220",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "empty",
+          "source_url": "https://pottercountypa.gov/Documents/Departments/Voter%20Registration%20and%20Elections/2026/Summary_Potter_Official_Results.pdf?t=202606041042480",
+          "source_checked_at": "2026-11-28"
+        }
+      ]
+    },
+    {
+      "name": "Roulette Township",
+      "map_id": "421050230",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Sharon Township",
+      "map_id": "421050245",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Shinglehouse Borough",
+      "map_id": "421050260",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Stewardson Township",
+      "map_id": "421050270",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Summit Township",
+      "map_id": "421050280",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Sweden Township",
+      "map_id": "421050290",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "filled",
+          "holder": "Victoria Seitzinger",
+          "source_url": "https://pottercountypa.gov/Documents/Departments/Voter%20Registration%20and%20Elections/2026/Summary_Potter_Official_Results.pdf?t=202606041042480",
+          "source_checked_at": "2026-11-28"
+        }
+      ]
+    },
+    {
+      "name": "Sylvania Township",
+      "map_id": "421050300",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Ulysses Borough",
+      "map_id": "421050320",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Ulysses Township",
+      "map_id": "421050310",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "West Branch Township",
+      "map_id": "421050330",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Wharton Township",
+      "map_id": "421050340",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "unknown"
+        }
+      ]
+    }
+  ],
+  "totals": {
+    "precincts": 32,
+    "seats": 64,
+    "filled": 5,
+    "empty": 3,
+    "empty_no_filer": 0,
+    "unknown": 56
+  },
+  "notes": "The official May 19, 2026 Potter County primary summary reports one Republican Committeeman and one Committeewoman contest in each of 32 precincts. A reviewed extract of all 64 contests is saved in war_map/tools/evidence. Five ballot candidates received more votes than all write-ins combined and are counted filled at the election date. Pleasant Valley Committeeman and Committeewoman and Portage Committeewoman had no ballot candidate and zero write-ins; those three are empty at the election date. All 56 other contests had write-ins without a verified qualified winner and remain unknown. The county PDF was indexed publicly but its server returned 404 or 403 to direct requests during the November 28, 2026 check; later appointments, declines, and current occupancy remain unverified. The 2024 result is superseded for seat status."
+}

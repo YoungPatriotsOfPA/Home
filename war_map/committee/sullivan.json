@@ -1,0 +1,278 @@
+{
+  "county": "Sullivan",
+  "checked_at": "2026-11-24",
+  "method": "election_results",
+  "election": "April 23, 2024 Presidential Primary",
+  "as_of": "2024-04-23",
+  "seats_per_precinct": 2,
+  "sources": [
+    {
+      "url": "https://www.sullivancountypa.gov/s/SOVC2-OFFICIAL_PA_Sullivan_2024_Primary_bdfx.pdf",
+      "title": "Sullivan County 2024 Primary - Official Statement of Votes Cast with Precincts",
+      "type": "results",
+      "as_of": "2024-04-23"
+    },
+    {
+      "url": "https://www.sullivancountypa.gov/s/General-Primary-Official-Results-51926-xgs9.pdf",
+      "title": "Sullivan County 2026 General Primary - Official Results (scanned; OCR shows Democratic committee contests only)",
+      "type": "results",
+      "as_of": "2026-05-19"
+    },
+    {
+      "url": "https://www.sullivancountypa.gov/s/RECOUNT_OFFICIAL-Results-Primary-2022xlsx-Republican-Results.pdf",
+      "title": "Sullivan County 2022 Primary - Official Republican Results (no county committee contests)",
+      "type": "results",
+      "as_of": "2022"
+    },
+    {
+      "url": "https://www.sullivancountypa.gov/offices/election-bureau",
+      "title": "Sullivan County Elections & Voter Registration",
+      "type": "results",
+      "as_of": "2026-11-24"
+    },
+    {
+      "url": "https://www.sullivancountypa.gov/s/SOVC2-OFFICIAL_PA_Sullivan_2024_Primary_bdfx.pdf",
+      "title": "Official results export, used for holder names (results.pdf)",
+      "type": "results",
+      "as_of": "2024-04-23",
+      "sha256": "8f13cdbfb79568ac76ed1ba9b23724a2fb35ea0b66a4b42a69fed0238e10503d"
+    }
+  ],
+  "precincts": [
+    {
+      "name": "Cherry Township",
+      "map_id": "421130010",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "DONALD A. CICERO"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Bernice Precinct",
+      "map_id": "421130020",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "empty"
+        },
+        {
+          "seat": "Member",
+          "status": "empty"
+        }
+      ]
+    },
+    {
+      "name": "Colley Township",
+      "map_id": "421130030",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "BURTON ADAMS"
+        },
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "HENRIETTA ROSS"
+        }
+      ]
+    },
+    {
+      "name": "Lopez Precinct",
+      "map_id": "421130040",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "THADDEUS T. LOWDEN"
+        },
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "MARY R. LOWDEN"
+        }
+      ]
+    },
+    {
+      "name": "Davidson Township",
+      "map_id": "421130050",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Dushore Borough",
+      "map_id": "421130060",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "SARAH SHOEMAKER JENSEN"
+        },
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "P. DEAN HOMER"
+        }
+      ]
+    },
+    {
+      "name": "Eagles Mere Borough",
+      "map_id": "421130070",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Elkland Township",
+      "map_id": "421130080",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Forks Township",
+      "map_id": "421130090",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "JAMES B. WARBURTON"
+        },
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "CHRISTINE A. BRAZEL"
+        }
+      ]
+    },
+    {
+      "name": "Forksville Borough",
+      "map_id": "421130100",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Fox Township",
+      "map_id": "421130110",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "ANDREW TROSTLE"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Hillsgrove Township",
+      "map_id": "421130120",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "VIVIAN E. MCCARTY"
+        },
+        {
+          "seat": "Member",
+          "status": "empty"
+        }
+      ]
+    },
+    {
+      "name": "Laporte Township",
+      "map_id": "421130130",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "WALTER BOTSFORD"
+        },
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "DAWN PRETTI"
+        }
+      ]
+    },
+    {
+      "name": "Laporte Borough",
+      "map_id": "421130140",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "THOMAS R. BEATTY"
+        },
+        {
+          "seat": "Member",
+          "status": "empty"
+        }
+      ]
+    },
+    {
+      "name": "Shrewsbury Township",
+      "map_id": "421130150",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "CATHERINE CONIFF KELLY"
+        },
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "GERALD GAINER"
+        }
+      ]
+    }
+  ],
+  "totals": {
+    "precincts": 15,
+    "seats": 30,
+    "filled": 16,
+    "empty": 4,
+    "empty_no_filer": 0,
+    "unknown": 10
+  },
+  "notes": "Sullivan County Republicans elect committee members in presidential-year primaries: the official 2024 statement of votes cast lists one COUNTY REPUBLICAN COMMITTEE contest per precinct (15, Vote For 2), the 2022 Republican results had none, and the scanned 2026 official results (read by OCR) show only Democratic county committee contests. A named ballot candidate who received votes is filled; seats left only to write-ins are unknown, including where the report names write-in recipients, because it does not say whether a write-in qualified or accepted; seats with no votes are empty. as_of is the election date because the report shows no run or certification date. Appointments since 2024 are not captured. Precinct names are as printed in the precinct column of the report. Holder names come from the official results export: on each seat already counted as filled, the winning ballot candidate as printed (named write-ins are never used)."
+}

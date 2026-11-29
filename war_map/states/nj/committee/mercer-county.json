@@ -1,0 +1,3979 @@
+{
+  "county": "Mercer",
+  "checked_at": "2026-11-28",
+  "method": "roster",
+  "election": "June 4, 2024 Primary Election",
+  "as_of": "2026-10-23",
+  "seats_per_precinct": 2,
+  "sources": [
+    {
+      "url": "https://results.enr.clarityelections.com/NJ/Mercer/121809/356136/reports/detailxml.zip",
+      "title": "Mercer County 2024 Primary Election detailed results (Clarity/SCYTL detail XML, linked from the County Clerk's archived election results page; file dated 2025-01-10)",
+      "type": "results",
+      "as_of": "2025-01-10"
+    },
+    {
+      "url": "https://results.enr.clarityelections.com/NJ/Mercer/126382/",
+      "title": "Mercer County 2026 Primary Election detailed results (Clarity): 250 Democratic county committee contests, no Republican county committee contests",
+      "type": "results",
+      "as_of": "2026-06-15"
+    },
+    {
+      "url": "https://results.enr.clarityelections.com/NJ/Mercer/123862/",
+      "title": "Mercer County 2025 Primary Election detailed results (Clarity): no county committee contests",
+      "type": "results",
+      "as_of": "2026-11-27"
+    },
+    {
+      "url": "https://results.enr.clarityelections.com/NJ/Mercer/114210/",
+      "title": "Mercer County 2022 Primary Election detailed results (Clarity): Democratic county committee only, no Republican county committee contests",
+      "type": "results",
+      "as_of": "2026-11-27"
+    },
+    {
+      "url": "https://www.mercercounty.org/government/county-clerk-/elections/archived-election-results",
+      "title": "Mercer County Clerk archived election results page (returned HTTP 403 to automated requests on 2026-11-27; its write-in reports and district canvass PDFs could not be read)",
+      "type": "results",
+      "as_of": "2026-11-27"
+    },
+    {
+      "url": "https://www.mercercounty.org/home/showpublisheddocument/29979/639283496624070000",
+      "title": "Mercer County Clerk Republican County Committee workbook, dated 2026-10-23; two rows per district",
+      "type": "roster",
+      "as_of": "2026-10-23",
+      "checked_at": "2026-11-28",
+      "sha256": "8af223d37bacf9b5f49b153d0c60ac097b7da53c2f85cbc624b47bad35cb7c7d"
+    }
+  ],
+  "precincts": [
+    {
+      "name": "East Windsor 1",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "East Windsor 2",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "East Windsor 3",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "East Windsor 4",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "Anna Lustenberg",
+          "source_url": "https://www.mercercounty.org/home/showpublisheddocument/29979/639283496624070000",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "East Windsor 5",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "Carolann Higgins",
+          "source_url": "https://www.mercercounty.org/home/showpublisheddocument/29979/639283496624070000",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "Bina Shah",
+          "source_url": "https://www.mercercounty.org/home/showpublisheddocument/29979/639283496624070000",
+          "source_checked_at": "2026-11-28"
+        }
+      ]
+    },
+    {
+      "name": "East Windsor 6",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "Barry M. Greenstein",
+          "source_url": "https://www.mercercounty.org/home/showpublisheddocument/29979/639283496624070000",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "Laurie L. Greenstein",
+          "source_url": "https://www.mercercounty.org/home/showpublisheddocument/29979/639283496624070000",
+          "source_checked_at": "2026-11-28"
+        }
+      ]
+    },
+    {
+      "name": "East Windsor 7",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "Peter J. Blok",
+          "source_url": "https://www.mercercounty.org/home/showpublisheddocument/29979/639283496624070000",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "East Windsor 8",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "East Windsor 9",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "Paul K. Hummel, Jr.",
+          "source_url": "https://www.mercercounty.org/home/showpublisheddocument/29979/639283496624070000",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "Kamila Nascimento Hummel",
+          "source_url": "https://www.mercercounty.org/home/showpublisheddocument/29979/639283496624070000",
+          "source_checked_at": "2026-11-28"
+        }
+      ]
+    },
+    {
+      "name": "East Windsor 10",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "East Windsor 11",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "East Windsor 12",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "East Windsor 13",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "East Windsor 14",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "Albert Grupper",
+          "source_url": "https://www.mercercounty.org/home/showpublisheddocument/29979/639283496624070000",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "East Windsor 15",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "David Meiswinkle",
+          "source_url": "https://www.mercercounty.org/home/showpublisheddocument/29979/639283496624070000",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "East Windsor 16",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "Yung Ching Ho",
+          "source_url": "https://www.mercercounty.org/home/showpublisheddocument/29979/639283496624070000",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "East Windsor 17",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Ewing Twp 1",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "Vanessa LaFranco",
+          "source_url": "https://www.mercercounty.org/home/showpublisheddocument/29979/639283496624070000",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "June Morreale",
+          "source_url": "https://www.mercercounty.org/home/showpublisheddocument/29979/639283496624070000",
+          "source_checked_at": "2026-11-28"
+        }
+      ]
+    },
+    {
+      "name": "Ewing Twp 2",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "Maria Bua",
+          "source_url": "https://www.mercercounty.org/home/showpublisheddocument/29979/639283496624070000",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "James Anderson",
+          "source_url": "https://www.mercercounty.org/home/showpublisheddocument/29979/639283496624070000",
+          "source_checked_at": "2026-11-28"
+        }
+      ]
+    },
+    {
+      "name": "Ewing Twp 3",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "Rebecca Pizzuti",
+          "source_url": "https://www.mercercounty.org/home/showpublisheddocument/29979/639283496624070000",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Ewing Twp 4",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "Ronald Prykanowski",
+          "source_url": "https://www.mercercounty.org/home/showpublisheddocument/29979/639283496624070000",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Ewing Twp 5",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "Daniel Scozzaro",
+          "source_url": "https://www.mercercounty.org/home/showpublisheddocument/29979/639283496624070000",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "James Hranek",
+          "source_url": "https://www.mercercounty.org/home/showpublisheddocument/29979/639283496624070000",
+          "source_checked_at": "2026-11-28"
+        }
+      ]
+    },
+    {
+      "name": "Ewing Twp 6",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "Lee Friedman",
+          "source_url": "https://www.mercercounty.org/home/showpublisheddocument/29979/639283496624070000",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "James Brown",
+          "source_url": "https://www.mercercounty.org/home/showpublisheddocument/29979/639283496624070000",
+          "source_checked_at": "2026-11-28"
+        }
+      ]
+    },
+    {
+      "name": "Ewing Twp 7",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "Harry Ernst",
+          "source_url": "https://www.mercercounty.org/home/showpublisheddocument/29979/639283496624070000",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Ewing Twp 8",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "Robert D. Prunetti",
+          "source_url": "https://www.mercercounty.org/home/showpublisheddocument/29979/639283496624070000",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "Peter L. Inverso",
+          "source_url": "https://www.mercercounty.org/home/showpublisheddocument/29979/639283496624070000",
+          "source_checked_at": "2026-11-28"
+        }
+      ]
+    },
+    {
+      "name": "Ewing Twp 9",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "Joseph P. D'Amico",
+          "source_url": "https://www.mercercounty.org/home/showpublisheddocument/29979/639283496624070000",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "Donna J. D'Amico",
+          "source_url": "https://www.mercercounty.org/home/showpublisheddocument/29979/639283496624070000",
+          "source_checked_at": "2026-11-28"
+        }
+      ]
+    },
+    {
+      "name": "Ewing Twp 10",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Ewing Twp 11",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "Kasey Dearden",
+          "source_url": "https://www.mercercounty.org/home/showpublisheddocument/29979/639283496624070000",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "Christopher Sowa",
+          "source_url": "https://www.mercercounty.org/home/showpublisheddocument/29979/639283496624070000",
+          "source_checked_at": "2026-11-28"
+        }
+      ]
+    },
+    {
+      "name": "Ewing Twp 12",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "Gregory K. Pietsch",
+          "source_url": "https://www.mercercounty.org/home/showpublisheddocument/29979/639283496624070000",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "Alexandra Pietsch",
+          "source_url": "https://www.mercercounty.org/home/showpublisheddocument/29979/639283496624070000",
+          "source_checked_at": "2026-11-28"
+        }
+      ]
+    },
+    {
+      "name": "Ewing Twp 13",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Ewing Twp 14",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "Richard J. LaRossa",
+          "source_url": "https://www.mercercounty.org/home/showpublisheddocument/29979/639283496624070000",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Ewing Twp 15",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Ewing Twp 16",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "John J. Ball",
+          "source_url": "https://www.mercercounty.org/home/showpublisheddocument/29979/639283496624070000",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "Pedro Reyes",
+          "source_url": "https://www.mercercounty.org/home/showpublisheddocument/29979/639283496624070000",
+          "source_checked_at": "2026-11-28"
+        }
+      ]
+    },
+    {
+      "name": "Ewing Twp 17",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "Shannon Sotoj",
+          "source_url": "https://www.mercercounty.org/home/showpublisheddocument/29979/639283496624070000",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "Suzanne Sczepkowski",
+          "source_url": "https://www.mercercounty.org/home/showpublisheddocument/29979/639283496624070000",
+          "source_checked_at": "2026-11-28"
+        }
+      ]
+    },
+    {
+      "name": "Ewing Twp 18",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Ewing Twp 19",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "Colleen M. DiPastina",
+          "source_url": "https://www.mercercounty.org/home/showpublisheddocument/29979/639283496624070000",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "Robert F. DiPastina",
+          "source_url": "https://www.mercercounty.org/home/showpublisheddocument/29979/639283496624070000",
+          "source_checked_at": "2026-11-28"
+        }
+      ]
+    },
+    {
+      "name": "Ewing Twp 20",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Ewing Twp 21",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "James Ambrose",
+          "source_url": "https://www.mercercounty.org/home/showpublisheddocument/29979/639283496624070000",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "Marc T. Chianese",
+          "source_url": "https://www.mercercounty.org/home/showpublisheddocument/29979/639283496624070000",
+          "source_checked_at": "2026-11-28"
+        }
+      ]
+    },
+    {
+      "name": "Ewing Twp 22",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Ewing Twp 23",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "Bonnie Cooper",
+          "source_url": "https://www.mercercounty.org/home/showpublisheddocument/29979/639283496624070000",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "John Cooper",
+          "source_url": "https://www.mercercounty.org/home/showpublisheddocument/29979/639283496624070000",
+          "source_checked_at": "2026-11-28"
+        }
+      ]
+    },
+    {
+      "name": "Ewing Twp 24",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "John A. Ferner",
+          "source_url": "https://www.mercercounty.org/home/showpublisheddocument/29979/639283496624070000",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "Faith Silver",
+          "source_url": "https://www.mercercounty.org/home/showpublisheddocument/29979/639283496624070000",
+          "source_checked_at": "2026-11-28"
+        }
+      ]
+    },
+    {
+      "name": "Ewing Twp 25",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Ewing Twp 26",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "John Wesley Brown",
+          "source_url": "https://www.mercercounty.org/home/showpublisheddocument/29979/639283496624070000",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Ewing Twp 27",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Hamilton Twp 1",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "Jeff Polizzi",
+          "source_url": "https://www.mercercounty.org/home/showpublisheddocument/29979/639283496624070000",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Hamilton Twp 2",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "Kyle Chadwick",
+          "source_url": "https://www.mercercounty.org/home/showpublisheddocument/29979/639283496624070000",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "Linda E. Foster",
+          "source_url": "https://www.mercercounty.org/home/showpublisheddocument/29979/639283496624070000",
+          "source_checked_at": "2026-11-28"
+        }
+      ]
+    },
+    {
+      "name": "Hamilton Twp 3",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "Allison Carroll",
+          "source_url": "https://www.mercercounty.org/home/showpublisheddocument/29979/639283496624070000",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "Anthony DiStephano, Jr.",
+          "source_url": "https://www.mercercounty.org/home/showpublisheddocument/29979/639283496624070000",
+          "source_checked_at": "2026-11-28"
+        }
+      ]
+    },
+    {
+      "name": "Hamilton Twp 4",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "Brian Dumont",
+          "source_url": "https://www.mercercounty.org/home/showpublisheddocument/29979/639283496624070000",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Hamilton Twp 5",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "James S. Barclay, Jr.",
+          "source_url": "https://www.mercercounty.org/home/showpublisheddocument/29979/639283496624070000",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "Eileen Barclay",
+          "source_url": "https://www.mercercounty.org/home/showpublisheddocument/29979/639283496624070000",
+          "source_checked_at": "2026-11-28"
+        }
+      ]
+    },
+    {
+      "name": "Hamilton Twp 6",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "Corey McGuinn",
+          "source_url": "https://www.mercercounty.org/home/showpublisheddocument/29979/639283496624070000",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "Ashlie Giancola",
+          "source_url": "https://www.mercercounty.org/home/showpublisheddocument/29979/639283496624070000",
+          "source_checked_at": "2026-11-28"
+        }
+      ]
+    },
+    {
+      "name": "Hamilton Twp 7",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Hamilton Twp 8",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "Karl L. Johnston, Jr.",
+          "source_url": "https://www.mercercounty.org/home/showpublisheddocument/29979/639283496624070000",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "Priscilla DeVine",
+          "source_url": "https://www.mercercounty.org/home/showpublisheddocument/29979/639283496624070000",
+          "source_checked_at": "2026-11-28"
+        }
+      ]
+    },
+    {
+      "name": "Hamilton Twp 9",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "Brendan Czuczuk",
+          "source_url": "https://www.mercercounty.org/home/showpublisheddocument/29979/639283496624070000",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "Ihor Czuczuk",
+          "source_url": "https://www.mercercounty.org/home/showpublisheddocument/29979/639283496624070000",
+          "source_checked_at": "2026-11-28"
+        }
+      ]
+    },
+    {
+      "name": "Hamilton Twp 10",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "Martin J. Flynn, Jr.",
+          "source_url": "https://www.mercercounty.org/home/showpublisheddocument/29979/639283496624070000",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "Frank V. Ragazzo",
+          "source_url": "https://www.mercercounty.org/home/showpublisheddocument/29979/639283496624070000",
+          "source_checked_at": "2026-11-28"
+        }
+      ]
+    },
+    {
+      "name": "Hamilton Twp 11",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "Robert Lamoreaux",
+          "source_url": "https://www.mercercounty.org/home/showpublisheddocument/29979/639283496624070000",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Hamilton Twp 12",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Hamilton Twp 13",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "Jaime Guerra",
+          "source_url": "https://www.mercercounty.org/home/showpublisheddocument/29979/639283496624070000",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Hamilton Twp 14",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "John Basile",
+          "source_url": "https://www.mercercounty.org/home/showpublisheddocument/29979/639283496624070000",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "Rosemarie Basile",
+          "source_url": "https://www.mercercounty.org/home/showpublisheddocument/29979/639283496624070000",
+          "source_checked_at": "2026-11-28"
+        }
+      ]
+    },
+    {
+      "name": "Hamilton Twp 15",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "Audrey Miller",
+          "source_url": "https://www.mercercounty.org/home/showpublisheddocument/29979/639283496624070000",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "Steven Cook",
+          "source_url": "https://www.mercercounty.org/home/showpublisheddocument/29979/639283496624070000",
+          "source_checked_at": "2026-11-28"
+        }
+      ]
+    },
+    {
+      "name": "Hamilton Twp 16",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "David Clough",
+          "source_url": "https://www.mercercounty.org/home/showpublisheddocument/29979/639283496624070000",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "Cynthia Clough",
+          "source_url": "https://www.mercercounty.org/home/showpublisheddocument/29979/639283496624070000",
+          "source_checked_at": "2026-11-28"
+        }
+      ]
+    },
+    {
+      "name": "Hamilton Twp 17",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Hamilton Twp 18",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Hamilton Twp 19",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "Susan Kenny",
+          "source_url": "https://www.mercercounty.org/home/showpublisheddocument/29979/639283496624070000",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "David J. Kenny",
+          "source_url": "https://www.mercercounty.org/home/showpublisheddocument/29979/639283496624070000",
+          "source_checked_at": "2026-11-28"
+        }
+      ]
+    },
+    {
+      "name": "Hamilton Twp 20",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "Earl Simkunas",
+          "source_url": "https://www.mercercounty.org/home/showpublisheddocument/29979/639283496624070000",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "Anne Shaw",
+          "source_url": "https://www.mercercounty.org/home/showpublisheddocument/29979/639283496624070000",
+          "source_checked_at": "2026-11-28"
+        }
+      ]
+    },
+    {
+      "name": "Hamilton Twp 21",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "Winthrop Cody",
+          "source_url": "https://www.mercercounty.org/home/showpublisheddocument/29979/639283496624070000",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "William G. Argust, Jr.",
+          "source_url": "https://www.mercercounty.org/home/showpublisheddocument/29979/639283496624070000",
+          "source_checked_at": "2026-11-28"
+        }
+      ]
+    },
+    {
+      "name": "Hamilton Twp 22",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "Elias Nyktas, Jr.",
+          "source_url": "https://www.mercercounty.org/home/showpublisheddocument/29979/639283496624070000",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "Noah Barnacz",
+          "source_url": "https://www.mercercounty.org/home/showpublisheddocument/29979/639283496624070000",
+          "source_checked_at": "2026-11-28"
+        }
+      ]
+    },
+    {
+      "name": "Hamilton Twp 23",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "Carmen J. Inglese",
+          "source_url": "https://www.mercercounty.org/home/showpublisheddocument/29979/639283496624070000",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Hamilton Twp 24",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "Charles Farina",
+          "source_url": "https://www.mercercounty.org/home/showpublisheddocument/29979/639283496624070000",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "Bret M. Lamoreaux",
+          "source_url": "https://www.mercercounty.org/home/showpublisheddocument/29979/639283496624070000",
+          "source_checked_at": "2026-11-28"
+        }
+      ]
+    },
+    {
+      "name": "Hamilton Twp 25",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Hamilton Twp 26",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "Holly Crivelli",
+          "source_url": "https://www.mercercounty.org/home/showpublisheddocument/29979/639283496624070000",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "Theodore Dolci",
+          "source_url": "https://www.mercercounty.org/home/showpublisheddocument/29979/639283496624070000",
+          "source_checked_at": "2026-11-28"
+        }
+      ]
+    },
+    {
+      "name": "Hamilton Twp 27",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "Raymond Lally",
+          "source_url": "https://www.mercercounty.org/home/showpublisheddocument/29979/639283496624070000",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "Andrew Curcio",
+          "source_url": "https://www.mercercounty.org/home/showpublisheddocument/29979/639283496624070000",
+          "source_checked_at": "2026-11-28"
+        }
+      ]
+    },
+    {
+      "name": "Hamilton Twp 28",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "Samuel G. McDonough",
+          "source_url": "https://www.mercercounty.org/home/showpublisheddocument/29979/639283496624070000",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Hamilton Twp 29",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "Richard Perilli",
+          "source_url": "https://www.mercercounty.org/home/showpublisheddocument/29979/639283496624070000",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Hamilton Twp 30",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "Alexander DiFalco",
+          "source_url": "https://www.mercercounty.org/home/showpublisheddocument/29979/639283496624070000",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "Walter A. DeAngelo",
+          "source_url": "https://www.mercercounty.org/home/showpublisheddocument/29979/639283496624070000",
+          "source_checked_at": "2026-11-28"
+        }
+      ]
+    },
+    {
+      "name": "Hamilton Twp 31",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "Sean Lucas",
+          "source_url": "https://www.mercercounty.org/home/showpublisheddocument/29979/639283496624070000",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Hamilton Twp 32",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "Michael Chianese",
+          "source_url": "https://www.mercercounty.org/home/showpublisheddocument/29979/639283496624070000",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "Louis Ference",
+          "source_url": "https://www.mercercounty.org/home/showpublisheddocument/29979/639283496624070000",
+          "source_checked_at": "2026-11-28"
+        }
+      ]
+    },
+    {
+      "name": "Hamilton Twp 33",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "James Miller",
+          "source_url": "https://www.mercercounty.org/home/showpublisheddocument/29979/639283496624070000",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Hamilton Twp 34",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "Joseph Stillwell",
+          "source_url": "https://www.mercercounty.org/home/showpublisheddocument/29979/639283496624070000",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "Frank Summers",
+          "source_url": "https://www.mercercounty.org/home/showpublisheddocument/29979/639283496624070000",
+          "source_checked_at": "2026-11-28"
+        }
+      ]
+    },
+    {
+      "name": "Hamilton Twp 35",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "Denise Hart",
+          "source_url": "https://www.mercercounty.org/home/showpublisheddocument/29979/639283496624070000",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "Gregory Peck",
+          "source_url": "https://www.mercercounty.org/home/showpublisheddocument/29979/639283496624070000",
+          "source_checked_at": "2026-11-28"
+        }
+      ]
+    },
+    {
+      "name": "Hamilton Twp 36",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "Joseph W. D'Angelo",
+          "source_url": "https://www.mercercounty.org/home/showpublisheddocument/29979/639283496624070000",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Hamilton Twp 37",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "Darryl Bogart",
+          "source_url": "https://www.mercercounty.org/home/showpublisheddocument/29979/639283496624070000",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "Lisa M. Richford",
+          "source_url": "https://www.mercercounty.org/home/showpublisheddocument/29979/639283496624070000",
+          "source_checked_at": "2026-11-28"
+        }
+      ]
+    },
+    {
+      "name": "Hamilton Twp 38",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "Paul R. LaMothe, Jr.",
+          "source_url": "https://www.mercercounty.org/home/showpublisheddocument/29979/639283496624070000",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "Michael Gerstnicker",
+          "source_url": "https://www.mercercounty.org/home/showpublisheddocument/29979/639283496624070000",
+          "source_checked_at": "2026-11-28"
+        }
+      ]
+    },
+    {
+      "name": "Hamilton Twp 39",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Hamilton Twp 40",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "Alex Hudson",
+          "source_url": "https://www.mercercounty.org/home/showpublisheddocument/29979/639283496624070000",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "Damon Henderson",
+          "source_url": "https://www.mercercounty.org/home/showpublisheddocument/29979/639283496624070000",
+          "source_checked_at": "2026-11-28"
+        }
+      ]
+    },
+    {
+      "name": "Hamilton Twp 41",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Hamilton Twp 42",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "Robert Mosley",
+          "source_url": "https://www.mercercounty.org/home/showpublisheddocument/29979/639283496624070000",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "Nicole Donovan",
+          "source_url": "https://www.mercercounty.org/home/showpublisheddocument/29979/639283496624070000",
+          "source_checked_at": "2026-11-28"
+        }
+      ]
+    },
+    {
+      "name": "Hamilton Twp 43",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "Jack Tozzi",
+          "source_url": "https://www.mercercounty.org/home/showpublisheddocument/29979/639283496624070000",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "Anthony Tozzi",
+          "source_url": "https://www.mercercounty.org/home/showpublisheddocument/29979/639283496624070000",
+          "source_checked_at": "2026-11-28"
+        }
+      ]
+    },
+    {
+      "name": "Hamilton Twp 44",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "Ralph E. Sanders, Jr.",
+          "source_url": "https://www.mercercounty.org/home/showpublisheddocument/29979/639283496624070000",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "Dayna Sanders",
+          "source_url": "https://www.mercercounty.org/home/showpublisheddocument/29979/639283496624070000",
+          "source_checked_at": "2026-11-28"
+        }
+      ]
+    },
+    {
+      "name": "Hamilton Twp 45",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "Michael Sciabbarrasi",
+          "source_url": "https://www.mercercounty.org/home/showpublisheddocument/29979/639283496624070000",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Hamilton Twp 46",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "Donald B. Ober",
+          "source_url": "https://www.mercercounty.org/home/showpublisheddocument/29979/639283496624070000",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "Sandra L. Ober",
+          "source_url": "https://www.mercercounty.org/home/showpublisheddocument/29979/639283496624070000",
+          "source_checked_at": "2026-11-28"
+        }
+      ]
+    },
+    {
+      "name": "Hamilton Twp 47",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "Albert Hutchinson III",
+          "source_url": "https://www.mercercounty.org/home/showpublisheddocument/29979/639283496624070000",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "Susan Jones",
+          "source_url": "https://www.mercercounty.org/home/showpublisheddocument/29979/639283496624070000",
+          "source_checked_at": "2026-11-28"
+        }
+      ]
+    },
+    {
+      "name": "Hamilton Twp 48",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Hamilton Twp 49",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "Christin R. Cerullo",
+          "source_url": "https://www.mercercounty.org/home/showpublisheddocument/29979/639283496624070000",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Hamilton Twp 50",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "Dominic DeGregory",
+          "source_url": "https://www.mercercounty.org/home/showpublisheddocument/29979/639283496624070000",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "Rosemary Griegel",
+          "source_url": "https://www.mercercounty.org/home/showpublisheddocument/29979/639283496624070000",
+          "source_checked_at": "2026-11-28"
+        }
+      ]
+    },
+    {
+      "name": "Hamilton Twp 51",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Hamilton Twp 52",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "Dennis Pone",
+          "source_url": "https://www.mercercounty.org/home/showpublisheddocument/29979/639283496624070000",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "Donna Pone",
+          "source_url": "https://www.mercercounty.org/home/showpublisheddocument/29979/639283496624070000",
+          "source_checked_at": "2026-11-28"
+        }
+      ]
+    },
+    {
+      "name": "Hamilton Twp 53",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "Robin Melone",
+          "source_url": "https://www.mercercounty.org/home/showpublisheddocument/29979/639283496624070000",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Hamilton Twp 54",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "John R. Adubato",
+          "source_url": "https://www.mercercounty.org/home/showpublisheddocument/29979/639283496624070000",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Hamilton Twp 55",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Hamilton Twp 56",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "Clark D. Sabo",
+          "source_url": "https://www.mercercounty.org/home/showpublisheddocument/29979/639283496624070000",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Hamilton Twp 57",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "Timothy A. Parsons",
+          "source_url": "https://www.mercercounty.org/home/showpublisheddocument/29979/639283496624070000",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "Patricia Johnson",
+          "source_url": "https://www.mercercounty.org/home/showpublisheddocument/29979/639283496624070000",
+          "source_checked_at": "2026-11-28"
+        }
+      ]
+    },
+    {
+      "name": "Hamilton Twp 58",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "John J. Mihalik, Jr.",
+          "source_url": "https://www.mercercounty.org/home/showpublisheddocument/29979/639283496624070000",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Hamilton Twp 59",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "Francis K. Lay",
+          "source_url": "https://www.mercercounty.org/home/showpublisheddocument/29979/639283496624070000",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "Alan Corson",
+          "source_url": "https://www.mercercounty.org/home/showpublisheddocument/29979/639283496624070000",
+          "source_checked_at": "2026-11-28"
+        }
+      ]
+    },
+    {
+      "name": "Hamilton Twp 60",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "Brian Shaw",
+          "source_url": "https://www.mercercounty.org/home/showpublisheddocument/29979/639283496624070000",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "Allison Viola",
+          "source_url": "https://www.mercercounty.org/home/showpublisheddocument/29979/639283496624070000",
+          "source_checked_at": "2026-11-28"
+        }
+      ]
+    },
+    {
+      "name": "Hamilton Twp 61",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "Richard P. Sereni",
+          "source_url": "https://www.mercercounty.org/home/showpublisheddocument/29979/639283496624070000",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Hamilton Twp 62",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "Kristi Ricigliano-Lesko",
+          "source_url": "https://www.mercercounty.org/home/showpublisheddocument/29979/639283496624070000",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "Robert W. Weiss",
+          "source_url": "https://www.mercercounty.org/home/showpublisheddocument/29979/639283496624070000",
+          "source_checked_at": "2026-11-28"
+        }
+      ]
+    },
+    {
+      "name": "Hamilton Twp 63",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "Edward Costantini",
+          "source_url": "https://www.mercercounty.org/home/showpublisheddocument/29979/639283496624070000",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Hamilton Twp 64",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Hamilton Twp 65",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "Ralph Mastrangelo",
+          "source_url": "https://www.mercercounty.org/home/showpublisheddocument/29979/639283496624070000",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Hightstown Boro 1",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "Skye Gilmartin",
+          "source_url": "https://www.mercercounty.org/home/showpublisheddocument/29979/639283496624070000",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "Shirley V. Olsen",
+          "source_url": "https://www.mercercounty.org/home/showpublisheddocument/29979/639283496624070000",
+          "source_checked_at": "2026-11-28"
+        }
+      ]
+    },
+    {
+      "name": "Hightstown Boro 2",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "Mark Madonia",
+          "source_url": "https://www.mercercounty.org/home/showpublisheddocument/29979/639283496624070000",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Hightstown Boro 3",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "Jeffrey Mohr",
+          "source_url": "https://www.mercercounty.org/home/showpublisheddocument/29979/639283496624070000",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Hightstown Boro 4",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "Craig A. Cox",
+          "source_url": "https://www.mercercounty.org/home/showpublisheddocument/29979/639283496624070000",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "Brent Rivenburgh",
+          "source_url": "https://www.mercercounty.org/home/showpublisheddocument/29979/639283496624070000",
+          "source_checked_at": "2026-11-28"
+        }
+      ]
+    },
+    {
+      "name": "Hopewell Boro 1",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "Charles Morehouse",
+          "source_url": "https://www.mercercounty.org/home/showpublisheddocument/29979/639283496624070000",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Hopewell Boro 2",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "David Peters",
+          "source_url": "https://www.mercercounty.org/home/showpublisheddocument/29979/639283496624070000",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "Tracy Hart",
+          "source_url": "https://www.mercercounty.org/home/showpublisheddocument/29979/639283496624070000",
+          "source_checked_at": "2026-11-28"
+        }
+      ]
+    },
+    {
+      "name": "Hopewell Twp 1",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Hopewell Twp 2",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "Veto Tassone",
+          "source_url": "https://www.mercercounty.org/home/showpublisheddocument/29979/639283496624070000",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Hopewell Twp 3",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "Mary Kawand",
+          "source_url": "https://www.mercercounty.org/home/showpublisheddocument/29979/639283496624070000",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "Gregg W. Downs",
+          "source_url": "https://www.mercercounty.org/home/showpublisheddocument/29979/639283496624070000",
+          "source_checked_at": "2026-11-28"
+        }
+      ]
+    },
+    {
+      "name": "Hopewell Twp 4",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "Edward M. Jackowski",
+          "source_url": "https://www.mercercounty.org/home/showpublisheddocument/29979/639283496624070000",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Hopewell Twp 5",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "Sue Havens",
+          "source_url": "https://www.mercercounty.org/home/showpublisheddocument/29979/639283496624070000",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Hopewell Twp 6",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Hopewell Twp 7",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "Mark Phillips",
+          "source_url": "https://www.mercercounty.org/home/showpublisheddocument/29979/639283496624070000",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "Daniel J. Hanley, Jr.",
+          "source_url": "https://www.mercercounty.org/home/showpublisheddocument/29979/639283496624070000",
+          "source_checked_at": "2026-11-28"
+        }
+      ]
+    },
+    {
+      "name": "Hopewell Twp 8",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "Christine Ruhl",
+          "source_url": "https://www.mercercounty.org/home/showpublisheddocument/29979/639283496624070000",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Hopewell Twp 9",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "Frank Labaw",
+          "source_url": "https://www.mercercounty.org/home/showpublisheddocument/29979/639283496624070000",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Hopewell Twp 10",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "Robert E. Murray",
+          "source_url": "https://www.mercercounty.org/home/showpublisheddocument/29979/639283496624070000",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Hopewell Twp 11",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Hopewell Twp 12",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "Stephen Klopfer",
+          "source_url": "https://www.mercercounty.org/home/showpublisheddocument/29979/639283496624070000",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "Allison Yiacas",
+          "source_url": "https://www.mercercounty.org/home/showpublisheddocument/29979/639283496624070000",
+          "source_checked_at": "2026-11-28"
+        }
+      ]
+    },
+    {
+      "name": "Hopewell Twp 13",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "Jennifer DiDonato",
+          "source_url": "https://www.mercercounty.org/home/showpublisheddocument/29979/639283496624070000",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "Peter M. DiDonato",
+          "source_url": "https://www.mercercounty.org/home/showpublisheddocument/29979/639283496624070000",
+          "source_checked_at": "2026-11-28"
+        }
+      ]
+    },
+    {
+      "name": "Hopewell Twp 14",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "Kimberly A. Johnson",
+          "source_url": "https://www.mercercounty.org/home/showpublisheddocument/29979/639283496624070000",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Lawrence Twp 1",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "James Burkley",
+          "source_url": "https://www.mercercounty.org/home/showpublisheddocument/29979/639283496624070000",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "Ruth K. Burkley",
+          "source_url": "https://www.mercercounty.org/home/showpublisheddocument/29979/639283496624070000",
+          "source_checked_at": "2026-11-28"
+        }
+      ]
+    },
+    {
+      "name": "Lawrence Twp 2",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "Jeffrey J. Nabinger",
+          "source_url": "https://www.mercercounty.org/home/showpublisheddocument/29979/639283496624070000",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "Carolyn Peucker",
+          "source_url": "https://www.mercercounty.org/home/showpublisheddocument/29979/639283496624070000",
+          "source_checked_at": "2026-11-28"
+        }
+      ]
+    },
+    {
+      "name": "Lawrence Twp 3",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Lawrence Twp 4",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "Marianne Mele",
+          "source_url": "https://www.mercercounty.org/home/showpublisheddocument/29979/639283496624070000",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "Richard J. Miller",
+          "source_url": "https://www.mercercounty.org/home/showpublisheddocument/29979/639283496624070000",
+          "source_checked_at": "2026-11-28"
+        }
+      ]
+    },
+    {
+      "name": "Lawrence Twp 5",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Lawrence Twp 6",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "Barbara M. Getz",
+          "source_url": "https://www.mercercounty.org/home/showpublisheddocument/29979/639283496624070000",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "Joseph Getz",
+          "source_url": "https://www.mercercounty.org/home/showpublisheddocument/29979/639283496624070000",
+          "source_checked_at": "2026-11-28"
+        }
+      ]
+    },
+    {
+      "name": "Lawrence Twp 7",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "Hilary Zackroff-Jersey",
+          "source_url": "https://www.mercercounty.org/home/showpublisheddocument/29979/639283496624070000",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "Dan Dodson",
+          "source_url": "https://www.mercercounty.org/home/showpublisheddocument/29979/639283496624070000",
+          "source_checked_at": "2026-11-28"
+        }
+      ]
+    },
+    {
+      "name": "Lawrence Twp 8",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "Glenn Collins",
+          "source_url": "https://www.mercercounty.org/home/showpublisheddocument/29979/639283496624070000",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Lawrence Twp 9",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "Richard J. Johnson",
+          "source_url": "https://www.mercercounty.org/home/showpublisheddocument/29979/639283496624070000",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "Michael Girard",
+          "source_url": "https://www.mercercounty.org/home/showpublisheddocument/29979/639283496624070000",
+          "source_checked_at": "2026-11-28"
+        }
+      ]
+    },
+    {
+      "name": "Lawrence Twp 10",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Lawrence Twp 11",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "Falk Engel",
+          "source_url": "https://www.mercercounty.org/home/showpublisheddocument/29979/639283496624070000",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "Thomas J. Figueira",
+          "source_url": "https://www.mercercounty.org/home/showpublisheddocument/29979/639283496624070000",
+          "source_checked_at": "2026-11-28"
+        }
+      ]
+    },
+    {
+      "name": "Lawrence Twp 12",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "Patricia Beretta",
+          "source_url": "https://www.mercercounty.org/home/showpublisheddocument/29979/639283496624070000",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Lawrence Twp 13",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "Evelyn Goldring",
+          "source_url": "https://www.mercercounty.org/home/showpublisheddocument/29979/639283496624070000",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "Thomas Bach",
+          "source_url": "https://www.mercercounty.org/home/showpublisheddocument/29979/639283496624070000",
+          "source_checked_at": "2026-11-28"
+        }
+      ]
+    },
+    {
+      "name": "Lawrence Twp 14",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "Diana Gerace",
+          "source_url": "https://www.mercercounty.org/home/showpublisheddocument/29979/639283496624070000",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Lawrence Twp 15",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Lawrence Twp 16",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "Shazia Shah",
+          "source_url": "https://www.mercercounty.org/home/showpublisheddocument/29979/639283496624070000",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Lawrence Twp 17",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "Dolores Davis",
+          "source_url": "https://www.mercercounty.org/home/showpublisheddocument/29979/639283496624070000",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Lawrence Twp 18",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "Ira L. Marks",
+          "source_url": "https://www.mercercounty.org/home/showpublisheddocument/29979/639283496624070000",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "David Woody",
+          "source_url": "https://www.mercercounty.org/home/showpublisheddocument/29979/639283496624070000",
+          "source_checked_at": "2026-11-28"
+        }
+      ]
+    },
+    {
+      "name": "Lawrence Twp 19",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Lawrence Twp 20",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Pennington Boro 1",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "Sylvia Kocses",
+          "source_url": "https://www.mercercounty.org/home/showpublisheddocument/29979/639283496624070000",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Pennington Boro 2",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "Mark Duffy",
+          "source_url": "https://www.mercercounty.org/home/showpublisheddocument/29979/639283496624070000",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "Jennifer Duffy",
+          "source_url": "https://www.mercercounty.org/home/showpublisheddocument/29979/639283496624070000",
+          "source_checked_at": "2026-11-28"
+        }
+      ]
+    },
+    {
+      "name": "Pennington Boro 3",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Princeton 1",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "Christine O'Shaughnessy",
+          "source_url": "https://www.mercercounty.org/home/showpublisheddocument/29979/639283496624070000",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "Wei Sun",
+          "source_url": "https://www.mercercounty.org/home/showpublisheddocument/29979/639283496624070000",
+          "source_checked_at": "2026-11-28"
+        }
+      ]
+    },
+    {
+      "name": "Princeton 2",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "Bret Jacknow",
+          "source_url": "https://www.mercercounty.org/home/showpublisheddocument/29979/639283496624070000",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "Cynthia Larsen",
+          "source_url": "https://www.mercercounty.org/home/showpublisheddocument/29979/639283496624070000",
+          "source_checked_at": "2026-11-28"
+        }
+      ]
+    },
+    {
+      "name": "Princeton 3",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "Lishian Lisa Wu",
+          "source_url": "https://www.mercercounty.org/home/showpublisheddocument/29979/639283496624070000",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Princeton 4",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Princeton 5",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "Susan D. Carril",
+          "source_url": "https://www.mercercounty.org/home/showpublisheddocument/29979/639283496624070000",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Princeton 6",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Princeton 7",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Princeton 8",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Princeton 9",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "Mary M. Vasselli",
+          "source_url": "https://www.mercercounty.org/home/showpublisheddocument/29979/639283496624070000",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Princeton 10",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Princeton 11",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "Nicholas Giannatasio",
+          "source_url": "https://www.mercercounty.org/home/showpublisheddocument/29979/639283496624070000",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Princeton 12",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Princeton 13",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "Adam Scheer",
+          "source_url": "https://www.mercercounty.org/home/showpublisheddocument/29979/639283496624070000",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Princeton 14",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "Anastasia Marty",
+          "source_url": "https://www.mercercounty.org/home/showpublisheddocument/29979/639283496624070000",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Princeton 15",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "Mary Robbins",
+          "source_url": "https://www.mercercounty.org/home/showpublisheddocument/29979/639283496624070000",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Princeton 16",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Princeton 17",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "Weiguang \"Grace\" Zhang",
+          "source_url": "https://www.mercercounty.org/home/showpublisheddocument/29979/639283496624070000",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "Cheng Xu",
+          "source_url": "https://www.mercercounty.org/home/showpublisheddocument/29979/639283496624070000",
+          "source_checked_at": "2026-11-28"
+        }
+      ]
+    },
+    {
+      "name": "Princeton 18",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "Martin Erhardt",
+          "source_url": "https://www.mercercounty.org/home/showpublisheddocument/29979/639283496624070000",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "Sahoko Okabayashi",
+          "source_url": "https://www.mercercounty.org/home/showpublisheddocument/29979/639283496624070000",
+          "source_checked_at": "2026-11-28"
+        }
+      ]
+    },
+    {
+      "name": "Princeton 19",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "Louise Lisansky",
+          "source_url": "https://www.mercercounty.org/home/showpublisheddocument/29979/639283496624070000",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Princeton 20",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "Junglien Chen",
+          "source_url": "https://www.mercercounty.org/home/showpublisheddocument/29979/639283496624070000",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Robbinsville Twp 1",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "Francis Colavita",
+          "source_url": "https://www.mercercounty.org/home/showpublisheddocument/29979/639283496624070000",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "Catherine Colavita",
+          "source_url": "https://www.mercercounty.org/home/showpublisheddocument/29979/639283496624070000",
+          "source_checked_at": "2026-11-28"
+        }
+      ]
+    },
+    {
+      "name": "Robbinsville Twp 2",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "Lisa Pacheco Werdal",
+          "source_url": "https://www.mercercounty.org/home/showpublisheddocument/29979/639283496624070000",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "Todd Werdal",
+          "source_url": "https://www.mercercounty.org/home/showpublisheddocument/29979/639283496624070000",
+          "source_checked_at": "2026-11-28"
+        }
+      ]
+    },
+    {
+      "name": "Robbinsville Twp 3",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "Christine Ciaccio",
+          "source_url": "https://www.mercercounty.org/home/showpublisheddocument/29979/639283496624070000",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "Margaret Mandreucci",
+          "source_url": "https://www.mercercounty.org/home/showpublisheddocument/29979/639283496624070000",
+          "source_checked_at": "2026-11-28"
+        }
+      ]
+    },
+    {
+      "name": "Robbinsville Twp 4",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "Alexander Zdan",
+          "source_url": "https://www.mercercounty.org/home/showpublisheddocument/29979/639283496624070000",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "Linda Martin",
+          "source_url": "https://www.mercercounty.org/home/showpublisheddocument/29979/639283496624070000",
+          "source_checked_at": "2026-11-28"
+        }
+      ]
+    },
+    {
+      "name": "Robbinsville Twp 5",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "Kenneth Martin",
+          "source_url": "https://www.mercercounty.org/home/showpublisheddocument/29979/639283496624070000",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Robbinsville Twp 6",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "Mike Todd",
+          "source_url": "https://www.mercercounty.org/home/showpublisheddocument/29979/639283496624070000",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Robbinsville Twp 7",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Robbinsville Twp 8",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Robbinsville Twp 9",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "Darryl Clements, Jr.",
+          "source_url": "https://www.mercercounty.org/home/showpublisheddocument/29979/639283496624070000",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "Danielle Spilatore",
+          "source_url": "https://www.mercercounty.org/home/showpublisheddocument/29979/639283496624070000",
+          "source_checked_at": "2026-11-28"
+        }
+      ]
+    },
+    {
+      "name": "Trenton North 1",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Trenton North 2",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Trenton North 3",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Trenton North 4",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Trenton North 5",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Trenton North 6",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Trenton North 7",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Trenton North 8",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Trenton North 9",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Trenton North 10",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Trenton North 11",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Trenton North 12",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Trenton South 1",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Trenton South 2",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Trenton South 3",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "Victor Palinczar",
+          "source_url": "https://www.mercercounty.org/home/showpublisheddocument/29979/639283496624070000",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Trenton South 4",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Trenton South 5",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Trenton South 6",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Trenton South 7",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Trenton South 8",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "Michel F. Hurtado",
+          "source_url": "https://www.mercercounty.org/home/showpublisheddocument/29979/639283496624070000",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "Rena M. Hurtado",
+          "source_url": "https://www.mercercounty.org/home/showpublisheddocument/29979/639283496624070000",
+          "source_checked_at": "2026-11-28"
+        }
+      ]
+    },
+    {
+      "name": "Trenton South 9",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Trenton East 1",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Trenton East 2",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Trenton East 3",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Trenton East 4",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Trenton East 5",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Trenton East 6",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Trenton East 7",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Trenton East 8",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "Anthony L. Giordano",
+          "source_url": "https://www.mercercounty.org/home/showpublisheddocument/29979/639283496624070000",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Trenton West 1",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Trenton West 2",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Trenton West 3",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "Barry Giordano",
+          "source_url": "https://www.mercercounty.org/home/showpublisheddocument/29979/639283496624070000",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "George Doughtery",
+          "source_url": "https://www.mercercounty.org/home/showpublisheddocument/29979/639283496624070000",
+          "source_checked_at": "2026-11-28"
+        }
+      ]
+    },
+    {
+      "name": "Trenton West 4",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "Peter Yull",
+          "source_url": "https://www.mercercounty.org/home/showpublisheddocument/29979/639283496624070000",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Trenton West 5",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Trenton West 6",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Trenton West 7",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Trenton West 8",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Trenton West 9",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Trenton West 10",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Trenton West 11",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Trenton West 12",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Trenton West 13",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Trenton West 14",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Trenton West 15",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Trenton West 16",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Trenton West 17",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "West Windsor 1",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "Robert Ulrich",
+          "source_url": "https://www.mercercounty.org/home/showpublisheddocument/29979/639283496624070000",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "West Windsor 2",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "West Windsor 3",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "Sandra S. Donovan",
+          "source_url": "https://www.mercercounty.org/home/showpublisheddocument/29979/639283496624070000",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "Alok Kumar Sharma",
+          "source_url": "https://www.mercercounty.org/home/showpublisheddocument/29979/639283496624070000",
+          "source_checked_at": "2026-11-28"
+        }
+      ]
+    },
+    {
+      "name": "West Windsor 4",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "West Windsor 5",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "Joseph Cirafici",
+          "source_url": "https://www.mercercounty.org/home/showpublisheddocument/29979/639283496624070000",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "West Windsor 6",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "West Windsor 7",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "West Windsor 8",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "West Windsor 9",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "Milind R. Kulkarni",
+          "source_url": "https://www.mercercounty.org/home/showpublisheddocument/29979/639283496624070000",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "James J. Lennon",
+          "source_url": "https://www.mercercounty.org/home/showpublisheddocument/29979/639283496624070000",
+          "source_checked_at": "2026-11-28"
+        }
+      ]
+    },
+    {
+      "name": "West Windsor 10",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "West Windsor 11",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "West Windsor 12",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "West Windsor 13",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "West Windsor 14",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "West Windsor 15",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "West Windsor 16",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "Sandra A. Gaul",
+          "source_url": "https://www.mercercounty.org/home/showpublisheddocument/29979/639283496624070000",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "Susan Gaul",
+          "source_url": "https://www.mercercounty.org/home/showpublisheddocument/29979/639283496624070000",
+          "source_checked_at": "2026-11-28"
+        }
+      ]
+    },
+    {
+      "name": "West Windsor 17",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "West Windsor 18",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "West Windsor 19",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "West Windsor 20",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "West Windsor 21",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "West Windsor 22",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    }
+  ],
+  "totals": {
+    "precincts": 249,
+    "seats": 498,
+    "filled": 227,
+    "empty": 0,
+    "empty_no_filer": 0,
+    "unknown": 271
+  },
+  "notes": "Mercer County Clerk workbook dated 2026-10-23 lists current Republican county committee members for 249 districts, including six West Windsor districts beyond the 2024 election inventory. Named rows are filled; blank rows do not establish a vacancy and remain unknown. Municipality chair rows are excluded from district seat counts. The 2024 primary results remain as historical election evidence; later appointments and changes are reflected only where the clerk roster names members. No addresses are stored.",
+  "coverage": "full",
+  "coverage_note": "The dated county clerk roster lists two positions in each of 249 districts. Only named entries are filled; blank rows remain unknown."
+}

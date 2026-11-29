@@ -1,0 +1,660 @@
+{
+  "county": "Clarion",
+  "checked_at": "2026-11-28",
+  "method": "election_results",
+  "election": "April 23, 2024 General Primary",
+  "as_of": "2024-05-14",
+  "seats_per_precinct": 2,
+  "sources": [
+    {
+      "url": "https://cms9files.revize.com/clarioncountypa/calendar_app/Document%20Center/Department/Election/Archived%20Election%20Results/2024%20Primary%20County%20Wide%20Election%20Results.pdf",
+      "title": "Clarion County Election Summary Report, Closed Primary, April 23, 2024 (5/14/2024)",
+      "type": "results",
+      "as_of": "2024-05-14",
+      "sha256": "a33148f9507ba4e9c554760c5f02e4f5171f42198512264be95833f9ba48d373"
+    },
+    {
+      "url": "https://cms9files.revize.com/clarioncountypa/calendar_app/Document%20Center/Department/Election/Archived%20Election%20Results/OFFICIAL%20ELECTION%20RESULTS%20COUNTYWIDE.pdf",
+      "title": "Clarion County Election Summary Report, Closed Primary, May 19, 2026 (no Republican county committee contests on the ballot)",
+      "type": "results",
+      "as_of": "2026-06-08"
+    },
+    {
+      "url": "https://www.co.clarion.pa.us/government/departments/elections__voter_registration/archived_election_results.php",
+      "title": "Clarion County archived election results page",
+      "type": "results",
+      "as_of": "2026-11-24"
+    }
+  ],
+  "precincts": [
+    {
+      "name": "Ashland Twp",
+      "map_id": "420310010",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Beaver Twp",
+      "map_id": "420310020",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Brady Twp",
+      "map_id": "420310030",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "empty"
+        },
+        {
+          "seat": "Member",
+          "status": "empty"
+        }
+      ]
+    },
+    {
+      "name": "Callensburg Boro",
+      "map_id": "420310040",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Clarion Boro First",
+      "map_id": "420310070",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Clarion Boro Second",
+      "map_id": "420310080",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Clarion Boro Third",
+      "map_id": "420310090",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "John R Stroup",
+          "source_url": "https://cms9files.revize.com/clarioncountypa/calendar_app/Document%20Center/Department/Election/Archived%20Election%20Results/2024%20Primary%20County%20Wide%20Election%20Results.pdf",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "Starla Purinton",
+          "source_url": "https://cms9files.revize.com/clarioncountypa/calendar_app/Document%20Center/Department/Election/Archived%20Election%20Results/2024%20Primary%20County%20Wide%20Election%20Results.pdf",
+          "source_checked_at": "2026-11-28"
+        }
+      ]
+    },
+    {
+      "name": "Clarion Twp First",
+      "map_id": "420310050",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "Josh Bashline",
+          "source_url": "https://cms9files.revize.com/clarioncountypa/calendar_app/Document%20Center/Department/Election/Archived%20Election%20Results/2024%20Primary%20County%20Wide%20Election%20Results.pdf",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "Leonard Bashline",
+          "source_url": "https://cms9files.revize.com/clarioncountypa/calendar_app/Document%20Center/Department/Election/Archived%20Election%20Results/2024%20Primary%20County%20Wide%20Election%20Results.pdf",
+          "source_checked_at": "2026-11-28"
+        }
+      ]
+    },
+    {
+      "name": "Clarion Twp Second",
+      "map_id": "420310060",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "Mary Ann Stewart",
+          "source_url": "https://cms9files.revize.com/clarioncountypa/calendar_app/Document%20Center/Department/Election/Archived%20Election%20Results/2024%20Primary%20County%20Wide%20Election%20Results.pdf",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "Gary Sproul",
+          "source_url": "https://cms9files.revize.com/clarioncountypa/calendar_app/Document%20Center/Department/Election/Archived%20Election%20Results/2024%20Primary%20County%20Wide%20Election%20Results.pdf",
+          "source_checked_at": "2026-11-28"
+        }
+      ]
+    },
+    {
+      "name": "East Brady Boro",
+      "map_id": "420310110",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Elk Twp",
+      "map_id": "420310130",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "Jill Over",
+          "source_url": "https://cms9files.revize.com/clarioncountypa/calendar_app/Document%20Center/Department/Election/Archived%20Election%20Results/2024%20Primary%20County%20Wide%20Election%20Results.pdf",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Foxburg Boro",
+      "map_id": "420310170",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Farmington Twp North",
+      "map_id": "420310152",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Farmington Twp Central",
+      "map_id": "420310140",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Hawthorn Boro",
+      "map_id": "420310180",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Highland Twp",
+      "map_id": "420310190",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "Susan G Patton",
+          "source_url": "https://cms9files.revize.com/clarioncountypa/calendar_app/Document%20Center/Department/Election/Archived%20Election%20Results/2024%20Primary%20County%20Wide%20Election%20Results.pdf",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Member",
+          "status": "empty"
+        }
+      ]
+    },
+    {
+      "name": "Knox Boro",
+      "map_id": "420310210",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Knox Twp",
+      "map_id": "420310200",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Licking Twp",
+      "map_id": "420310220",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Limestone Twp",
+      "map_id": "420310230",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "Cherie A Gabreski",
+          "source_url": "https://cms9files.revize.com/clarioncountypa/calendar_app/Document%20Center/Department/Election/Archived%20Election%20Results/2024%20Primary%20County%20Wide%20Election%20Results.pdf",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "Gwen Pfaff-Wills",
+          "source_url": "https://cms9files.revize.com/clarioncountypa/calendar_app/Document%20Center/Department/Election/Archived%20Election%20Results/2024%20Primary%20County%20Wide%20Election%20Results.pdf",
+          "source_checked_at": "2026-11-28"
+        }
+      ]
+    },
+    {
+      "name": "Madison Twp",
+      "map_id": "420310250",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "Thomas L Aaron",
+          "source_url": "https://cms9files.revize.com/clarioncountypa/calendar_app/Document%20Center/Department/Election/Archived%20Election%20Results/2024%20Primary%20County%20Wide%20Election%20Results.pdf",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Millcreek Twp",
+      "map_id": "420310270",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Monroe Twp",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "New Bethlehem Boro",
+      "map_id": "420310290",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "Colin Sheffer",
+          "source_url": "https://cms9files.revize.com/clarioncountypa/calendar_app/Document%20Center/Department/Election/Archived%20Election%20Results/2024%20Primary%20County%20Wide%20Election%20Results.pdf",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Paint Twp",
+      "map_id": "420310310",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "Arlene Crist",
+          "source_url": "https://cms9files.revize.com/clarioncountypa/calendar_app/Document%20Center/Department/Election/Archived%20Election%20Results/2024%20Primary%20County%20Wide%20Election%20Results.pdf",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "Rick Rathfon",
+          "source_url": "https://cms9files.revize.com/clarioncountypa/calendar_app/Document%20Center/Department/Election/Archived%20Election%20Results/2024%20Primary%20County%20Wide%20Election%20Results.pdf",
+          "source_checked_at": "2026-11-28"
+        }
+      ]
+    },
+    {
+      "name": "Perry Twp",
+      "map_id": "420310320",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Piney Twp",
+      "map_id": "420310340",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "empty"
+        },
+        {
+          "seat": "Member",
+          "status": "empty"
+        }
+      ]
+    },
+    {
+      "name": "Porter Twp East",
+      "map_id": "420310350",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "Robert Leroy Tabler",
+          "source_url": "https://cms9files.revize.com/clarioncountypa/calendar_app/Document%20Center/Department/Election/Archived%20Election%20Results/2024%20Primary%20County%20Wide%20Election%20Results.pdf",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Porter Twp West",
+      "map_id": "420310370",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Redbank Twp East",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Redbank Twp West",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Richland Twp",
+      "map_id": "420310400",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Rimersburg Boro",
+      "map_id": "420310410",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "Greg Mortimer",
+          "source_url": "https://cms9files.revize.com/clarioncountypa/calendar_app/Document%20Center/Department/Election/Archived%20Election%20Results/2024%20Primary%20County%20Wide%20Election%20Results.pdf",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "Janet Lorraine Barr",
+          "source_url": "https://cms9files.revize.com/clarioncountypa/calendar_app/Document%20Center/Department/Election/Archived%20Election%20Results/2024%20Primary%20County%20Wide%20Election%20Results.pdf",
+          "source_checked_at": "2026-11-28"
+        }
+      ]
+    },
+    {
+      "name": "Salem Twp",
+      "map_id": "420310430",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "Cindy Curran",
+          "source_url": "https://cms9files.revize.com/clarioncountypa/calendar_app/Document%20Center/Department/Election/Archived%20Election%20Results/2024%20Primary%20County%20Wide%20Election%20Results.pdf",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Shippenville Boro",
+      "map_id": "420310440",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Sligo Boro",
+      "map_id": "420310450",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "St. Petersburg Boro",
+      "map_id": "420310460",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Strattanville Boro",
+      "map_id": "420310470",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "Carol Ann Miller",
+          "source_url": "https://cms9files.revize.com/clarioncountypa/calendar_app/Document%20Center/Department/Election/Archived%20Election%20Results/2024%20Primary%20County%20Wide%20Election%20Results.pdf",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "Rich McNaughton",
+          "source_url": "https://cms9files.revize.com/clarioncountypa/calendar_app/Document%20Center/Department/Election/Archived%20Election%20Results/2024%20Primary%20County%20Wide%20Election%20Results.pdf",
+          "source_checked_at": "2026-11-28"
+        }
+      ]
+    },
+    {
+      "name": "Toby Twp",
+      "map_id": "420310480",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "Daniel P George",
+          "source_url": "https://cms9files.revize.com/clarioncountypa/calendar_app/Document%20Center/Department/Election/Archived%20Election%20Results/2024%20Primary%20County%20Wide%20Election%20Results.pdf",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Washington Twp",
+      "map_id": "420310500",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    }
+  ],
+  "totals": {
+    "precincts": 40,
+    "seats": 80,
+    "filled": 21,
+    "empty": 5,
+    "empty_no_filer": 0,
+    "unknown": 54
+  },
+  "notes": "Clarion Republican county committee members were last on the ballot in the April 23, 2024 primary as 'Republican County Committee <precinct>', vote for 2 per precinct; the May 19, 2026 primary report has Democratic county committee contests but no Republican ones. A seat is 'filled' when a printed ballot candidate received votes, 'empty' when no candidate ran and zero write-in votes were cast, and 'unknown' when write-in votes were cast; this includes seats where the report names a write-in recipient, because it does not show whether that person qualified or accepted. The 2024 report lists 40 precincts, matching the map's county file. Appointments or vacancies since 2024 are not reflected. Printed ballot winners are named from the SHA-pinned official results. Unresolved write-ins and later membership changes remain unknown."
+}

@@ -1,0 +1,121 @@
+{
+  "county": "Washington County",
+  "checked_at": "2026-11-28",
+  "method": "seat_allocation",
+  "election": null,
+  "as_of": "2026-11-28",
+  "sources": [
+    {
+      "url": "https://washingtoncountyrepublicancommittee.com/wcrcbylaws.pdf",
+      "title": "Washington County Republican Committee bylaws, amended August 14, 2025, Article III",
+      "type": "rules",
+      "as_of": "2025-08-14"
+    },
+    {
+      "url": "https://washingtoncountyrepublicancommittee.com/",
+      "title": "Official Washington County Republican Committee website linking the governing bylaws",
+      "type": "directory",
+      "as_of": "2026-11-28"
+    },
+    {
+      "url": "https://legislature.maine.gov/statutes/21-A/title21-Asec311.html",
+      "title": "Maine municipal caucus timing and notice statute",
+      "type": "rules",
+      "as_of": "2026-11-28"
+    },
+    {
+      "url": "https://washingtoncountyrepublicancommittee.com/bylaws.html",
+      "title": "Washington County Republican Committee bylaws amended August 14, 2025, Articles III, IV, and VI",
+      "type": "rules",
+      "as_of": "2026-11-28",
+      "sha256": "32ac1caa4fe1d98805857aa84eb57a13ead9c125080a7b7109c5cc57e250bbd5"
+    },
+    {
+      "url": "https://mainegop.com/party-resources-washington-county/",
+      "title": "Maine GOP Washington County officer page; publication date not stated",
+      "type": "roster",
+      "as_of": "2026-11-28",
+      "sha256": "12b728172d75113ca4bae8e212ca6577399aa9730be35d43a05827770fcf8c97"
+    }
+  ],
+  "precincts": [
+    {
+      "name": "County executive committee roles",
+      "seats": [
+        {
+          "seat": "Chair",
+          "status": "filled",
+          "source_url": "https://mainegop.com/party-resources-washington-county/",
+          "source_checked_at": "2026-11-28",
+          "holder": "David Whitney"
+        },
+        {
+          "seat": "Vice Chair",
+          "status": "filled",
+          "source_url": "https://mainegop.com/party-resources-washington-county/",
+          "source_checked_at": "2026-11-28",
+          "holder": "Shane Curtis"
+        },
+        {
+          "seat": "Secretary",
+          "status": "filled",
+          "source_url": "https://mainegop.com/party-resources-washington-county/",
+          "source_checked_at": "2026-11-28",
+          "holder": "Mary Roukas"
+        },
+        {
+          "seat": "Treasurer",
+          "status": "filled",
+          "source_url": "https://mainegop.com/party-resources-washington-county/",
+          "source_checked_at": "2026-11-28",
+          "holder": "Dave Burns"
+        },
+        {
+          "seat": "State Committeeman",
+          "status": "unknown"
+        },
+        {
+          "seat": "State Committeewoman",
+          "status": "unknown"
+        }
+      ]
+    }
+  ],
+  "totals": {
+    "precincts": 1,
+    "seats": 6,
+    "filled": 4,
+    "empty": 0,
+    "empty_no_filer": 0,
+    "unknown": 2
+  },
+  "coverage": "partial",
+  "coverage_note": "The county bylaws establish six executive roles; the state GOP page names four county officers, checked November 28, 2026. State committee representatives, municipal delegates, full capacity, and current vacancies remain unverified.",
+  "notes": "The six executive roles are authorized by Articles IV and VI of the county bylaws. No undated name, absence, or presumed vacancy is counted as filled or empty. The 2026 page was checked November 28, 2026. The current Maine GOP county resource page names the four officers authorized in the county bylaws. Its undated listing does not identify the two state committee representatives or county delegates.",
+  "verified_leadership": [
+    {
+      "role": "Chair",
+      "name": "David Whitney",
+      "source_url": "https://mainegop.com/party-resources-washington-county/",
+      "checked_at": "2026-11-28"
+    },
+    {
+      "role": "Vice Chair",
+      "name": "Shane Curtis",
+      "source_url": "https://mainegop.com/party-resources-washington-county/",
+      "checked_at": "2026-11-28"
+    },
+    {
+      "role": "Secretary",
+      "name": "Mary Roukas",
+      "source_url": "https://mainegop.com/party-resources-washington-county/",
+      "checked_at": "2026-11-28"
+    },
+    {
+      "role": "Treasurer",
+      "name": "Dave Burns",
+      "source_url": "https://mainegop.com/party-resources-washington-county/",
+      "checked_at": "2026-11-28"
+    }
+  ]
+}

@@ -1,0 +1,112 @@
+{
+ "county": "Fentress County",
+ "checked_at": "2026-11-28",
+ "method": "roster",
+ "election": "2025-2027 county party officer term",
+ "as_of": "2026-11-28",
+ "sources": [
+  {
+   "url": "https://fentressrepublicans.org/fcrp-officers",
+   "title": "Fentress County Republican Party 2025-2027 Executive Officers roster",
+   "type": "roster",
+   "as_of": "2026-11-28",
+   "sha256": "001bec55f46ecd3cb9c0aff39447fbf4fcb3516772145f7ec604cf81aff47458"
+  },
+  {
+   "url": "https://tngop.org/tngop-bylaws-",
+   "title": "Tennessee Republican Party bylaws, amended August 8, 2026, Article VIII",
+   "type": "rules",
+   "as_of": "2026-11-28"
+  },
+  {
+   "url": "https://img1.wsimg.com/blobby/go/8e2de5f6-16b5-40f3-9b8e-ef4eb647f141/Draft%20Bylaws%20PDF.pdf",
+   "title": "Fentress County party PDF explicitly labelled draft, updated 2025; not treated as adopted allocation",
+   "type": "source_directory",
+   "as_of": "2026-11-28"
+  },
+  {
+   "url": "https://tngop.org/state-executive-committee",
+   "title": "Tennessee Republican Party current State Executive Committee roster: Ronald Berry and Ann Ayers-Colvin, District 12; checked November 28, 2026",
+   "type": "roster",
+   "as_of": "2026-11-28"
+  },
+  {
+   "url": "https://wapp.capitol.tn.gov/apps/LegislatorInfo/Member?district=S12",
+   "title": "Tennessee General Assembly current Senate District 12 county list includes all of Fentress County; checked November 28, 2026",
+   "type": "district_allocation",
+   "as_of": "2026-11-28"
+  }
+ ],
+ "precincts": [
+  {
+   "name": "Listed 2025-2027 executive officers",
+   "seats": [
+    {
+     "seat": "Chair",
+     "status": "filled",
+     "holder": "Ernie Ball",
+     "source_url": "https://fentressrepublicans.org/fcrp-officers",
+     "source_checked_at": "2026-11-28"
+    },
+    {
+     "seat": "Vice Chair",
+     "status": "filled",
+     "holder": "Mary Gail",
+     "source_url": "https://fentressrepublicans.org/fcrp-officers",
+     "source_checked_at": "2026-11-28"
+    },
+    {
+     "seat": "Secretary",
+     "status": "filled",
+     "holder": "David Melcher",
+     "source_url": "https://fentressrepublicans.org/fcrp-officers",
+     "source_checked_at": "2026-11-28"
+    },
+    {
+     "seat": "Treasurer",
+     "status": "filled",
+     "holder": "Troy Hardy",
+     "source_url": "https://fentressrepublicans.org/fcrp-officers",
+     "source_checked_at": "2026-11-28"
+    },
+    {
+     "seat": "Vice Treasurer",
+     "status": "filled",
+     "holder": "Ann Gray",
+     "source_url": "https://fentressrepublicans.org/fcrp-officers",
+     "source_checked_at": "2026-11-28"
+    }
+   ]
+  },
+  {
+   "name": "State Executive Committee representatives for District 12",
+   "seats": [
+    {
+     "seat": "State Executive Committee member 1",
+     "status": "filled",
+     "holder": "Ronald Berry",
+     "source_url": "https://tngop.org/state-executive-committee",
+     "source_checked_at": "2026-11-28"
+    },
+    {
+     "seat": "State Executive Committee member 2",
+     "status": "filled",
+     "holder": "Ann Ayers-Colvin",
+     "source_url": "https://tngop.org/state-executive-committee",
+     "source_checked_at": "2026-11-28"
+    }
+   ]
+  }
+ ],
+ "totals": {
+  "precincts": 2,
+  "seats": 7,
+  "filled": 7,
+  "empty": 0,
+  "empty_no_filer": 0,
+  "unknown": 0
+ },
+ "coverage": "partial",
+ "coverage_note": "The party's 2025-2027 officer page names five current county officers, but omits SEC members, auxiliary representatives, immediate past chair, and any other adopted county-bylaw seats. A 2025 county bylaw PDF is explicitly labelled draft, so full capacity and vacancies are unverified. The state GOP roster also names two District 12 SEC representatives, and the General Assembly lists Fentress County only in that district; the complete CEC capacity remains unverified.",
+ "notes": "The page includes a biography discussing a 2026 school-board campaign, supporting that this is a post-election roster. It names five distinct officers. These are party roles, not paid public offices. No claim is made about unlisted CEC positions. Tennessee GOP bylaws Article VIII Section 3 include SEC members representing a county in its CEC. The General Assembly lists Fentress County only in Senate District 12; the state GOP roster, checked November 28, 2026, names Ronald Berry and Ann Ayers-Colvin for that district. These are not assigned to local officer or precinct seats. No additional occupant or vacancy is inferred. The 33-district county mapping is checked by war_map/tools/verify-tennessee-sec-county-mapping.py."
+}

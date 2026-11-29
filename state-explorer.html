@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Find state lawmakers, see available legislative records, and follow their public accounts on X.">
+  <title>State Legislator Explorer | Young Patriots of Pennsylvania</title>
+  <link rel="icon" href="assets/favicon-32.png">
+  <link rel="stylesheet" href="theme.css">
+  <link rel="stylesheet" href="legislators-us.css">
+  <link rel="stylesheet" href="state-explorer.css">
+  <script src="state-explorer.js" defer></script>
+</head>
+<body class="us-atlas state-explorer">
+  <a class="skip-link" href="#main">Skip to main content</a>
+  <header class="us-header">
+    <div class="us-wrap">
+      <a class="us-brand" href="index.html"><img src="assets/pa-badge.png" width="43" height="43" alt="">Young Patriots of Pennsylvania</a>
+      <nav aria-label="Main navigation"><a href="legislators-us.html" id="atlas-link">U.S. Legislature Atlas</a><a href="legislators.html">PA Legislator Explorer</a></nav>
+    </div>
+  </header>
+  <main id="main">
+    <div class="us-intro">
+      <p class="us-kicker">U.S. Legislature Atlas</p>
+      <h1 id="state-name">State Legislator Explorer</h1>
+      <p id="state-summary" role="status">Loading state coverage…</p>
+      <div class="state-actions">
+        <a href="#x-activity">X activity</a>
+        <a href="#directory">Find a lawmaker</a>
+        <a href="#bills">Bills to watch</a>
+        <a href="#votes">Voting records</a>
+      </div>
+    </div>
+    <section id="x-activity" aria-labelledby="activity-title">
+      <h2 id="activity-title">Who is posting on X?</h2>
+      <p id="activity-method">Loading X coverage…</p>
+      <div class="state-controls" id="x-controls">
+        <label>Search accounts <input type="search" id="x-search" placeholder="Name or @handle"></label>
+        <label>Chamber <select id="x-chamber"></select></label>
+      </div>
+      <p id="x-count" role="status"></p>
+      <div class="state-table" id="x-table-wrap" role="region" aria-label="X accounts and activity" tabindex="0" hidden>
+        <table>
+          <thead><tr><th scope="col">Rank</th><th scope="col">X profile</th><th scope="col">District</th><th scope="col">Party</th><th scope="col">Posts</th><th scope="col">Latest observed</th></tr></thead>
+          <tbody id="x-rows"></tbody>
+        </table>
+      </div>
+      <button class="state-more" id="x-more" type="button" hidden>Show 30 more accounts</button>
+    </section>
+    <section id="directory" aria-labelledby="directory-title">
+      <h2 id="directory-title">Find a lawmaker</h2>
+      <div class="state-controls">
+        <label>Search lawmakers <input type="search" id="member-search" placeholder="Name or district"></label>
+        <label>Chamber <select id="member-chamber"></select></label>
+      </div>
+      <p id="member-count" role="status"></p>
+      <div class="state-table" role="region" aria-label="Lawmaker directory" tabindex="0">
+        <table>
+          <thead><tr><th scope="col">Lawmaker</th><th scope="col">District</th><th scope="col">Party</th><th scope="col">Source and follow links</th></tr></thead>
+          <tbody id="member-rows"></tbody>
+        </table>
+      </div>
+      <button class="state-more" id="member-more" type="button" hidden>Show 30 more lawmakers</button>
+    </section>
+    <section id="bills" aria-labelledby="bills-title">
+      <h2 id="bills-title">Bills to watch</h2>
+      <div id="bill-records"></div>
+    </section>
+    <section id="votes" aria-labelledby="votes-title">
+      <h2 id="votes-title">Voting records</h2>
+      <div id="vote-records"></div>
+    </section>
+    <section aria-labelledby="source-title">
+      <h2 id="source-title">Sources and coverage</h2>
+      <p id="roster-source"></p>
+      <div id="official-sources"></div>
+    </section>
+    <noscript><p>Enable JavaScript to browse the state data, or return to the <a href="legislators-us.html">U.S. Legislature Atlas</a>.</p></noscript>
+  </main>
+  <footer class="us-footer"><div class="us-wrap"><a href="index.html">Young Patriots of Pennsylvania</a><span>Public legislative records and official sources</span></div></footer>
+</body>
+</html>

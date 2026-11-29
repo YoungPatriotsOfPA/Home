@@ -1,0 +1,2766 @@
+{
+  "county": "Lackawanna",
+  "checked_at": "2026-11-28",
+  "method": "election_results",
+  "election": "May 19, 2026 General Primary",
+  "as_of": "2026-06-08",
+  "seats_per_precinct": 2,
+  "sources": [
+    {
+      "url": "https://www.lackawannacounty.org/Document_center/Department/Elections/P26.SUM.Certified.pdf",
+      "title": "Lackawanna County Summary Results Report, General Primary May 19, 2026, CERTIFIED RESULTS (report dated 06/08/2026)",
+      "type": "results",
+      "as_of": "2026-06-08"
+    },
+    {
+      "url": "https://www.lackawannacounty.org/government/departments/elections/certified_election_results.php",
+      "title": "Lackawanna County Elections: Certified Election Results",
+      "type": "results",
+      "as_of": "2026-11-24"
+    },
+    {
+      "url": "https://www.lackawannacounty.org/Document_center/Department/Elections/P26.SUM.Certified.pdf",
+      "title": "Official results export, used for holder names (results.pdf)",
+      "type": "results",
+      "as_of": "2026-06-08",
+      "sha256": "f46b67bf2e4da11256ccdf7b679830db54282b5f80ed408a61643c0f927118e2"
+    },
+    {
+      "url": "https://www.lackawannacounty.org/Document_center/Department/Elections/WI.6.8.2026.pdf",
+      "title": "Lackawanna County certified 2026 Primary Write-in Names Report, June 8, 2026; 128 positive-vote Republican district committee rows explicitly marked WINNER",
+      "type": "results",
+      "as_of": "2026-06-08",
+      "sha256": "e77d8df0c8bbda9ddab5856091da026a5864aa89df97343a400a68121eba1ffc"
+    }
+  ],
+  "precincts": [
+    {
+      "name": "Waverly Township W-00 P-00",
+      "map_id": "420690010",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "filled",
+          "holder": "Amber Puttcamp",
+          "source_url": "https://www.lackawannacounty.org/Document_center/Department/Elections/WI.6.8.2026.pdf",
+          "source_checked_at": "2026-11-28"
+        }
+      ]
+    },
+    {
+      "name": "Archbald W-01 P-01",
+      "map_id": "420690022",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "filled",
+          "holder": "Joseph J. Sabia, Jr",
+          "source_url": "https://www.lackawannacounty.org/Document_center/Department/Elections/WI.6.8.2026.pdf",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "filled",
+          "holder": "Traci Sabia",
+          "source_url": "https://www.lackawannacounty.org/Document_center/Department/Elections/WI.6.8.2026.pdf",
+          "source_checked_at": "2026-11-28"
+        }
+      ]
+    },
+    {
+      "name": "Archbald W-01 P-02",
+      "map_id": "420690030",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "filled",
+          "holder": "Alex Cameron",
+          "source_url": "https://www.lackawannacounty.org/Document_center/Department/Elections/WI.6.8.2026.pdf",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "filled",
+          "holder": "Diane Altier",
+          "source_url": "https://www.lackawannacounty.org/Document_center/Department/Elections/WI.6.8.2026.pdf",
+          "source_checked_at": "2026-11-28"
+        }
+      ]
+    },
+    {
+      "name": "Archbald W-02 P-01",
+      "map_id": "420690055",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Archbald W-03 P-00",
+      "map_id": "420690070",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "filled",
+          "holder": "David Meholic",
+          "source_url": "https://www.lackawannacounty.org/Document_center/Department/Elections/WI.6.8.2026.pdf",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Archbald W-04 P-01",
+      "map_id": "420690080",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "filled",
+          "holder": "Patrick Sweeney",
+          "source_url": "https://www.lackawannacounty.org/Document_center/Department/Elections/WI.6.8.2026.pdf",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "filled",
+          "holder": "Leann Rounds",
+          "source_url": "https://www.lackawannacounty.org/Document_center/Department/Elections/WI.6.8.2026.pdf",
+          "source_checked_at": "2026-11-28"
+        }
+      ]
+    },
+    {
+      "name": "Archbald W-04 P-02",
+      "map_id": "420690090",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "empty"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "empty"
+        }
+      ]
+    },
+    {
+      "name": "Benton Township W-00 P-00",
+      "map_id": "420690100",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "filled",
+          "holder": "Joseph Rappenglueck",
+          "source_url": "https://www.lackawannacounty.org/Document_center/Department/Elections/WI.6.8.2026.pdf",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "filled",
+          "holder": "LINDA BONCZKIEWICZ"
+        }
+      ]
+    },
+    {
+      "name": "Blakely W-01 P-01",
+      "map_id": "420690115",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "empty"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "filled",
+          "holder": "Samantha Rinaldi",
+          "source_url": "https://www.lackawannacounty.org/Document_center/Department/Elections/WI.6.8.2026.pdf",
+          "source_checked_at": "2026-11-28"
+        }
+      ]
+    },
+    {
+      "name": "Blakely W-02 P-01",
+      "map_id": "420690135",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "filled",
+          "holder": "RICHARD EVANS"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Blakely W-03 P-01",
+      "map_id": "420690150",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Blakely W-03 P-02",
+      "map_id": "420690160",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "filled",
+          "holder": "CHET MERLI"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "filled",
+          "holder": "Teresa Taramelli",
+          "source_url": "https://www.lackawannacounty.org/Document_center/Department/Elections/WI.6.8.2026.pdf",
+          "source_checked_at": "2026-11-28"
+        }
+      ]
+    },
+    {
+      "name": "Carbondale W-01 P-01",
+      "map_id": "420690175",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "filled",
+          "holder": "JAMES F QUINN"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "filled",
+          "holder": "Michelle Poyer",
+          "source_url": "https://www.lackawannacounty.org/Document_center/Department/Elections/WI.6.8.2026.pdf",
+          "source_checked_at": "2026-11-28"
+        }
+      ]
+    },
+    {
+      "name": "Carbondale W-01 P-02",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Carbondale W-03 P-01",
+      "map_id": "420690230",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Carbondale W-03 P-02",
+      "map_id": "420690240",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "filled",
+          "holder": "Joseph Martines",
+          "source_url": "https://www.lackawannacounty.org/Document_center/Department/Elections/WI.6.8.2026.pdf",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "filled",
+          "holder": "Tara Falls",
+          "source_url": "https://www.lackawannacounty.org/Document_center/Department/Elections/WI.6.8.2026.pdf",
+          "source_checked_at": "2026-11-28"
+        }
+      ]
+    },
+    {
+      "name": "Carbondale W-03 P-03",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "filled",
+          "holder": "Troy J. Smith",
+          "source_url": "https://www.lackawannacounty.org/Document_center/Department/Elections/WI.6.8.2026.pdf",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Carbondale W-04 P-01",
+      "map_id": "420690275",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "filled",
+          "holder": "Edward Sweet",
+          "source_url": "https://www.lackawannacounty.org/Document_center/Department/Elections/WI.6.8.2026.pdf",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "filled",
+          "holder": "Sharon Gebert",
+          "source_url": "https://www.lackawannacounty.org/Document_center/Department/Elections/WI.6.8.2026.pdf",
+          "source_checked_at": "2026-11-28"
+        }
+      ]
+    },
+    {
+      "name": "Carbondale W-05 P-01",
+      "map_id": "420690305",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "empty"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "filled",
+          "holder": "Delana Forsyth",
+          "source_url": "https://www.lackawannacounty.org/Document_center/Department/Elections/WI.6.8.2026.pdf",
+          "source_checked_at": "2026-11-28"
+        }
+      ]
+    },
+    {
+      "name": "Carbondale W-05 P-02",
+      "map_id": "420690315",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "empty"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Carbondale W-06 P-01",
+      "map_id": "420690340",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "empty"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "empty"
+        }
+      ]
+    },
+    {
+      "name": "Carbondale W-06 P-02",
+      "map_id": "420690355",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "filled",
+          "holder": "John Bradley",
+          "source_url": "https://www.lackawannacounty.org/Document_center/Department/Elections/WI.6.8.2026.pdf",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Carbondale Twp. W-00 P-NE",
+      "map_id": "420690370",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Carbondale Twp. W-00 P-NW",
+      "map_id": "420690380",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "empty"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "empty"
+        }
+      ]
+    },
+    {
+      "name": "Carbondale Twp. W-00 P-SO",
+      "map_id": "420690390",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "filled",
+          "holder": "Lori Tolerico",
+          "source_url": "https://www.lackawannacounty.org/Document_center/Department/Elections/WI.6.8.2026.pdf",
+          "source_checked_at": "2026-11-28"
+        }
+      ]
+    },
+    {
+      "name": "Clarks Green W-00 P-00",
+      "map_id": "420690400",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "filled",
+          "holder": "Chris Michaels",
+          "source_url": "https://www.lackawannacounty.org/Document_center/Department/Elections/WI.6.8.2026.pdf",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Clarks Summit W-00 P-01",
+      "map_id": "420690410",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Clarks Summit W-00 P-02",
+      "map_id": "420690420",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "filled",
+          "holder": "Patrick Williams",
+          "source_url": "https://www.lackawannacounty.org/Document_center/Department/Elections/WI.6.8.2026.pdf",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Clarks Summit W-00 P-03",
+      "map_id": "420690430",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "filled",
+          "holder": "STEPHEN GUZA"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "filled",
+          "holder": "Stephanie Tolerico",
+          "source_url": "https://www.lackawannacounty.org/Document_center/Department/Elections/WI.6.8.2026.pdf",
+          "source_checked_at": "2026-11-28"
+        }
+      ]
+    },
+    {
+      "name": "Clarks Summit W-00 P-04",
+      "map_id": "420690440",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "filled",
+          "holder": "ROBERT P SHEILS III"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "filled",
+          "holder": "MARY DENSEVICH SHEILS"
+        }
+      ]
+    },
+    {
+      "name": "Clifton Township W-00 P-00",
+      "map_id": "420690450",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "filled",
+          "holder": "James Tiger",
+          "source_url": "https://www.lackawannacounty.org/Document_center/Department/Elections/WI.6.8.2026.pdf",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "filled",
+          "holder": "Janet DeSipio",
+          "source_url": "https://www.lackawannacounty.org/Document_center/Department/Elections/WI.6.8.2026.pdf",
+          "source_checked_at": "2026-11-28"
+        }
+      ]
+    },
+    {
+      "name": "Covington Township W-00 P-00",
+      "map_id": "420690460",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "filled",
+          "holder": "Bruce Balish",
+          "source_url": "https://www.lackawannacounty.org/Document_center/Department/Elections/WI.6.8.2026.pdf",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "filled",
+          "holder": "Michelle Carr",
+          "source_url": "https://www.lackawannacounty.org/Document_center/Department/Elections/WI.6.8.2026.pdf",
+          "source_checked_at": "2026-11-28"
+        }
+      ]
+    },
+    {
+      "name": "Dalton W-00 P-00",
+      "map_id": "420690470",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "filled",
+          "holder": "Chris Chermak",
+          "source_url": "https://www.lackawannacounty.org/Document_center/Department/Elections/WI.6.8.2026.pdf",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Dickson City W-01 P-01",
+      "map_id": "420690480",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Dickson City W-01 P-02",
+      "map_id": "420690495",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "filled",
+          "holder": "KENNETH KROUCHICK JR"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "filled",
+          "holder": "Mellody Bielawski",
+          "source_url": "https://www.lackawannacounty.org/Document_center/Department/Elections/WI.6.8.2026.pdf",
+          "source_checked_at": "2026-11-28"
+        }
+      ]
+    },
+    {
+      "name": "Dickson City W-02 P-01",
+      "map_id": "420690525",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "filled",
+          "holder": "William Halenda",
+          "source_url": "https://www.lackawannacounty.org/Document_center/Department/Elections/WI.6.8.2026.pdf",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "empty"
+        }
+      ]
+    },
+    {
+      "name": "Dickson City W-03 P-01",
+      "map_id": "420690540",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "filled",
+          "holder": "Anthony Campbell",
+          "source_url": "https://www.lackawannacounty.org/Document_center/Department/Elections/WI.6.8.2026.pdf",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Dickson City W-03 P-02",
+      "map_id": "420690550",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "filled",
+          "holder": "Joely Mottola",
+          "source_url": "https://www.lackawannacounty.org/Document_center/Department/Elections/WI.6.8.2026.pdf",
+          "source_checked_at": "2026-11-28"
+        }
+      ]
+    },
+    {
+      "name": "Dickson City W-03 P-03",
+      "map_id": "420690565",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "filled",
+          "holder": "Andrew Kohut",
+          "source_url": "https://www.lackawannacounty.org/Document_center/Department/Elections/WI.6.8.2026.pdf",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Dunmore W-01 P-01",
+      "map_id": "420690585",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "filled",
+          "holder": "John J Kelly",
+          "source_url": "https://www.lackawannacounty.org/Document_center/Department/Elections/WI.6.8.2026.pdf",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "filled",
+          "holder": "Tara Cooper",
+          "source_url": "https://www.lackawannacounty.org/Document_center/Department/Elections/WI.6.8.2026.pdf",
+          "source_checked_at": "2026-11-28"
+        }
+      ]
+    },
+    {
+      "name": "Dunmore W-01 P-02",
+      "map_id": "420690595",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "filled",
+          "holder": "Michael J Williams",
+          "source_url": "https://www.lackawannacounty.org/Document_center/Department/Elections/WI.6.8.2026.pdf",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "filled",
+          "holder": "Stacy Stavisky",
+          "source_url": "https://www.lackawannacounty.org/Document_center/Department/Elections/WI.6.8.2026.pdf",
+          "source_checked_at": "2026-11-28"
+        }
+      ]
+    },
+    {
+      "name": "Dunmore W-01 P-03",
+      "map_id": "420690600",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "filled",
+          "holder": "Shamus Cadden",
+          "source_url": "https://www.lackawannacounty.org/Document_center/Department/Elections/WI.6.8.2026.pdf",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "filled",
+          "holder": "Dawn Daily",
+          "source_url": "https://www.lackawannacounty.org/Document_center/Department/Elections/WI.6.8.2026.pdf",
+          "source_checked_at": "2026-11-28"
+        }
+      ]
+    },
+    {
+      "name": "Dunmore W-02 P-01",
+      "map_id": "420690620",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "filled",
+          "holder": "Vincent Sardo",
+          "source_url": "https://www.lackawannacounty.org/Document_center/Department/Elections/WI.6.8.2026.pdf",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Dunmore W-02 P-02",
+      "map_id": "420690635",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "filled",
+          "holder": "Eugene A Mentz",
+          "source_url": "https://www.lackawannacounty.org/Document_center/Department/Elections/WI.6.8.2026.pdf",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "filled",
+          "holder": "Christina Portanova",
+          "source_url": "https://www.lackawannacounty.org/Document_center/Department/Elections/WI.6.8.2026.pdf",
+          "source_checked_at": "2026-11-28"
+        }
+      ]
+    },
+    {
+      "name": "Dunmore W-03 P-01",
+      "map_id": "420690665",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "filled",
+          "holder": "Gwendolyn Philmeck",
+          "source_url": "https://www.lackawannacounty.org/Document_center/Department/Elections/WI.6.8.2026.pdf",
+          "source_checked_at": "2026-11-28"
+        }
+      ]
+    },
+    {
+      "name": "Dunmore W-03 P-02",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "empty"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "empty"
+        }
+      ]
+    },
+    {
+      "name": "Dunmore W-05 P-00",
+      "map_id": "420690700",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Dunmore W-06 P-01",
+      "map_id": "420690710",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "empty"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "filled",
+          "holder": "Mary Noldy",
+          "source_url": "https://www.lackawannacounty.org/Document_center/Department/Elections/WI.6.8.2026.pdf",
+          "source_checked_at": "2026-11-28"
+        }
+      ]
+    },
+    {
+      "name": "Dunmore W-06 P-02",
+      "map_id": "420690720",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "filled",
+          "holder": "Joseph Cimini",
+          "source_url": "https://www.lackawannacounty.org/Document_center/Department/Elections/WI.6.8.2026.pdf",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Dunmore W-06 P-03",
+      "map_id": "420690730",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "filled",
+          "holder": "AMITKUMAR AMRUTIYA"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Dunmore W-06 P-04",
+      "map_id": "420690745",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "filled",
+          "holder": "Patrick Ryder",
+          "source_url": "https://www.lackawannacounty.org/Document_center/Department/Elections/WI.6.8.2026.pdf",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Elmhurst Township W-00 P-00",
+      "map_id": "420690760",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Fell Township W-00 P-01",
+      "map_id": "420690770",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "filled",
+          "holder": "Chris Pezak",
+          "source_url": "https://www.lackawannacounty.org/Document_center/Department/Elections/WI.6.8.2026.pdf",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "filled",
+          "holder": "Loretta Pezak",
+          "source_url": "https://www.lackawannacounty.org/Document_center/Department/Elections/WI.6.8.2026.pdf",
+          "source_checked_at": "2026-11-28"
+        }
+      ]
+    },
+    {
+      "name": "Fell Township W-00 P-02",
+      "map_id": "420690780",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Fell Township W-00 P-03",
+      "map_id": "420690790",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "empty"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "empty"
+        }
+      ]
+    },
+    {
+      "name": "Fell Township W-00 P-04",
+      "map_id": "420690800",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "empty"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "empty"
+        }
+      ]
+    },
+    {
+      "name": "Glenburn Township W-00 P-00",
+      "map_id": "420690810",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "filled",
+          "holder": "Daniel Farnham",
+          "source_url": "https://www.lackawannacounty.org/Document_center/Department/Elections/WI.6.8.2026.pdf",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "filled",
+          "holder": "Holly Shane",
+          "source_url": "https://www.lackawannacounty.org/Document_center/Department/Elections/WI.6.8.2026.pdf",
+          "source_checked_at": "2026-11-28"
+        }
+      ]
+    },
+    {
+      "name": "Greenfield Township W-00 P-00",
+      "map_id": "420690820",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "filled",
+          "holder": "Mark J Kozlowski",
+          "source_url": "https://www.lackawannacounty.org/Document_center/Department/Elections/WI.6.8.2026.pdf",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Jefferson Township W-00 P-00",
+      "map_id": "420690830",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "filled",
+          "holder": "FRANCESCO LEO"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "filled",
+          "holder": "KRISTA LEO"
+        }
+      ]
+    },
+    {
+      "name": "Jermyn W-01 P-00",
+      "map_id": "420690840",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "filled",
+          "holder": "BRUCE A SMALLACOMBE"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Jermyn W-02 P-00",
+      "map_id": "420690850",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "filled",
+          "holder": "PAUL EASTLAKE"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Jermyn W-03 P-00",
+      "map_id": "420690860",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "filled",
+          "holder": "CHRISTOPHER COOK"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "filled",
+          "holder": "STACEY A COOK"
+        }
+      ]
+    },
+    {
+      "name": "Jessup W-01 P-01",
+      "map_id": "420690875",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Jessup W-02 P-01",
+      "map_id": "420690895",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "filled",
+          "holder": "Kevin Clark",
+          "source_url": "https://www.lackawannacounty.org/Document_center/Department/Elections/WI.6.8.2026.pdf",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "filled",
+          "holder": "JO MAYER"
+        }
+      ]
+    },
+    {
+      "name": "Jessup W-03 P-01",
+      "map_id": "420690910",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "filled",
+          "holder": "Christopher O'Brien",
+          "source_url": "https://www.lackawannacounty.org/Document_center/Department/Elections/WI.6.8.2026.pdf",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "filled",
+          "holder": "Linda Gibney",
+          "source_url": "https://www.lackawannacounty.org/Document_center/Department/Elections/WI.6.8.2026.pdf",
+          "source_checked_at": "2026-11-28"
+        }
+      ]
+    },
+    {
+      "name": "Jessup W-03 P-02",
+      "map_id": "420690925",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "filled",
+          "holder": "Andrew Tomaskevitch",
+          "source_url": "https://www.lackawannacounty.org/Document_center/Department/Elections/WI.6.8.2026.pdf",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "empty"
+        }
+      ]
+    },
+    {
+      "name": "La Plume Township W-00 P-00",
+      "map_id": "420690940",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "filled",
+          "holder": "Clyde Ellsworth",
+          "source_url": "https://www.lackawannacounty.org/Document_center/Department/Elections/WI.6.8.2026.pdf",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "filled",
+          "holder": "SHARON SOLTIS SPARANO"
+        }
+      ]
+    },
+    {
+      "name": "Thornhurst Twp. W-00 P-00",
+      "map_id": "420690950",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "filled",
+          "holder": "Joseph Scarborough",
+          "source_url": "https://www.lackawannacounty.org/Document_center/Department/Elections/WI.6.8.2026.pdf",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "empty"
+        }
+      ]
+    },
+    {
+      "name": "Madison Township W-00 P-00",
+      "map_id": "420690960",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "filled",
+          "holder": "Jody Simchak",
+          "source_url": "https://www.lackawannacounty.org/Document_center/Department/Elections/WI.6.8.2026.pdf",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "filled",
+          "holder": "Kimberly Simchak",
+          "source_url": "https://www.lackawannacounty.org/Document_center/Department/Elections/WI.6.8.2026.pdf",
+          "source_checked_at": "2026-11-28"
+        }
+      ]
+    },
+    {
+      "name": "Mayfield W-01 P-00",
+      "map_id": "420690970",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Mayfield W-02 P-00",
+      "map_id": "420690980",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "filled",
+          "holder": "Brian Ogozaly",
+          "source_url": "https://www.lackawannacounty.org/Document_center/Department/Elections/WI.6.8.2026.pdf",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "filled",
+          "holder": "WENDY BOCHNOVICH"
+        }
+      ]
+    },
+    {
+      "name": "Mayfield W-03 P-00",
+      "map_id": "420690990",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "filled",
+          "holder": "Dennis Ross",
+          "source_url": "https://www.lackawannacounty.org/Document_center/Department/Elections/WI.6.8.2026.pdf",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "filled",
+          "holder": "DIANA CAMPBELL"
+        }
+      ]
+    },
+    {
+      "name": "Moosic W-01 P-00",
+      "map_id": "420691005",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "filled",
+          "holder": "Robert Bennie",
+          "source_url": "https://www.lackawannacounty.org/Document_center/Department/Elections/WI.6.8.2026.pdf",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "filled",
+          "holder": "SHARON TUCKER SPECK"
+        }
+      ]
+    },
+    {
+      "name": "Moosic W-02 P-00",
+      "map_id": "420691010",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "filled",
+          "holder": "FRANK A SERAFINI"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "filled",
+          "holder": "STASIA W SERAFINI"
+        }
+      ]
+    },
+    {
+      "name": "Moosic W-03 P-00",
+      "map_id": "420691020",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "filled",
+          "holder": "PETER SANDY"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "filled",
+          "holder": "LYNN G KOKINDA"
+        }
+      ]
+    },
+    {
+      "name": "Moosic W-04 P-00",
+      "map_id": "420691035",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Moscow W-00 P-00",
+      "map_id": "420691050",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "filled",
+          "holder": "EARNEST C CHURCH"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "filled",
+          "holder": "TERESA M RIPLEY"
+        }
+      ]
+    },
+    {
+      "name": "Newton Township W-00 P-00",
+      "map_id": "420691060",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "filled",
+          "holder": "MIKE PARRY"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "filled",
+          "holder": "ROBIN LEE MEDEIROS"
+        }
+      ]
+    },
+    {
+      "name": "North Abington Twp. W-00 P-00",
+      "map_id": "420691070",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "filled",
+          "holder": "Paul J LaBelle",
+          "source_url": "https://www.lackawannacounty.org/Document_center/Department/Elections/WI.6.8.2026.pdf",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "filled",
+          "holder": "RENEE CZUBOWICZ"
+        }
+      ]
+    },
+    {
+      "name": "Old Forge W-01 P-00",
+      "map_id": "420691080",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "filled",
+          "holder": "MARIO NESE"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "filled",
+          "holder": "JO ANN SCHNEIDER"
+        }
+      ]
+    },
+    {
+      "name": "Old Forge W-02 P-00",
+      "map_id": "420691090",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "filled",
+          "holder": "ART BROWN"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "filled",
+          "holder": "LILLIAN BROWN"
+        }
+      ]
+    },
+    {
+      "name": "Old Forge W-03 P-00",
+      "map_id": "420691100",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "filled",
+          "holder": "FRANK SCAVO"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "filled",
+          "holder": "LAUREEN A CUMMINGS"
+        }
+      ]
+    },
+    {
+      "name": "Old Forge W-04 P-00",
+      "map_id": "420691110",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "filled",
+          "holder": "Eugene M Talerico",
+          "source_url": "https://www.lackawannacounty.org/Document_center/Department/Elections/WI.6.8.2026.pdf",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "filled",
+          "holder": "Laura Talerico",
+          "source_url": "https://www.lackawannacounty.org/Document_center/Department/Elections/WI.6.8.2026.pdf",
+          "source_checked_at": "2026-11-28"
+        }
+      ]
+    },
+    {
+      "name": "Old Forge W-05 P-00",
+      "map_id": "420691120",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "filled",
+          "holder": "LAWRENCE A SEMENZA"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Old Forge W-06 P-01",
+      "map_id": "420691130",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "filled",
+          "holder": "Mike Piasecki",
+          "source_url": "https://www.lackawannacounty.org/Document_center/Department/Elections/WI.6.8.2026.pdf",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Old Forge W-06 P-02",
+      "map_id": "420691140",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "filled",
+          "holder": "Frank Scavo",
+          "source_url": "https://www.lackawannacounty.org/Document_center/Department/Elections/WI.6.8.2026.pdf",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "filled",
+          "holder": "KIMBERLY KRAH"
+        }
+      ]
+    },
+    {
+      "name": "Olyphant W-01 P-00",
+      "map_id": "420691160",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "filled",
+          "holder": "KEITH MACDONALD"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "filled",
+          "holder": "KIMBERLY DEMATTEO"
+        }
+      ]
+    },
+    {
+      "name": "Olyphant W-02 P-00",
+      "map_id": "420691175",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "filled",
+          "holder": "David W. Smith",
+          "source_url": "https://www.lackawannacounty.org/Document_center/Department/Elections/WI.6.8.2026.pdf",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Olyphant W-03 P-01",
+      "map_id": "420691205",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Olyphant W-03 P-02",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "filled",
+          "holder": "Jeffrey Ulkoski",
+          "source_url": "https://www.lackawannacounty.org/Document_center/Department/Elections/WI.6.8.2026.pdf",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "filled",
+          "holder": "Mona Ulkoski",
+          "source_url": "https://www.lackawannacounty.org/Document_center/Department/Elections/WI.6.8.2026.pdf",
+          "source_checked_at": "2026-11-28"
+        }
+      ]
+    },
+    {
+      "name": "Olyphant W-04 P-01",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "filled",
+          "holder": "Kathleen Evanina",
+          "source_url": "https://www.lackawannacounty.org/Document_center/Department/Elections/WI.6.8.2026.pdf",
+          "source_checked_at": "2026-11-28"
+        }
+      ]
+    },
+    {
+      "name": "Olyphant W-04 P-02",
+      "map_id": "420691240",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "empty"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "empty"
+        }
+      ]
+    },
+    {
+      "name": "Ransom Township W-00 P-01",
+      "map_id": "420691250",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "filled",
+          "holder": "Robert Gerrity",
+          "source_url": "https://www.lackawannacounty.org/Document_center/Department/Elections/WI.6.8.2026.pdf",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Ransom Township W-00 P-02",
+      "map_id": "420691260",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "empty"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "empty"
+        }
+      ]
+    },
+    {
+      "name": "Ransom Township W-00 P-03",
+      "map_id": "420691270",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Roaring Brook Twp. W-00 P-00",
+      "map_id": "420691280",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "filled",
+          "holder": "Dunton Francis",
+          "source_url": "https://www.lackawannacounty.org/Document_center/Department/Elections/WI.6.8.2026.pdf",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "filled",
+          "holder": "Kara Francis",
+          "source_url": "https://www.lackawannacounty.org/Document_center/Department/Elections/WI.6.8.2026.pdf",
+          "source_checked_at": "2026-11-28"
+        }
+      ]
+    },
+    {
+      "name": "Scott Township W-00 P-01",
+      "map_id": "420691290",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "filled",
+          "holder": "Brian Brenzel",
+          "source_url": "https://www.lackawannacounty.org/Document_center/Department/Elections/WI.6.8.2026.pdf",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "filled",
+          "holder": "Melanie Brenzel",
+          "source_url": "https://www.lackawannacounty.org/Document_center/Department/Elections/WI.6.8.2026.pdf",
+          "source_checked_at": "2026-11-28"
+        }
+      ]
+    },
+    {
+      "name": "Scott Township W-00 P-02",
+      "map_id": "420691300",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "filled",
+          "holder": "MICHAEL A GIANNETTA"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "filled",
+          "holder": "THERESA KANE"
+        }
+      ]
+    },
+    {
+      "name": "Scranton W-01 P-01",
+      "map_id": "420691315",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "filled",
+          "holder": "JAMES V WILLIAMS JR"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "filled",
+          "holder": "Abigail Williams",
+          "source_url": "https://www.lackawannacounty.org/Document_center/Department/Elections/WI.6.8.2026.pdf",
+          "source_checked_at": "2026-11-28"
+        }
+      ]
+    },
+    {
+      "name": "Scranton W-01 P-02",
+      "map_id": "420691325",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Scranton W-02 P-01",
+      "map_id": "420691365",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "filled",
+          "holder": "Fred Babarsky",
+          "source_url": "https://www.lackawannacounty.org/Document_center/Department/Elections/WI.6.8.2026.pdf",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "filled",
+          "holder": "Lorraine Babarsky",
+          "source_url": "https://www.lackawannacounty.org/Document_center/Department/Elections/WI.6.8.2026.pdf",
+          "source_checked_at": "2026-11-28"
+        }
+      ]
+    },
+    {
+      "name": "Scranton W-02 P-02",
+      "map_id": "420691370",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "filled",
+          "holder": "DAVID BURGERHOFF"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "filled",
+          "holder": "MARY ANN MCGUIRE"
+        }
+      ]
+    },
+    {
+      "name": "Scranton W-02 P-03",
+      "map_id": "420691385",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Scranton W-03 P-01",
+      "map_id": "420691420",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "filled",
+          "holder": "MARC PANE"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "filled",
+          "holder": "Niccole Fent-McDade",
+          "source_url": "https://www.lackawannacounty.org/Document_center/Department/Elections/WI.6.8.2026.pdf",
+          "source_checked_at": "2026-11-28"
+        }
+      ]
+    },
+    {
+      "name": "Scranton W-03 P-02",
+      "map_id": "420691435",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "filled",
+          "holder": "GEORGE AREIZAGA JR"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Scranton W-04 P-01",
+      "map_id": "420691455",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "filled",
+          "holder": "KEITH BUNDY"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "filled",
+          "holder": "Patricia Beynon",
+          "source_url": "https://www.lackawannacounty.org/Document_center/Department/Elections/WI.6.8.2026.pdf",
+          "source_checked_at": "2026-11-28"
+        }
+      ]
+    },
+    {
+      "name": "Scranton W-04 P-02",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "filled",
+          "holder": "Michael Talutto",
+          "source_url": "https://www.lackawannacounty.org/Document_center/Department/Elections/WI.6.8.2026.pdf",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Scranton W-05 P-01",
+      "map_id": "420691525",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "filled",
+          "holder": "DAVID SPIOTTO"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "filled",
+          "holder": "CHRISTINE SPIOTTO"
+        }
+      ]
+    },
+    {
+      "name": "Scranton W-05 P-02",
+      "map_id": "420691535",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "filled",
+          "holder": "William Lawless",
+          "source_url": "https://www.lackawannacounty.org/Document_center/Department/Elections/WI.6.8.2026.pdf",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "filled",
+          "holder": "Ann Bertram",
+          "source_url": "https://www.lackawannacounty.org/Document_center/Department/Elections/WI.6.8.2026.pdf",
+          "source_checked_at": "2026-11-28"
+        }
+      ]
+    },
+    {
+      "name": "Scranton W-06 P-01",
+      "map_id": "420691575",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "filled",
+          "holder": "Brian Viccica",
+          "source_url": "https://www.lackawannacounty.org/Document_center/Department/Elections/WI.6.8.2026.pdf",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Scranton W-07 P-01",
+      "map_id": "420691605",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "filled",
+          "holder": "Dennis Hill",
+          "source_url": "https://www.lackawannacounty.org/Document_center/Department/Elections/WI.6.8.2026.pdf",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Scranton W-09 P-01",
+      "map_id": "420691615",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "filled",
+          "holder": "Cynthia Egan",
+          "source_url": "https://www.lackawannacounty.org/Document_center/Department/Elections/WI.6.8.2026.pdf",
+          "source_checked_at": "2026-11-28"
+        }
+      ]
+    },
+    {
+      "name": "Scranton W-09 P-02",
+      "map_id": "420691625",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "filled",
+          "holder": "Jay Pollack",
+          "source_url": "https://www.lackawannacounty.org/Document_center/Department/Elections/WI.6.8.2026.pdf",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Scranton W-10 P-01",
+      "map_id": "420691650",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "filled",
+          "holder": "Angela Krulewicz",
+          "source_url": "https://www.lackawannacounty.org/Document_center/Department/Elections/WI.6.8.2026.pdf",
+          "source_checked_at": "2026-11-28"
+        }
+      ]
+    },
+    {
+      "name": "Scranton W-10 P-02",
+      "map_id": "420691665",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "filled",
+          "holder": "Robert Cordaro",
+          "source_url": "https://www.lackawannacounty.org/Document_center/Department/Elections/WI.6.8.2026.pdf",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "filled",
+          "holder": "Joann Kulick",
+          "source_url": "https://www.lackawannacounty.org/Document_center/Department/Elections/WI.6.8.2026.pdf",
+          "source_checked_at": "2026-11-28"
+        }
+      ]
+    },
+    {
+      "name": "Scranton W-10 P-03",
+      "map_id": "420691675",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "filled",
+          "holder": "ANTHONY PAMELIA"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Scranton W-11 P-01",
+      "map_id": "420691725",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Scranton W-12 P-01",
+      "map_id": "420691750",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "empty"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "empty"
+        }
+      ]
+    },
+    {
+      "name": "Scranton W-12 P-02",
+      "map_id": "420691760",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Scranton W-12 P-03",
+      "map_id": "420691775",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Scranton W-13 P-01",
+      "map_id": "420691805",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "filled",
+          "holder": "Nicole Onofrey",
+          "source_url": "https://www.lackawannacounty.org/Document_center/Department/Elections/WI.6.8.2026.pdf",
+          "source_checked_at": "2026-11-28"
+        }
+      ]
+    },
+    {
+      "name": "Scranton W-13 P-02",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "filled",
+          "holder": "Ivan Washkow",
+          "source_url": "https://www.lackawannacounty.org/Document_center/Department/Elections/WI.6.8.2026.pdf",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Scranton W-14 P-01",
+      "map_id": "420691845",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "empty"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "empty"
+        }
+      ]
+    },
+    {
+      "name": "Scranton W-15 P-01",
+      "map_id": "420691865",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "empty"
+        }
+      ]
+    },
+    {
+      "name": "Scranton W-15 P-02",
+      "map_id": "420691875",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "filled",
+          "holder": "JEFFREY LABROSKY"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "filled",
+          "holder": "LYNN LABROSKY"
+        }
+      ]
+    },
+    {
+      "name": "Scranton W-16 P-01",
+      "map_id": "420691920",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "filled",
+          "holder": "JEFF MORAN"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "filled",
+          "holder": "PATRICIA PAWLIKOWSKI"
+        }
+      ]
+    },
+    {
+      "name": "Scranton W-17 P-01",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "filled",
+          "holder": "Anthony Goodwin",
+          "source_url": "https://www.lackawannacounty.org/Document_center/Department/Elections/WI.6.8.2026.pdf",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "filled",
+          "holder": "Maritza Ramirez",
+          "source_url": "https://www.lackawannacounty.org/Document_center/Department/Elections/WI.6.8.2026.pdf",
+          "source_checked_at": "2026-11-28"
+        }
+      ]
+    },
+    {
+      "name": "Scranton W-17 P-02",
+      "map_id": "420691935",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "filled",
+          "holder": "MATTHEW ZALE"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "empty"
+        }
+      ]
+    },
+    {
+      "name": "Scranton W-19 P-01",
+      "map_id": "420692005",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "filled",
+          "holder": "Jason Warner",
+          "source_url": "https://www.lackawannacounty.org/Document_center/Department/Elections/WI.6.8.2026.pdf",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "filled",
+          "holder": "Carol Meshko",
+          "source_url": "https://www.lackawannacounty.org/Document_center/Department/Elections/WI.6.8.2026.pdf",
+          "source_checked_at": "2026-11-28"
+        }
+      ]
+    },
+    {
+      "name": "Scranton W-19 P-02",
+      "map_id": "420692015",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "filled",
+          "holder": "James Lomma",
+          "source_url": "https://www.lackawannacounty.org/Document_center/Department/Elections/WI.6.8.2026.pdf",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "filled",
+          "holder": "Katherine Kearney",
+          "source_url": "https://www.lackawannacounty.org/Document_center/Department/Elections/WI.6.8.2026.pdf",
+          "source_checked_at": "2026-11-28"
+        }
+      ]
+    },
+    {
+      "name": "Scranton W-19 P-03",
+      "map_id": "420692025",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "filled",
+          "holder": "Brian Reap",
+          "source_url": "https://www.lackawannacounty.org/Document_center/Department/Elections/WI.6.8.2026.pdf",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Scranton W-19 P-04",
+      "map_id": "420692030",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "filled",
+          "holder": "Sean Mullen Sr",
+          "source_url": "https://www.lackawannacounty.org/Document_center/Department/Elections/WI.6.8.2026.pdf",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Scranton W-20 P-01",
+      "map_id": "420692070",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "empty"
+        }
+      ]
+    },
+    {
+      "name": "Scranton W-20 P-02",
+      "map_id": "420692085",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "filled",
+          "holder": "Thomas Miller Jr",
+          "source_url": "https://www.lackawannacounty.org/Document_center/Department/Elections/WI.6.8.2026.pdf",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Scranton W-20 P-03",
+      "map_id": "420692090",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "filled",
+          "holder": "George Price",
+          "source_url": "https://www.lackawannacounty.org/Document_center/Department/Elections/WI.6.8.2026.pdf",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Scranton W-21 P-01",
+      "map_id": "420692110",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "filled",
+          "holder": "Stanley Suda",
+          "source_url": "https://www.lackawannacounty.org/Document_center/Department/Elections/WI.6.8.2026.pdf",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Scranton W-21 P-02",
+      "map_id": "420692125",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "filled",
+          "holder": "James Skorec",
+          "source_url": "https://www.lackawannacounty.org/Document_center/Department/Elections/WI.6.8.2026.pdf",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Scranton W-21 P-03",
+      "map_id": "420692130",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "filled",
+          "holder": "Jason Lipisko",
+          "source_url": "https://www.lackawannacounty.org/Document_center/Department/Elections/WI.6.8.2026.pdf",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "filled",
+          "holder": "Sandra Fasula",
+          "source_url": "https://www.lackawannacounty.org/Document_center/Department/Elections/WI.6.8.2026.pdf",
+          "source_checked_at": "2026-11-28"
+        }
+      ]
+    },
+    {
+      "name": "Scranton W-21 P-04",
+      "map_id": "420692140",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Scranton W-22 P-01",
+      "map_id": "420692160",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Scranton W-22 P-02",
+      "map_id": "420692170",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "filled",
+          "holder": "Dominick Scartelli",
+          "source_url": "https://www.lackawannacounty.org/Document_center/Department/Elections/WI.6.8.2026.pdf",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Scranton W-23 P-01",
+      "map_id": "420692180",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Scranton W-23 P-02",
+      "map_id": "420692195",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "filled",
+          "holder": "Michaela McDonald",
+          "source_url": "https://www.lackawannacounty.org/Document_center/Department/Elections/WI.6.8.2026.pdf",
+          "source_checked_at": "2026-11-28"
+        }
+      ]
+    },
+    {
+      "name": "Scranton W-23 P-03",
+      "map_id": "420692205",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "filled",
+          "holder": "John Howe",
+          "source_url": "https://www.lackawannacounty.org/Document_center/Department/Elections/WI.6.8.2026.pdf",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "filled",
+          "holder": "Chelsea Howe",
+          "source_url": "https://www.lackawannacounty.org/Document_center/Department/Elections/WI.6.8.2026.pdf",
+          "source_checked_at": "2026-11-28"
+        }
+      ]
+    },
+    {
+      "name": "Scranton W-24 P-01",
+      "map_id": "420692230",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "filled",
+          "holder": "Evan Gedrich",
+          "source_url": "https://www.lackawannacounty.org/Document_center/Department/Elections/WI.6.8.2026.pdf",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Scranton W-24 P-02",
+      "map_id": "420692240",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "filled",
+          "holder": "Robert McGuire",
+          "source_url": "https://www.lackawannacounty.org/Document_center/Department/Elections/WI.6.8.2026.pdf",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "South Abington Twp. W-00 P-02",
+      "map_id": "420692260",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "filled",
+          "holder": "Thomas Langan",
+          "source_url": "https://www.lackawannacounty.org/Document_center/Department/Elections/WI.6.8.2026.pdf",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "filled",
+          "holder": "Miriam O'Malley",
+          "source_url": "https://www.lackawannacounty.org/Document_center/Department/Elections/WI.6.8.2026.pdf",
+          "source_checked_at": "2026-11-28"
+        }
+      ]
+    },
+    {
+      "name": "South Abington Twp. W-00 P-1-1",
+      "map_id": "420692252",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "filled",
+          "holder": "ANGEL L GONZALEZ"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "filled",
+          "holder": "JEANNE GIALLORENZI"
+        }
+      ]
+    },
+    {
+      "name": "South Abington Twp. W-00 P-1-2",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "filled",
+          "holder": "WILLIAM T JONES"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "filled",
+          "holder": "MARGARET BILLINGS JONES"
+        }
+      ]
+    },
+    {
+      "name": "South Abington Twp. W-00 P-3-1",
+      "map_id": "420692272",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "filled",
+          "holder": "Patrick Scanlon",
+          "source_url": "https://www.lackawannacounty.org/Document_center/Department/Elections/WI.6.8.2026.pdf",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "filled",
+          "holder": "Stephanie Klinkel",
+          "source_url": "https://www.lackawannacounty.org/Document_center/Department/Elections/WI.6.8.2026.pdf",
+          "source_checked_at": "2026-11-28"
+        }
+      ]
+    },
+    {
+      "name": "South Abington Twp. W-00 P-3-2",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "filled",
+          "holder": "Matthew Beynon",
+          "source_url": "https://www.lackawannacounty.org/Document_center/Department/Elections/WI.6.8.2026.pdf",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "filled",
+          "holder": "Gail Beynon",
+          "source_url": "https://www.lackawannacounty.org/Document_center/Department/Elections/WI.6.8.2026.pdf",
+          "source_checked_at": "2026-11-28"
+        }
+      ]
+    },
+    {
+      "name": "Springbrook Twp. W-00 P-00",
+      "map_id": "420692280",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "filled",
+          "holder": "Leo Sandy",
+          "source_url": "https://www.lackawannacounty.org/Document_center/Department/Elections/WI.6.8.2026.pdf",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "filled",
+          "holder": "PAMELA GINTOFF"
+        }
+      ]
+    },
+    {
+      "name": "Taylor W-01 P-00",
+      "map_id": "420692295",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "filled",
+          "holder": "HILARY POPE"
+        }
+      ]
+    },
+    {
+      "name": "Taylor W-02 P-00",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "filled",
+          "holder": "Edward Dougher",
+          "source_url": "https://www.lackawannacounty.org/Document_center/Department/Elections/WI.6.8.2026.pdf",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "filled",
+          "holder": "Kristen Nash",
+          "source_url": "https://www.lackawannacounty.org/Document_center/Department/Elections/WI.6.8.2026.pdf",
+          "source_checked_at": "2026-11-28"
+        }
+      ]
+    },
+    {
+      "name": "Taylor W-03 P-00",
+      "map_id": "420692315",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "filled",
+          "holder": "Anthony Dorman",
+          "source_url": "https://www.lackawannacounty.org/Document_center/Department/Elections/WI.6.8.2026.pdf",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "filled",
+          "holder": "Marisa Dorman",
+          "source_url": "https://www.lackawannacounty.org/Document_center/Department/Elections/WI.6.8.2026.pdf",
+          "source_checked_at": "2026-11-28"
+        }
+      ]
+    },
+    {
+      "name": "Taylor W-04 P-00",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Taylor W-05 P-00",
+      "map_id": "420692330",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "filled",
+          "holder": "James Digwood",
+          "source_url": "https://www.lackawannacounty.org/Document_center/Department/Elections/WI.6.8.2026.pdf",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "filled",
+          "holder": "Doris Anderson",
+          "source_url": "https://www.lackawannacounty.org/Document_center/Department/Elections/WI.6.8.2026.pdf",
+          "source_checked_at": "2026-11-28"
+        }
+      ]
+    },
+    {
+      "name": "Throop W-01 P-00",
+      "map_id": "420692360",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "filled",
+          "holder": "GLENN CAPMAN"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "filled",
+          "holder": "JEANINE CAPMAN"
+        }
+      ]
+    },
+    {
+      "name": "Throop W-02 P-00",
+      "map_id": "420692370",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "filled",
+          "holder": "Michael Pilato",
+          "source_url": "https://www.lackawannacounty.org/Document_center/Department/Elections/WI.6.8.2026.pdf",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "empty"
+        }
+      ]
+    },
+    {
+      "name": "Throop W-03 P-00",
+      "map_id": "420692380",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "filled",
+          "holder": "George Dombroski",
+          "source_url": "https://www.lackawannacounty.org/Document_center/Department/Elections/WI.6.8.2026.pdf",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Throop W-04 P-00",
+      "map_id": "420692390",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "filled",
+          "holder": "MATTHEW TRENTACOSTA"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "filled",
+          "holder": "CHRISTINE BURNS"
+        }
+      ]
+    },
+    {
+      "name": "Vandling W-00 P-00",
+      "map_id": "420692400",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "empty"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "West Abington Twp. W-00 P-00",
+      "map_id": "420692410",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "empty"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "unknown"
+        }
+      ]
+    }
+  ],
+  "totals": {
+    "precincts": 163,
+    "seats": 326,
+    "filled": 193,
+    "empty": 33,
+    "empty_no_filer": 0,
+    "unknown": 100
+  },
+  "notes": "Each of 163 precincts has a 'REP DISTRICT COMMITTEEMAN' and a 'REP DISTRICT COMMITTEEWOMAN' contest (vote for 1). The certified summary reports write-ins only as totals; the county's separate June 8 write-in names report explicitly marks 128 positive-vote Republican district committee winners; their names are stored on the corresponding filled seats with report links. One zero-vote row marked WINNER and unmarked write-ins remain unknown. Status rules: filed candidate with the most votes or a positive-vote write-in marked WINNER = filled; ties and unresolved write-ins = unknown; no filed candidate and no write-in votes = empty. These statuses reflect the certified election outcome, not current occupancy; later declines, vacancies, and appointments are not reflected. Holder names on ballot-candidate seats come from the official results report; the 128 write-in winners named in the separate certified report are stored with their source links. The 2026 result labels were linked to 2024 map records only where the names agree after expanding ward, precinct, and municipality abbreviations (151 of 163); 12 map records with opaque numeric labels remain unlinked. The map geometry may predate boundary changes."
+}

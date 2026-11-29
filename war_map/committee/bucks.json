@@ -1,0 +1,4914 @@
+{
+ "county": "Bucks",
+ "checked_at": "2026-11-28",
+ "method": "election_results",
+ "election": "May 19, 2026 General Primary",
+ "as_of": "2026-06-09",
+ "seats_per_precinct": 2,
+ "sources": [
+  {
+   "url": "https://www.buckscounty.gov/DocumentCenter/View/27504",
+   "title": "2026 General Primary Certified Returns - Summary Totals (Statement of Votes Cast by Geography, 2026-06-09)",
+   "type": "results",
+   "as_of": "2026-06-09"
+  },
+  {
+   "url": "https://www.buckscounty.gov/1206/Election-Results",
+   "title": "Bucks County Election Results page",
+   "type": "results",
+   "as_of": "2026-11-24"
+  },
+  {
+   "url": "https://www.buckscounty.gov/DocumentCenter/View/27504",
+   "title": "Official results export, used for holder names (results.pdf, generated 2026-06-09)",
+   "type": "results",
+   "as_of": "2026-06-09",
+   "sha256": "e25870c4580dd9ab5d364b7557b18671b51e7bb5778949210e95852949d7bf2f"
+  },
+  {
+   "url": "https://www.buckscounty.gov/DocumentCenter/View/27433/2026-General-Primary---Qualified-Write-In-Candidate-Listing?bidId=",
+   "title": "Bucks County 2026 General Primary Qualified Write-In Candidates, eight listed Republican committee write-in winners (undated PDF checked 2026-11-28)",
+   "type": "results",
+   "as_of": "2026-05-19",
+   "sha256": "b7a200e00feb85b7acaf3822b3f24b85ef1189d7b5516c06504a4c01a3ae3b1d"
+  },
+  {
+   "url": "https://www.buckscounty.gov/DocumentCenter/View/25920/2026-General-Primary---Official-Candidate-Listing---UPD-4-9-2026",
+   "title": "Bucks County Board of Elections official April 9, 2026 primary candidate listing labels Republican Committeeman and Committeewoman contests as two-year terms",
+   "type": "rules",
+   "as_of": "2026-04-09"
+  },
+  {
+   "url": "https://northamptongop.org/",
+   "title": "Northampton Township Republican Committee live district roster names 35 current committee people and labels District 10 Committeeman an open seat; checked 2026-11-28",
+   "type": "roster",
+   "as_of": "2026-11-28",
+   "sha256": "b342f53bdacc4fe307a5eb99e153df9ddde8157745c4b7b6e3ceada572a9d18b"
+  },
+  {
+   "url": "https://buckinghamgop.com/",
+   "title": "Buckingham Township Republican Club precinct committee member roster, checked November 28, 2026",
+   "type": "roster",
+   "as_of": "2026-11-28"
+  }
+ ],
+ "precincts": [
+  {
+   "name": "BEDMINSTER TOWNSHIP EAST",
+   "map_id": "42017-Bedminster Twp East",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "unknown"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "unknown"
+    }
+   ]
+  },
+  {
+   "name": "BEDMINSTER TOWNSHIP WEST",
+   "map_id": "42017-Bedminster Twp West",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "filled",
+     "holder": "David Ellis"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "filled",
+     "holder": "Patricia T. Benz"
+    }
+   ]
+  },
+  {
+   "name": "BENSALEM TOWNSHIP LOWER EAST 1",
+   "map_id": "42017-Bensalem Twp Lower East #1",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "filled",
+     "holder": "Marc Cohen"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "filled",
+     "holder": "Mary Ellen Cook"
+    }
+   ]
+  },
+  {
+   "name": "BENSALEM TOWNSHIP LOWER EAST 2",
+   "map_id": "42017-Bensalem Twp Lower East #2",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "filled",
+     "holder": "Clifford Greer"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "filled",
+     "holder": "Lorraine Greer"
+    }
+   ]
+  },
+  {
+   "name": "BENSALEM TOWNSHIP LOWER EAST 3",
+   "map_id": "42017-Bensalem Twp Lower East #3",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "filled",
+     "holder": "Binu Scariah"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "filled",
+     "holder": "Nicole Austin"
+    }
+   ]
+  },
+  {
+   "name": "BENSALEM TOWNSHIP LOWER EAST 4",
+   "map_id": "42017-Bensalem Twp Lower East #4",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "unknown"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "filled",
+     "holder": "Genevieve McCunney"
+    }
+   ]
+  },
+  {
+   "name": "BENSALEM TOWNSHIP LOWER EAST 5",
+   "map_id": "42017-Bensalem Twp Lower East #5",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "filled",
+     "holder": "Joseph C. Knowles"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "filled",
+     "holder": "Cathy Curran"
+    }
+   ]
+  },
+  {
+   "name": "BENSALEM TOWNSHIP LOWER EAST 6",
+   "map_id": "42017-Bensalem Twp Lower East #6",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "filled",
+     "holder": "John Leggieri"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "filled",
+     "holder": "Janet M. Salyerds"
+    }
+   ]
+  },
+  {
+   "name": "BENSALEM TOWNSHIP LOWER EAST 7",
+   "map_id": "42017-Bensalem Twp Lower East #7",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "filled",
+     "holder": "Kevin Hughes"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "filled",
+     "holder": "Jean Hughes"
+    }
+   ]
+  },
+  {
+   "name": "BENSALEM TOWNSHIP LOWER EAST 8",
+   "map_id": "42017-Bensalem Twp Lower East #8",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "filled",
+     "holder": "John Polidoro"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "filled",
+     "holder": "Elaine Baratta"
+    }
+   ]
+  },
+  {
+   "name": "BENSALEM TOWNSHIP LOWER MIDDLE 1",
+   "map_id": "42017-Bensalem Twp Lower Middle #1",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "filled",
+     "holder": "Mike Gallagher"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "filled",
+     "holder": "Lisa Diasio"
+    }
+   ]
+  },
+  {
+   "name": "BENSALEM TOWNSHIP LOWER MIDDLE 2",
+   "map_id": "42017-Bensalem Twp Lower Middle #2",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "filled",
+     "holder": "Frank Celentano"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "filled",
+     "holder": "Joanne Fields"
+    }
+   ]
+  },
+  {
+   "name": "BENSALEM TOWNSHIP LOWER MIDDLE 3",
+   "map_id": "42017-Bensalem Twp Lower Middle #3",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "filled",
+     "holder": "John W. Mathieu"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "filled",
+     "holder": "E. Holly Fitzgerald Visone"
+    }
+   ]
+  },
+  {
+   "name": "BENSALEM TOWNSHIP LOWER MIDDLE 4",
+   "map_id": "42017-Bensalem Twp Lower Middle #4",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "unknown"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "unknown"
+    }
+   ]
+  },
+  {
+   "name": "BENSALEM TOWNSHIP LOWER MIDDLE 5",
+   "map_id": "42017-Bensalem Twp Lower Middle #5",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "unknown"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "unknown"
+    }
+   ]
+  },
+  {
+   "name": "BENSALEM TOWNSHIP LOWER WEST",
+   "map_id": "42017-Bensalem Twp Lower West",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "unknown"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "filled",
+     "holder": "Hilde Litz"
+    }
+   ]
+  },
+  {
+   "name": "BENSALEM TOWNSHIP UPPER WEST",
+   "map_id": "42017-Bensalem Twp Upper West",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "filled",
+     "holder": "Rick McCarty"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "filled",
+     "holder": "Nancy McCarty"
+    }
+   ]
+  },
+  {
+   "name": "BENSALEM TOWNSHIP UPPER 1",
+   "map_id": "42017-Bensalem Twp Upper #1",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "filled",
+     "holder": "Mike Brill"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "filled",
+     "holder": "Mary Ann Groninger"
+    }
+   ]
+  },
+  {
+   "name": "BENSALEM TOWNSHIP UPPER 2",
+   "map_id": "42017-Bensalem Twp Upper #2",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "filled",
+     "holder": "Joseph K. Barbee"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "filled",
+     "holder": "Mary A. Barbee"
+    }
+   ]
+  },
+  {
+   "name": "BENSALEM TOWNSHIP UPPER 3",
+   "map_id": "42017-Bensalem Twp Upper #3",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "filled",
+     "holder": "Robert Boysen"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "unknown"
+    }
+   ]
+  },
+  {
+   "name": "BENSALEM TOWNSHIP UPPER 4",
+   "map_id": "42017-Bensalem Twp Upper #4",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "filled",
+     "holder": "Francis Ott"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "filled",
+     "holder": "Debora McBreen"
+    }
+   ]
+  },
+  {
+   "name": "BENSALEM TOWNSHIP UPPER 5",
+   "map_id": "42017-Bensalem Twp Upper #5",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "filled",
+     "holder": "Marc A. Mari"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "filled",
+     "holder": "Amy K. Mari"
+    }
+   ]
+  },
+  {
+   "name": "BENSALEM TOWNSHIP UPPER 6",
+   "map_id": "42017-Bensalem Twp Upper #6",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "filled",
+     "holder": "John Coyle"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "filled",
+     "holder": "Mary Ann Griffin"
+    }
+   ]
+  },
+  {
+   "name": "BENSALEM TOWNSHIP UPPER 7",
+   "map_id": "42017-Bensalem Twp Upper #7",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "filled",
+     "holder": "Kevin Wilson"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "filled",
+     "holder": "Abby Koss"
+    }
+   ]
+  },
+  {
+   "name": "BENSALEM TOWNSHIP UPPER 8",
+   "map_id": "42017-Bensalem Twp Upper #8",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "filled",
+     "holder": "Shawn Cannon"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "filled",
+     "holder": "Michelle Benitez"
+    }
+   ]
+  },
+  {
+   "name": "BENSALEM TOWNSHIP UPPER 9",
+   "map_id": "42017-Bensalem Twp Upper #9",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "filled",
+     "holder": "John Juergensen"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "unknown"
+    }
+   ]
+  },
+  {
+   "name": "BENSALEM TOWNSHIP UPPER 10",
+   "map_id": "42017-Bensalem Twp Upper #10",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "filled",
+     "holder": "Will Walker"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "filled",
+     "holder": "Rochelle Porto"
+    }
+   ]
+  },
+  {
+   "name": "BENSALEM TOWNSHIP UPPER 11",
+   "map_id": "42017-Bensalem Twp Upper #11",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "filled",
+     "holder": "Tony Cascerceri"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "filled",
+     "holder": "Colleen Johnson"
+    }
+   ]
+  },
+  {
+   "name": "BENSALEM TOWNSHIP UPPER 12",
+   "map_id": "42017-Bensalem Twp Upper #12",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "filled",
+     "holder": "John Wolaniuk"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "filled",
+     "holder": "Diane Bruno"
+    }
+   ]
+  },
+  {
+   "name": "BRIDGETON TOWNSHIP",
+   "map_id": "42017-Bridgeton Twp",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "filled",
+     "holder": "Gary Sholtis"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "filled",
+     "holder": "Jeanette Cobb"
+    }
+   ]
+  },
+  {
+   "name": "BRISTOL BOROUGH NORTH 1",
+   "map_id": "42017-Bristol Borough North 1",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "filled",
+     "holder": "Edward Montero"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "filled",
+     "holder": "Cathy Montero"
+    }
+   ]
+  },
+  {
+   "name": "BRISTOL BOROUGH NORTH 2",
+   "map_id": "42017-Bristol Borough North 2",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "unknown"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "unknown"
+    }
+   ]
+  },
+  {
+   "name": "BRISTOL BOROUGH EAST 1",
+   "map_id": "42017-Bristol Borough East 1",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "unknown"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "unknown"
+    }
+   ]
+  },
+  {
+   "name": "BRISTOL BOROUGH EAST 2",
+   "map_id": "42017-Bristol Borough East 2",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "unknown"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "unknown"
+    }
+   ]
+  },
+  {
+   "name": "BRISTOL BOROUGH WEST 1",
+   "map_id": "42017-Bristol Borough West 1",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "filled",
+     "holder": "Mason A. Shope"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "filled",
+     "holder": "Brittany Shope"
+    }
+   ]
+  },
+  {
+   "name": "BRISTOL BOROUGH WEST 2",
+   "map_id": "42017-Bristol Borough West 2",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "filled",
+     "holder": "James R. Hogan"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "filled",
+     "holder": "Dawn M. Hogan"
+    }
+   ]
+  },
+  {
+   "name": "BRISTOL BOROUGH WEST 3",
+   "map_id": "42017-Bristol Borough West 3",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "empty"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "filled",
+     "holder": "Regina D.M. Karluah"
+    }
+   ]
+  },
+  {
+   "name": "BRISTOL BOROUGH SOUTH 1",
+   "map_id": "42017-Bristol Borough South 1",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "empty"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "empty"
+    }
+   ]
+  },
+  {
+   "name": "BRISTOL BOROUGH SOUTH 2",
+   "map_id": "42017-Bristol Borough South 2",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "unknown"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "empty"
+    }
+   ]
+  },
+  {
+   "name": "BRISTOL BOROUGH SOUTH 3",
+   "map_id": "42017-Bristol Borough South 3",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "filled",
+     "holder": "Christopher J. Bee"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "unknown"
+    }
+   ]
+  },
+  {
+   "name": "BRISTOL TOWNSHIP 1-1",
+   "map_id": "42017-Bristol Twp 1st-1st",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "filled",
+     "holder": "James Lamantia"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "unknown"
+    }
+   ]
+  },
+  {
+   "name": "BRISTOL TOWNSHIP 1-2",
+   "map_id": "42017-Bristol Twp 1st-2nd",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "filled",
+     "holder": "Scott Smith"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "filled",
+     "holder": "Liliana Smith"
+    }
+   ]
+  },
+  {
+   "name": "BRISTOL TOWNSHIP 1-3",
+   "map_id": "42017-Bristol Twp 1st-3rd",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "filled",
+     "holder": "Mark Kolesar"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "filled",
+     "holder": "Andrea Winstanley"
+    }
+   ]
+  },
+  {
+   "name": "BRISTOL TOWNSHIP 2-1",
+   "map_id": "42017-Bristol Twp 2nd-1st",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "unknown"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "unknown"
+    }
+   ]
+  },
+  {
+   "name": "BRISTOL TOWNSHIP 2-2",
+   "map_id": "42017-Bristol Twp 2nd-2nd",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "unknown"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "empty"
+    }
+   ]
+  },
+  {
+   "name": "BRISTOL TOWNSHIP 2-3",
+   "map_id": "42017-Bristol Twp 2nd-3rd",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "unknown"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "filled",
+     "holder": "Michele Schwab"
+    }
+   ]
+  },
+  {
+   "name": "BRISTOL TOWNSHIP 3-1",
+   "map_id": "42017-Bristol Twp 3rd-1st",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "unknown"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "unknown"
+    }
+   ]
+  },
+  {
+   "name": "BRISTOL TOWNSHIP 3-2",
+   "map_id": "42017-Bristol Twp 3rd-2nd",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "filled",
+     "holder": "Dave Dunlap"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "filled",
+     "holder": "Robin Dunlap"
+    }
+   ]
+  },
+  {
+   "name": "BRISTOL TOWNSHIP 3-3",
+   "map_id": "42017-Bristol Twp 3rd-3rd",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "filled",
+     "holder": "Chris Heim"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "unknown"
+    }
+   ]
+  },
+  {
+   "name": "BRISTOL TOWNSHIP 4-1",
+   "map_id": "42017-Bristol Twp 4th-1st",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "filled",
+     "holder": "Andy Meehan"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "filled",
+     "holder": "Lisa Meehan"
+    }
+   ]
+  },
+  {
+   "name": "BRISTOL TOWNSHIP 4-2",
+   "map_id": "42017-Bristol Twp 4th-2nd",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "unknown"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "unknown"
+    }
+   ]
+  },
+  {
+   "name": "BRISTOL TOWNSHIP 4-3",
+   "map_id": "42017-Bristol Twp 4th-3rd",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "filled",
+     "holder": "James W. Ryan, Jr."
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "unknown"
+    }
+   ]
+  },
+  {
+   "name": "BRISTOL TOWNSHIP 5-1",
+   "map_id": "42017-Bristol Twp 5th-1st",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "unknown"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "filled",
+     "holder": "Judy Cordisco"
+    }
+   ]
+  },
+  {
+   "name": "BRISTOL TOWNSHIP 5-2",
+   "map_id": "42017-Bristol Twp 5th-2nd",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "filled",
+     "holder": "Dave Hoffner"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "filled",
+     "holder": "Lisa von Deylen"
+    }
+   ]
+  },
+  {
+   "name": "BRISTOL TOWNSHIP 6-1",
+   "map_id": "42017-Bristol Twp 6th-1st",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "filled",
+     "holder": "Joseph Rexrode"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "unknown"
+    }
+   ]
+  },
+  {
+   "name": "BRISTOL TOWNSHIP 6-2",
+   "map_id": "42017-Bristol Twp 6th-2nd",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "filled",
+     "holder": "Dwayne A. Giscombe"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "filled",
+     "holder": "Caribe A. Giscombe"
+    }
+   ]
+  },
+  {
+   "name": "BRISTOL TOWNSHIP 6-3",
+   "map_id": "42017-Bristol Twp 6th-3rd",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "filled",
+     "holder": "Ira Dunn"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "unknown"
+    }
+   ]
+  },
+  {
+   "name": "BRISTOL TOWNSHIP 7-1",
+   "map_id": "42017-Bristol Twp 7th-1st",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "filled",
+     "holder": "Dale Hinkley"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "filled",
+     "holder": "Danae Hinkley"
+    }
+   ]
+  },
+  {
+   "name": "BRISTOL TOWNSHIP 7-2",
+   "map_id": "42017-Bristol Twp 7th-2nd",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "unknown"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "unknown"
+    }
+   ]
+  },
+  {
+   "name": "BRISTOL TOWNSHIP 8-1",
+   "map_id": "42017-Bristol Twp 8th-1st",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "filled",
+     "holder": "Patrick J. McAndrews"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "filled",
+     "holder": "Donna L. Kelly"
+    }
+   ]
+  },
+  {
+   "name": "BRISTOL TOWNSHIP 8-2",
+   "map_id": "42017-Bristol Twp 8th-2nd",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "unknown"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "unknown"
+    }
+   ]
+  },
+  {
+   "name": "BRISTOL TOWNSHIP 9-1",
+   "map_id": "42017-Bristol Twp 9th-1st",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "filled",
+     "holder": "Frank Barnhardt"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "unknown"
+    }
+   ]
+  },
+  {
+   "name": "BRISTOL TOWNSHIP 9-2",
+   "map_id": "42017-Bristol Twp 9th-2nd",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "unknown"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "filled",
+     "holder": "Donna Lenihan"
+    }
+   ]
+  },
+  {
+   "name": "BRISTOL TOWNSHIP 9-3",
+   "map_id": "42017-Bristol Twp 9th-3rd",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "filled",
+     "holder": "Nicholas J. Tromba"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "filled",
+     "holder": "Jamie D. Tromba"
+    }
+   ]
+  },
+  {
+   "name": "BRISTOL TOWNSHIP 10-1",
+   "map_id": "42017-Bristol Twp 10th-1st",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "filled",
+     "holder": "Jonathan Watson"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "filled",
+     "holder": "Barbara Garwood"
+    }
+   ]
+  },
+  {
+   "name": "BRISTOL TOWNSHIP 10-2",
+   "map_id": "42017-Bristol Twp 10th-2nd",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "filled",
+     "holder": "Tom Lyons"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "filled",
+     "holder": "Charlene McCaw"
+    }
+   ]
+  },
+  {
+   "name": "BRISTOL TOWNSHIP 10-3",
+   "map_id": "42017-Bristol Twp 10th-3rd",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "filled",
+     "holder": "Joseph Montero"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "filled",
+     "holder": "Erika Montero"
+    }
+   ]
+  },
+  {
+   "name": "BRISTOL TOWNSHIP 11-1",
+   "map_id": "42017-Bristol Twp 11th-1st",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "filled",
+     "holder": "Joe Mitchener"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "filled",
+     "holder": "Emily Mitchener"
+    }
+   ]
+  },
+  {
+   "name": "BRISTOL TOWNSHIP 11-2",
+   "map_id": "42017-Bristol Twp 11th-2nd",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "filled",
+     "holder": "Thomas J. Donahue"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "filled",
+     "holder": "Debbie Bonczyk"
+    }
+   ]
+  },
+  {
+   "name": "BUCKINGHAM TOWNSHIP LOWER 1",
+   "map_id": "42017-Buckingham Twp Lower #1",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "filled",
+     "holder": "Chris Taylor",
+     "source_url": "https://buckinghamgop.com/",
+     "source_checked_at": "2026-11-28"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "filled",
+     "holder": "Meghan Schroeder",
+     "source_url": "https://buckinghamgop.com/",
+     "source_checked_at": "2026-11-28"
+    }
+   ]
+  },
+  {
+   "name": "BUCKINGHAM TOWNSHIP LOWER 2",
+   "map_id": "42017-Buckingham Twp Lower #2",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "filled",
+     "holder": "Jon Forest",
+     "source_url": "https://buckinghamgop.com/",
+     "source_checked_at": "2026-11-28"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "filled",
+     "holder": "Denise Calafati",
+     "source_url": "https://buckinghamgop.com/",
+     "source_checked_at": "2026-11-28"
+    }
+   ]
+  },
+  {
+   "name": "BUCKINGHAM TOWNSHIP MIDDLE 1",
+   "map_id": "42017-Buckingham Twp Middle #1",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "filled",
+     "holder": "Matt Taylor",
+     "source_url": "https://buckinghamgop.com/",
+     "source_checked_at": "2026-11-28"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "filled",
+     "holder": "Ann Calderaio",
+     "source_url": "https://buckinghamgop.com/",
+     "source_checked_at": "2026-11-28"
+    }
+   ]
+  },
+  {
+   "name": "BUCKINGHAM TOWNSHIP MIDDLE 2",
+   "map_id": "42017-Buckingham Twp Middle #2",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "filled",
+     "holder": "Nick Andrew",
+     "source_url": "https://buckinghamgop.com/",
+     "source_checked_at": "2026-11-28"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "filled",
+     "holder": "Lauren Schoeler",
+     "source_url": "https://buckinghamgop.com/",
+     "source_checked_at": "2026-11-28"
+    }
+   ]
+  },
+  {
+   "name": "BUCKINGHAM TOWNSHIP UPPER 1",
+   "map_id": "42017-Buckingham Twp Upper #1",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "filled",
+     "holder": "Michael Schanne",
+     "source_url": "https://buckinghamgop.com/",
+     "source_checked_at": "2026-11-28"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "unknown"
+    }
+   ]
+  },
+  {
+   "name": "BUCKINGHAM TOWNSHIP UPPER 2",
+   "map_id": "42017-Buckingham Twp Upper #2",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "filled",
+     "holder": "David Fisher",
+     "source_url": "https://buckinghamgop.com/",
+     "source_checked_at": "2026-11-28"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "filled",
+     "holder": "Leslie Watson",
+     "source_url": "https://buckinghamgop.com/",
+     "source_checked_at": "2026-11-28"
+    }
+   ]
+  },
+  {
+   "name": "BUCKINGHAM TOWNSHIP UPPER 3",
+   "map_id": "42017-Buckingham Twp Upper #3",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "filled",
+     "holder": "Sam A. Losorelli",
+     "source_url": "https://buckinghamgop.com/",
+     "source_checked_at": "2026-11-28"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "filled",
+     "holder": "Gena Ortega",
+     "source_url": "https://buckinghamgop.com/",
+     "source_checked_at": "2026-11-28"
+    }
+   ]
+  },
+  {
+   "name": "BUCKINGHAM TOWNSHIP UPPER 4",
+   "map_id": "42017-Buckingham Twp Upper #4",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "filled",
+     "holder": "Thomas Frank Ciacciarelli",
+     "source_url": "https://buckinghamgop.com/",
+     "source_checked_at": "2026-11-28"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "filled",
+     "holder": "Nancy Elizabeth Ciacciarelli",
+     "source_url": "https://buckinghamgop.com/",
+     "source_checked_at": "2026-11-28"
+    }
+   ]
+  },
+  {
+   "name": "CHALFONT BOROUGH",
+   "map_id": "42017-Chalfont Borough",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "filled",
+     "holder": "Kevin Lee"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "filled",
+     "holder": "Jessica D. Briggs"
+    }
+   ]
+  },
+  {
+   "name": "DOYLESTOWN BOROUGH 1-1",
+   "map_id": "42017-Doylestown Boro 1st-1st",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "filled",
+     "holder": "Richard Tems"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "filled",
+     "holder": "Kristine Longshore"
+    }
+   ]
+  },
+  {
+   "name": "DOYLESTOWN BOROUGH 1-2",
+   "map_id": "42017-Doylestown Boro 1st-2nd",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "filled",
+     "holder": "Sean McVan"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "unknown"
+    }
+   ]
+  },
+  {
+   "name": "DOYLESTOWN BOROUGH 2-1",
+   "map_id": "42017-Doylestown Boro 2nd-1st",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "filled",
+     "holder": "Peter Gollmer"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "filled",
+     "holder": "Janice Visconto"
+    }
+   ]
+  },
+  {
+   "name": "DOYLESTOWN BOROUGH 2-2",
+   "map_id": "42017-Doylestown Boro 2nd-2nd",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "unknown"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "unknown"
+    }
+   ]
+  },
+  {
+   "name": "DOYLESTOWN BOROUGH 3-1",
+   "map_id": "42017-Doylestown Boro 3rd-1st",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "unknown"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "unknown"
+    }
+   ]
+  },
+  {
+   "name": "DOYLESTOWN BOROUGH 3-2",
+   "map_id": "42017-Doylestown Boro 3rd-2nd",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "filled",
+     "holder": "Tony Arjona"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "unknown"
+    }
+   ]
+  },
+  {
+   "name": "DOYLESTOWN TOWNSHIP DISTRICT 1",
+   "map_id": "42017-Doylestown Twp #1",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "filled",
+     "holder": "William A. Hamler, IV"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "filled",
+     "holder": "Susan E. Hamler"
+    }
+   ]
+  },
+  {
+   "name": "DOYLESTOWN TOWNSHIP DISTRICT 2",
+   "map_id": "42017-Doylestown Twp #2",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "filled",
+     "holder": "Caelan M. Stewart"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "filled",
+     "holder": "Mary L. Schmidt"
+    }
+   ]
+  },
+  {
+   "name": "DOYLESTOWN TOWNSHIP DISTRICT 3",
+   "map_id": "42017-Doylestown Twp #3",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "filled",
+     "holder": "Peder Cox"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "filled",
+     "holder": "Ellen M. Cox"
+    }
+   ]
+  },
+  {
+   "name": "DOYLESTOWN TOWNSHIP DISTRICT 4",
+   "map_id": "42017-Doylestown Twp #4",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "filled",
+     "holder": "Henry E. Van Blunk"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "unknown"
+    }
+   ]
+  },
+  {
+   "name": "DOYLESTOWN TOWNSHIP DISTRICT 5",
+   "map_id": "42017-Doylestown Twp #5",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "filled",
+     "holder": "Ed Sheppard"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "unknown"
+    }
+   ]
+  },
+  {
+   "name": "DOYLESTOWN TOWNSHIP DISTRICT 6",
+   "map_id": "42017-Doylestown Twp #6",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "filled",
+     "holder": "Joseph A. Lukaitis, Sr."
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "filled",
+     "holder": "Patricia Murphy"
+    }
+   ]
+  },
+  {
+   "name": "DOYLESTOWN TOWNSHIP DISTRICT 7",
+   "map_id": "42017-Doylestown Twp #7",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "filled",
+     "holder": "Robert Caroselli"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "filled",
+     "holder": "Mary Ellen Caroselli"
+    }
+   ]
+  },
+  {
+   "name": "DOYLESTOWN TOWNSHIP DISTRICT 8",
+   "map_id": "42017-Doylestown Twp #8",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "filled",
+     "holder": "William Blomgren"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "filled",
+     "holder": "Sherry Blomgren"
+    }
+   ]
+  },
+  {
+   "name": "DUBLIN BOROUGH",
+   "map_id": "42017-Dublin Borough",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "unknown"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "unknown"
+    }
+   ]
+  },
+  {
+   "name": "DURHAM TOWNSHIP",
+   "map_id": "42017-Durham Twp",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "filled",
+     "holder": "Thomas J. Cline"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "filled",
+     "holder": "Barbara S. Fredericks"
+    }
+   ]
+  },
+  {
+   "name": "EAST ROCKHILL TOWNSHIP DISTRICT 1",
+   "map_id": "42017-East Rockhill Twp #1",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "filled",
+     "holder": "Colin Monahan"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "filled",
+     "holder": "Kathleen Percetti"
+    }
+   ]
+  },
+  {
+   "name": "EAST ROCKHILL TOWNSHIP DISTRICT 2",
+   "map_id": "42017-East Rockhill Twp #2",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "filled",
+     "holder": "Robert Sellers"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "filled",
+     "holder": "Vicki Sellers"
+    }
+   ]
+  },
+  {
+   "name": "FALLS TOWNSHIP 1-1",
+   "map_id": "42017-Falls Twp 1st-1st",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "filled",
+     "holder": "Donald Massari"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "filled",
+     "holder": "Kimberly Scarpiello Crawford"
+    }
+   ]
+  },
+  {
+   "name": "FALLS TOWNSHIP 1-2",
+   "map_id": "42017-Falls Twp 1st-2nd",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "unknown"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "filled",
+     "holder": "Lorna Campbell-Seely"
+    }
+   ]
+  },
+  {
+   "name": "FALLS TOWNSHIP 1-3",
+   "map_id": "42017-Falls Twp 1st-3rd",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "filled",
+     "holder": "Timothy Watkins"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "filled",
+     "holder": "Ami Taddei"
+    }
+   ]
+  },
+  {
+   "name": "FALLS TOWNSHIP 1-4",
+   "map_id": "42017-Falls Twp 1st-4th",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "filled",
+     "holder": "Wayne Bell"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "filled",
+     "holder": "Jennifer C. Metzger"
+    }
+   ]
+  },
+  {
+   "name": "FALLS TOWNSHIP 1-5",
+   "map_id": "42017-Falls Twp 1st-5th",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "unknown"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "filled",
+     "holder": "Amy Wisener"
+    }
+   ]
+  },
+  {
+   "name": "FALLS TOWNSHIP 1-6",
+   "map_id": "42017-Falls Twp 1st-6th",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "unknown"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "unknown"
+    }
+   ]
+  },
+  {
+   "name": "FALLS TOWNSHIP 1-7",
+   "map_id": "42017-Falls Twp 1st-7th",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "filled",
+     "holder": "Keith Elton"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "unknown"
+    }
+   ]
+  },
+  {
+   "name": "FALLS TOWNSHIP 2-1",
+   "map_id": "42017-Falls Twp 2nd-1st",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "unknown"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "filled",
+     "holder": "Jenn Ianelli"
+    }
+   ]
+  },
+  {
+   "name": "FALLS TOWNSHIP 2-2",
+   "map_id": "42017-Falls Twp 2nd-2nd",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "unknown"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "unknown"
+    }
+   ]
+  },
+  {
+   "name": "FALLS TOWNSHIP 3-1",
+   "map_id": "42017-Falls Twp 3rd-1st",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "unknown"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "unknown"
+    }
+   ]
+  },
+  {
+   "name": "FALLS TOWNSHIP 3-2",
+   "map_id": "42017-Falls Twp 3rd-2nd",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "filled",
+     "holder": "Frank Cabanas"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "filled",
+     "holder": "Candace Cabanas"
+    }
+   ]
+  },
+  {
+   "name": "FALLS TOWNSHIP 4-1",
+   "map_id": "42017-Falls Twp 4th-1st",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "filled",
+     "holder": "Mort Epstein"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "filled",
+     "holder": "Catherine Niatas-Durle"
+    }
+   ]
+  },
+  {
+   "name": "FALLS TOWNSHIP 4-2",
+   "map_id": "42017-Falls Twp 4th-2nd",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "unknown"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "unknown"
+    }
+   ]
+  },
+  {
+   "name": "FALLS TOWNSHIP 4-3",
+   "map_id": "42017-Falls Twp 4th-3rd",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "unknown"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "unknown"
+    }
+   ]
+  },
+  {
+   "name": "FALLS TOWNSHIP 4-4",
+   "map_id": "42017-Falls Twp 4th-4th",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "filled",
+     "holder": "Milt Warrell"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "filled",
+     "holder": "Jennifer Warrell"
+    }
+   ]
+  },
+  {
+   "name": "FALLS TOWNSHIP 4-5",
+   "map_id": "42017-Falls Twp 4th-5th",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "filled",
+     "holder": "Gregory Winberg"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "filled",
+     "holder": "Juliana Winberg"
+    }
+   ]
+  },
+  {
+   "name": "FALLS TOWNSHIP 4-6",
+   "map_id": "42017-Falls Twp 4th-6th",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "filled",
+     "holder": "Ron Simmons"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "filled",
+     "holder": "Emily Cowan"
+    }
+   ]
+  },
+  {
+   "name": "FALLS TOWNSHIP 4-7",
+   "map_id": "42017-Falls Twp 4th-7th",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "unknown"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "unknown"
+    }
+   ]
+  },
+  {
+   "name": "HAYCOCK TOWNSHIP",
+   "map_id": "42017-Haycock Twp",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "filled",
+     "holder": "Harvey Daniel Alderfer"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "filled",
+     "holder": "Deborah L. Dimmick"
+    }
+   ]
+  },
+  {
+   "name": "HILLTOWN TOWNSHIP BLOOMING GLEN 1",
+   "map_id": "42017-Hilltown Twp Blooming Glen #1",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "filled",
+     "holder": "Phillip Roth",
+     "source_url": "https://www.buckscounty.gov/DocumentCenter/View/27433/2026-General-Primary---Qualified-Write-In-Candidate-Listing?bidId=",
+     "source_checked_at": "2026-11-28"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "unknown"
+    }
+   ]
+  },
+  {
+   "name": "HILLTOWN TOWNSHIP BLOOMING GLEN 2",
+   "map_id": "42017-Hilltown Twp Blooming Glen #2",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "filled",
+     "holder": "Gregory Price"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "unknown"
+    }
+   ]
+  },
+  {
+   "name": "HILLTOWN TOWNSHIP BLOOMING GLEN 3",
+   "map_id": "42017-Hilltown Twp Blooming Glen #3",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "filled",
+     "holder": "Todd Montigney"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "filled",
+     "holder": "Janelle Montigney"
+    }
+   ]
+  },
+  {
+   "name": "HILLTOWN TOWNSHIP FAIRHILL 1",
+   "map_id": "42017-Hilltown Twp Fairhill #1",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "filled",
+     "holder": "Michael McCormick"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "filled",
+     "holder": "Anne Conolly"
+    }
+   ]
+  },
+  {
+   "name": "HILLTOWN TOWNSHIP FAIRHILL 2",
+   "map_id": "42017-Hilltown Twp Fairhill #2",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "filled",
+     "holder": "Barry Casper"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "filled",
+     "holder": "Andrea Tamburri"
+    }
+   ]
+  },
+  {
+   "name": "HILLTOWN TOWNSHIP HILLTOWN",
+   "map_id": "42017-Hilltown Twp Hilltown",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "filled",
+     "holder": "Tony Wilwert"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "filled",
+     "holder": "Jane Hartman"
+    }
+   ]
+  },
+  {
+   "name": "HULMEVILLE BOROUGH",
+   "map_id": "42017-Hulmeville Borough",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "filled",
+     "holder": "Nicholas Lodise"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "filled",
+     "holder": "Andrea Crookham"
+    }
+   ]
+  },
+  {
+   "name": "IVYLAND BOROUGH",
+   "map_id": "42017-Ivyland Borough",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "unknown"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "unknown"
+    }
+   ]
+  },
+  {
+   "name": "LANGHORNE BOROUGH",
+   "map_id": "42017-Langhorne Borough",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "filled",
+     "holder": "Robert Cumming"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "filled",
+     "holder": "Kathleen Horwatt"
+    }
+   ]
+  },
+  {
+   "name": "LANGHORNE MANOR BOROUGH",
+   "map_id": "42017-Langhorne Manor Borough",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "filled",
+     "holder": "James Niwinski"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "filled",
+     "holder": "Cheryl Oessenich"
+    }
+   ]
+  },
+  {
+   "name": "LOWER MAKEFIELD TOWNSHIP NORTH 1",
+   "map_id": "42017-Lower Makefield Twp North #1",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "filled",
+     "holder": "Allen DePuy",
+     "source_url": "https://www.buckscounty.gov/DocumentCenter/View/27433/2026-General-Primary---Qualified-Write-In-Candidate-Listing?bidId=",
+     "source_checked_at": "2026-11-28"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "filled",
+     "holder": "Claire Fisher"
+    }
+   ]
+  },
+  {
+   "name": "LOWER MAKEFIELD TOWNSHIP NORTH 2",
+   "map_id": "42017-Lower Makefield Twp North #2",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "filled",
+     "holder": "Bryan McNamara"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "filled",
+     "holder": "Diane Dowler"
+    }
+   ]
+  },
+  {
+   "name": "LOWER MAKEFIELD TOWNSHIP NORTH 3",
+   "map_id": "42017-Lower Makefield Twp North #3",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "filled",
+     "holder": "Brett Philip"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "filled",
+     "holder": "Joan Philip"
+    }
+   ]
+  },
+  {
+   "name": "LOWER MAKEFIELD TOWNSHIP NORTH 4",
+   "map_id": "42017-Lower Makefield Twp North #4",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "filled",
+     "holder": "Jeffrey F. Hall-Gale"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "filled",
+     "holder": "Katherine Hughes"
+    }
+   ]
+  },
+  {
+   "name": "LOWER MAKEFIELD TOWNSHIP NORTH 5",
+   "map_id": "42017-Lower Makefield Twp North #5",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "filled",
+     "holder": "David Sabogal"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "filled",
+     "holder": "Lorraine L. Marchand"
+    }
+   ]
+  },
+  {
+   "name": "LOWER MAKEFIELD TOWNSHIP NORTH 6",
+   "map_id": "42017-Lower Makefield Twp North #6",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "filled",
+     "holder": "Phillip Wind"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "filled",
+     "holder": "Dasha Wind"
+    }
+   ]
+  },
+  {
+   "name": "LOWER MAKEFIELD TOWNSHIP SOUTH 1",
+   "map_id": "42017-Lower Makefield Twp South #1",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "filled",
+     "holder": "Paul Radziewicz"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "filled",
+     "holder": "Lee Narwicz"
+    }
+   ]
+  },
+  {
+   "name": "LOWER MAKEFIELD TOWNSHIP SOUTH 2",
+   "map_id": "42017-Lower Makefield Twp South #2",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "filled",
+     "holder": "Neville Sutherland"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "filled",
+     "holder": "Antonina Kalinowska"
+    }
+   ]
+  },
+  {
+   "name": "LOWER MAKEFIELD TOWNSHIP SOUTH 3",
+   "map_id": "42017-Lower Makefield Twp South #3",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "filled",
+     "holder": "Grant Olson"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "filled",
+     "holder": "Rita Clark"
+    }
+   ]
+  },
+  {
+   "name": "LOWER MAKEFIELD TOWNSHIP SOUTH 4",
+   "map_id": "42017-Lower Makefield Twp South #4",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "filled",
+     "holder": "David Lombardo"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "filled",
+     "holder": "Amy Bodnar"
+    }
+   ]
+  },
+  {
+   "name": "LOWER MAKEFIELD TOWNSHIP SOUTH 5",
+   "map_id": "42017-Lower Makefield Twp South #5",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "filled",
+     "holder": "Joseph Delligatti"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "filled",
+     "holder": "Rachael Tresch"
+    }
+   ]
+  },
+  {
+   "name": "LOWER MAKEFIELD TOWNSHIP SOUTH 6",
+   "map_id": "42017-Lower Makefield Twp South #6",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "filled",
+     "holder": "Mark Westphal"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "unknown"
+    }
+   ]
+  },
+  {
+   "name": "LOWER MAKEFIELD TOWNSHIP SOUTH 7",
+   "map_id": "42017-Lower Makefield Twp South #7",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "filled",
+     "holder": "Casey Lawrence"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "filled",
+     "holder": "Sharon Schiavo"
+    }
+   ]
+  },
+  {
+   "name": "LOWER MAKEFIELD TOWNSHIP SOUTH 8",
+   "map_id": "42017-Lower Makefield Twp South #8",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "filled",
+     "holder": "Eric Miller"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "filled",
+     "holder": "Brittany Miller"
+    }
+   ]
+  },
+  {
+   "name": "LOWER MAKEFIELD TOWNSHIP SOUTH 9",
+   "map_id": "42017-Lower Makefield Twp South #9",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "filled",
+     "holder": "Pat Mallon"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "filled",
+     "holder": "Sui Sun"
+    }
+   ]
+  },
+  {
+   "name": "LOWER SOUTHAMPTON TOWNSHIP EAST 1",
+   "map_id": "42017-Lower Southampton Twp East #1",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "filled",
+     "holder": "Keith Jenkinson"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "filled",
+     "holder": "Gia Caranci"
+    }
+   ]
+  },
+  {
+   "name": "LOWER SOUTHAMPTON TOWNSHIP EAST 2",
+   "map_id": "42017-Lower Southampton Twp East #2",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "filled",
+     "holder": "Christopher Cummins"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "filled",
+     "holder": "Erin Brosious"
+    }
+   ]
+  },
+  {
+   "name": "LOWER SOUTHAMPTON TOWNSHIP EAST 3",
+   "map_id": "42017-Lower Southampton Twp East #3",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "filled",
+     "holder": "Pasquale M. Leone, Jr."
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "filled",
+     "holder": "Sharon Clancy"
+    }
+   ]
+  },
+  {
+   "name": "LOWER SOUTHAMPTON TOWNSHIP EAST 4",
+   "map_id": "42017-Lower Southampton Twp East #4",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "filled",
+     "holder": "Nick Owarzani"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "filled",
+     "holder": "Tina Hollenbach"
+    }
+   ]
+  },
+  {
+   "name": "LOWER SOUTHAMPTON TOWNSHIP EAST 5",
+   "map_id": "42017-Lower Southampton Twp East #5",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "filled",
+     "holder": "Kevin Michael Kirk"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "filled",
+     "holder": "Cyndie Bowman"
+    }
+   ]
+  },
+  {
+   "name": "LOWER SOUTHAMPTON TOWNSHIP WEST 1",
+   "map_id": "42017-Lower Southampton Twp West #1",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "filled",
+     "holder": "Ray Hinze"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "filled",
+     "holder": "Natalie Szapowalo"
+    }
+   ]
+  },
+  {
+   "name": "LOWER SOUTHAMPTON TOWNSHIP WEST 2",
+   "map_id": "42017-Lower Southampton Twp West #2",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "filled",
+     "holder": "Stephen Steve Pirritano"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "filled",
+     "holder": "Linda Gallagher"
+    }
+   ]
+  },
+  {
+   "name": "LOWER SOUTHAMPTON TOWNSHIP WEST 3",
+   "map_id": "42017-Lower Southampton Twp West #3",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "filled",
+     "holder": "Roy Hendricks"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "filled",
+     "holder": "Carol A. Dubas"
+    }
+   ]
+  },
+  {
+   "name": "LOWER SOUTHAMPTON TOWNSHIP WEST 4",
+   "map_id": "42017-Lower Southampton Twp West #4",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "filled",
+     "holder": "Kim Koutsouradis"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "filled",
+     "holder": "Margie Sheridan"
+    }
+   ]
+  },
+  {
+   "name": "LOWER SOUTHAMPTON TOWNSHIP WEST 5",
+   "map_id": "42017-Lower Southampton Twp West #5",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "filled",
+     "holder": "Bob Nieves"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "filled",
+     "holder": "Tara Kolaris"
+    }
+   ]
+  },
+  {
+   "name": "LOWER SOUTHAMPTON TOWNSHIP WEST 6",
+   "map_id": "42017-Lower Southampton Twp West #6",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "filled",
+     "holder": "Paul Dukes",
+     "source_url": "https://www.buckscounty.gov/DocumentCenter/View/27433/2026-General-Primary---Qualified-Write-In-Candidate-Listing?bidId=",
+     "source_checked_at": "2026-11-28"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "filled",
+     "holder": "Gretchen Samuels"
+    }
+   ]
+  },
+  {
+   "name": "LOWER SOUTHAMPTON TOWNSHIP WEST 7",
+   "map_id": "42017-Lower Southampton Twp West #7",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "filled",
+     "holder": "Gregory Sylvester"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "filled",
+     "holder": "Heather Peterson"
+    }
+   ]
+  },
+  {
+   "name": "MIDDLETOWN TOWNSHIP LOWER 1",
+   "map_id": "42017-Middletown Twp Lower #1",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "filled",
+     "holder": "Rich Beaumont"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "filled",
+     "holder": "Therese M. Marshall"
+    }
+   ]
+  },
+  {
+   "name": "MIDDLETOWN TOWNSHIP LOWER 2",
+   "map_id": "42017-Middletown Twp Lower #2",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "filled",
+     "holder": "Vince Aurilio"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "filled",
+     "holder": "Kathleen Seborowski"
+    }
+   ]
+  },
+  {
+   "name": "MIDDLETOWN TOWNSHIP LOWER 3",
+   "map_id": "42017-Middletown Twp Lower #3",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "unknown"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "filled",
+     "holder": "Mary A. Durkin"
+    }
+   ]
+  },
+  {
+   "name": "MIDDLETOWN TOWNSHIP LOWER 4",
+   "map_id": "42017-Middletown Twp Lower #4",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "filled",
+     "holder": "Eric Michael Nocito"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "unknown"
+    }
+   ]
+  },
+  {
+   "name": "MIDDLETOWN TOWNSHIP LOWER 5",
+   "map_id": "42017-Middletown Twp Lower #5",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "filled",
+     "holder": "Timothy Jones"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "unknown"
+    }
+   ]
+  },
+  {
+   "name": "MIDDLETOWN TOWNSHIP LOWER 6",
+   "map_id": "42017-Middletown Twp Lower #6",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "filled",
+     "holder": "George Dranginis"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "filled",
+     "holder": "Andrea Weldon"
+    }
+   ]
+  },
+  {
+   "name": "MIDDLETOWN TOWNSHIP LOWER 7",
+   "map_id": "42017-Middletown Twp Lower #7",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "filled",
+     "holder": "James Leedom"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "filled",
+     "holder": "Lisa Leedom"
+    }
+   ]
+  },
+  {
+   "name": "MIDDLETOWN TOWNSHIP LOWER 8",
+   "map_id": "42017-Middletown Twp Lower #8",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "unknown"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "unknown"
+    }
+   ]
+  },
+  {
+   "name": "MIDDLETOWN TOWNSHIP LOWER 9",
+   "map_id": "42017-Middletown Twp Lower #9",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "filled",
+     "holder": "Paul L. Lobecker"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "filled",
+     "holder": "Susan Pindar"
+    }
+   ]
+  },
+  {
+   "name": "MIDDLETOWN TOWNSHIP LOWER 10",
+   "map_id": "42017-Middletown Twp Lower #10",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "filled",
+     "holder": "Ralph McClellan"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "unknown"
+    }
+   ]
+  },
+  {
+   "name": "MIDDLETOWN TOWNSHIP LOWER 11",
+   "map_id": "42017-Middletown Twp Lower #11",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "unknown"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "filled",
+     "holder": "Marisa Krepich"
+    }
+   ]
+  },
+  {
+   "name": "MIDDLETOWN TOWNSHIP LOWER 12",
+   "map_id": "42017-Middletown Twp Lower #12",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "filled",
+     "holder": "Dave Sommers"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "filled",
+     "holder": "Cynthia Aquaro"
+    }
+   ]
+  },
+  {
+   "name": "MIDDLETOWN TOWNSHIP LOWER 13",
+   "map_id": "42017-Middletown Twp Lower #13",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "filled",
+     "holder": "Andrew Vendetti"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "filled",
+     "holder": "Lillian Cruz"
+    }
+   ]
+  },
+  {
+   "name": "MIDDLETOWN TOWNSHIP UPPER 1",
+   "map_id": "42017-Middletown Twp Upper #1",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "filled",
+     "holder": "Robert Ziff"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "filled",
+     "holder": "Fran Grous"
+    }
+   ]
+  },
+  {
+   "name": "MIDDLETOWN TOWNSHIP UPPER 2",
+   "map_id": "42017-Middletown Twp Upper #2",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "filled",
+     "holder": "Russell J. Manning"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "filled",
+     "holder": "Crys Harm"
+    }
+   ]
+  },
+  {
+   "name": "MIDDLETOWN TOWNSHIP UPPER 3",
+   "map_id": "42017-Middletown Twp Upper #3",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "unknown"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "unknown"
+    }
+   ]
+  },
+  {
+   "name": "MIDDLETOWN TOWNSHIP UPPER 4",
+   "map_id": "42017-Middletown Twp Upper #4",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "unknown"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "filled",
+     "holder": "Kristi Ann Morris"
+    }
+   ]
+  },
+  {
+   "name": "MIDDLETOWN TOWNSHIP UPPER 5",
+   "map_id": "42017-Middletown Twp Upper #5",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "filled",
+     "holder": "Michael Whalen",
+     "source_url": "https://www.buckscounty.gov/DocumentCenter/View/27433/2026-General-Primary---Qualified-Write-In-Candidate-Listing?bidId=",
+     "source_checked_at": "2026-11-28"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "filled",
+     "holder": "Heather Whalen"
+    }
+   ]
+  },
+  {
+   "name": "MIDDLETOWN TOWNSHIP UPPER 6",
+   "map_id": "42017-Middletown Twp Upper #6",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "filled",
+     "holder": "Andy Warren"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "filled",
+     "holder": "Kathleen Mulholland"
+    }
+   ]
+  },
+  {
+   "name": "MIDDLETOWN TOWNSHIP UPPER 7",
+   "map_id": "42017-Middletown Twp Upper #7",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "filled",
+     "holder": "Vincent DePaola, Sr."
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "unknown"
+    }
+   ]
+  },
+  {
+   "name": "MIDDLETOWN TOWNSHIP UPPER 8",
+   "map_id": "42017-Middletown Twp Upper #8",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "filled",
+     "holder": "Thomas Dempster, III"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "filled",
+     "holder": "Gail Thibodeau"
+    }
+   ]
+  },
+  {
+   "name": "MIDDLETOWN TOWNSHIP UPPER 9",
+   "map_id": "42017-Middletown Twp Upper #9",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "filled",
+     "holder": "William Stieber"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "filled",
+     "holder": "Andrea Mangiaracina"
+    }
+   ]
+  },
+  {
+   "name": "MILFORD TOWNSHIP ROEDER",
+   "map_id": "42017-Milford Twp Roeder",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "filled",
+     "holder": "Joseph Sroka"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "filled",
+     "holder": "Jennifer Angelone"
+    }
+   ]
+  },
+  {
+   "name": "MILFORD TOWNSHIP ROSEVILLE",
+   "map_id": "42017-Milford Twp Roseville",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "filled",
+     "holder": "John Mininger"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "filled",
+     "holder": "Michele Buono"
+    }
+   ]
+  },
+  {
+   "name": "MILFORD TOWNSHIP SHELLY",
+   "map_id": "42017-Milford Twp Shelly",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "filled",
+     "holder": "Drew Maristch"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "filled",
+     "holder": "Beth Ziegler"
+    }
+   ]
+  },
+  {
+   "name": "MILFORD TOWNSHIP TRUMBAUERSVILLE",
+   "map_id": "42017-Milford Twp Trumbauersville",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "filled",
+     "holder": "Harold J. Marlow"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "filled",
+     "holder": "Carrie W. Dager"
+    }
+   ]
+  },
+  {
+   "name": "MORRISVILLE BOROUGH 1ST WARD",
+   "map_id": "42017-Morrisville Borough 1st",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "filled",
+     "holder": "Todd Sanford"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "unknown"
+    }
+   ]
+  },
+  {
+   "name": "MORRISVILLE BOROUGH 2ND WARD",
+   "map_id": "42017-Morrisville Borough 2nd",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "unknown"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "unknown"
+    }
+   ]
+  },
+  {
+   "name": "MORRISVILLE BOROUGH 3RD WARD",
+   "map_id": "42017-Morrisville Borough 3rd",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "filled",
+     "holder": "John DeWilde"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "filled",
+     "holder": "Jane Burger"
+    }
+   ]
+  },
+  {
+   "name": "MORRISVILLE BOROUGH 4TH WARD",
+   "map_id": "42017-Morrisville Borough 4th",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "unknown"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "filled",
+     "holder": "Holly K. Harman"
+    }
+   ]
+  },
+  {
+   "name": "NEW BRITAIN BOROUGH",
+   "map_id": "42017-New Britain Borough",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "filled",
+     "holder": "Andrew Loewy"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "filled",
+     "holder": "Mary Gilmore"
+    }
+   ]
+  },
+  {
+   "name": "NEW BRITAIN TOWNSHIP EAST",
+   "map_id": "42017-New Britain Twp East",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "filled",
+     "holder": "Michael Stoltzfus"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "unknown"
+    }
+   ]
+  },
+  {
+   "name": "NEW BRITAIN TOWNSHIP WEST 1",
+   "map_id": "42017-New Britain Twp West #1",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "filled",
+     "holder": "Brian P. Dutill"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "filled",
+     "holder": "Kathleen Dutill"
+    }
+   ]
+  },
+  {
+   "name": "NEW BRITAIN TOWNSHIP WEST 2",
+   "map_id": "42017-New Britain Twp West #2",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "unknown"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "unknown"
+    }
+   ]
+  },
+  {
+   "name": "NEW BRITAIN TOWNSHIP SOUTH 1",
+   "map_id": "42017-New Britain Twp South #1",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "filled",
+     "holder": "Raymond J. Bleiler, Jr.",
+     "source_url": "https://www.buckscounty.gov/DocumentCenter/View/27433/2026-General-Primary---Qualified-Write-In-Candidate-Listing?bidId=",
+     "source_checked_at": "2026-11-28"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "filled",
+     "holder": "Lynd Johnson"
+    }
+   ]
+  },
+  {
+   "name": "NEW BRITAIN TOWNSHIP SOUTH 2",
+   "map_id": "42017-New Britain Twp South #2",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "unknown"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "filled",
+     "holder": "Nicole Percetti"
+    }
+   ]
+  },
+  {
+   "name": "NEW HOPE BOROUGH",
+   "map_id": "42017-New Hope Borough",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "filled",
+     "holder": "Edward Duffy"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "filled",
+     "holder": "Victoria Duffy"
+    }
+   ]
+  },
+  {
+   "name": "NEWTOWN BOROUGH 1ST WARD",
+   "map_id": "42017-Newtown Borough 1st",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "filled",
+     "holder": "Paul Salvatore"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "unknown"
+    }
+   ]
+  },
+  {
+   "name": "NEWTOWN BOROUGH 2ND WARD",
+   "map_id": "42017-Newtown Borough 2nd",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "filled",
+     "holder": "Evan Lambros"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "filled",
+     "holder": "Renee Kilgarriff"
+    }
+   ]
+  },
+  {
+   "name": "NEWTOWN TOWNSHIP DISTRICT 1",
+   "map_id": "42017-Newtown Twp #1",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "unknown"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "unknown"
+    }
+   ]
+  },
+  {
+   "name": "NEWTOWN TOWNSHIP DISTRICT 2",
+   "map_id": "42017-Newtown Twp #2",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "filled",
+     "holder": "Michael Iapalucci"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "filled",
+     "holder": "Joy Ann Kenny-Charlton"
+    }
+   ]
+  },
+  {
+   "name": "NEWTOWN TOWNSHIP DISTRICT 3",
+   "map_id": "42017-Newtown Twp #3",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "filled",
+     "holder": "Alfred Hicks"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "filled",
+     "holder": "Peggy Driscoll"
+    }
+   ]
+  },
+  {
+   "name": "NEWTOWN TOWNSHIP DISTRICT 4",
+   "map_id": "42017-Newtown Twp #4",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "filled",
+     "holder": "Joseph Pizzo"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "filled",
+     "holder": "Patty Menow"
+    }
+   ]
+  },
+  {
+   "name": "NEWTOWN TOWNSHIP DISTRICT 5",
+   "map_id": "42017-Newtown Twp #5",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "filled",
+     "holder": "Pascal Houcke"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "filled",
+     "holder": "Jill Binder"
+    }
+   ]
+  },
+  {
+   "name": "NEWTOWN TOWNSHIP DISTRICT 6",
+   "map_id": "42017-Newtown Twp #6",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "unknown"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "filled",
+     "holder": "Gina Guarino"
+    }
+   ]
+  },
+  {
+   "name": "NEWTOWN TOWNSHIP DISTRICT 7",
+   "map_id": "42017-Newtown Twp #7",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "filled",
+     "holder": "Ken Rubin"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "filled",
+     "holder": "Fran Haller"
+    }
+   ]
+  },
+  {
+   "name": "NEWTOWN TOWNSHIP DISTRICT 8",
+   "map_id": "42017-Newtown Twp #8",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "filled",
+     "holder": "Eric Storch"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "filled",
+     "holder": "Rebecca Malek"
+    }
+   ]
+  },
+  {
+   "name": "NOCKAMIXON TOWNSHIP NOCKAMIXON",
+   "map_id": "42017-Nockamixon Twp Nockamixon",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "filled",
+     "holder": "John Litzenberger"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "filled",
+     "holder": "Ruth Ochoa"
+    }
+   ]
+  },
+  {
+   "name": "NOCKAMIXON TOWNSHIP REVERE",
+   "map_id": "42017-Nockamixon Twp Revere",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "unknown"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "filled",
+     "holder": "Lisa Gray"
+    }
+   ]
+  },
+  {
+   "name": "NORTHAMPTON TOWNSHIP DISTRICT 1",
+   "map_id": "42017-Northampton Twp #1",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "filled",
+     "holder": "Warren H. Harner, Jr.",
+     "source_url": "https://northamptongop.org/",
+     "source_checked_at": "2026-11-28"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "filled",
+     "holder": "Stephanie Evangelist",
+     "source_url": "https://northamptongop.org/",
+     "source_checked_at": "2026-11-28"
+    }
+   ]
+  },
+  {
+   "name": "NORTHAMPTON TOWNSHIP DISTRICT 2",
+   "map_id": "42017-Northampton Twp #2",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "filled",
+     "holder": "David Breidinger",
+     "source_url": "https://northamptongop.org/",
+     "source_checked_at": "2026-11-28"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "filled",
+     "holder": "Mary MacDonald",
+     "source_url": "https://northamptongop.org/",
+     "source_checked_at": "2026-11-28"
+    }
+   ]
+  },
+  {
+   "name": "NORTHAMPTON TOWNSHIP DISTRICT 3",
+   "map_id": "42017-Northampton Twp #3",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "filled",
+     "holder": "Raymond H. Schneider",
+     "source_url": "https://northamptongop.org/",
+     "source_checked_at": "2026-11-28"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "filled",
+     "holder": "Orit Nelinson Schneider",
+     "source_url": "https://northamptongop.org/",
+     "source_checked_at": "2026-11-28"
+    }
+   ]
+  },
+  {
+   "name": "NORTHAMPTON TOWNSHIP DISTRICT 4",
+   "map_id": "42017-Northampton Twp #4",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "filled",
+     "holder": "Alex Entin",
+     "source_url": "https://northamptongop.org/",
+     "source_checked_at": "2026-11-28"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "filled",
+     "holder": "Liz Youse",
+     "source_url": "https://northamptongop.org/",
+     "source_checked_at": "2026-11-28"
+    }
+   ]
+  },
+  {
+   "name": "NORTHAMPTON TOWNSHIP DISTRICT 5",
+   "map_id": "42017-Northampton Twp #5",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "filled",
+     "holder": "Joshua Tees",
+     "source_url": "https://northamptongop.org/",
+     "source_checked_at": "2026-11-28"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "filled",
+     "holder": "Karin Stewart",
+     "source_url": "https://northamptongop.org/",
+     "source_checked_at": "2026-11-28"
+    }
+   ]
+  },
+  {
+   "name": "NORTHAMPTON TOWNSHIP DISTRICT 6",
+   "map_id": "42017-Northampton Twp #6",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "filled",
+     "holder": "Edward J. Bagdon",
+     "source_url": "https://northamptongop.org/",
+     "source_checked_at": "2026-11-28"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "filled",
+     "holder": "Jane W. Bagdon",
+     "source_url": "https://northamptongop.org/",
+     "source_checked_at": "2026-11-28"
+    }
+   ]
+  },
+  {
+   "name": "NORTHAMPTON TOWNSHIP DISTRICT 7",
+   "map_id": "42017-Northampton Twp #7",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "filled",
+     "holder": "Peter F. Palestina",
+     "source_url": "https://northamptongop.org/",
+     "source_checked_at": "2026-11-28"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "filled",
+     "holder": "Andrea Rosenblum",
+     "source_url": "https://northamptongop.org/",
+     "source_checked_at": "2026-11-28"
+    }
+   ]
+  },
+  {
+   "name": "NORTHAMPTON TOWNSHIP DISTRICT 8",
+   "map_id": "42017-Northampton Twp #8",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "filled",
+     "holder": "Vincent Deon",
+     "source_url": "https://northamptongop.org/",
+     "source_checked_at": "2026-11-28"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "filled",
+     "holder": "Alice Martelli",
+     "source_url": "https://northamptongop.org/",
+     "source_checked_at": "2026-11-28"
+    }
+   ]
+  },
+  {
+   "name": "NORTHAMPTON TOWNSHIP DISTRICT 9",
+   "map_id": "42017-Northampton Twp #9",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "filled",
+     "holder": "William Rockenbach, Jr.",
+     "source_url": "https://northamptongop.org/",
+     "source_checked_at": "2026-11-28"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "filled",
+     "holder": "Beth Rodman",
+     "source_url": "https://northamptongop.org/",
+     "source_checked_at": "2026-11-28"
+    }
+   ]
+  },
+  {
+   "name": "NORTHAMPTON TOWNSHIP DISTRICT 10",
+   "map_id": "42017-Northampton Twp #10",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "empty",
+     "source_url": "https://northamptongop.org/",
+     "source_checked_at": "2026-11-28"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "filled",
+     "holder": "Anne Horner",
+     "source_url": "https://northamptongop.org/",
+     "source_checked_at": "2026-11-28"
+    }
+   ]
+  },
+  {
+   "name": "NORTHAMPTON TOWNSHIP DISTRICT 11",
+   "map_id": "42017-Northampton Twp #11",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "filled",
+     "holder": "James Dinan",
+     "source_url": "https://northamptongop.org/",
+     "source_checked_at": "2026-11-28"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "filled",
+     "holder": "Bernice Sikora-Chandler",
+     "source_url": "https://northamptongop.org/",
+     "source_checked_at": "2026-11-28"
+    }
+   ]
+  },
+  {
+   "name": "NORTHAMPTON TOWNSHIP DISTRICT 12",
+   "map_id": "42017-Northampton Twp #12",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "filled",
+     "holder": "Andrew Gannon",
+     "source_url": "https://northamptongop.org/",
+     "source_checked_at": "2026-11-28"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "filled",
+     "holder": "Cheryl Blake",
+     "source_url": "https://northamptongop.org/",
+     "source_checked_at": "2026-11-28"
+    }
+   ]
+  },
+  {
+   "name": "NORTHAMPTON TOWNSHIP DISTRICT 13",
+   "map_id": "42017-Northampton Twp #13",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "filled",
+     "holder": "Daniel Berrien",
+     "source_url": "https://northamptongop.org/",
+     "source_checked_at": "2026-11-28"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "filled",
+     "holder": "Laurie Katz Berrien",
+     "source_url": "https://northamptongop.org/",
+     "source_checked_at": "2026-11-28"
+    }
+   ]
+  },
+  {
+   "name": "NORTHAMPTON TOWNSHIP DISTRICT 14",
+   "map_id": "42017-Northampton Twp #14",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "filled",
+     "holder": "Todd Radner",
+     "source_url": "https://northamptongop.org/",
+     "source_checked_at": "2026-11-28"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "filled",
+     "holder": "Kim Reif",
+     "source_url": "https://northamptongop.org/",
+     "source_checked_at": "2026-11-28"
+    }
+   ]
+  },
+  {
+   "name": "NORTHAMPTON TOWNSHIP DISTRICT 15",
+   "map_id": "42017-Northampton Twp #15",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "filled",
+     "holder": "Bob Hickey",
+     "source_url": "https://northamptongop.org/",
+     "source_checked_at": "2026-11-28"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "filled",
+     "holder": "Deborah Evangelou",
+     "source_url": "https://northamptongop.org/",
+     "source_checked_at": "2026-11-28"
+    }
+   ]
+  },
+  {
+   "name": "NORTHAMPTON TOWNSHIP DISTRICT 16",
+   "map_id": "42017-Northampton Twp #16",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "filled",
+     "holder": "Cortland Coleman",
+     "source_url": "https://northamptongop.org/",
+     "source_checked_at": "2026-11-28"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "filled",
+     "holder": "Stephanie F. Loeper",
+     "source_url": "https://northamptongop.org/",
+     "source_checked_at": "2026-11-28"
+    }
+   ]
+  },
+  {
+   "name": "NORTHAMPTON TOWNSHIP DISTRICT 17",
+   "map_id": "42017-Northampton Twp #17",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "filled",
+     "holder": "Chris Fagan",
+     "source_url": "https://northamptongop.org/",
+     "source_checked_at": "2026-11-28"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "filled",
+     "holder": "Renee Fagan",
+     "source_url": "https://northamptongop.org/",
+     "source_checked_at": "2026-11-28"
+    }
+   ]
+  },
+  {
+   "name": "NORTHAMPTON TOWNSHIP DISTRICT 18",
+   "map_id": "42017-Northampton Twp #18",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "filled",
+     "holder": "Jason Joines",
+     "source_url": "https://northamptongop.org/",
+     "source_checked_at": "2026-11-28"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "filled",
+     "holder": "Kelly Porter",
+     "source_url": "https://northamptongop.org/",
+     "source_checked_at": "2026-11-28"
+    }
+   ]
+  },
+  {
+   "name": "PENNDEL BOROUGH",
+   "map_id": "42017-Penndel Borough",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "unknown"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "unknown"
+    }
+   ]
+  },
+  {
+   "name": "PERKASIE BOROUGH 1ST WARD",
+   "map_id": "42017-Perkasie Borough 1st",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "filled",
+     "holder": "Stephen C. Sinclair"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "filled",
+     "holder": "Michelle Weinberger"
+    }
+   ]
+  },
+  {
+   "name": "PERKASIE BOROUGH 2ND WARD",
+   "map_id": "42017-Perkasie Borough 2nd",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "filled",
+     "holder": "Benjamin T. Bridgwater"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "filled",
+     "holder": "Kimberly A. Bedillion"
+    }
+   ]
+  },
+  {
+   "name": "PERKASIE BOROUGH 3RD WARD",
+   "map_id": "42017-Perkasie Borough 3rd",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "filled",
+     "holder": "Daniel Schnoll"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "filled",
+     "holder": "Alexis Schnoll"
+    }
+   ]
+  },
+  {
+   "name": "PLUMSTEAD TOWNSHIP DISTRICT 1",
+   "map_id": "42017-Plumstead Twp #1",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "unknown"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "filled",
+     "holder": "Carla Grabianowski"
+    }
+   ]
+  },
+  {
+   "name": "PLUMSTEAD TOWNSHIP DISTRICT 2",
+   "map_id": "42017-Plumstead Twp #2",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "filled",
+     "holder": "Greg Bankos"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "filled",
+     "holder": "Lurleen Worthington"
+    }
+   ]
+  },
+  {
+   "name": "PLUMSTEAD TOWNSHIP DISTRICT 3",
+   "map_id": "42017-Plumstead Twp #3",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "filled",
+     "holder": "Howard Schargel"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "filled",
+     "holder": "Allison Washburn"
+    }
+   ]
+  },
+  {
+   "name": "PLUMSTEAD TOWNSHIP DISTRICT 4",
+   "map_id": "42017-Plumstead Twp #4",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "unknown"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "unknown"
+    }
+   ]
+  },
+  {
+   "name": "PLUMSTEAD TOWNSHIP DISTRICT 5",
+   "map_id": "42017-Plumstead Twp #5",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "filled",
+     "holder": "A.J. Sailor"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "filled",
+     "holder": "Deborah A. Wagner"
+    }
+   ]
+  },
+  {
+   "name": "QUAKERTOWN BOROUGH 1-1",
+   "map_id": "42017-Quakertown Borough 1st-1st",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "filled",
+     "holder": "Christopher Vanelli"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "filled",
+     "holder": "Caroline DeVenuto"
+    }
+   ]
+  },
+  {
+   "name": "QUAKERTOWN BOROUGH 1-2",
+   "map_id": "42017-Quakertown Borough 1st-2nd",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "filled",
+     "holder": "Jim Derstine"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "filled",
+     "holder": "Linda Reinhart"
+    }
+   ]
+  },
+  {
+   "name": "QUAKERTOWN BOROUGH 2ND WARD",
+   "map_id": "42017-Quakertown Borough 2nd",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "filled",
+     "holder": "Chris LaBonge"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "filled",
+     "holder": "Deborah Wetzel"
+    }
+   ]
+  },
+  {
+   "name": "QUAKERTOWN BOROUGH 3RD WARD",
+   "map_id": "42017-Quakertown Borough 3rd",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "filled",
+     "holder": "Tim Ritter"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "filled",
+     "holder": "Amalia Ritter"
+    }
+   ]
+  },
+  {
+   "name": "QUAKERTOWN BOROUGH 4TH WARD",
+   "map_id": "42017-Quakertown Borough 4th",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "filled",
+     "holder": "Michael J. Johnson"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "filled",
+     "holder": "Rosanne M. Johnson"
+    }
+   ]
+  },
+  {
+   "name": "RICHLAND TOWNSHIP DISTRICT 1",
+   "map_id": "42017-Richland Twp #1",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "filled",
+     "holder": "Mason J. Smith"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "filled",
+     "holder": "Linda M. Strickland"
+    }
+   ]
+  },
+  {
+   "name": "RICHLAND TOWNSHIP DISTRICT 2",
+   "map_id": "42017-Richland Twp #2",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "filled",
+     "holder": "Raymond Goodnoe"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "unknown"
+    }
+   ]
+  },
+  {
+   "name": "RICHLAND TOWNSHIP DISTRICT 3",
+   "map_id": "42017-Richland Twp #3",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "filled",
+     "holder": "Tim Wieand"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "filled",
+     "holder": "Cathleen Ryzner"
+    }
+   ]
+  },
+  {
+   "name": "RICHLAND TOWNSHIP DISTRICT 4",
+   "map_id": "42017-Richland Twp #4",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "filled",
+     "holder": "Chris Vanelli"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "filled",
+     "holder": "Lauren E. Beal"
+    }
+   ]
+  },
+  {
+   "name": "RICHLANDTOWN BOROUGH",
+   "map_id": "42017-Richlandtown Borough",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "filled",
+     "holder": "Mark Slopey"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "filled",
+     "holder": "Iolanda Logan",
+     "source_url": "https://www.buckscounty.gov/DocumentCenter/View/27433/2026-General-Primary---Qualified-Write-In-Candidate-Listing?bidId=",
+     "source_checked_at": "2026-11-28"
+    }
+   ]
+  },
+  {
+   "name": "RIEGELSVILLE BOROUGH",
+   "map_id": "42017-Riegelsville Borough",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "filled",
+     "holder": "Roger Vonah"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "filled",
+     "holder": "M. Therese Johnsen"
+    }
+   ]
+  },
+  {
+   "name": "SELLERSVILLE BOROUGH DISTRICT 1",
+   "map_id": "42017-Sellersville Borough 1st",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "filled",
+     "holder": "Daniel Paul Faucette"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "filled",
+     "holder": "Liz Diehl"
+    }
+   ]
+  },
+  {
+   "name": "SELLERSVILLE BOROUGH DISTRICT 2",
+   "map_id": "42017-Sellersville Borough 2nd",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "unknown"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "unknown"
+    }
+   ]
+  },
+  {
+   "name": "SELLERSVILLE BOROUGH DISTRICT 3",
+   "map_id": "42017-Sellersville Borough 3rd",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "filled",
+     "holder": "Alan Stendal",
+     "source_url": "https://www.buckscounty.gov/DocumentCenter/View/27433/2026-General-Primary---Qualified-Write-In-Candidate-Listing?bidId=",
+     "source_checked_at": "2026-11-28"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "filled",
+     "holder": "Amy Fisher"
+    }
+   ]
+  },
+  {
+   "name": "SILVERDALE BOROUGH",
+   "map_id": "42017-Silverdale Borough",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "unknown"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "empty"
+    }
+   ]
+  },
+  {
+   "name": "SOLEBURY TOWNSHIP LOWER 1",
+   "map_id": "42017-Solebury Twp Lower 1",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "filled",
+     "holder": "Ben Miller"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "filled",
+     "holder": "Linda Ouimet"
+    }
+   ]
+  },
+  {
+   "name": "SOLEBURY TOWNSHIP LOWER 2",
+   "map_id": "42017-Solebury Twp Lower 2",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "filled",
+     "holder": "Stanley Marcus"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "filled",
+     "holder": "Gayle DeAndrea"
+    }
+   ]
+  },
+  {
+   "name": "SOLEBURY TOWNSHIP MIDDLE",
+   "map_id": "42017-Solebury Twp Middle",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "filled",
+     "holder": "Peter Cipriano"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "filled",
+     "holder": "Rose Cipriano"
+    }
+   ]
+  },
+  {
+   "name": "SOLEBURY TOWNSHIP UPPER",
+   "map_id": "42017-Solebury Twp Upper",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "filled",
+     "holder": "Robert Scirocco"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "filled",
+     "holder": "Mary Scirocco"
+    }
+   ]
+  },
+  {
+   "name": "SPRINGFIELD TOWNSHIP EAST",
+   "map_id": "42017-Springfield Twp East",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "filled",
+     "holder": "David Kenderdine"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "filled",
+     "holder": "Liza Elizabeth Beasley"
+    }
+   ]
+  },
+  {
+   "name": "SPRINGFIELD TOWNSHIP MIDDLE",
+   "map_id": "42017-Springfield Twp Middle",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "filled",
+     "holder": "Thomas Cochrane"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "filled",
+     "holder": "Janet L. Beuerle"
+    }
+   ]
+  },
+  {
+   "name": "SPRINGFIELD TOWNSHIP WEST",
+   "map_id": "42017-Springfield Twp West",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "filled",
+     "holder": "David Diaz, Jr."
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "filled",
+     "holder": "Jennifer Papiernik"
+    }
+   ]
+  },
+  {
+   "name": "TELFORD BOROUGH",
+   "map_id": "42017-Telford Borough",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "filled",
+     "holder": "Bob Eline"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "filled",
+     "holder": "Veronica Eline"
+    }
+   ]
+  },
+  {
+   "name": "TINICUM TOWNSHIP DELAWARE",
+   "map_id": "42017-Tinicum Twp Delaware",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "filled",
+     "holder": "Christopher W. Vinal"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "filled",
+     "holder": "Irina Ushakov",
+     "source_url": "https://www.buckscounty.gov/DocumentCenter/View/27433/2026-General-Primary---Qualified-Write-In-Candidate-Listing?bidId=",
+     "source_checked_at": "2026-11-28"
+    }
+   ]
+  },
+  {
+   "name": "TINICUM TOWNSHIP TINICUM",
+   "map_id": "42017-Tinicum Twp Tinicum",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "filled",
+     "holder": "Christopher Grindrod"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "filled",
+     "holder": "Anita Nolan"
+    }
+   ]
+  },
+  {
+   "name": "TINICUM TOWNSHIP TOHICKON",
+   "map_id": "42017-Tinicum Twp Tohickon",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "filled",
+     "holder": "Thomas H. Sasse"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "filled",
+     "holder": "Jen Sasse"
+    }
+   ]
+  },
+  {
+   "name": "TRUMBAUERSVILLE BOROUGH",
+   "map_id": "42017-Trumbauersville Boro",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "filled",
+     "holder": "Christopher Stoneback"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "filled",
+     "holder": "Catherine Naugle"
+    }
+   ]
+  },
+  {
+   "name": "TULLYTOWN BOROUGH",
+   "map_id": "42017-Tullytown Borough",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "filled",
+     "holder": "John J. Bowan"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "unknown"
+    }
+   ]
+  },
+  {
+   "name": "UPPER MAKEFIELD TOWNSHIP DISTRICT 1",
+   "map_id": "42017-Upper Makefield Twp #1",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "unknown"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "filled",
+     "holder": "Donna C. Parell"
+    }
+   ]
+  },
+  {
+   "name": "UPPER MAKEFIELD TOWNSHIP DISTRICT 2",
+   "map_id": "42017-Upper Makefield Twp #2",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "filled",
+     "holder": "Timothy Duffy"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "filled",
+     "holder": "Cheryl Schrier"
+    }
+   ]
+  },
+  {
+   "name": "UPPER MAKEFIELD TOWNSHIP DISTRICT 3",
+   "map_id": "42017-Upper Makefield Twp #3",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "filled",
+     "holder": "John Reed"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "filled",
+     "holder": "Diana Nolan"
+    }
+   ]
+  },
+  {
+   "name": "UPPER MAKEFIELD TOWNSHIP DISTRICT 4",
+   "map_id": "42017-Upper Makefield Twp #4",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "unknown"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "filled",
+     "holder": "Francine Durcan"
+    }
+   ]
+  },
+  {
+   "name": "UPPER SOUTHAMPTON TOWNSHIP EAST 1",
+   "map_id": "42017-Upper Southampton Twp East #1",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "filled",
+     "holder": "Walter Wolaniuk, Jr."
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "filled",
+     "holder": "Valori Henwood"
+    }
+   ]
+  },
+  {
+   "name": "UPPER SOUTHAMPTON TOWNSHIP EAST 2",
+   "map_id": "42017-Upper Southampton Twp East #2",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "filled",
+     "holder": "John Zielinski"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "filled",
+     "holder": "Mary Grant"
+    }
+   ]
+  },
+  {
+   "name": "UPPER SOUTHAMPTON TOWNSHIP NORTH 1",
+   "map_id": "42017-Upper Southampton Twp North #1",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "filled",
+     "holder": "Robert M. Karch"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "unknown"
+    }
+   ]
+  },
+  {
+   "name": "UPPER SOUTHAMPTON TOWNSHIP NORTH 2",
+   "map_id": "42017-Upper Southampton Twp North #2",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "filled",
+     "holder": "Thomas McCullough"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "filled",
+     "holder": "Kristen Kirschner"
+    }
+   ]
+  },
+  {
+   "name": "UPPER SOUTHAMPTON TOWNSHIP NORTH 3",
+   "map_id": "42017-Upper Southampton Twp North #3",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "filled",
+     "holder": "Christopher Gerhardt"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "filled",
+     "holder": "Margaret Hoeger"
+    }
+   ]
+  },
+  {
+   "name": "UPPER SOUTHAMPTON TOWNSHIP NORTH 4",
+   "map_id": "42017-Upper Southampton Twp North #4",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "filled",
+     "holder": "Christopher Mazzoni"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "filled",
+     "holder": "Irina Strakovsky"
+    }
+   ]
+  },
+  {
+   "name": "UPPER SOUTHAMPTON TOWNSHIP SOUTH 1",
+   "map_id": "42017-Upper Southampton Twp South #1",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "filled",
+     "holder": "Thomas A. McCullough, Sr."
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "filled",
+     "holder": "Priscilla Reim"
+    }
+   ]
+  },
+  {
+   "name": "UPPER SOUTHAMPTON TOWNSHIP SOUTH 2",
+   "map_id": "42017-Upper Southampton Twp South #2",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "filled",
+     "holder": "James H. Monaghan"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "filled",
+     "holder": "Anna M. Hershman"
+    }
+   ]
+  },
+  {
+   "name": "UPPER SOUTHAMPTON TOWNSHIP WEST 1",
+   "map_id": "42017-Upper Southampton Twp West #1",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "unknown"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "filled",
+     "holder": "Kathleen M. Maguire"
+    }
+   ]
+  },
+  {
+   "name": "UPPER SOUTHAMPTON TOWNSHIP WEST 2",
+   "map_id": "42017-Upper Southampton Twp West #2",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "filled",
+     "holder": "Joseph W. Regan"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "filled",
+     "holder": "Margaret Mary Gottschalk"
+    }
+   ]
+  },
+  {
+   "name": "WARMINSTER TOWNSHIP DISTRICT 1",
+   "map_id": "42017-Warminster Twp #1",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "unknown"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "unknown"
+    }
+   ]
+  },
+  {
+   "name": "WARMINSTER TOWNSHIP DISTRICT 2",
+   "map_id": "42017-Warminster Twp #2",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "unknown"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "unknown"
+    }
+   ]
+  },
+  {
+   "name": "WARMINSTER TOWNSHIP DISTRICT 3",
+   "map_id": "42017-Warminster Twp #3",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "filled",
+     "holder": "Jason T. Croley"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "unknown"
+    }
+   ]
+  },
+  {
+   "name": "WARMINSTER TOWNSHIP DISTRICT 4",
+   "map_id": "42017-Warminster Twp #4",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "filled",
+     "holder": "Vitaliy Velenchuk"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "unknown"
+    }
+   ]
+  },
+  {
+   "name": "WARMINSTER TOWNSHIP DISTRICT 5",
+   "map_id": "42017-Warminster Twp #5",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "filled",
+     "holder": "Mark McKee"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "filled",
+     "holder": "Erica McKee"
+    }
+   ]
+  },
+  {
+   "name": "WARMINSTER TOWNSHIP DISTRICT 6",
+   "map_id": "42017-Warminster Twp #6",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "unknown"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "unknown"
+    }
+   ]
+  },
+  {
+   "name": "WARMINSTER TOWNSHIP DISTRICT 7",
+   "map_id": "42017-Warminster Twp #7",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "unknown"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "unknown"
+    }
+   ]
+  },
+  {
+   "name": "WARMINSTER TOWNSHIP DISTRICT 8",
+   "map_id": "42017-Warminster Twp #8",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "unknown"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "unknown"
+    }
+   ]
+  },
+  {
+   "name": "WARMINSTER TOWNSHIP DISTRICT 9",
+   "map_id": "42017-Warminster Twp #9",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "filled",
+     "holder": "Ron Smull"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "filled",
+     "holder": "Beth Smull"
+    }
+   ]
+  },
+  {
+   "name": "WARMINSTER TOWNSHIP DISTRICT 10",
+   "map_id": "42017-Warminster Twp #10",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "filled",
+     "holder": "Don McGeary"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "unknown"
+    }
+   ]
+  },
+  {
+   "name": "WARMINSTER TOWNSHIP DISTRICT 11",
+   "map_id": "42017-Warminster Twp #11",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "filled",
+     "holder": "Tom Panzer"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "filled",
+     "holder": "Tina Gade-Lieb"
+    }
+   ]
+  },
+  {
+   "name": "WARMINSTER TOWNSHIP DISTRICT 12",
+   "map_id": "42017-Warminster Twp #12",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "filled",
+     "holder": "Mike Sperduto"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "filled",
+     "holder": "Beth Curcio"
+    }
+   ]
+  },
+  {
+   "name": "WARMINSTER TOWNSHIP DISTRICT 13",
+   "map_id": "42017-Warminster Twp #13",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "filled",
+     "holder": "Scott DeRosa"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "filled",
+     "holder": "Joan DeRosa"
+    }
+   ]
+  },
+  {
+   "name": "WARMINSTER TOWNSHIP DISTRICT 14",
+   "map_id": "42017-Warminster Twp #14",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "filled",
+     "holder": "Arno Carl F. Vorwerk"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "unknown"
+    }
+   ]
+  },
+  {
+   "name": "WARMINSTER TOWNSHIP DISTRICT 15",
+   "map_id": "42017-Warminster Twp #15",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "unknown"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "unknown"
+    }
+   ]
+  },
+  {
+   "name": "WARMINSTER TOWNSHIP DISTRICT 16",
+   "map_id": "42017-Warminster Twp #16",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "unknown"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "filled",
+     "holder": "Joan Twigg"
+    }
+   ]
+  },
+  {
+   "name": "WARMINSTER TOWNSHIP DISTRICT 17",
+   "map_id": "42017-Warminster Twp #17",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "filled",
+     "holder": "Robert Welsh"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "filled",
+     "holder": "Jeanine Miller"
+    }
+   ]
+  },
+  {
+   "name": "WARRINGTON TOWNSHIP DISTRICT 1",
+   "map_id": "42017-Warrington Twp #1",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "filled",
+     "holder": "Stuart Rothstein"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "unknown"
+    }
+   ]
+  },
+  {
+   "name": "WARRINGTON TOWNSHIP DISTRICT 2",
+   "map_id": "42017-Warrington Twp #2",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "filled",
+     "holder": "Bob Werner"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "filled",
+     "holder": "Teri Taylor"
+    }
+   ]
+  },
+  {
+   "name": "WARRINGTON TOWNSHIP DISTRICT 3",
+   "map_id": "42017-Warrington Twp #3",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "filled",
+     "holder": "Thomas Baer"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "filled",
+     "holder": "Joann Baer"
+    }
+   ]
+  },
+  {
+   "name": "WARRINGTON TOWNSHIP DISTRICT 4",
+   "map_id": "42017-Warrington Twp #4",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "filled",
+     "holder": "Keith Hoffman"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "filled",
+     "holder": "Zeng Hoffman"
+    }
+   ]
+  },
+  {
+   "name": "WARRINGTON TOWNSHIP DISTRICT 5",
+   "map_id": "42017-Warrington Twp #5",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "filled",
+     "holder": "Henry Steinberger"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "filled",
+     "holder": "Deborah Deb Dixon"
+    }
+   ]
+  },
+  {
+   "name": "WARRINGTON TOWNSHIP DISTRICT 6",
+   "map_id": "42017-Warrington Twp #6",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "filled",
+     "holder": "Joseph Curcio"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "filled",
+     "holder": "Brenda Bagonis"
+    }
+   ]
+  },
+  {
+   "name": "WARRINGTON TOWNSHIP DISTRICT 7",
+   "map_id": "42017-Warrington Twp #7",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "filled",
+     "holder": "Todd Walbridge"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "filled",
+     "holder": "Sharon Walbridge"
+    }
+   ]
+  },
+  {
+   "name": "WARRINGTON TOWNSHIP DISTRICT 8",
+   "map_id": "42017-Warrington Twp #8",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "unknown"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "filled",
+     "holder": "Elizabeth Betty Santoro"
+    }
+   ]
+  },
+  {
+   "name": "WARWICK TOWNSHIP DISTRICT 1",
+   "map_id": "42017-Warwick Twp #1",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "filled",
+     "holder": "Brian Land"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "filled",
+     "holder": "Audrey Strein"
+    }
+   ]
+  },
+  {
+   "name": "WARWICK TOWNSHIP DISTRICT 2",
+   "map_id": "42017-Warwick Twp #2",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "filled",
+     "holder": "Mike Christiansen"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "filled",
+     "holder": "Mary E. Vigna"
+    }
+   ]
+  },
+  {
+   "name": "WARWICK TOWNSHIP DISTRICT 3",
+   "map_id": "42017-Warwick Twp #3",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "filled",
+     "holder": "Matthew Manz"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "filled",
+     "holder": "Anne Damon"
+    }
+   ]
+  },
+  {
+   "name": "WARWICK TOWNSHIP DISTRICT 4",
+   "map_id": "42017-Warwick Twp #4",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "filled",
+     "holder": "Kiel Sigafoos"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "filled",
+     "holder": "Kathy Rodgers"
+    }
+   ]
+  },
+  {
+   "name": "WARWICK TOWNSHIP DISTRICT 5",
+   "map_id": "42017-Warwick Twp #5",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "filled",
+     "holder": "Jim Wertman"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "filled",
+     "holder": "Judy Cox"
+    }
+   ]
+  },
+  {
+   "name": "WEST ROCKHILL TOWNSHIP ARGUS",
+   "map_id": "42017-West Rockhill Twp Argus",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "filled",
+     "holder": "Kevin D. Deetz"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "filled",
+     "holder": "Janet L. Deetz"
+    }
+   ]
+  },
+  {
+   "name": "WEST ROCKHILL TOWNSHIP ROCKHILL",
+   "map_id": "42017-West Rockhill Twp Rockhill",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "filled",
+     "holder": "Paul I. Clymer"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "filled",
+     "holder": "Jennie L. McClure"
+    }
+   ]
+  },
+  {
+   "name": "WRIGHTSTOWN TOWNSHIP",
+   "map_id": "42017-Wrightstown Twp",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "filled",
+     "holder": "Len Cavallaro"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "filled",
+     "holder": "Linda T. Mannherz"
+    }
+   ]
+  },
+  {
+   "name": "YARDLEY BOROUGH",
+   "map_id": "42017-Yardley Borough",
+   "seats": [
+    {
+     "seat": "Committeeman",
+     "status": "filled",
+     "holder": "Steven Keller"
+    },
+    {
+     "seat": "Committeewoman",
+     "status": "filled",
+     "holder": "Mary Catherine Finn"
+    }
+   ]
+  }
+ ],
+ "totals": {
+  "precincts": 304,
+  "seats": 608,
+  "filled": 474,
+  "empty": 7,
+  "empty_no_filer": 0,
+  "unknown": 127
+ },
+ "notes": "Each precinct elects one Republican Committeeman and one Committeewoman (Vote for 1 each); 304 precincts. Filled = a ballot candidate won with more votes than all write-ins combined. Empty = no ballot candidate and zero write-in votes. Unknown = no ballot candidate but write-in votes were cast and no qualified winner was listed by the county (127 seats after current-roster reconciliation); appointments after the election remain unverified. The certified summary gives write-in totals only, but the county separately lists eight qualified Republican committee write-in winners. Those eight are counted as filled from the 2026 election, not as a current membership certification. Three committeeman contest names in the source are misspelled (\"UPPER SOUTHAMTPON TOWNSHIP WEST 1\", \"WARRINGTON TOWNSHIP DISTIRCT 4\", \"YARDLY BOROUGH\") and were merged with the correctly spelled committeewoman contests. bucksvotes.gov did not respond to automated requests, so buckscounty.gov was used. Holder names come from the official results export: on each seat already counted as filled, the winning ballot candidate as printed (named write-ins are never used). Bucks County Board of Elections official 2026 candidate listing specifies two-year Republican Committeeman and Committeewoman terms. This supports a projected 2028 regular election but does not establish later appointments or vacancies. The Northampton Township Republican Committee live roster checked November 28, 2026 explicitly labels District 10 Committeeman an Open Seat; that single position is classified empty at the roster check date. The roster is undated, so this does not establish when the vacancy arose. The Buckingham Township Republican Club live precinct roster checked November 28, 2026 names 15 of the 16 committee positions across its eight precincts. Its names match the already recorded 2026 election winners, allowing a current roster source link on those 15 seats; Mike/Michael Schanne, Dave/David Fisher, Sam/Sam A. Losorelli, Tom/Thomas Frank Ciacciarelli, and Nancy/Nancy Elizabeth Ciacciarelli are matched within their uniquely identified precinct and seat. Buckingham Upper 1 Committeewoman is unlisted and remains unknown, not a vacancy finding. The roster page itself has no publication date, so later changes remain unverified. Northampton Township current party roster rechecked November 28, 2026: all 35 named positions and the explicit District 10 Committeeman open seat still match the county record. The roster HTML SHA-256 is pinned and each of those 36 positions now cites that party roster individually; other Bucks precincts retain their prior evidence dates."
+}

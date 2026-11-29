@@ -1,0 +1,3610 @@
+{
+ "county": "Chester",
+ "checked_at": "2026-11-28",
+ "method": "election_results",
+ "election": "May 19, 2026 General Primary",
+ "as_of": "2026-06-03",
+ "seats_per_precinct": 2,
+ "sources": [
+  {
+   "url": "https://www.chesco.org/DocumentCenter/View/85012",
+   "title": "CHESTER 2026 PRIMARY OFFICIAL SUMMARY RESULTS",
+   "type": "results",
+   "as_of": "2026-06-03"
+  },
+  {
+   "url": "https://www.chesco.org/3979/Archived-Election-Results",
+   "title": "Chester County Archived Election Results",
+   "type": "results",
+   "as_of": "2026-11-24"
+  },
+  {
+   "url": "https://www.chesco.org/DocumentCenter/View/85012",
+   "title": "Official results export, used for holder names (results.pdf, generated 2026-06-03)",
+   "type": "results",
+   "as_of": "2026-06-03",
+   "sha256": "cd94b91d096a187bc1590355a9e1b6a294dba7be704944f30c89baebc52f8b0b"
+  },
+  {
+   "url": "https://www.chescoarea1gop.com/",
+   "title": "Chester Area 1 GOP current committee people: Jim Subach and Steven Phillips, West Nantmeal",
+   "type": "roster",
+   "as_of": "2026-11-28",
+   "sha256": "d1d61eda246766894aab6049ee3cfe499ff29e5da5429a3585fdee6e11ddfb3e"
+  },
+  {
+   "url": "https://www.ksqareagop.com/precinct-315",
+   "title": "Chester Area 17 GOP precinct 315 committee member listing; undated live page with November 2026 general-election content, checked 2026-11-28",
+   "type": "roster",
+   "as_of": "2026-11-28"
+  },
+  {
+   "url": "https://www.ksqareagop.com/precinct-320",
+   "title": "Chester Area 17 GOP precinct 320 committee member listing; undated live page with November 2026 general-election content, checked 2026-11-28",
+   "type": "roster",
+   "as_of": "2026-11-28"
+  },
+  {
+   "url": "https://www.ksqareagop.com/precinct-328",
+   "title": "Chester Area 17 GOP precinct 328 committee member listing; undated live page with November 2026 general-election content, checked 2026-11-28",
+   "type": "roster",
+   "as_of": "2026-11-28"
+  },
+  {
+   "url": "https://www.ksqareagop.com/precinct-329",
+   "title": "Chester Area 17 GOP precinct 329 committee member listing; undated live page with November 2026 general-election content, checked 2026-11-28",
+   "type": "roster",
+   "as_of": "2026-11-28"
+  },
+  {
+   "url": "https://www.ksqareagop.com/precinct-390",
+   "title": "Chester Area 17 GOP precinct 390 committee member listing; undated live page with November 2026 general-election content, checked 2026-11-28",
+   "type": "roster",
+   "as_of": "2026-11-28"
+  },
+  {
+   "url": "https://www.ksqareagop.com/precinct-391",
+   "title": "Chester Area 17 GOP precinct 391 committee member listing; undated live page with November 2026 general-election content, checked 2026-11-28",
+   "type": "roster",
+   "as_of": "2026-11-28"
+  },
+  {
+   "url": "https://www.republicanccc.com/committee-people",
+   "title": "Republican Committee of Chester County committee members page: states 456 committee positions and 230 precincts; conflicts with the 230 vote-for-two contests in official 2026 results",
+   "type": "source_directory",
+   "as_of": "2026-11-28"
+  },
+  {
+   "url": "https://www.chesco.org/DocumentCenter/View/82339/Beyond-the-Ballot-2026?bidId=",
+   "title": "Chester County Voter Services 2026 committee-member guide, page 5: quotes Republican bylaw requiring two qualified Republican electors elected in each election precinct",
+   "type": "rules",
+   "as_of": "2026"
+  }
+ ],
+ "precincts": [
+  {
+   "name": "005 Atglen",
+   "map_id": "42029-ATGLEN",
+   "seats": [
+    {
+     "seat": "County Committee Member",
+     "status": "unknown"
+    },
+    {
+     "seat": "County Committee Member",
+     "status": "unknown"
+    }
+   ]
+  },
+  {
+   "name": "010 Avondale",
+   "map_id": "42029-AVONDALE",
+   "seats": [
+    {
+     "seat": "County Committee Member",
+     "status": "filled",
+     "holder": "Debra Bergo"
+    },
+    {
+     "seat": "County Committee Member",
+     "status": "filled",
+     "holder": "Conrad Bergo"
+    }
+   ]
+  },
+  {
+   "name": "014 Birmingham 1",
+   "map_id": "42029-BIRMINGHAM 1",
+   "seats": [
+    {
+     "seat": "County Committee Member",
+     "status": "filled",
+     "holder": "Ashley Miersch"
+    },
+    {
+     "seat": "County Committee Member",
+     "status": "filled",
+     "holder": "Matthew Roland"
+    }
+   ]
+  },
+  {
+   "name": "015 Birmingham 2",
+   "map_id": "42029-BIRMINGHAM 2",
+   "seats": [
+    {
+     "seat": "County Committee Member",
+     "status": "filled",
+     "holder": "Kim Gehrke"
+    },
+    {
+     "seat": "County Committee Member",
+     "status": "filled",
+     "holder": "Peter George Mylonas"
+    }
+   ]
+  },
+  {
+   "name": "020 E Bradford N-1",
+   "map_id": "42029-EAST BRADFORD NORTH 1",
+   "seats": [
+    {
+     "seat": "County Committee Member",
+     "status": "filled",
+     "holder": "Caroline Fijan"
+    },
+    {
+     "seat": "County Committee Member",
+     "status": "filled",
+     "holder": "Christopher Downing"
+    }
+   ]
+  },
+  {
+   "name": "021 E Bradford N-2",
+   "map_id": "42029-EAST BRADFORD NORTH 2",
+   "seats": [
+    {
+     "seat": "County Committee Member",
+     "status": "filled",
+     "holder": "Susanne L. Kelly"
+    },
+    {
+     "seat": "County Committee Member",
+     "status": "filled",
+     "holder": "Mary Ann Saenz"
+    }
+   ]
+  },
+  {
+   "name": "023 E Bradford S-1",
+   "map_id": "42029-EAST BRADFORD SOUTH 1",
+   "seats": [
+    {
+     "seat": "County Committee Member",
+     "status": "filled",
+     "holder": "Susan Batcher"
+    },
+    {
+     "seat": "County Committee Member",
+     "status": "filled",
+     "holder": "Michael W. Nichols"
+    }
+   ]
+  },
+  {
+   "name": "024 E Bradford S-2",
+   "map_id": "42029-EAST BRADFORD SOUTH 2",
+   "seats": [
+    {
+     "seat": "County Committee Member",
+     "status": "filled",
+     "holder": "Anita Edgarian"
+    },
+    {
+     "seat": "County Committee Member",
+     "status": "unknown"
+    }
+   ]
+  },
+  {
+   "name": "025 W Bradford 1",
+   "map_id": "42029-WEST BRADFORD 1",
+   "seats": [
+    {
+     "seat": "County Committee Member",
+     "status": "filled",
+     "holder": "Brandi Levine"
+    },
+    {
+     "seat": "County Committee Member",
+     "status": "unknown"
+    }
+   ]
+  },
+  {
+   "name": "030 W Bradford 2",
+   "map_id": "42029-WEST BRADFORD 2",
+   "seats": [
+    {
+     "seat": "County Committee Member",
+     "status": "filled",
+     "holder": "Brian J. Herkalo"
+    },
+    {
+     "seat": "County Committee Member",
+     "status": "unknown"
+    }
+   ]
+  },
+  {
+   "name": "031 W Bradford 3",
+   "map_id": "42029-WEST BRADFORD 3",
+   "seats": [
+    {
+     "seat": "County Committee Member",
+     "status": "filled",
+     "holder": "Mark Marciano"
+    },
+    {
+     "seat": "County Committee Member",
+     "status": "filled",
+     "holder": "Rebecca Podhiny"
+    }
+   ]
+  },
+  {
+   "name": "032 W Bradford 4",
+   "map_id": "42029-WEST BRADFORD 4",
+   "seats": [
+    {
+     "seat": "County Committee Member",
+     "status": "unknown"
+    },
+    {
+     "seat": "County Committee Member",
+     "status": "unknown"
+    }
+   ]
+  },
+  {
+   "name": "033 W Bradford 5",
+   "map_id": "42029-WEST BRADFORD 5",
+   "seats": [
+    {
+     "seat": "County Committee Member",
+     "status": "unknown"
+    },
+    {
+     "seat": "County Committee Member",
+     "status": "unknown"
+    }
+   ]
+  },
+  {
+   "name": "035 E Brandywine N-1",
+   "map_id": "42029-EAST BRANDYWINE NORTH 1",
+   "seats": [
+    {
+     "seat": "County Committee Member",
+     "status": "filled",
+     "holder": "Donna Knaak"
+    },
+    {
+     "seat": "County Committee Member",
+     "status": "unknown"
+    }
+   ]
+  },
+  {
+   "name": "036 E Brandywine N-2",
+   "map_id": "42029-EAST BRANDYWINE NORTH 2",
+   "seats": [
+    {
+     "seat": "County Committee Member",
+     "status": "filled",
+     "holder": "Diane P. Mulhearn"
+    },
+    {
+     "seat": "County Committee Member",
+     "status": "filled",
+     "holder": "Paul Vranesic"
+    }
+   ]
+  },
+  {
+   "name": "038 E Brandywine S",
+   "map_id": "42029-EAST BRANDYWINE SOUTH",
+   "seats": [
+    {
+     "seat": "County Committee Member",
+     "status": "filled",
+     "holder": "Stacy Melesky"
+    },
+    {
+     "seat": "County Committee Member",
+     "status": "filled",
+     "holder": "Michael Melesky"
+    }
+   ]
+  },
+  {
+   "name": "040 W Brandywine E-1",
+   "map_id": "42029-WEST BRANDYWINE EAST 1",
+   "seats": [
+    {
+     "seat": "County Committee Member",
+     "status": "unknown"
+    },
+    {
+     "seat": "County Committee Member",
+     "status": "unknown"
+    }
+   ]
+  },
+  {
+   "name": "041 W Brandywine E-2",
+   "map_id": "42029-WEST BRANDYWINE EAST 2",
+   "seats": [
+    {
+     "seat": "County Committee Member",
+     "status": "filled",
+     "holder": "Jon Veurink"
+    },
+    {
+     "seat": "County Committee Member",
+     "status": "filled",
+     "holder": "Cheryl Schneider"
+    }
+   ]
+  },
+  {
+   "name": "043 W Brandywine W",
+   "map_id": "42029-WEST BRANDYWINE WEST",
+   "seats": [
+    {
+     "seat": "County Committee Member",
+     "status": "filled",
+     "holder": "Ann Marie Franciscus"
+    },
+    {
+     "seat": "County Committee Member",
+     "status": "filled",
+     "holder": "Jack Conti"
+    }
+   ]
+  },
+  {
+   "name": "045 Caln 1",
+   "map_id": "42029-CALN 1",
+   "seats": [
+    {
+     "seat": "County Committee Member",
+     "status": "filled",
+     "holder": "Tony Wagner"
+    },
+    {
+     "seat": "County Committee Member",
+     "status": "unknown"
+    }
+   ]
+  },
+  {
+   "name": "050 Caln 2",
+   "map_id": "42029-CALN 2",
+   "seats": [
+    {
+     "seat": "County Committee Member",
+     "status": "filled",
+     "holder": "William O. Acker III"
+    },
+    {
+     "seat": "County Committee Member",
+     "status": "filled",
+     "holder": "David Lemon"
+    }
+   ]
+  },
+  {
+   "name": "053 Caln 3",
+   "map_id": "42029-CALN 3",
+   "seats": [
+    {
+     "seat": "County Committee Member",
+     "status": "unknown"
+    },
+    {
+     "seat": "County Committee Member",
+     "status": "unknown"
+    }
+   ]
+  },
+  {
+   "name": "054 Caln 4",
+   "map_id": "42029-CALN 4",
+   "seats": [
+    {
+     "seat": "County Committee Member",
+     "status": "filled",
+     "holder": "George Chambers"
+    },
+    {
+     "seat": "County Committee Member",
+     "status": "filled",
+     "holder": "Sean Deminski"
+    }
+   ]
+  },
+  {
+   "name": "055 East Caln 1",
+   "map_id": "42029-EAST CALN 1",
+   "seats": [
+    {
+     "seat": "County Committee Member",
+     "status": "unknown"
+    },
+    {
+     "seat": "County Committee Member",
+     "status": "unknown"
+    }
+   ]
+  },
+  {
+   "name": "056 East Caln 2",
+   "map_id": "42029-EAST CALN 2",
+   "seats": [
+    {
+     "seat": "County Committee Member",
+     "status": "unknown"
+    },
+    {
+     "seat": "County Committee Member",
+     "status": "unknown"
+    }
+   ]
+  },
+  {
+   "name": "060 West Caln 1",
+   "map_id": "42029-WEST CALN 1",
+   "seats": [
+    {
+     "seat": "County Committee Member",
+     "status": "filled",
+     "holder": "Sally Mininger"
+    },
+    {
+     "seat": "County Committee Member",
+     "status": "filled",
+     "holder": "Eileen Christian"
+    }
+   ]
+  },
+  {
+   "name": "061 West Caln 2",
+   "map_id": "42029-WEST CALN 2",
+   "seats": [
+    {
+     "seat": "County Committee Member",
+     "status": "filled",
+     "holder": "Christine V. Hill"
+    },
+    {
+     "seat": "County Committee Member",
+     "status": "filled",
+     "holder": "Chick Coles"
+    }
+   ]
+  },
+  {
+   "name": "065 Charlestown",
+   "map_id": "42029-CHARLESTOWN",
+   "seats": [
+    {
+     "seat": "County Committee Member",
+     "status": "filled",
+     "holder": "Brian P. Sullivan"
+    },
+    {
+     "seat": "County Committee Member",
+     "status": "filled",
+     "holder": "Ian Thompson"
+    }
+   ]
+  },
+  {
+   "name": "070 Coatesville 1",
+   "map_id": "42029-COATESVILLE 1",
+   "seats": [
+    {
+     "seat": "County Committee Member",
+     "status": "unknown"
+    },
+    {
+     "seat": "County Committee Member",
+     "status": "unknown"
+    }
+   ]
+  },
+  {
+   "name": "080 Coatesville 2",
+   "map_id": "42029-COATESVILLE 2",
+   "seats": [
+    {
+     "seat": "County Committee Member",
+     "status": "unknown"
+    },
+    {
+     "seat": "County Committee Member",
+     "status": "unknown"
+    }
+   ]
+  },
+  {
+   "name": "090 Coatesville 3",
+   "map_id": "42029-COATESVILLE 3",
+   "seats": [
+    {
+     "seat": "County Committee Member",
+     "status": "unknown"
+    },
+    {
+     "seat": "County Committee Member",
+     "status": "empty"
+    }
+   ]
+  },
+  {
+   "name": "100 Coatesville 4-1",
+   "map_id": "42029-COATESVILLE 4-1",
+   "seats": [
+    {
+     "seat": "County Committee Member",
+     "status": "unknown"
+    },
+    {
+     "seat": "County Committee Member",
+     "status": "empty"
+    }
+   ]
+  },
+  {
+   "name": "110 Coatesville 4-2",
+   "map_id": "42029-COATESVILLE 4-2",
+   "seats": [
+    {
+     "seat": "County Committee Member",
+     "status": "unknown"
+    },
+    {
+     "seat": "County Committee Member",
+     "status": "unknown"
+    }
+   ]
+  },
+  {
+   "name": "120 Coatesville 5",
+   "map_id": "42029-COATESVILLE 5",
+   "seats": [
+    {
+     "seat": "County Committee Member",
+     "status": "unknown"
+    },
+    {
+     "seat": "County Committee Member",
+     "status": "unknown"
+    }
+   ]
+  },
+  {
+   "name": "140 S Coatesville",
+   "map_id": "42029-SOUTH COATESVILLE",
+   "seats": [
+    {
+     "seat": "County Committee Member",
+     "status": "unknown"
+    },
+    {
+     "seat": "County Committee Member",
+     "status": "unknown"
+    }
+   ]
+  },
+  {
+   "name": "145 N Coventry E",
+   "map_id": "42029-NORTH COVENTRY EAST",
+   "seats": [
+    {
+     "seat": "County Committee Member",
+     "status": "unknown"
+    },
+    {
+     "seat": "County Committee Member",
+     "status": "unknown"
+    }
+   ]
+  },
+  {
+   "name": "150 N Coventry M",
+   "map_id": "42029-NORTH COVENTRY MIDDLE",
+   "seats": [
+    {
+     "seat": "County Committee Member",
+     "status": "unknown"
+    },
+    {
+     "seat": "County Committee Member",
+     "status": "unknown"
+    }
+   ]
+  },
+  {
+   "name": "155 N Coventry W-1",
+   "map_id": "42029-NORTH COVENTRY WEST 1",
+   "seats": [
+    {
+     "seat": "County Committee Member",
+     "status": "filled",
+     "holder": "Tim Hennessey"
+    },
+    {
+     "seat": "County Committee Member",
+     "status": "filled",
+     "holder": "Carol Hennessey"
+    }
+   ]
+  },
+  {
+   "name": "156 N Coventry W-2",
+   "map_id": "42029-NORTH COVENTRY WEST 2",
+   "seats": [
+    {
+     "seat": "County Committee Member",
+     "status": "unknown"
+    },
+    {
+     "seat": "County Committee Member",
+     "status": "unknown"
+    }
+   ]
+  },
+  {
+   "name": "160 E Coventry 1",
+   "map_id": "42029-EAST COVENTRY 1",
+   "seats": [
+    {
+     "seat": "County Committee Member",
+     "status": "filled",
+     "holder": "Michael Albert Moyer"
+    },
+    {
+     "seat": "County Committee Member",
+     "status": "unknown"
+    }
+   ]
+  },
+  {
+   "name": "165 E Coventry 2",
+   "map_id": "42029-EAST COVENTRY 2",
+   "seats": [
+    {
+     "seat": "County Committee Member",
+     "status": "unknown"
+    },
+    {
+     "seat": "County Committee Member",
+     "status": "unknown"
+    }
+   ]
+  },
+  {
+   "name": "170 S Coventry",
+   "map_id": "42029-SOUTH COVENTRY",
+   "seats": [
+    {
+     "seat": "County Committee Member",
+     "status": "filled",
+     "holder": "Rick Cameron"
+    },
+    {
+     "seat": "County Committee Member",
+     "status": "filled",
+     "holder": "Mark Wolfrey"
+    }
+   ]
+  },
+  {
+   "name": "175 E Downingtown E",
+   "map_id": "42029-EAST DOWNINGTOWN EAST",
+   "seats": [
+    {
+     "seat": "County Committee Member",
+     "status": "unknown"
+    },
+    {
+     "seat": "County Committee Member",
+     "status": "unknown"
+    }
+   ]
+  },
+  {
+   "name": "180 E Downingtown W",
+   "map_id": "42029-EAST DOWNINGTOWN WEST",
+   "seats": [
+    {
+     "seat": "County Committee Member",
+     "status": "unknown"
+    },
+    {
+     "seat": "County Committee Member",
+     "status": "unknown"
+    }
+   ]
+  },
+  {
+   "name": "185 W Downingtown N",
+   "map_id": "42029-WEST DOWNINGTOWN NORTH",
+   "seats": [
+    {
+     "seat": "County Committee Member",
+     "status": "filled",
+     "holder": "Stacey Ranalli"
+    },
+    {
+     "seat": "County Committee Member",
+     "status": "unknown"
+    }
+   ]
+  },
+  {
+   "name": "190 W Downingtown S",
+   "map_id": "42029-WEST DOWNINGTOWN SOUTH",
+   "seats": [
+    {
+     "seat": "County Committee Member",
+     "status": "unknown"
+    },
+    {
+     "seat": "County Committee Member",
+     "status": "unknown"
+    }
+   ]
+  },
+  {
+   "name": "195 Easttown 1",
+   "map_id": "42029-EASTTOWN 1",
+   "seats": [
+    {
+     "seat": "County Committee Member",
+     "status": "filled",
+     "holder": "James McGuire"
+    },
+    {
+     "seat": "County Committee Member",
+     "status": "unknown"
+    }
+   ]
+  },
+  {
+   "name": "198 Easttown 2",
+   "map_id": "42029-EASTTOWN 2",
+   "seats": [
+    {
+     "seat": "County Committee Member",
+     "status": "filled",
+     "holder": "Christina Laczko"
+    },
+    {
+     "seat": "County Committee Member",
+     "status": "filled",
+     "holder": "William Laczko"
+    }
+   ]
+  },
+  {
+   "name": "201 Easttown 3",
+   "map_id": "42029-EASTTOWN 3",
+   "seats": [
+    {
+     "seat": "County Committee Member",
+     "status": "unknown"
+    },
+    {
+     "seat": "County Committee Member",
+     "status": "unknown"
+    }
+   ]
+  },
+  {
+   "name": "204 Easttown 4",
+   "map_id": "42029-EASTTOWN 4",
+   "seats": [
+    {
+     "seat": "County Committee Member",
+     "status": "filled",
+     "holder": "Elizabeth A. Cavanaugh-Kerr"
+    },
+    {
+     "seat": "County Committee Member",
+     "status": "filled",
+     "holder": "James A. Kerr"
+    }
+   ]
+  },
+  {
+   "name": "207 Easttown 5",
+   "map_id": "42029-EASTTOWN 5",
+   "seats": [
+    {
+     "seat": "County Committee Member",
+     "status": "unknown"
+    },
+    {
+     "seat": "County Committee Member",
+     "status": "unknown"
+    }
+   ]
+  },
+  {
+   "name": "210 Easttown 6",
+   "map_id": "42029-EASTTOWN 6",
+   "seats": [
+    {
+     "seat": "County Committee Member",
+     "status": "filled",
+     "holder": "Christopher Glover"
+    },
+    {
+     "seat": "County Committee Member",
+     "status": "filled",
+     "holder": "Alessandra Nicolas"
+    }
+   ]
+  },
+  {
+   "name": "213 Easttown 7",
+   "map_id": "42029-EASTTOWN 7",
+   "seats": [
+    {
+     "seat": "County Committee Member",
+     "status": "unknown"
+    },
+    {
+     "seat": "County Committee Member",
+     "status": "unknown"
+    }
+   ]
+  },
+  {
+   "name": "215 Elk",
+   "map_id": "42029-ELK",
+   "seats": [
+    {
+     "seat": "County Committee Member",
+     "status": "filled",
+     "holder": "Donna Ellingsen"
+    },
+    {
+     "seat": "County Committee Member",
+     "status": "filled",
+     "holder": "Les Mahan"
+    }
+   ]
+  },
+  {
+   "name": "220 Elverson",
+   "map_id": "42029-ELVERSON",
+   "seats": [
+    {
+     "seat": "County Committee Member",
+     "status": "filled",
+     "holder": "Monica Feeley"
+    },
+    {
+     "seat": "County Committee Member",
+     "status": "filled",
+     "holder": "Tom Feeley"
+    }
+   ]
+  },
+  {
+   "name": "225 E Fallowfield E",
+   "map_id": "42029-EAST FALLOWFIELD EAST",
+   "seats": [
+    {
+     "seat": "County Committee Member",
+     "status": "unknown"
+    },
+    {
+     "seat": "County Committee Member",
+     "status": "unknown"
+    }
+   ]
+  },
+  {
+   "name": "230 E Fallowfield W",
+   "map_id": "42029-EAST FALLOWFIELD WEST",
+   "seats": [
+    {
+     "seat": "County Committee Member",
+     "status": "filled",
+     "holder": "Nina Petro"
+    },
+    {
+     "seat": "County Committee Member",
+     "status": "filled",
+     "holder": "Bob Knecht"
+    }
+   ]
+  },
+  {
+   "name": "235 W Fallowfield",
+   "map_id": "42029-WEST FALLOWFIELD",
+   "seats": [
+    {
+     "seat": "County Committee Member",
+     "status": "filled",
+     "holder": "Daniel Keane"
+    },
+    {
+     "seat": "County Committee Member",
+     "status": "filled",
+     "holder": "Joe Piazza"
+    }
+   ]
+  },
+  {
+   "name": "240 Franklin",
+   "map_id": "42029-FRANKLIN",
+   "seats": [
+    {
+     "seat": "County Committee Member",
+     "status": "filled",
+     "holder": "John Auerbach"
+    },
+    {
+     "seat": "County Committee Member",
+     "status": "filled",
+     "holder": "David Galligan"
+    }
+   ]
+  },
+  {
+   "name": "243 E Goshen 1",
+   "map_id": "42029-EAST GOSHEN 1",
+   "seats": [
+    {
+     "seat": "County Committee Member",
+     "status": "filled",
+     "holder": "John F. Hertzog"
+    },
+    {
+     "seat": "County Committee Member",
+     "status": "filled",
+     "holder": "Linda C. Hertzog"
+    }
+   ]
+  },
+  {
+   "name": "244 E Goshen 2",
+   "map_id": "42029-EAST GOSHEN 2",
+   "seats": [
+    {
+     "seat": "County Committee Member",
+     "status": "filled",
+     "holder": "Mary Anne Lipton"
+    },
+    {
+     "seat": "County Committee Member",
+     "status": "unknown"
+    }
+   ]
+  },
+  {
+   "name": "245 E Goshen 3",
+   "map_id": "42029-EAST GOSHEN 3",
+   "seats": [
+    {
+     "seat": "County Committee Member",
+     "status": "filled",
+     "holder": "Kennan Flanagan"
+    },
+    {
+     "seat": "County Committee Member",
+     "status": "unknown"
+    }
+   ]
+  },
+  {
+   "name": "246 E Goshen 4",
+   "map_id": "42029-EAST GOSHEN 4",
+   "seats": [
+    {
+     "seat": "County Committee Member",
+     "status": "filled",
+     "holder": "Karen Miller"
+    },
+    {
+     "seat": "County Committee Member",
+     "status": "unknown"
+    }
+   ]
+  },
+  {
+   "name": "247 E Goshen 5",
+   "map_id": "42029-EAST GOSHEN 5",
+   "seats": [
+    {
+     "seat": "County Committee Member",
+     "status": "filled",
+     "holder": "Kathy Pioggia"
+    },
+    {
+     "seat": "County Committee Member",
+     "status": "filled",
+     "holder": "Fred Pioggia"
+    }
+   ]
+  },
+  {
+   "name": "248 E Goshen 6",
+   "map_id": "42029-EAST GOSHEN 6",
+   "seats": [
+    {
+     "seat": "County Committee Member",
+     "status": "filled",
+     "holder": "Willis Guyer III"
+    },
+    {
+     "seat": "County Committee Member",
+     "status": "filled",
+     "holder": "James Barger"
+    }
+   ]
+  },
+  {
+   "name": "249 E Goshen 7",
+   "map_id": "42029-EAST GOSHEN 7",
+   "seats": [
+    {
+     "seat": "County Committee Member",
+     "status": "unknown"
+    },
+    {
+     "seat": "County Committee Member",
+     "status": "unknown"
+    }
+   ]
+  },
+  {
+   "name": "250 E Goshen 8",
+   "map_id": "42029-EAST GOSHEN 8",
+   "seats": [
+    {
+     "seat": "County Committee Member",
+     "status": "filled",
+     "holder": "Kimberly K. Schaffer"
+    },
+    {
+     "seat": "County Committee Member",
+     "status": "filled",
+     "holder": "Michael Trio"
+    }
+   ]
+  },
+  {
+   "name": "251 E Goshen 9",
+   "map_id": "42029-EAST GOSHEN 9",
+   "seats": [
+    {
+     "seat": "County Committee Member",
+     "status": "filled",
+     "holder": "Melissa Bright"
+    },
+    {
+     "seat": "County Committee Member",
+     "status": "filled",
+     "holder": "Cody Bright"
+    }
+   ]
+  },
+  {
+   "name": "255 W Goshen N-1",
+   "map_id": "42029-WEST GOSHEN NORTH 1",
+   "seats": [
+    {
+     "seat": "County Committee Member",
+     "status": "filled",
+     "holder": "Karen Tooke"
+    },
+    {
+     "seat": "County Committee Member",
+     "status": "filled",
+     "holder": "Eric Tooke"
+    }
+   ]
+  },
+  {
+   "name": "260 W Goshen N-2",
+   "map_id": "42029-WEST GOSHEN NORTH 2",
+   "seats": [
+    {
+     "seat": "County Committee Member",
+     "status": "filled",
+     "holder": "Mark B. Cahill"
+    },
+    {
+     "seat": "County Committee Member",
+     "status": "filled",
+     "holder": "David Wills Leyshon"
+    }
+   ]
+  },
+  {
+   "name": "261 W Goshen N-3",
+   "map_id": "42029-WEST GOSHEN NORTH 3",
+   "seats": [
+    {
+     "seat": "County Committee Member",
+     "status": "filled",
+     "holder": "Ada Nestor"
+    },
+    {
+     "seat": "County Committee Member",
+     "status": "filled",
+     "holder": "Felice Fein"
+    }
+   ]
+  },
+  {
+   "name": "262 W Goshen N-4",
+   "map_id": "42029-WEST GOSHEN NORTH 4",
+   "seats": [
+    {
+     "seat": "County Committee Member",
+     "status": "unknown"
+    },
+    {
+     "seat": "County Committee Member",
+     "status": "unknown"
+    }
+   ]
+  },
+  {
+   "name": "265 W Goshen M-1",
+   "map_id": "42029-WEST GOSHEN MIDDLE 1",
+   "seats": [
+    {
+     "seat": "County Committee Member",
+     "status": "empty"
+    },
+    {
+     "seat": "County Committee Member",
+     "status": "empty"
+    }
+   ]
+  },
+  {
+   "name": "270 W Goshen M-2",
+   "map_id": "42029-WEST GOSHEN MIDDLE 2",
+   "seats": [
+    {
+     "seat": "County Committee Member",
+     "status": "filled",
+     "holder": "Ryan Glisson"
+    },
+    {
+     "seat": "County Committee Member",
+     "status": "unknown"
+    }
+   ]
+  },
+  {
+   "name": "275 W Goshen S-1",
+   "map_id": "42029-WEST GOSHEN SOUTH 1",
+   "seats": [
+    {
+     "seat": "County Committee Member",
+     "status": "filled",
+     "holder": "Kris R. Vollrath"
+    },
+    {
+     "seat": "County Committee Member",
+     "status": "unknown"
+    }
+   ]
+  },
+  {
+   "name": "280 W Goshen S-2",
+   "map_id": "42029-WEST GOSHEN SOUTH 2",
+   "seats": [
+    {
+     "seat": "County Committee Member",
+     "status": "filled",
+     "holder": "Glynnis Harvey"
+    },
+    {
+     "seat": "County Committee Member",
+     "status": "unknown"
+    }
+   ]
+  },
+  {
+   "name": "285 W Goshen S-3",
+   "map_id": "42029-WEST GOSHEN SOUTH 3",
+   "seats": [
+    {
+     "seat": "County Committee Member",
+     "status": "filled",
+     "holder": "Jeff Rice"
+    },
+    {
+     "seat": "County Committee Member",
+     "status": "unknown"
+    }
+   ]
+  },
+  {
+   "name": "286 W Goshen S-4",
+   "map_id": "42029-WEST GOSHEN SOUTH 4",
+   "seats": [
+    {
+     "seat": "County Committee Member",
+     "status": "unknown"
+    },
+    {
+     "seat": "County Committee Member",
+     "status": "unknown"
+    }
+   ]
+  },
+  {
+   "name": "290 Highland",
+   "map_id": "42029-HIGHLAND",
+   "seats": [
+    {
+     "seat": "County Committee Member",
+     "status": "filled",
+     "holder": "Dana Young"
+    },
+    {
+     "seat": "County Committee Member",
+     "status": "unknown"
+    }
+   ]
+  },
+  {
+   "name": "295 Honey Brook Borough",
+   "map_id": "42029-HONEY BROOK BOROUGH",
+   "seats": [
+    {
+     "seat": "County Committee Member",
+     "status": "filled",
+     "holder": "Sandra L. Cooper"
+    },
+    {
+     "seat": "County Committee Member",
+     "status": "filled",
+     "holder": "Natalie Dawn Hill"
+    }
+   ]
+  },
+  {
+   "name": "300 Honey Brook Township 1",
+   "map_id": "42029-HONEY BROOK TOWNSHIP 1",
+   "seats": [
+    {
+     "seat": "County Committee Member",
+     "status": "filled",
+     "holder": "Jolene Morrison"
+    },
+    {
+     "seat": "County Committee Member",
+     "status": "filled",
+     "holder": "Scott Stilson"
+    }
+   ]
+  },
+  {
+   "name": "301 Honey Brook Township 2",
+   "map_id": "42029-HONEY BROOK TOWNSHIP 2",
+   "seats": [
+    {
+     "seat": "County Committee Member",
+     "status": "filled",
+     "holder": "Nick DiGiacomo"
+    },
+    {
+     "seat": "County Committee Member",
+     "status": "filled",
+     "holder": "Michael Scott Hartz"
+    }
+   ]
+  },
+  {
+   "name": "305 Kennett Square N",
+   "map_id": "42029-KENNETT SQUARE NORTH",
+   "seats": [
+    {
+     "seat": "County Committee Member",
+     "status": "unknown"
+    },
+    {
+     "seat": "County Committee Member",
+     "status": "unknown"
+    }
+   ]
+  },
+  {
+   "name": "310 Kennett Square S-1",
+   "map_id": "42029-KENNETT SQUARE SOUTH 1",
+   "seats": [
+    {
+     "seat": "County Committee Member",
+     "status": "unknown"
+    },
+    {
+     "seat": "County Committee Member",
+     "status": "unknown"
+    }
+   ]
+  },
+  {
+   "name": "315 Kennett Square S-2",
+   "map_id": "42029-KENNETT SQUARE SOUTH 2",
+   "seats": [
+    {
+     "seat": "County Committee Member",
+     "status": "filled",
+     "holder": "Russell Crane"
+    },
+    {
+     "seat": "County Committee Member",
+     "status": "filled",
+     "holder": "Jen Crane",
+     "source_url": "https://www.ksqareagop.com/precinct-315",
+     "source_checked_at": "2026-11-28"
+    }
+   ]
+  },
+  {
+   "name": "320 Kennett Township 1",
+   "map_id": "42029-KENNETT TOWNSHIP 1",
+   "seats": [
+    {
+     "seat": "County Committee Member",
+     "status": "filled",
+     "holder": "Ted Moxon",
+     "source_url": "https://www.ksqareagop.com/precinct-320",
+     "source_checked_at": "2026-11-28"
+    },
+    {
+     "seat": "County Committee Member",
+     "status": "filled",
+     "holder": "Cliff Cordani",
+     "source_url": "https://www.ksqareagop.com/precinct-320",
+     "source_checked_at": "2026-11-28"
+    }
+   ]
+  },
+  {
+   "name": "325 Kennett Township 2",
+   "map_id": "42029-KENNETT TOWNSHIP 2",
+   "seats": [
+    {
+     "seat": "County Committee Member",
+     "status": "filled",
+     "holder": "David Shoemaker"
+    },
+    {
+     "seat": "County Committee Member",
+     "status": "filled",
+     "holder": "John W. James III"
+    }
+   ]
+  },
+  {
+   "name": "328 Kennett Township 3",
+   "map_id": "42029-KENNETT TOWNSHIP 3",
+   "seats": [
+    {
+     "seat": "County Committee Member",
+     "status": "filled",
+     "holder": "Bruce Bilotti",
+     "source_url": "https://www.ksqareagop.com/precinct-328",
+     "source_checked_at": "2026-11-28"
+    },
+    {
+     "seat": "County Committee Member",
+     "status": "filled",
+     "holder": "William Garrett",
+     "source_url": "https://www.ksqareagop.com/precinct-328",
+     "source_checked_at": "2026-11-28"
+    }
+   ]
+  },
+  {
+   "name": "329 Kennett Township 4",
+   "map_id": "42029-KENNETT TOWNSHIP 4",
+   "seats": [
+    {
+     "seat": "County Committee Member",
+     "status": "filled",
+     "holder": "Neil Khare",
+     "source_url": "https://www.ksqareagop.com/precinct-329",
+     "source_checked_at": "2026-11-28"
+    },
+    {
+     "seat": "County Committee Member",
+     "status": "filled",
+     "holder": "John Haedrich",
+     "source_url": "https://www.ksqareagop.com/precinct-329",
+     "source_checked_at": "2026-11-28"
+    }
+   ]
+  },
+  {
+   "name": "330 London Britain",
+   "map_id": "42029-LONDON BRITAIN",
+   "seats": [
+    {
+     "seat": "County Committee Member",
+     "status": "filled",
+     "holder": "Russell McKinnon"
+    },
+    {
+     "seat": "County Committee Member",
+     "status": "filled",
+     "holder": "Shelley F. Sanders"
+    }
+   ]
+  },
+  {
+   "name": "335 Londonderry",
+   "map_id": "42029-LONDONDERRY",
+   "seats": [
+    {
+     "seat": "County Committee Member",
+     "status": "filled",
+     "holder": "Cindy Reyburn"
+    },
+    {
+     "seat": "County Committee Member",
+     "status": "filled",
+     "holder": "Margaret Mamola"
+    }
+   ]
+  },
+  {
+   "name": "340 London Grove Ch",
+   "map_id": "42029-LONDON GROVE CHATHAM",
+   "seats": [
+    {
+     "seat": "County Committee Member",
+     "status": "filled",
+     "holder": "Evelyn Curtin Spencer"
+    },
+    {
+     "seat": "County Committee Member",
+     "status": "filled",
+     "holder": "Timothy M. Frazier II"
+    }
+   ]
+  },
+  {
+   "name": "345 London Grove S",
+   "map_id": "42029-LONDON GROVE SOUTH",
+   "seats": [
+    {
+     "seat": "County Committee Member",
+     "status": "filled",
+     "holder": "Charlene Santucci"
+    },
+    {
+     "seat": "County Committee Member",
+     "status": "filled",
+     "holder": "Jerry La Mastra"
+    }
+   ]
+  },
+  {
+   "name": "350 Malvern",
+   "map_id": "42029-MALVERN",
+   "seats": [
+    {
+     "seat": "County Committee Member",
+     "status": "filled",
+     "holder": "Catherine O. Raymond"
+    },
+    {
+     "seat": "County Committee Member",
+     "status": "filled",
+     "holder": "Gail Newman"
+    }
+   ]
+  },
+  {
+   "name": "355 E Marlborough E",
+   "map_id": "42029-EAST MARLBOROUGH EAST",
+   "seats": [
+    {
+     "seat": "County Committee Member",
+     "status": "filled",
+     "holder": "James Horgan"
+    },
+    {
+     "seat": "County Committee Member",
+     "status": "filled",
+     "holder": "George Rogers Howard, Jr."
+    }
+   ]
+  },
+  {
+   "name": "356 E Marlborough S",
+   "map_id": "42029-EAST MARLBOROUGH SOUTH",
+   "seats": [
+    {
+     "seat": "County Committee Member",
+     "status": "unknown"
+    },
+    {
+     "seat": "County Committee Member",
+     "status": "unknown"
+    }
+   ]
+  },
+  {
+   "name": "360 E Marlborough W",
+   "map_id": "42029-EAST MARLBOROUGH WEST",
+   "seats": [
+    {
+     "seat": "County Committee Member",
+     "status": "unknown"
+    },
+    {
+     "seat": "County Committee Member",
+     "status": "unknown"
+    }
+   ]
+  },
+  {
+   "name": "365 W Marlborough",
+   "map_id": "42029-WEST MARLBOROUGH",
+   "seats": [
+    {
+     "seat": "County Committee Member",
+     "status": "unknown"
+    },
+    {
+     "seat": "County Committee Member",
+     "status": "unknown"
+    }
+   ]
+  },
+  {
+   "name": "370 Modena",
+   "map_id": "42029-MODENA",
+   "seats": [
+    {
+     "seat": "County Committee Member",
+     "status": "unknown"
+    },
+    {
+     "seat": "County Committee Member",
+     "status": "unknown"
+    }
+   ]
+  },
+  {
+   "name": "375 E Nantmeal",
+   "map_id": "42029-EAST NANTMEAL",
+   "seats": [
+    {
+     "seat": "County Committee Member",
+     "status": "filled",
+     "holder": "Parker Loomis"
+    },
+    {
+     "seat": "County Committee Member",
+     "status": "filled",
+     "holder": "Connie Frame"
+    }
+   ]
+  },
+  {
+   "name": "380 W Nantmeal",
+   "map_id": "42029-WEST NANTMEAL",
+   "seats": [
+    {
+     "seat": "County Committee Member",
+     "status": "filled",
+     "holder": "Steve Phillips"
+    },
+    {
+     "seat": "County Committee Member",
+     "status": "filled",
+     "holder": "Jim Subach",
+     "source_url": "https://www.chescoarea1gop.com/",
+     "source_checked_at": "2026-11-28"
+    }
+   ]
+  },
+  {
+   "name": "385 New Garden N",
+   "map_id": "42029-NEW GARDEN NORTH",
+   "seats": [
+    {
+     "seat": "County Committee Member",
+     "status": "filled",
+     "holder": "Ann Marie Cassidy"
+    },
+    {
+     "seat": "County Committee Member",
+     "status": "filled",
+     "holder": "Gwendolyn G. Oscar"
+    }
+   ]
+  },
+  {
+   "name": "390 New Garden S-1",
+   "map_id": "42029-NEW GARDEN SOUTH 1",
+   "seats": [
+    {
+     "seat": "County Committee Member",
+     "status": "filled",
+     "holder": "Anthony DiFrancesco"
+    },
+    {
+     "seat": "County Committee Member",
+     "status": "filled",
+     "holder": "Dinamarie Vanover",
+     "source_url": "https://www.ksqareagop.com/precinct-390",
+     "source_checked_at": "2026-11-28"
+    }
+   ]
+  },
+  {
+   "name": "391 New Garden S-2",
+   "map_id": "42029-NEW GARDEN SOUTH 2",
+   "seats": [
+    {
+     "seat": "County Committee Member",
+     "status": "filled",
+     "holder": "William Michael",
+     "source_url": "https://www.ksqareagop.com/precinct-391",
+     "source_checked_at": "2026-11-28"
+    },
+    {
+     "seat": "County Committee Member",
+     "status": "filled",
+     "holder": "Carol Hackman",
+     "source_url": "https://www.ksqareagop.com/precinct-391",
+     "source_checked_at": "2026-11-28"
+    }
+   ]
+  },
+  {
+   "name": "395 New London",
+   "map_id": "42029-NEW LONDON",
+   "seats": [
+    {
+     "seat": "County Committee Member",
+     "status": "filled",
+     "holder": "Jim Cassidy"
+    },
+    {
+     "seat": "County Committee Member",
+     "status": "filled",
+     "holder": "Geddes Marcano"
+    }
+   ]
+  },
+  {
+   "name": "400 Newlin",
+   "map_id": "42029-NEWLIN",
+   "seats": [
+    {
+     "seat": "County Committee Member",
+     "status": "filled",
+     "holder": "Monica DeLucia"
+    },
+    {
+     "seat": "County Committee Member",
+     "status": "filled",
+     "holder": "Al Wells"
+    }
+   ]
+  },
+  {
+   "name": "405 E Nottingham E",
+   "map_id": "42029-EAST NOTTINGHAM EAST",
+   "seats": [
+    {
+     "seat": "County Committee Member",
+     "status": "filled",
+     "holder": "Michael Miele"
+    },
+    {
+     "seat": "County Committee Member",
+     "status": "filled",
+     "holder": "Casey Bye"
+    }
+   ]
+  },
+  {
+   "name": "406 E Nottingham W",
+   "map_id": "42029-EAST NOTTINGHAM WEST",
+   "seats": [
+    {
+     "seat": "County Committee Member",
+     "status": "filled",
+     "holder": "Dan Barr"
+    },
+    {
+     "seat": "County Committee Member",
+     "status": "filled",
+     "holder": "Sherri Smith"
+    }
+   ]
+  },
+  {
+   "name": "410 W Nottingham",
+   "map_id": "42029-WEST NOTTINGHAM",
+   "seats": [
+    {
+     "seat": "County Committee Member",
+     "status": "filled",
+     "holder": "Elizabeth Varcardipone"
+    },
+    {
+     "seat": "County Committee Member",
+     "status": "filled",
+     "holder": "David Varcardipone"
+    }
+   ]
+  },
+  {
+   "name": "415 Oxford E",
+   "map_id": "42029-OXFORD EAST",
+   "seats": [
+    {
+     "seat": "County Committee Member",
+     "status": "filled",
+     "holder": "Michele Rich-Ianieri"
+    },
+    {
+     "seat": "County Committee Member",
+     "status": "filled",
+     "holder": "Nicola D. Ianieri"
+    }
+   ]
+  },
+  {
+   "name": "420 Oxford W",
+   "map_id": "42029-OXFORD WEST",
+   "seats": [
+    {
+     "seat": "County Committee Member",
+     "status": "filled",
+     "holder": "Stephen Gaspar"
+    },
+    {
+     "seat": "County Committee Member",
+     "status": "unknown"
+    }
+   ]
+  },
+  {
+   "name": "425 Lower Oxford E",
+   "map_id": "42029-LOWER OXFORD EAST",
+   "seats": [
+    {
+     "seat": "County Committee Member",
+     "status": "unknown"
+    },
+    {
+     "seat": "County Committee Member",
+     "status": "unknown"
+    }
+   ]
+  },
+  {
+   "name": "430 Lower Oxford W",
+   "map_id": "42029-LOWER OXFORD WEST",
+   "seats": [
+    {
+     "seat": "County Committee Member",
+     "status": "filled",
+     "holder": "Kevin Stroup"
+    },
+    {
+     "seat": "County Committee Member",
+     "status": "filled",
+     "holder": "Gerald Iler"
+    }
+   ]
+  },
+  {
+   "name": "435 Upper Oxford",
+   "map_id": "42029-UPPER OXFORD",
+   "seats": [
+    {
+     "seat": "County Committee Member",
+     "status": "filled",
+     "holder": "Donald L. Hershey"
+    },
+    {
+     "seat": "County Committee Member",
+     "status": "filled",
+     "holder": "Rebecca F. Conner"
+    }
+   ]
+  },
+  {
+   "name": "440 Parkesburg N",
+   "map_id": "42029-PARKESBURG NORTH",
+   "seats": [
+    {
+     "seat": "County Committee Member",
+     "status": "filled",
+     "holder": "Sharon Wolf"
+    },
+    {
+     "seat": "County Committee Member",
+     "status": "unknown"
+    }
+   ]
+  },
+  {
+   "name": "445 Parkesburg S",
+   "map_id": "42029-PARKESBURG SOUTH",
+   "seats": [
+    {
+     "seat": "County Committee Member",
+     "status": "unknown"
+    },
+    {
+     "seat": "County Committee Member",
+     "status": "unknown"
+    }
+   ]
+  },
+  {
+   "name": "450 Penn",
+   "map_id": "42029-PENN",
+   "seats": [
+    {
+     "seat": "County Committee Member",
+     "status": "filled",
+     "holder": "Jacki Smiro"
+    },
+    {
+     "seat": "County Committee Member",
+     "status": "filled",
+     "holder": "Devin Purcell"
+    }
+   ]
+  },
+  {
+   "name": "453 Pennsbury N-1",
+   "map_id": "42029-PENNSBURY NORTH 1",
+   "seats": [
+    {
+     "seat": "County Committee Member",
+     "status": "unknown"
+    },
+    {
+     "seat": "County Committee Member",
+     "status": "unknown"
+    }
+   ]
+  },
+  {
+   "name": "454 Pennsbury N-2",
+   "map_id": "42029-PENNSBURY NORTH 2",
+   "seats": [
+    {
+     "seat": "County Committee Member",
+     "status": "filled",
+     "holder": "Mark DeVito"
+    },
+    {
+     "seat": "County Committee Member",
+     "status": "filled",
+     "holder": "Gail McCarthy"
+    }
+   ]
+  },
+  {
+   "name": "456 Pennsbury S-1",
+   "map_id": "42029-PENNSBURY SOUTH 1",
+   "seats": [
+    {
+     "seat": "County Committee Member",
+     "status": "filled",
+     "holder": "Frank Schweitzer"
+    },
+    {
+     "seat": "County Committee Member",
+     "status": "filled",
+     "holder": "Kathleen Tobia"
+    }
+   ]
+  },
+  {
+   "name": "457 Pennsbury S-2",
+   "map_id": "42029-PENNSBURY SOUTH 2",
+   "seats": [
+    {
+     "seat": "County Committee Member",
+     "status": "filled",
+     "holder": "Diane Mateson"
+    },
+    {
+     "seat": "County Committee Member",
+     "status": "filled",
+     "holder": "James Stuart Wiswall"
+    }
+   ]
+  },
+  {
+   "name": "461 Phoenixville N-1",
+   "map_id": "42029-PHOENIXVILLE NORTH 1",
+   "seats": [
+    {
+     "seat": "County Committee Member",
+     "status": "filled",
+     "holder": "Michael Kuznar"
+    },
+    {
+     "seat": "County Committee Member",
+     "status": "unknown"
+    }
+   ]
+  },
+  {
+   "name": "462 Phoenixville N-2",
+   "map_id": "42029-PHOENIXVILLE NORTH 2",
+   "seats": [
+    {
+     "seat": "County Committee Member",
+     "status": "unknown"
+    },
+    {
+     "seat": "County Committee Member",
+     "status": "unknown"
+    }
+   ]
+  },
+  {
+   "name": "463 Phoenixville N-3",
+   "map_id": "42029-PHOENIXVILLE NORTH 3",
+   "seats": [
+    {
+     "seat": "County Committee Member",
+     "status": "unknown"
+    },
+    {
+     "seat": "County Committee Member",
+     "status": "unknown"
+    }
+   ]
+  },
+  {
+   "name": "467 Phoenixville M-1",
+   "map_id": "42029-PHOENIXVILLE MIDDLE 1",
+   "seats": [
+    {
+     "seat": "County Committee Member",
+     "status": "unknown"
+    },
+    {
+     "seat": "County Committee Member",
+     "status": "unknown"
+    }
+   ]
+  },
+  {
+   "name": "468 Phoenixville M-2",
+   "map_id": "42029-PHOENIXVILLE MIDDLE 2",
+   "seats": [
+    {
+     "seat": "County Committee Member",
+     "status": "filled",
+     "holder": "Jamie Schaffer"
+    },
+    {
+     "seat": "County Committee Member",
+     "status": "filled",
+     "holder": "John Schaffer"
+    }
+   ]
+  },
+  {
+   "name": "469 Phoenixville M-3",
+   "map_id": "42029-PHOENIXVILLE MIDDLE 3",
+   "seats": [
+    {
+     "seat": "County Committee Member",
+     "status": "filled",
+     "holder": "Lawrence M. Hogan"
+    },
+    {
+     "seat": "County Committee Member",
+     "status": "empty"
+    }
+   ]
+  },
+  {
+   "name": "472 Phoenixville E-1",
+   "map_id": "42029-PHOENIXVILLE EAST 1",
+   "seats": [
+    {
+     "seat": "County Committee Member",
+     "status": "unknown"
+    },
+    {
+     "seat": "County Committee Member",
+     "status": "unknown"
+    }
+   ]
+  },
+  {
+   "name": "473 Phoenixville E-2",
+   "map_id": "42029-PHOENIXVILLE EAST 2",
+   "seats": [
+    {
+     "seat": "County Committee Member",
+     "status": "unknown"
+    },
+    {
+     "seat": "County Committee Member",
+     "status": "unknown"
+    }
+   ]
+  },
+  {
+   "name": "474 Phoenixville E-3",
+   "map_id": "42029-PHOENIXVILLE EAST 3",
+   "seats": [
+    {
+     "seat": "County Committee Member",
+     "status": "unknown"
+    },
+    {
+     "seat": "County Committee Member",
+     "status": "unknown"
+    }
+   ]
+  },
+  {
+   "name": "477 Phoenixville W-1",
+   "map_id": "42029-PHOENIXVILLE WEST 1",
+   "seats": [
+    {
+     "seat": "County Committee Member",
+     "status": "unknown"
+    },
+    {
+     "seat": "County Committee Member",
+     "status": "unknown"
+    }
+   ]
+  },
+  {
+   "name": "478 Phoenixville W-2",
+   "map_id": "42029-PHOENIXVILLE WEST 2",
+   "seats": [
+    {
+     "seat": "County Committee Member",
+     "status": "filled",
+     "holder": "Diane Marro"
+    },
+    {
+     "seat": "County Committee Member",
+     "status": "filled",
+     "holder": "Paul G. Celentano"
+    }
+   ]
+  },
+  {
+   "name": "479 Phoenixville W-3",
+   "map_id": "42029-PHOENIXVILLE WEST 3",
+   "seats": [
+    {
+     "seat": "County Committee Member",
+     "status": "filled",
+     "holder": "Danielle Calvert"
+    },
+    {
+     "seat": "County Committee Member",
+     "status": "filled",
+     "holder": "Becky McCarron"
+    }
+   ]
+  },
+  {
+   "name": "515 E Pikeland 1",
+   "map_id": "42029-EAST PIKELAND 1",
+   "seats": [
+    {
+     "seat": "County Committee Member",
+     "status": "filled",
+     "holder": "Christine Roussey"
+    },
+    {
+     "seat": "County Committee Member",
+     "status": "filled",
+     "holder": "Tracy Ray Bowes"
+    }
+   ]
+  },
+  {
+   "name": "520 E Pikeland 2",
+   "map_id": "42029-EAST PIKELAND 2",
+   "seats": [
+    {
+     "seat": "County Committee Member",
+     "status": "filled",
+     "holder": "Cathy Ingham"
+    },
+    {
+     "seat": "County Committee Member",
+     "status": "unknown"
+    }
+   ]
+  },
+  {
+   "name": "521 E Pikeland 3",
+   "map_id": "42029-EAST PIKELAND 3",
+   "seats": [
+    {
+     "seat": "County Committee Member",
+     "status": "filled",
+     "holder": "Zachary Kravitz"
+    },
+    {
+     "seat": "County Committee Member",
+     "status": "unknown"
+    }
+   ]
+  },
+  {
+   "name": "525 W Pikeland",
+   "map_id": "42029-WEST PIKELAND",
+   "seats": [
+    {
+     "seat": "County Committee Member",
+     "status": "filled",
+     "holder": "Harold M. Hallman III"
+    },
+    {
+     "seat": "County Committee Member",
+     "status": "filled",
+     "holder": "Jeffrey Kern"
+    }
+   ]
+  },
+  {
+   "name": "530 Pocopson",
+   "map_id": "42029-POCOPSON",
+   "seats": [
+    {
+     "seat": "County Committee Member",
+     "status": "filled",
+     "holder": "Andrea Gosselin"
+    },
+    {
+     "seat": "County Committee Member",
+     "status": "unknown"
+    }
+   ]
+  },
+  {
+   "name": "535 Sadsbury N",
+   "map_id": "42029-SADSBURY NORTH",
+   "seats": [
+    {
+     "seat": "County Committee Member",
+     "status": "filled",
+     "holder": "Tricia Daller"
+    },
+    {
+     "seat": "County Committee Member",
+     "status": "unknown"
+    }
+   ]
+  },
+  {
+   "name": "540 Sadsbury S",
+   "map_id": "42029-SADSBURY SOUTH",
+   "seats": [
+    {
+     "seat": "County Committee Member",
+     "status": "unknown"
+    },
+    {
+     "seat": "County Committee Member",
+     "status": "unknown"
+    }
+   ]
+  },
+  {
+   "name": "545 W Sadsbury",
+   "map_id": "42029-WEST SADSBURY",
+   "seats": [
+    {
+     "seat": "County Committee Member",
+     "status": "filled",
+     "holder": "Arthur H. Wright III"
+    },
+    {
+     "seat": "County Committee Member",
+     "status": "unknown"
+    }
+   ]
+  },
+  {
+   "name": "550 Schuylkill 1",
+   "map_id": "42029-SCHUYLKILL 1",
+   "seats": [
+    {
+     "seat": "County Committee Member",
+     "status": "filled",
+     "holder": "Lisa Detwiller-Sifford"
+    },
+    {
+     "seat": "County Committee Member",
+     "status": "filled",
+     "holder": "Brooke Olander"
+    }
+   ]
+  },
+  {
+   "name": "555 Schuylkill 2",
+   "map_id": "42029-SCHUYLKILL 2",
+   "seats": [
+    {
+     "seat": "County Committee Member",
+     "status": "unknown"
+    },
+    {
+     "seat": "County Committee Member",
+     "status": "unknown"
+    }
+   ]
+  },
+  {
+   "name": "556 Schuylkill 3",
+   "map_id": "42029-SCHUYLKILL 3",
+   "seats": [
+    {
+     "seat": "County Committee Member",
+     "status": "filled",
+     "holder": "Deb Sulli"
+    },
+    {
+     "seat": "County Committee Member",
+     "status": "filled",
+     "holder": "Joseph Greco"
+    }
+   ]
+  },
+  {
+   "name": "558 Schuylkill 4",
+   "map_id": "42029-SCHUYLKILL 4",
+   "seats": [
+    {
+     "seat": "County Committee Member",
+     "status": "filled",
+     "holder": "Robin Coroniti"
+    },
+    {
+     "seat": "County Committee Member",
+     "status": "filled",
+     "holder": "Dolores Troiani"
+    }
+   ]
+  },
+  {
+   "name": "560 Spring City 1",
+   "map_id": "42029-SPRING CITY 1",
+   "seats": [
+    {
+     "seat": "County Committee Member",
+     "status": "unknown"
+    },
+    {
+     "seat": "County Committee Member",
+     "status": "unknown"
+    }
+   ]
+  },
+  {
+   "name": "565 Spring City 2",
+   "map_id": "42029-SPRING CITY 2",
+   "seats": [
+    {
+     "seat": "County Committee Member",
+     "status": "unknown"
+    },
+    {
+     "seat": "County Committee Member",
+     "status": "unknown"
+    }
+   ]
+  },
+  {
+   "name": "570 Spring City 3",
+   "map_id": "42029-SPRING CITY 3",
+   "seats": [
+    {
+     "seat": "County Committee Member",
+     "status": "unknown"
+    },
+    {
+     "seat": "County Committee Member",
+     "status": "unknown"
+    }
+   ]
+  },
+  {
+   "name": "575 Spring City 4",
+   "map_id": "42029-SPRING CITY 4",
+   "seats": [
+    {
+     "seat": "County Committee Member",
+     "status": "unknown"
+    },
+    {
+     "seat": "County Committee Member",
+     "status": "unknown"
+    }
+   ]
+  },
+  {
+   "name": "580 Thornbury 1",
+   "map_id": "42029-THORNBURY 1",
+   "seats": [
+    {
+     "seat": "County Committee Member",
+     "status": "unknown"
+    },
+    {
+     "seat": "County Committee Member",
+     "status": "unknown"
+    }
+   ]
+  },
+  {
+   "name": "581 Thornbury 2",
+   "map_id": "42029-THORNBURY 2",
+   "seats": [
+    {
+     "seat": "County Committee Member",
+     "status": "filled",
+     "holder": "Joe Spall"
+    },
+    {
+     "seat": "County Committee Member",
+     "status": "filled",
+     "holder": "Barbara Spall"
+    }
+   ]
+  },
+  {
+   "name": "585 Tredyffrin E-1",
+   "map_id": "42029-TREDYFFRIN EAST 1",
+   "seats": [
+    {
+     "seat": "County Committee Member",
+     "status": "filled",
+     "holder": "Edward Rubinstein"
+    },
+    {
+     "seat": "County Committee Member",
+     "status": "unknown"
+    }
+   ]
+  },
+  {
+   "name": "590 Tredyffrin E-2",
+   "map_id": "42029-TREDYFFRIN EAST 2",
+   "seats": [
+    {
+     "seat": "County Committee Member",
+     "status": "filled",
+     "holder": "Suzanne Niemeyer"
+    },
+    {
+     "seat": "County Committee Member",
+     "status": "filled",
+     "holder": "Samuel H. Wrightson, Jr."
+    }
+   ]
+  },
+  {
+   "name": "595 Tredyffrin E-3",
+   "map_id": "42029-TREDYFFRIN EAST 3",
+   "seats": [
+    {
+     "seat": "County Committee Member",
+     "status": "filled",
+     "holder": "Anna Rockich"
+    },
+    {
+     "seat": "County Committee Member",
+     "status": "filled",
+     "holder": "Kevin Rockich"
+    }
+   ]
+  },
+  {
+   "name": "600 Tredyffrin E-4",
+   "map_id": "42029-TREDYFFRIN EAST 4",
+   "seats": [
+    {
+     "seat": "County Committee Member",
+     "status": "filled",
+     "holder": "Frank Cook"
+    },
+    {
+     "seat": "County Committee Member",
+     "status": "filled",
+     "holder": "David Crossed"
+    }
+   ]
+  },
+  {
+   "name": "605 Tredyffrin E-5",
+   "map_id": "42029-TREDYFFRIN EAST 5",
+   "seats": [
+    {
+     "seat": "County Committee Member",
+     "status": "filled",
+     "holder": "Jean Faber"
+    },
+    {
+     "seat": "County Committee Member",
+     "status": "filled",
+     "holder": "Raffi Terzian"
+    }
+   ]
+  },
+  {
+   "name": "614 Tredyffrin M-1",
+   "map_id": "42029-TREDYFFRIN MIDDLE 1",
+   "seats": [
+    {
+     "seat": "County Committee Member",
+     "status": "unknown"
+    },
+    {
+     "seat": "County Committee Member",
+     "status": "unknown"
+    }
+   ]
+  },
+  {
+   "name": "615 Tredyffrin M-2",
+   "map_id": "42029-TREDYFFRIN MIDDLE 2",
+   "seats": [
+    {
+     "seat": "County Committee Member",
+     "status": "unknown"
+    },
+    {
+     "seat": "County Committee Member",
+     "status": "unknown"
+    }
+   ]
+  },
+  {
+   "name": "616 Tredyffrin M-3",
+   "map_id": "42029-TREDYFFRIN MIDDLE 3",
+   "seats": [
+    {
+     "seat": "County Committee Member",
+     "status": "filled",
+     "holder": "Rosemary Fordjour"
+    },
+    {
+     "seat": "County Committee Member",
+     "status": "filled",
+     "holder": "Lisa Jane Greenwood"
+    }
+   ]
+  },
+  {
+   "name": "617 Tredyffrin M-4",
+   "map_id": "42029-TREDYFFRIN MIDDLE 4",
+   "seats": [
+    {
+     "seat": "County Committee Member",
+     "status": "unknown"
+    },
+    {
+     "seat": "County Committee Member",
+     "status": "unknown"
+    }
+   ]
+  },
+  {
+   "name": "618 Tredyffrin M-5",
+   "map_id": "42029-TREDYFFRIN MIDDLE 5",
+   "seats": [
+    {
+     "seat": "County Committee Member",
+     "status": "filled",
+     "holder": "Jay G. Joyce"
+    },
+    {
+     "seat": "County Committee Member",
+     "status": "filled",
+     "holder": "Barbara Ellis"
+    }
+   ]
+  },
+  {
+   "name": "619 Tredyffrin M-6",
+   "map_id": "42029-TREDYFFRIN MIDDLE 6",
+   "seats": [
+    {
+     "seat": "County Committee Member",
+     "status": "unknown"
+    },
+    {
+     "seat": "County Committee Member",
+     "status": "unknown"
+    }
+   ]
+  },
+  {
+   "name": "620 Tredyffrin M-7",
+   "map_id": "42029-TREDYFFRIN MIDDLE 7",
+   "seats": [
+    {
+     "seat": "County Committee Member",
+     "status": "filled",
+     "holder": "Clare Jameson"
+    },
+    {
+     "seat": "County Committee Member",
+     "status": "unknown"
+    }
+   ]
+  },
+  {
+   "name": "630 Tredyffrin W-1",
+   "map_id": "42029-TREDYFFRIN WEST 1",
+   "seats": [
+    {
+     "seat": "County Committee Member",
+     "status": "filled",
+     "holder": "Kristin Robie"
+    },
+    {
+     "seat": "County Committee Member",
+     "status": "unknown"
+    }
+   ]
+  },
+  {
+   "name": "635 Tredyffrin W-2",
+   "map_id": "42029-TREDYFFRIN WEST 2",
+   "seats": [
+    {
+     "seat": "County Committee Member",
+     "status": "filled",
+     "holder": "Ronald Zartarian"
+    },
+    {
+     "seat": "County Committee Member",
+     "status": "unknown"
+    }
+   ]
+  },
+  {
+   "name": "640 Tredyffrin W-3",
+   "map_id": "42029-TREDYFFRIN WEST 3",
+   "seats": [
+    {
+     "seat": "County Committee Member",
+     "status": "filled",
+     "holder": "Andrew W. Snyder"
+    },
+    {
+     "seat": "County Committee Member",
+     "status": "unknown"
+    }
+   ]
+  },
+  {
+   "name": "645 Tredyffrin W-4",
+   "map_id": "42029-TREDYFFRIN WEST 4",
+   "seats": [
+    {
+     "seat": "County Committee Member",
+     "status": "filled",
+     "holder": "Richard Cordes"
+    },
+    {
+     "seat": "County Committee Member",
+     "status": "unknown"
+    }
+   ]
+  },
+  {
+   "name": "647 Tredyffrin W-5",
+   "map_id": "42029-TREDYFFRIN WEST 5",
+   "seats": [
+    {
+     "seat": "County Committee Member",
+     "status": "filled",
+     "holder": "Ying Yang"
+    },
+    {
+     "seat": "County Committee Member",
+     "status": "filled",
+     "holder": "Ruijin Qi"
+    }
+   ]
+  },
+  {
+   "name": "653 Uwchlan 1",
+   "map_id": "42029-UWCHLAN 1",
+   "seats": [
+    {
+     "seat": "County Committee Member",
+     "status": "filled",
+     "holder": "Barbara Sherlock"
+    },
+    {
+     "seat": "County Committee Member",
+     "status": "filled",
+     "holder": "Todd Rimmer"
+    }
+   ]
+  },
+  {
+   "name": "654 Uwchlan 2",
+   "map_id": "42029-UWCHLAN 2",
+   "seats": [
+    {
+     "seat": "County Committee Member",
+     "status": "filled",
+     "holder": "Scott Fetterolf"
+    },
+    {
+     "seat": "County Committee Member",
+     "status": "unknown"
+    }
+   ]
+  },
+  {
+   "name": "655 Uwchlan 3",
+   "map_id": "42029-UWCHLAN 3",
+   "seats": [
+    {
+     "seat": "County Committee Member",
+     "status": "filled",
+     "holder": "Jean Dufresne"
+    },
+    {
+     "seat": "County Committee Member",
+     "status": "filled",
+     "holder": "John D. Peterson"
+    }
+   ]
+  },
+  {
+   "name": "656 Uwchlan 4",
+   "map_id": "42029-UWCHLAN 4",
+   "seats": [
+    {
+     "seat": "County Committee Member",
+     "status": "filled",
+     "holder": "Kimberly Hellmig"
+    },
+    {
+     "seat": "County Committee Member",
+     "status": "filled",
+     "holder": "Nancy Kane"
+    }
+   ]
+  },
+  {
+   "name": "657 Uwchlan 5",
+   "map_id": "42029-UWCHLAN 5",
+   "seats": [
+    {
+     "seat": "County Committee Member",
+     "status": "filled",
+     "holder": "Christopher Wright"
+    },
+    {
+     "seat": "County Committee Member",
+     "status": "unknown"
+    }
+   ]
+  },
+  {
+   "name": "658 Uwchlan 6",
+   "map_id": "42029-UWCHLAN 6",
+   "seats": [
+    {
+     "seat": "County Committee Member",
+     "status": "filled",
+     "holder": "Douglas H. Simpson"
+    },
+    {
+     "seat": "County Committee Member",
+     "status": "filled",
+     "holder": "Lois Cleary"
+    }
+   ]
+  },
+  {
+   "name": "659 Uwchlan 7",
+   "map_id": "42029-UWCHLAN 7",
+   "seats": [
+    {
+     "seat": "County Committee Member",
+     "status": "filled",
+     "holder": "Diane Houser"
+    },
+    {
+     "seat": "County Committee Member",
+     "status": "unknown"
+    }
+   ]
+  },
+  {
+   "name": "660 Uwchlan 8",
+   "map_id": "42029-UWCHLAN 8",
+   "seats": [
+    {
+     "seat": "County Committee Member",
+     "status": "unknown"
+    },
+    {
+     "seat": "County Committee Member",
+     "status": "unknown"
+    }
+   ]
+  },
+  {
+   "name": "661 Uwchlan 9",
+   "map_id": "42029-UWCHLAN 9",
+   "seats": [
+    {
+     "seat": "County Committee Member",
+     "status": "filled",
+     "holder": "Paula Tropiano"
+    },
+    {
+     "seat": "County Committee Member",
+     "status": "filled",
+     "holder": "Susan Kiesling"
+    }
+   ]
+  },
+  {
+   "name": "665 Upper Uwchlan 1",
+   "map_id": "42029-UPPER UWCHLAN 1",
+   "seats": [
+    {
+     "seat": "County Committee Member",
+     "status": "filled",
+     "holder": "Craig McNeill"
+    },
+    {
+     "seat": "County Committee Member",
+     "status": "filled",
+     "holder": "Rob Willis"
+    }
+   ]
+  },
+  {
+   "name": "666 Upper Uwchlan 2",
+   "map_id": "42029-UPPER UWCHLAN 2",
+   "seats": [
+    {
+     "seat": "County Committee Member",
+     "status": "filled",
+     "holder": "Frank Sullivan"
+    },
+    {
+     "seat": "County Committee Member",
+     "status": "filled",
+     "holder": "David R. Smith"
+    }
+   ]
+  },
+  {
+   "name": "667 Upper Uwchlan 3",
+   "map_id": "42029-UPPER UWCHLAN 3",
+   "seats": [
+    {
+     "seat": "County Committee Member",
+     "status": "filled",
+     "holder": "Barbara C. Macdonald"
+    },
+    {
+     "seat": "County Committee Member",
+     "status": "filled",
+     "holder": "Joseph Samarco"
+    }
+   ]
+  },
+  {
+   "name": "670 Valley N-1",
+   "map_id": "42029-VALLEY NORTH 1",
+   "seats": [
+    {
+     "seat": "County Committee Member",
+     "status": "filled",
+     "holder": "Matthew Butch"
+    },
+    {
+     "seat": "County Committee Member",
+     "status": "unknown"
+    }
+   ]
+  },
+  {
+   "name": "671 Valley N-2",
+   "map_id": "42029-VALLEY NORTH 2",
+   "seats": [
+    {
+     "seat": "County Committee Member",
+     "status": "filled",
+     "holder": "Allison Roelofs"
+    },
+    {
+     "seat": "County Committee Member",
+     "status": "unknown"
+    }
+   ]
+  },
+  {
+   "name": "672 Valley N-3",
+   "map_id": "42029-VALLEY NORTH 3",
+   "seats": [
+    {
+     "seat": "County Committee Member",
+     "status": "filled",
+     "holder": "Beckie Laughlin"
+    },
+    {
+     "seat": "County Committee Member",
+     "status": "filled",
+     "holder": "Paulette L. Nicolas"
+    }
+   ]
+  },
+  {
+   "name": "675 Valley S",
+   "map_id": "42029-VALLEY SOUTH",
+   "seats": [
+    {
+     "seat": "County Committee Member",
+     "status": "unknown"
+    },
+    {
+     "seat": "County Committee Member",
+     "status": "unknown"
+    }
+   ]
+  },
+  {
+   "name": "680 E Vincent 1",
+   "map_id": "42029-EAST VINCENT 1",
+   "seats": [
+    {
+     "seat": "County Committee Member",
+     "status": "filled",
+     "holder": "Marietta Gies"
+    },
+    {
+     "seat": "County Committee Member",
+     "status": "unknown"
+    }
+   ]
+  },
+  {
+   "name": "681 E Vincent 2",
+   "map_id": "42029-EAST VINCENT 2",
+   "seats": [
+    {
+     "seat": "County Committee Member",
+     "status": "unknown"
+    },
+    {
+     "seat": "County Committee Member",
+     "status": "unknown"
+    }
+   ]
+  },
+  {
+   "name": "682 E Vincent 3",
+   "map_id": "42029-EAST VINCENT 3",
+   "seats": [
+    {
+     "seat": "County Committee Member",
+     "status": "unknown"
+    },
+    {
+     "seat": "County Committee Member",
+     "status": "unknown"
+    }
+   ]
+  },
+  {
+   "name": "683 E Vincent 4",
+   "map_id": "42029-EAST VINCENT 4",
+   "seats": [
+    {
+     "seat": "County Committee Member",
+     "status": "filled",
+     "holder": "Michelle Davis"
+    },
+    {
+     "seat": "County Committee Member",
+     "status": "filled",
+     "holder": "Robert Minninger"
+    }
+   ]
+  },
+  {
+   "name": "690 W Vincent 1",
+   "map_id": "42029-WEST VINCENT 1",
+   "seats": [
+    {
+     "seat": "County Committee Member",
+     "status": "filled",
+     "holder": "Anthony J. Simonetti"
+    },
+    {
+     "seat": "County Committee Member",
+     "status": "filled",
+     "holder": "George Dulchinos"
+    }
+   ]
+  },
+  {
+   "name": "693 W Vincent 2",
+   "map_id": "42029-WEST VINCENT 2",
+   "seats": [
+    {
+     "seat": "County Committee Member",
+     "status": "filled",
+     "holder": "Thomas Helwig"
+    },
+    {
+     "seat": "County Committee Member",
+     "status": "filled",
+     "holder": "Jeffrey Goldberg"
+    }
+   ]
+  },
+  {
+   "name": "695 Wallace",
+   "map_id": "42029-WALLACE",
+   "seats": [
+    {
+     "seat": "County Committee Member",
+     "status": "filled",
+     "holder": "Caleb M. Jones"
+    },
+    {
+     "seat": "County Committee Member",
+     "status": "filled",
+     "holder": "Stephen J. Biddy"
+    }
+   ]
+  },
+  {
+   "name": "700 Warwick E",
+   "map_id": "42029-WARWICK EAST",
+   "seats": [
+    {
+     "seat": "County Committee Member",
+     "status": "filled",
+     "holder": "Ryan Sharp"
+    },
+    {
+     "seat": "County Committee Member",
+     "status": "filled",
+     "holder": "Todd Verrecchia"
+    }
+   ]
+  },
+  {
+   "name": "705 Warwick W",
+   "map_id": "42029-WARWICK WEST",
+   "seats": [
+    {
+     "seat": "County Committee Member",
+     "status": "filled",
+     "holder": "Samantha L. Horosky"
+    },
+    {
+     "seat": "County Committee Member",
+     "status": "filled",
+     "holder": "Brooks Roland"
+    }
+   ]
+  },
+  {
+   "name": "710 West Grove 1",
+   "map_id": "42029-WEST GROVE 1",
+   "seats": [
+    {
+     "seat": "County Committee Member",
+     "status": "filled",
+     "holder": "Linda Ingenthron"
+    },
+    {
+     "seat": "County Committee Member",
+     "status": "filled",
+     "holder": "Nicholas Toolan"
+    }
+   ]
+  },
+  {
+   "name": "715 West Grove 2",
+   "map_id": "42029-WEST GROVE 2",
+   "seats": [
+    {
+     "seat": "County Committee Member",
+     "status": "unknown"
+    },
+    {
+     "seat": "County Committee Member",
+     "status": "unknown"
+    }
+   ]
+  },
+  {
+   "name": "720 Westtown 1",
+   "map_id": "42029-WESTTOWN 1",
+   "seats": [
+    {
+     "seat": "County Committee Member",
+     "status": "filled",
+     "holder": "Sharon Higgins"
+    },
+    {
+     "seat": "County Committee Member",
+     "status": "filled",
+     "holder": "James Hanak"
+    }
+   ]
+  },
+  {
+   "name": "725 Westtown 2",
+   "map_id": "42029-WESTTOWN 2",
+   "seats": [
+    {
+     "seat": "County Committee Member",
+     "status": "filled",
+     "holder": "Michael Gola"
+    },
+    {
+     "seat": "County Committee Member",
+     "status": "filled",
+     "holder": "Donna Gola"
+    }
+   ]
+  },
+  {
+   "name": "730 Westtown 3",
+   "map_id": "42029-WESTTOWN 3",
+   "seats": [
+    {
+     "seat": "County Committee Member",
+     "status": "filled",
+     "holder": "Brian Brink"
+    },
+    {
+     "seat": "County Committee Member",
+     "status": "filled",
+     "holder": "Brian Knaub"
+    }
+   ]
+  },
+  {
+   "name": "733 Westtown 4",
+   "map_id": "42029-WESTTOWN 4",
+   "seats": [
+    {
+     "seat": "County Committee Member",
+     "status": "filled",
+     "holder": "Ashley Padula"
+    },
+    {
+     "seat": "County Committee Member",
+     "status": "filled",
+     "holder": "Linda D. Nave"
+    }
+   ]
+  },
+  {
+   "name": "734 Westtown 5",
+   "map_id": "42029-WESTTOWN 5",
+   "seats": [
+    {
+     "seat": "County Committee Member",
+     "status": "unknown"
+    },
+    {
+     "seat": "County Committee Member",
+     "status": "unknown"
+    }
+   ]
+  },
+  {
+   "name": "735 E Whiteland 1",
+   "map_id": "42029-EAST WHITELAND 1",
+   "seats": [
+    {
+     "seat": "County Committee Member",
+     "status": "filled",
+     "holder": "Tracia Chen"
+    },
+    {
+     "seat": "County Committee Member",
+     "status": "unknown"
+    }
+   ]
+  },
+  {
+   "name": "740 E Whiteland 2",
+   "map_id": "42029-EAST WHITELAND 2",
+   "seats": [
+    {
+     "seat": "County Committee Member",
+     "status": "filled",
+     "holder": "Gregory Biles"
+    },
+    {
+     "seat": "County Committee Member",
+     "status": "filled",
+     "holder": "Steve Aylward"
+    }
+   ]
+  },
+  {
+   "name": "745 E Whiteland 3",
+   "map_id": "42029-EAST WHITELAND 3",
+   "seats": [
+    {
+     "seat": "County Committee Member",
+     "status": "unknown"
+    },
+    {
+     "seat": "County Committee Member",
+     "status": "unknown"
+    }
+   ]
+  },
+  {
+   "name": "750 E Whiteland 4",
+   "map_id": "42029-EAST WHITELAND 4",
+   "seats": [
+    {
+     "seat": "County Committee Member",
+     "status": "unknown"
+    },
+    {
+     "seat": "County Committee Member",
+     "status": "unknown"
+    }
+   ]
+  },
+  {
+   "name": "752 E Whiteland 5",
+   "map_id": "42029-EAST WHITELAND 5",
+   "seats": [
+    {
+     "seat": "County Committee Member",
+     "status": "filled",
+     "holder": "Angeline Cremins"
+    },
+    {
+     "seat": "County Committee Member",
+     "status": "unknown"
+    }
+   ]
+  },
+  {
+   "name": "754 E Whiteland 6",
+   "map_id": "42029-EAST WHITELAND 6",
+   "seats": [
+    {
+     "seat": "County Committee Member",
+     "status": "filled",
+     "holder": "Nancy Fulginiti"
+    },
+    {
+     "seat": "County Committee Member",
+     "status": "unknown"
+    }
+   ]
+  },
+  {
+   "name": "759 W Whiteland 1",
+   "map_id": "42029-WEST WHITELAND 1",
+   "seats": [
+    {
+     "seat": "County Committee Member",
+     "status": "filled",
+     "holder": "Patricia E. Roscioli"
+    },
+    {
+     "seat": "County Committee Member",
+     "status": "unknown"
+    }
+   ]
+  },
+  {
+   "name": "760 W Whiteland 2",
+   "map_id": "42029-WEST WHITELAND 2",
+   "seats": [
+    {
+     "seat": "County Committee Member",
+     "status": "filled",
+     "holder": "Fernando Fonseca"
+    },
+    {
+     "seat": "County Committee Member",
+     "status": "filled",
+     "holder": "Geoffrey M. Cope"
+    }
+   ]
+  },
+  {
+   "name": "761 W Whiteland 3",
+   "map_id": "42029-WEST WHITELAND 3",
+   "seats": [
+    {
+     "seat": "County Committee Member",
+     "status": "filled",
+     "holder": "Christian Callahan"
+    },
+    {
+     "seat": "County Committee Member",
+     "status": "filled",
+     "holder": "JC Callahan"
+    }
+   ]
+  },
+  {
+   "name": "762 W Whiteland 4",
+   "map_id": "42029-WEST WHITELAND 4",
+   "seats": [
+    {
+     "seat": "County Committee Member",
+     "status": "filled",
+     "holder": "Kimberly J. Taylor"
+    },
+    {
+     "seat": "County Committee Member",
+     "status": "filled",
+     "holder": "Kimberly Keiser"
+    }
+   ]
+  },
+  {
+   "name": "763 W Whiteland 5",
+   "map_id": "42029-WEST WHITELAND 5",
+   "seats": [
+    {
+     "seat": "County Committee Member",
+     "status": "filled",
+     "holder": "Scott Fellows"
+    },
+    {
+     "seat": "County Committee Member",
+     "status": "filled",
+     "holder": "Melissa Behm"
+    }
+   ]
+  },
+  {
+   "name": "764 W Whiteland 6",
+   "map_id": "42029-WEST WHITELAND 6",
+   "seats": [
+    {
+     "seat": "County Committee Member",
+     "status": "filled",
+     "holder": "Eva Cieslak"
+    },
+    {
+     "seat": "County Committee Member",
+     "status": "unknown"
+    }
+   ]
+  },
+  {
+   "name": "765 W Whiteland 7",
+   "map_id": "42029-WEST WHITELAND 7",
+   "seats": [
+    {
+     "seat": "County Committee Member",
+     "status": "filled",
+     "holder": "Christopher Ousey"
+    },
+    {
+     "seat": "County Committee Member",
+     "status": "filled",
+     "holder": "Mike Winterode"
+    }
+   ]
+  },
+  {
+   "name": "770 Willistown N-1",
+   "map_id": "42029-WILLISTOWN NORTH 1",
+   "seats": [
+    {
+     "seat": "County Committee Member",
+     "status": "filled",
+     "holder": "Frank Martinsky"
+    },
+    {
+     "seat": "County Committee Member",
+     "status": "filled",
+     "holder": "Adam Reiland"
+    }
+   ]
+  },
+  {
+   "name": "775 Willistown N-2",
+   "map_id": "42029-WILLISTOWN NORTH 2",
+   "seats": [
+    {
+     "seat": "County Committee Member",
+     "status": "filled",
+     "holder": "Blake Stehr"
+    },
+    {
+     "seat": "County Committee Member",
+     "status": "unknown"
+    }
+   ]
+  },
+  {
+   "name": "780 Willistown N-3",
+   "map_id": "42029-WILLISTOWN NORTH 3",
+   "seats": [
+    {
+     "seat": "County Committee Member",
+     "status": "filled",
+     "holder": "Jean LoCastro"
+    },
+    {
+     "seat": "County Committee Member",
+     "status": "filled",
+     "holder": "Ted Leisenring"
+    }
+   ]
+  },
+  {
+   "name": "785 Willistown N-4",
+   "map_id": "42029-WILLISTOWN NORTH 4",
+   "seats": [
+    {
+     "seat": "County Committee Member",
+     "status": "filled",
+     "holder": "Deborah J. Regester"
+    },
+    {
+     "seat": "County Committee Member",
+     "status": "filled",
+     "holder": "William H. Tickner"
+    }
+   ]
+  },
+  {
+   "name": "790 Willistown N-5",
+   "map_id": "42029-WILLISTOWN NORTH 5",
+   "seats": [
+    {
+     "seat": "County Committee Member",
+     "status": "filled",
+     "holder": "Donald Mancini"
+    },
+    {
+     "seat": "County Committee Member",
+     "status": "filled",
+     "holder": "Jennifer Hanak"
+    }
+   ]
+  },
+  {
+   "name": "795 Willistown N-6",
+   "map_id": "42029-WILLISTOWN NORTH 6",
+   "seats": [
+    {
+     "seat": "County Committee Member",
+     "status": "unknown"
+    },
+    {
+     "seat": "County Committee Member",
+     "status": "unknown"
+    }
+   ]
+  },
+  {
+   "name": "800 Willistown S-1",
+   "map_id": "42029-WILLISTOWN SOUTH 1",
+   "seats": [
+    {
+     "seat": "County Committee Member",
+     "status": "filled",
+     "holder": "Rachel Shoemaker"
+    },
+    {
+     "seat": "County Committee Member",
+     "status": "filled",
+     "holder": "Erich Barchi"
+    }
+   ]
+  },
+  {
+   "name": "805 Willistown S-2",
+   "map_id": "42029-WILLISTOWN SOUTH 2",
+   "seats": [
+    {
+     "seat": "County Committee Member",
+     "status": "filled",
+     "holder": "Patricia Gallagher"
+    },
+    {
+     "seat": "County Committee Member",
+     "status": "filled",
+     "holder": "Jennifer Moller"
+    }
+   ]
+  },
+  {
+   "name": "806 Willistown S-3",
+   "map_id": "42029-WILLISTOWN SOUTH 3",
+   "seats": [
+    {
+     "seat": "County Committee Member",
+     "status": "filled",
+     "holder": "Robert A. DeLuca"
+    },
+    {
+     "seat": "County Committee Member",
+     "status": "filled",
+     "holder": "Marie Quinn-Johnson"
+    }
+   ]
+  },
+  {
+   "name": "810 West Chester 1",
+   "map_id": "42029-WEST CHESTER 1",
+   "seats": [
+    {
+     "seat": "County Committee Member",
+     "status": "filled",
+     "holder": "Mary Maguire"
+    },
+    {
+     "seat": "County Committee Member",
+     "status": "filled",
+     "holder": "Liane Burton Duncheskie"
+    }
+   ]
+  },
+  {
+   "name": "820 West Chester 2-E",
+   "map_id": "42029-WEST CHESTER 2E",
+   "seats": [
+    {
+     "seat": "County Committee Member",
+     "status": "unknown"
+    },
+    {
+     "seat": "County Committee Member",
+     "status": "unknown"
+    }
+   ]
+  },
+  {
+   "name": "825 West Chester 2-W",
+   "map_id": "42029-WEST CHESTER 2W",
+   "seats": [
+    {
+     "seat": "County Committee Member",
+     "status": "unknown"
+    },
+    {
+     "seat": "County Committee Member",
+     "status": "unknown"
+    }
+   ]
+  },
+  {
+   "name": "835 West Chester 3",
+   "map_id": "42029-WEST CHESTER 3",
+   "seats": [
+    {
+     "seat": "County Committee Member",
+     "status": "unknown"
+    },
+    {
+     "seat": "County Committee Member",
+     "status": "unknown"
+    }
+   ]
+  },
+  {
+   "name": "842 West Chester 4",
+   "map_id": "42029-WEST CHESTER 4",
+   "seats": [
+    {
+     "seat": "County Committee Member",
+     "status": "unknown"
+    },
+    {
+     "seat": "County Committee Member",
+     "status": "unknown"
+    }
+   ]
+  },
+  {
+   "name": "846 West Chester 5",
+   "map_id": "42029-WEST CHESTER 5",
+   "seats": [
+    {
+     "seat": "County Committee Member",
+     "status": "unknown"
+    },
+    {
+     "seat": "County Committee Member",
+     "status": "unknown"
+    }
+   ]
+  },
+  {
+   "name": "850 West Chester 6",
+   "map_id": "42029-WEST CHESTER 6",
+   "seats": [
+    {
+     "seat": "County Committee Member",
+     "status": "unknown"
+    },
+    {
+     "seat": "County Committee Member",
+     "status": "unknown"
+    }
+   ]
+  },
+  {
+   "name": "860 West Chester 7",
+   "map_id": "42029-WEST CHESTER 7",
+   "seats": [
+    {
+     "seat": "County Committee Member",
+     "status": "unknown"
+    },
+    {
+     "seat": "County Committee Member",
+     "status": "unknown"
+    }
+   ]
+  }
+ ],
+ "totals": {
+  "precincts": 230,
+  "seats": 460,
+  "filled": 273,
+  "empty": 5,
+  "empty_no_filer": 0,
+  "unknown": 182
+ },
+ "notes": "Each of 230 precincts has a \"Republican County Committee Member\" contest (Vote for 2), so seats are labelled \"County Committee Member\". Republican committee contests also appeared in the 2024 primary; 2026 is used as the most recent. Filled = a ballot candidate placed in the top two with more votes than all write-ins combined. Empty = an open seat beyond the number of write-in votes cast (each write-in vote can elect at most one person). Unknown = an open seat that write-in votes could have filled (182 seats after roster reconciliation). The official report names some write-in recipients (\"Write-In: ...\"), but write-in recipients remain unknown unless a current party roster independently confirms membership. Holder names come from the official results export: on each seat already counted as filled, the winning ballot candidate as printed (named write-ins are used only when current party membership is independently confirmed). The official June 2026 result reports 79 votes for James Gregory Subach as a West Nantmeal write-in. The Area 1 party page checked November 28, 2026 separately lists Jim Subach and Steven Phillips as West Nantmeal committee people, so the previously unknown second West Nantmeal seat is now marked filled at that page check. The party page is undated; subsequent changes are not captured. All 230 result precinct labels were linked to the 2024 precinct map by exact name after expanding directional abbreviations; map boundaries may predate later changes. The Area 17 party precinct pages checked November 28, 2026 list ten additional members for precincts 315, 320, 328, 329, 390, and 391; these undated pages contain November 2026 general-election content, but later changes are not captured. Pages for 305 and 310 repeat Rob Misetic across both precincts and Russ Crane in 310 despite his official win in 315, so those listings do not resolve their ambiguous seat assignments. The 385 page was not accessible, and its two seats remain based on official results. The county GOP committee-members page checked November 28, 2026 states 456 positions across 230 precincts, four fewer than the 460 positions printed in the official 2026 vote-for-two results. Chester County Voter Services’ 2026 committee-member guide quotes the Republican bylaw requiring two members elected in each precinct, independently supporting 460 positions across the 230 official contests. The undated party page does not explain its 456 figure; its conflicting total is retained as a source caveat, not used to reduce the election inventory."
+}

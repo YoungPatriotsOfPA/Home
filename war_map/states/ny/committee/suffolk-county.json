@@ -1,0 +1,81 @@
+{
+  "county": "Suffolk County",
+  "checked_at": "2026-11-28",
+  "method": "election_results",
+  "election": "June 24, 2025 Republican Primary",
+  "as_of": "2026-11-28",
+  "seats_per_precinct": 2,
+  "sources": [
+    {
+      "url": "https://suffolkcountyny.gov/Departments/BOE/Election-Results",
+      "title": "Suffolk County BOE election results index, labels June 24, 2025 primary results final",
+      "type": "results",
+      "as_of": "2026-11-28"
+    },
+    {
+      "url": "https://apps2.suffolkcountyny.gov/boe/eleres/25pe/REPs.htm",
+      "title": "Suffolk County BOE final 2025 Republican primary results, four contested county committee districts",
+      "type": "results",
+      "as_of": "2025-06-24"
+    },
+    {
+      "url": "https://www.suffolkcountyny.gov/Departments/BOE/2025-Primary-Candidate-List",
+      "title": "Suffolk County BOE 2025 primary candidate list, four Republican committee contests, two seats each",
+      "type": "candidate_listing",
+      "as_of": "2025-05-13"
+    },
+    {
+      "url": "https://www.suffolkcountyny.gov/Departments/BOE/NOTICE-OF-MANUAL-COUNT-MEMBER-OF-COUNTY-COMMITTEE",
+      "title": "Suffolk County BOE notice of July 2, 2025 manual recount for these four contests",
+      "type": "rules",
+      "as_of": "2025-06-27"
+    },
+    {
+      "url": "https://www.nycourts.gov/courts/ad2/Handdowns/2026/Decisions/D81778.pdf",
+      "title": "September 14, 2026 appellate decision reversing certification order for Brookhaven ED 187",
+      "type": "results",
+      "as_of": "2026-09-14"
+    }
+  ],
+  "precincts": [
+    {
+      "name": "Town of Brookhaven ED 264",
+      "seats": [
+        { "seat": "Member 1", "status": "filled" },
+        { "seat": "Member 2", "status": "filled" }
+      ]
+    },
+    {
+      "name": "Town of Islip ED 18",
+      "seats": [
+        { "seat": "Member 1", "status": "filled" },
+        { "seat": "Member 2", "status": "filled" }
+      ]
+    },
+    {
+      "name": "Town of Islip ED 42",
+      "seats": [
+        { "seat": "Member 1", "status": "filled" },
+        { "seat": "Member 2", "status": "filled" }
+      ]
+    },
+    {
+      "name": "Town of Islip ED 143",
+      "seats": [
+        { "seat": "Member 1", "status": "filled" },
+        { "seat": "Member 2", "status": "filled" }
+      ]
+    }
+  ],
+  "totals": {
+    "precincts": 4,
+    "seats": 8,
+    "filled": 8,
+    "empty": 0,
+    "empty_no_filer": 0,
+    "unknown": 0
+  },
+  "notes": "The BOE final 2025 Republican primary page reports four contested county committee districts with two seats each. A July 2 manual recount was announced for all four; the BOE results index labels the published results final. This is a partial inventory: uncontested committee positions and the current full county roster are not published in these results, so their status remains unknown. The September 14, 2026 appellate decision in Matter of Hansen v Suffolk County Board of Elections reversed a lower-court order to certify a Brookhaven ED 187 committee member; that district is deliberately excluded.",
+  "coverage": "partial",
+  "coverage_note": "Eight filled seats verified in four contested 2025 Republican committee districts; countywide committee inventory remains unverified."
+}

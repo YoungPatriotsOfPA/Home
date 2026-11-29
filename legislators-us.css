@@ -1,0 +1,55 @@
+.us-atlas .us-wrap { width: min(76rem, 100%); margin-inline: auto; padding-inline: clamp(1rem, 4vw, 2.5rem); }
+.us-header, .us-footer { background: var(--navy); color: #fff; }
+.us-header { border-bottom: 4px solid var(--gold); }
+.us-header .us-wrap, .us-footer .us-wrap { display: flex; justify-content: space-between; flex-wrap: wrap; align-items: center; gap: .6rem 1.5rem; padding-block: 1rem; }
+.us-header nav { display: flex; flex-wrap: wrap; gap: .45rem 1.25rem; }
+.us-header a, .us-footer a { color: #fff; }
+.us-brand { display: inline-flex; align-items: center; gap: .65rem; font-weight: 700; text-decoration: none; }
+.us-brand img { border-radius: 50%; margin: 0; }
+.us-atlas #main { width: 100%; max-width: 76rem; padding-inline: clamp(1rem, 4vw, 2.5rem); }
+.us-intro { margin: 0 0 1.6rem; }
+.us-intro h1 { margin: .1rem 0 .35rem; font-size: clamp(2.5rem, 6vw, 4.6rem); }
+.us-intro p { margin: 0; }
+.us-kicker { text-transform: uppercase; letter-spacing: .13em; color: var(--gold-ink); font-size: .88rem; font-weight: 700; }
+.us-layout { display: grid; grid-template-columns: minmax(0, 1.9fr) minmax(17.5rem, 1fr); gap: 1.1rem; align-items: start; }
+.us-map-panel, .us-details { border: 1px solid #dcd8cb; border-radius: .75rem; background: #fff; overflow: hidden; }
+.us-map-head { display: flex; flex-wrap: wrap; gap: .6rem 1.25rem; justify-content: space-between; align-items: end; padding: 1.15rem 1.25rem; }
+.us-map-head h2, .us-details h2 { margin: 0; }
+.us-map-head label { display: grid; gap: .15rem; font-weight: 700; color: var(--navy); font-size: .9rem; }
+.us-picker { display: flex; flex-wrap: wrap; gap: .6rem; min-width: 0; }
+.us-picker label { min-width: 0; max-width: 100%; }
+.us-picker input { width: 10rem; }
+.us-picker :is(input, select) { font: inherit; color: var(--navy); background: white; border: 1px solid #9cacba; border-radius: .4rem; padding: .4rem .55rem; max-width: 100%; }
+.us-map { background: #edf3f8; padding: .5rem; }
+#state-map { display: block; width: 100%; height: auto; }
+#state-map .state-shape { fill: #b9cbdc; stroke: #fff; stroke-width: 1.5; stroke-linejoin: round; }
+#state-map .state-shape.full { fill: #d6ae63; }
+#state-map a { cursor: pointer; }
+#state-map a:hover .state-shape, #state-map a:focus-visible .state-shape { fill: #6688a8; stroke: var(--navy); stroke-width: 2; }
+#state-map a[aria-current="true"] .state-shape { fill: var(--navy); stroke: #fff; }
+#state-map text { font: 700 12px system-ui, sans-serif; text-anchor: middle; dominant-baseline: central; fill: var(--navy); pointer-events: none; }
+#state-map a[aria-current="true"] text { fill: #fff; }
+.us-legend { display: flex; flex-wrap: wrap; gap: .35rem 1.15rem; padding: .8rem 1.25rem; font-size: .9rem; }
+.us-legend span { display: inline-flex; align-items: center; gap: .35rem; }
+.us-legend i { display: inline-block; width: .8rem; height: .8rem; border-radius: .18rem; background: #b9cbdc; }
+.us-legend span:nth-child(2) i { background: #d6ae63; }
+.us-legend span:nth-child(3) i { background: var(--navy); }
+.us-details { padding: 1.25rem; border-top: 4px solid var(--gold); scroll-margin-top: 1rem; }
+.us-details h2 { font-size: clamp(1.8rem, 3vw, 2.65rem); }
+.us-status { display: inline-block; padding: .1rem .55rem; margin: 0 0 .4rem; background: #e9f1fa; color: var(--navy); border-radius: .3rem; font-size: .88rem; font-weight: 700; }
+.us-status.full { background: #f8eac9; }
+#state-resources p { margin: .45rem 0 .7rem; }
+#state-resources h3 { margin: 1rem 0 .25rem; font-size: 1.15rem; }
+#state-resources ul { margin: .2rem 0; padding-left: 1.25rem; }
+.us-details .us-primary { display: inline-block; background: var(--navy); color: #fff; font-weight: 700; border-radius: .4rem; padding: .48rem .8rem; text-decoration: none; }
+.us-details .us-primary:hover { background: #173d5b; }
+.us-source { font-size: .9rem; color: #526372; }
+.us-sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+.us-atlas :focus-visible { outline: 3px solid var(--gold); outline-offset: 3px; }
+@media (max-width: 760px) {
+  .us-layout { grid-template-columns: minmax(0, 1fr); }
+  .us-map-head { align-items: start; }
+}
+
+#atlas-progress:empty { display: none; }
+.us-intro #atlas-progress { margin-top: .6rem; font-size: .95rem; color: #526372; }

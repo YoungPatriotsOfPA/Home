@@ -1,0 +1,131 @@
+{
+ "county": "Rutherford County",
+ "checked_at": "2026-11-28",
+ "method": "roster",
+ "election": null,
+ "as_of": "2025-05-30",
+ "sources": [
+  {
+   "url": "https://rutherfordgop.org/executive-committee/",
+   "title": "Rutherford GOP executive page, published October 27, 2024 and last modified May 30, 2025; a historical leadership snapshot",
+   "type": "roster",
+   "as_of": "2025-05-30",
+   "sha256": "b895a7a2acb3a5a12b17af360a33b1acc212b7265814cd6911f174202c1232c6"
+  },
+  {
+   "url": "https://tngop.org/state-executive-committee",
+   "title": "Tennessee Republican Party current State Executive Committee roster, Districts 13 and 14; checked November 28, 2026",
+   "type": "roster",
+   "as_of": "2026-11-28",
+   "sha256": "0840f0cb11de024063127bd502670cd2ea5d2b871ef0f159629bf10d1283ad4d"
+  },
+  {
+   "url": "https://tngop.org/tngop-bylaws-",
+   "title": "Tennessee Republican Party bylaws, amended August 8, 2026, Article VIII",
+   "type": "rules",
+   "as_of": "2026-11-28"
+  }
+ ],
+ "precincts": [
+  {
+   "name": "County Executive Committee roster",
+   "seats": [
+    {
+     "seat": "Chairman",
+     "status": "filled"
+    },
+    {
+     "seat": "Vice Chairman",
+     "status": "filled"
+    },
+    {
+     "seat": "Secretary",
+     "status": "filled"
+    },
+    {
+     "seat": "Vice Secretary",
+     "status": "filled"
+    },
+    {
+     "seat": "Treasurer",
+     "status": "filled"
+    },
+    {
+     "seat": "Vice Treasurer",
+     "status": "filled"
+    },
+    {
+     "seat": "13th District Director at Large",
+     "status": "filled"
+    },
+    {
+     "seat": "34th District Director at Large",
+     "status": "filled"
+    },
+    {
+     "seat": "37th District Director at Large",
+     "status": "filled"
+    },
+    {
+     "seat": "48th District Director at Large",
+     "status": "filled"
+    },
+    {
+     "seat": "49th District Director at Large",
+     "status": "filled"
+    },
+    {
+     "seat": "Women's President",
+     "status": "filled"
+    },
+    {
+     "seat": "Young Republican Chairman",
+     "status": "filled"
+    },
+    {
+     "seat": "State Executive Committeeman 13",
+     "status": "filled",
+     "holder": "Jon Wayne James",
+     "source_url": "https://tngop.org/state-executive-committee",
+     "source_checked_at": "2026-11-28"
+    },
+    {
+     "seat": "State Executive Committeewoman 13",
+     "status": "filled",
+     "holder": "Myra Simons",
+     "source_url": "https://tngop.org/state-executive-committee",
+     "source_checked_at": "2026-11-28"
+    },
+    {
+     "seat": "State Executive Committeeman 14",
+     "status": "filled",
+     "holder": "Austin Maxwell",
+     "source_url": "https://tngop.org/state-executive-committee",
+     "source_checked_at": "2026-11-28"
+    },
+    {
+     "seat": "State Executive Committeewoman 14",
+     "status": "filled",
+     "holder": "Lynne Davis",
+     "source_url": "https://tngop.org/state-executive-committee",
+     "source_checked_at": "2026-11-28"
+    },
+    {
+     "seat": "Immediate Past Chairman",
+     "status": "filled"
+    }
+   ]
+  }
+ ],
+ "totals": {
+  "precincts": 1,
+  "seats": 18,
+  "filled": 18,
+  "empty": 0,
+  "empty_no_filer": 0,
+  "unknown": 0
+ },
+ "coverage": "partial",
+ "coverage_note": "The county page lists 18 named roles but was last modified May 30, 2025. Four SEC roles are corroborated by the current state GOP roster; the other local-role occupants after 2025, approved county bylaws, full voting-seat allocation, and vacancies remain unverified. A College Republican President marked TBD is not counted as a vacancy.",
+ "notes": "The 18 listed roles were filled on the local page last modified May 30, 2025, not independently verified as current in November 2026. Its SEC Committeeman 13 and 14 names conflict with the state GOP roster checked November 28, 2026, which lists Jon Wayne James and Austin Maxwell; the two SEC women match. The four state-roster names are stored with individual source links. No current occupancy is inferred for the remaining local roles from the older page. Party rules may establish additional positions; full CEC allocation is unverified."
+}

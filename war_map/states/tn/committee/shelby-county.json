@@ -1,0 +1,294 @@
+{
+ "county": "Shelby County",
+ "checked_at": "2026-11-28",
+ "method": "seat_allocation",
+ "election": "2025-2027 county CEC term; 2026 State Executive Committee election",
+ "as_of": "2026-11-28",
+ "sources": [
+  {
+   "url": "https://shelbygop.app.neoncrm.com/np/viewDocument?id=402887529ae8492e019afbe457ef009a&orgId=shelbygop",
+   "title": "Republican Party of Shelby County bylaws revised July 23, 2025, Article III Section 2",
+   "type": "rules",
+   "as_of": "2026-11-28",
+   "sha256": "e9bd5877df529c2d91bdf3da62dd24bcec5ab979c8f562a70015b85a0ec6cc83"
+  },
+  {
+   "url": "https://electionsshelbytn.gov/wp-content/uploads/2025/11/Elected-Officials-in-Shelby-County-9.24.2025.pdf",
+   "title": "Shelby County Election Commission district directory, September 24, 2025",
+   "type": "district_allocation",
+   "as_of": "2026-11-28",
+   "sha256": "af428b3ac855eaf2ffde515fc0a7bae0b30f2e9e5b65327cf04ab71fd1f820d1"
+  },
+  {
+   "url": "https://www.electionsshelbytn.gov/wp-content/uploads/2026/03/Nov-3-2026-Key-Dates-3.3.26.pdf",
+   "title": "Shelby County Election Commission 2026 notice confirming thirteen House districts",
+   "type": "district_allocation",
+   "as_of": "2026-11-28",
+   "sha256": "8ba7a62230f90c4a176790c8e5fdd2dbccf68cc784ee4f1494207eb93a0424fe"
+  },
+  {
+   "url": "https://www.shelbygop.com/our-team",
+   "title": "Republican Party of Shelby County 2025-2027 CEC officers and district representatives",
+   "type": "roster",
+   "as_of": "2026-11-28",
+   "sha256": "61deffbb5bf77b29bb6834d74d49136e83497842e8c623dbecb54cef70d89519"
+  },
+  {
+   "url": "https://tngop.org/state-executive-committee",
+   "title": "Tennessee Republican Party current SEC roster, Districts 29-33",
+   "type": "roster",
+   "as_of": "2026-11-28",
+   "sha256": "0840f0cb11de024063127bd502670cd2ea5d2b871ef0f159629bf10d1283ad4d"
+  },
+  {"url": "https://www.nfrw.org/directory", "title": "National Federation of Republican Women directory lists Shelby Co. RWC, Germantown, Tennessee", "type": "source_directory", "as_of": "2026-11-28", "checked_at": "2026-11-28"},
+  {"url": "https://tnyrf.org/chap/", "title": "Tennessee Young Republicans chapter directory lists Shelby County chapter; directory warns it is being updated", "type": "source_directory", "as_of": "2026-11-28", "checked_at": "2026-11-28"}
+ ],
+ "precincts": [
+  {
+   "name": "County Executive Committee voting positions",
+   "seats": [
+    {
+     "seat": "Chair",
+     "status": "filled",
+     "holder": "Rachel Wall",
+     "source_url": "https://www.shelbygop.com/our-team",
+     "source_checked_at": "2026-11-28"
+    },
+    {
+     "seat": "First Vice Chair",
+     "status": "filled",
+     "holder": "Todd Payne",
+     "source_url": "https://www.shelbygop.com/our-team",
+     "source_checked_at": "2026-11-28"
+    },
+    {
+     "seat": "Second Vice Chair",
+     "status": "filled",
+     "holder": "Lisa Arnold",
+     "source_url": "https://www.shelbygop.com/our-team",
+     "source_checked_at": "2026-11-28"
+    },
+    {
+     "seat": "Third Vice Chair",
+     "status": "filled",
+     "holder": "Randy Hendon",
+     "source_url": "https://www.shelbygop.com/our-team",
+     "source_checked_at": "2026-11-28"
+    },
+    {
+     "seat": "Fourth Vice Chair",
+     "status": "filled",
+     "holder": "Bethany Schmidt",
+     "source_url": "https://www.shelbygop.com/our-team",
+     "source_checked_at": "2026-11-28"
+    },
+    {
+     "seat": "Recording Secretary",
+     "status": "filled",
+     "holder": "Sharon Ohsfelt",
+     "source_url": "https://www.shelbygop.com/our-team",
+     "source_checked_at": "2026-11-28"
+    },
+    {
+     "seat": "Corresponding Secretary",
+     "status": "filled",
+     "holder": "Lorrie Williams",
+     "source_url": "https://www.shelbygop.com/our-team",
+     "source_checked_at": "2026-11-28"
+    },
+    {
+     "seat": "Treasurer",
+     "status": "filled",
+     "holder": "Robbert Hubbard",
+     "source_url": "https://www.shelbygop.com/our-team",
+     "source_checked_at": "2026-11-28"
+    },
+    {
+     "seat": "Vice Treasurer",
+     "status": "filled",
+     "holder": "David Sink",
+     "source_url": "https://www.shelbygop.com/our-team",
+     "source_checked_at": "2026-11-28"
+    },
+    {
+     "seat": "State Executive Committee District 29, first listed position",
+     "status": "filled",
+     "holder": "Terry Roland",
+     "source_url": "https://tngop.org/state-executive-committee",
+     "source_checked_at": "2026-11-28"
+    },
+    {
+     "seat": "State Executive Committee District 29, second listed position",
+     "status": "filled",
+     "holder": "Melanie Mosley",
+     "source_url": "https://tngop.org/state-executive-committee",
+     "source_checked_at": "2026-11-28"
+    },
+    {
+     "seat": "State Executive Committee District 30, first listed position",
+     "status": "filled",
+     "holder": "Tim Beacham",
+     "source_url": "https://tngop.org/state-executive-committee",
+     "source_checked_at": "2026-11-28"
+    },
+    {
+     "seat": "State Executive Committee District 30, second listed position",
+     "status": "empty"
+    },
+    {
+     "seat": "State Executive Committee District 31, first listed position",
+     "status": "filled",
+     "holder": "Randy Hendon",
+     "source_url": "https://tngop.org/state-executive-committee",
+     "source_checked_at": "2026-11-28"
+    },
+    {
+     "seat": "State Executive Committee District 31, second listed position",
+     "status": "filled",
+     "holder": "Peggy Larkin",
+     "source_url": "https://tngop.org/state-executive-committee",
+     "source_checked_at": "2026-11-28"
+    },
+    {
+     "seat": "State Executive Committee District 32, first listed position",
+     "status": "filled",
+     "holder": "Lee Mills",
+     "source_url": "https://tngop.org/state-executive-committee",
+     "source_checked_at": "2026-11-28"
+    },
+    {
+     "seat": "State Executive Committee District 32, second listed position",
+     "status": "filled",
+     "holder": "Charlotte Kelley",
+     "source_url": "https://tngop.org/state-executive-committee",
+     "source_checked_at": "2026-11-28"
+    },
+    {
+     "seat": "State Executive Committee District 33, first listed position",
+     "status": "filled",
+     "holder": "Dewayne Jackson",
+     "source_url": "https://tngop.org/state-executive-committee",
+     "source_checked_at": "2026-11-28"
+    },
+    {
+     "seat": "State Executive Committee District 33, second listed position",
+     "status": "empty"
+    },
+    {
+     "seat": "Tennessee House District 83 Representative",
+     "status": "filled",
+     "holder": "Kristin New",
+     "source_url": "https://www.shelbygop.com/our-team",
+     "source_checked_at": "2026-11-28"
+    },
+    {
+     "seat": "Tennessee House District 84 Representative",
+     "status": "filled",
+     "holder": "Stan Peppenhorst",
+     "source_url": "https://www.shelbygop.com/our-team",
+     "source_checked_at": "2026-11-28"
+    },
+    {
+     "seat": "Tennessee House District 85 Representative",
+     "status": "filled",
+     "holder": "Charlotte Bergmann",
+     "source_url": "https://www.shelbygop.com/our-team",
+     "source_checked_at": "2026-11-28"
+    },
+    {
+     "seat": "Tennessee House District 86 Representative",
+     "status": "filled",
+     "holder": "Robert Hawkes",
+     "source_url": "https://www.shelbygop.com/our-team",
+     "source_checked_at": "2026-11-28"
+    },
+    {
+     "seat": "Tennessee House District 87 Representative",
+     "status": "filled",
+     "holder": "Reggie Hall",
+     "source_url": "https://www.shelbygop.com/our-team",
+     "source_checked_at": "2026-11-28"
+    },
+    {
+     "seat": "Tennessee House District 88 Representative",
+     "status": "filled",
+     "holder": "Richard Kohler",
+     "source_url": "https://www.shelbygop.com/our-team",
+     "source_checked_at": "2026-11-28"
+    },
+    {
+     "seat": "Tennessee House District 91 Representative",
+     "status": "filled",
+     "holder": "Dr. Sharon Webb",
+     "source_url": "https://www.shelbygop.com/our-team",
+     "source_checked_at": "2026-11-28"
+    },
+    {
+     "seat": "Tennessee House District 93 Representative",
+     "status": "filled",
+     "holder": "Colin Richmond",
+     "source_url": "https://www.shelbygop.com/our-team",
+     "source_checked_at": "2026-11-28"
+    },
+    {
+     "seat": "Tennessee House District 95 Representative",
+     "status": "filled",
+     "holder": "Donna Howard",
+     "source_url": "https://www.shelbygop.com/our-team",
+     "source_checked_at": "2026-11-28"
+    },
+    {
+     "seat": "Tennessee House District 96 Representative",
+     "status": "filled",
+     "holder": "Dana Wiley",
+     "source_url": "https://www.shelbygop.com/our-team",
+     "source_checked_at": "2026-11-28"
+    },
+    {
+     "seat": "Tennessee House District 97 Representative",
+     "status": "filled",
+     "holder": "Seth Khokhar",
+     "source_url": "https://www.shelbygop.com/our-team",
+     "source_checked_at": "2026-11-28"
+    },
+    {
+     "seat": "Tennessee House District 98 Representative",
+     "status": "filled",
+     "holder": "Marilyn Loeffel",
+     "source_url": "https://www.shelbygop.com/our-team",
+     "source_checked_at": "2026-11-28"
+    },
+    {
+     "seat": "Tennessee House District 99 Representative",
+     "status": "filled",
+     "holder": "Rhonda O’Dell",
+     "source_url": "https://www.shelbygop.com/our-team",
+     "source_checked_at": "2026-11-28"
+    },
+    {
+     "seat": "Federated Republican Women president",
+     "status": "unknown"
+    },
+    {
+     "seat": "Shelby County Young Republicans chair",
+     "status": "unknown"
+    },
+    {
+     "seat": "Immediate past county chair",
+     "status": "unknown"
+    }
+   ]
+  }
+ ],
+ "totals": {
+  "precincts": 1,
+  "seats": 35,
+  "filled": 30,
+  "empty": 2,
+  "empty_no_filer": 0,
+  "unknown": 3
+ },
+ "coverage": "full",
+ "coverage_note": "July 2025 county bylaws enumerate nine elected officers, SEC members for every district touching Shelby, one women’s club president, one Young Republicans chair, the immediate past chair, and one representative per House district. The election commission confirms five Senate/SEC and thirteen House districts. The 2025-2027 local roster names all nine officers and thirteen district representatives; the state GOP roster checked November 2026 lists eight of ten SEC members and two positions as Vacant. The local SEC subsection has outdated names, so state party data controls SEC status. Three auxiliary/past-chair roles remain unknown. Officer and district-representative listings are not a certified current roll.",
+ "notes": "35 voting positions = 9 officers + 10 SEC positions (Districts 29-33) + 13 House-district representatives + women’s club + Young Republicans + past chair. Non-voting at-large advisers, counsel, and parliamentarian are excluded. The state SEC site marks one District 30 and one District 33 position Vacant as of the checked date; the county page conflicts on their names and is not used for those statuses. The District 33 source has a sex-label inconsistency, so the map uses first/second positions without assigning sex. County bylaws allow one person to occupy multiple positions with one vote, so seat count is an allocation, not necessarily unique people or votes. Later changes to local officers or representatives are unverified. The National Federation of Republican Women directory checked November 28, 2026 lists Shelby Co. RWC, Germantown; the Tennessee Young Republicans directory lists its Shelby County chapter and warns that the directory is being updated. These directory entries establish local organizations for the conditional CEC role categories, but do not identify the selected women’s club president, YR chair, CEC eligibility, an appointment, or any vacancy."
+}

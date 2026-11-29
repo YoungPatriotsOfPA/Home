@@ -1,0 +1,1202 @@
+{
+ "state": "NY",
+ "checked_at": "2026-11-28",
+ "structure": {
+  "summary": "County committee: at least two members for each election district under state law. County committee rules may add members and set different election years; check each county board's current calendar and party rules before projecting its next committee election.",
+  "source": "https://www.nysenate.gov/legislation/laws/ELN/2-104",
+  "source_title": "N.Y. Election Law \u00a72-104",
+  "seat_data_source": "County boards of elections",
+  "state_database": "https://flateau.elections.ny.gov/",
+  "state_database_title": "NYS Board of Elections Flateau Voting and Elections Database (certified district-level election results after county submission; no election data displayed when checked November 28, 2026)",
+  "state_database_law": "https://elections.ny.gov/flateau-database"
+ },
+ "totals": {
+  "seats": 2056,
+  "precincts": 1028,
+  "filled": 370,
+  "empty": 0,
+  "empty_no_filer": 774,
+  "unknown": 912
+ },
+ "notes": "State totals include only counties with a complete seat list. Counties with no inventory or partial lists are excluded. Election outcomes may not reflect later appointments. Seat status follows war_map/committee/README.md.",
+ "counties": [
+  {
+   "slug": "albany-county",
+   "name": "Albany County",
+   "method": "seat_allocation",
+   "election": "Republican county committee cycle; most recent certified winners unverified",
+   "as_of": "2025-06-12",
+   "checked_at": "2026-11-28",
+   "totals": {
+    "precincts": 234,
+    "seats": 468,
+    "filled": 0,
+    "empty": 0,
+    "empty_no_filer": 0,
+    "unknown": 468
+   },
+   "coverage": "partial",
+   "coverage_note": "Dated GIS minimum: 234 election districts as of June 2025 and at least two GOP committee seats each. Additional seats, later district changes, election outcomes and current membership are unverified."
+  },
+  {
+   "slug": "allegany-county",
+   "name": "Allegany County",
+   "method": "roster",
+   "election": "County GOP district roster observed November 28, 2026; publication date unstated",
+   "as_of": "2026-11-28",
+   "checked_at": "2026-11-28",
+   "totals": {
+    "precincts": 39,
+    "seats": 78,
+    "filled": 68,
+    "empty": 0,
+    "empty_no_filer": 0,
+    "unknown": 10
+   },
+   "coverage": "partial",
+   "coverage_note": "Sixty-eight named party-listed members match districts on the BOE 2024 map. The BOE 2026 polling notice adds Caneadea 2, but two party-listed Caneadea members are not assigned to District 1 or 2. The party page also lists Alfred 3, absent from the BOE 2024 map and 2026 polling notice. Ten of 78 minimum positions remain unknown; party-authorized extra seats remain unverified. This is a partial inventory, not a vacancy count."
+  },
+  {
+   "slug": "bronx-county",
+   "name": "Bronx County",
+   "method": "election_results",
+   "election": "June 24, 2025 Primary Election",
+   "as_of": "2025-07-22",
+   "checked_at": "2026-11-27",
+   "totals": {
+    "precincts": 2,
+    "seats": 4,
+    "filled": 3,
+    "empty": 0,
+    "empty_no_filer": 0,
+    "unknown": 1
+   },
+   "coverage": "partial",
+   "coverage_note": "Contested election districts only. The NYC Board of Elections does not publish who filed for uncontested county committee seats, so the rest of the county is not listed."
+  },
+  {
+   "slug": "broome-county",
+   "name": "Broome County",
+   "method": "seat_allocation",
+   "election": "Dated GIS district minimum; current Republican committee cycle unverified",
+   "as_of": "2025-06-12",
+   "checked_at": "2026-11-28",
+   "totals": {
+    "precincts": 126,
+    "seats": 252,
+    "filled": 0,
+    "empty": 0,
+    "empty_no_filer": 0,
+    "unknown": 252
+   },
+   "coverage": "partial",
+   "coverage_note": "Dated minimum: 126 unique GIS election districts as of June 12, 2025, at least two GOP county committee positions each. Additional seats, later district changes, outcomes and current membership are unverified."
+  },
+  {
+   "slug": "cattaraugus-county",
+   "name": "Cattaraugus County",
+   "method": "seat_allocation",
+   "election": "June 23, 2026 Republican Primary",
+   "as_of": "2026-07-01",
+   "checked_at": "2026-11-28",
+   "totals": {
+    "precincts": 55,
+    "seats": 117,
+    "filled": 21,
+    "empty": 0,
+    "empty_no_filer": 0,
+    "unknown": 96
+   },
+   "coverage": "partial",
+   "coverage_note": "The BOE reports 55 current election districts. New York law guarantees at least two Republican county committee seats per district, and seven certified 2026 primary contests each establish a third seat and three winners. Thus 117 positions are documented at minimum: 21 primary winners and 96 seats of unknown occupancy. County rules may add positions; current full capacity and vacancies are unverified."
+  },
+  {
+   "slug": "cayuga-county",
+   "name": "Cayuga County",
+   "method": "seat_allocation",
+   "election": "Dated GIS district minimum; current Republican committee cycle unverified",
+   "as_of": "2025-06-12",
+   "checked_at": "2026-11-28",
+   "totals": {
+    "precincts": 41,
+    "seats": 82,
+    "filled": 0,
+    "empty": 0,
+    "empty_no_filer": 0,
+    "unknown": 82
+   },
+   "coverage": "partial",
+   "coverage_note": "Dated minimum: 41 unique GIS election districts as of June 12, 2025, at least two GOP county committee positions each. Additional seats, later district changes, outcomes and current membership are unverified."
+  },
+  {
+   "slug": "chautauqua-county",
+   "name": "Chautauqua County",
+   "method": "candidate_listing",
+   "election": "June 23, 2026 Primary",
+   "as_of": "2026-07-31",
+   "checked_at": "2026-11-28",
+   "totals": {
+    "precincts": 90,
+    "seats": 180,
+    "filled": 0,
+    "empty": 0,
+    "empty_no_filer": 76,
+    "unknown": 104
+   },
+   "coverage": "partial",
+   "coverage_note": "The 90 election districts are assigned the New York statutory minimum of two seats each. No county party rule or official complete allocation was found, so 180 is a lower bound and this county is excluded from complete-inventory totals."
+  },
+  {
+   "slug": "chemung-county",
+   "name": "Chemung County",
+   "method": "seat_allocation",
+   "election": "Dated GIS district minimum; current Republican committee cycle unverified",
+   "as_of": "2025-06-12",
+   "checked_at": "2026-11-28",
+   "totals": {
+    "precincts": 89,
+    "seats": 178,
+    "filled": 0,
+    "empty": 0,
+    "empty_no_filer": 0,
+    "unknown": 178
+   },
+   "coverage": "partial",
+   "coverage_note": "Dated minimum: 89 unique GIS election districts as of June 12, 2025, at least two GOP county committee positions each. Additional seats, later district changes, outcomes and current membership are unverified."
+  },
+  {
+   "slug": "chenango-county",
+   "name": "Chenango County",
+   "method": "seat_allocation",
+   "election": "Current 2026 county election-district list; Republican committee election cycle unverified",
+   "as_of": "2026-11-28",
+   "checked_at": "2026-11-28",
+   "totals": {
+    "precincts": 31,
+    "seats": 62,
+    "filled": 0,
+    "empty": 0,
+    "empty_no_filer": 0,
+    "unknown": 62
+   },
+   "coverage": "partial",
+   "coverage_note": "The county BOE lists 31 current election districts, matching all listed unit names. New York law guarantees at least two county committee positions per district: 62 unknown minimum positions. Chenango GOP rules may authorize additional seats, and no district roster, certified winners, or current vacancies were verified.",
+   "verified_leadership": [
+    {
+     "role": "County chair",
+     "name": "Bill Acee",
+     "source_url": "https://www.evesun.com/news/stories/2026-09-22/45606/Chenango-Republican-County-Committee-holds-ribbon-cutting-and-grand-opening-of-Republican-Headquarters",
+     "checked_at": "2026-11-28"
+    },
+    {
+     "role": "County vice chair",
+     "name": "Bernie McDermott",
+     "source_url": "https://www.evesun.com/news/stories/2026-09-22/45606/Chenango-Republican-County-Committee-holds-ribbon-cutting-and-grand-opening-of-Republican-Headquarters",
+     "checked_at": "2026-11-28"
+    },
+    {
+     "role": "County secretary",
+     "name": "Gilda Ward",
+     "source_url": "https://www.evesun.com/news/stories/2026-09-22/45606/Chenango-Republican-County-Committee-holds-ribbon-cutting-and-grand-opening-of-Republican-Headquarters",
+     "checked_at": "2026-11-28"
+    },
+    {
+     "role": "County treasurer",
+     "name": "Randy Lambrecht",
+     "source_url": "https://www.evesun.com/news/stories/2026-09-22/45606/Chenango-Republican-County-Committee-holds-ribbon-cutting-and-grand-opening-of-Republican-Headquarters",
+     "checked_at": "2026-11-28"
+    }
+   ]
+  },
+  {
+   "slug": "clinton-county",
+   "name": "Clinton County",
+   "method": "seat_allocation",
+   "election": "Dated GIS district minimum; current Republican committee cycle unverified",
+   "as_of": "2025-06-12",
+   "checked_at": "2026-11-28",
+   "totals": {
+    "precincts": 51,
+    "seats": 102,
+    "filled": 0,
+    "empty": 0,
+    "empty_no_filer": 0,
+    "unknown": 102
+   },
+   "coverage": "partial",
+   "coverage_note": "Dated minimum: 51 unique GIS election districts as of June 12, 2025, at least two GOP county committee positions each. Additional seats, later district changes, outcomes and current membership are unverified."
+  },
+  {
+   "slug": "columbia-county",
+   "name": "Columbia County",
+   "method": "seat_allocation",
+   "election": "Dated GIS district minimum; current Republican committee cycle unverified",
+   "as_of": "2025-06-12",
+   "checked_at": "2026-11-28",
+   "totals": {
+    "precincts": 62,
+    "seats": 124,
+    "filled": 0,
+    "empty": 0,
+    "empty_no_filer": 0,
+    "unknown": 124
+   },
+   "coverage": "partial",
+   "coverage_note": "Dated minimum: 62 unique GIS election districts as of June 12, 2025, at least two GOP county committee positions each. Additional seats, later district changes, outcomes and current membership are unverified."
+  },
+  {
+   "slug": "cortland-county",
+   "name": "Cortland County",
+   "method": "election_results",
+   "election": "June 23, 2026 Republican Primary; current party allocation unverified",
+   "as_of": "2026-06-23",
+   "checked_at": "2026-11-28",
+   "totals": {
+    "precincts": 51,
+    "seats": 102,
+    "filled": 4,
+    "empty": 0,
+    "empty_no_filer": 0,
+    "unknown": 98
+   },
+   "coverage": "partial",
+   "coverage_note": "The official 2026 primary workbook lists all 51 election districts, matching the posted BOE district list. State law sets at least two committee members in each, so 102 positions are a lower bound. The workbook identifies four election winners in two contested districts. The county party may authorize additional positions; uncontested winners, current membership, and vacancies remain unverified."
+  },
+  {
+   "slug": "delaware-county",
+   "name": "Delaware County",
+   "method": "seat_allocation",
+   "election": "Dated GIS district minimum; current Republican committee cycle unverified",
+   "as_of": "2025-06-12",
+   "checked_at": "2026-11-28",
+   "totals": {
+    "precincts": 54,
+    "seats": 108,
+    "filled": 0,
+    "empty": 0,
+    "empty_no_filer": 0,
+    "unknown": 108
+   },
+   "coverage": "partial",
+   "coverage_note": "Dated minimum: 54 unique GIS election districts as of June 12, 2025, at least two GOP county committee positions each. Additional seats, later district changes, outcomes and current membership are unverified."
+  },
+  {
+   "slug": "dutchess-county",
+   "name": "Dutchess County",
+   "method": "seat_allocation",
+   "election": "Dated GIS district minimum; current Republican committee cycle unverified",
+   "as_of": "2025-06-12",
+   "checked_at": "2026-11-28",
+   "totals": {
+    "precincts": 156,
+    "seats": 312,
+    "filled": 0,
+    "empty": 0,
+    "empty_no_filer": 0,
+    "unknown": 312
+   },
+   "coverage": "partial",
+   "coverage_note": "Dated minimum: 156 unique GIS election districts as of June 12, 2025, at least two GOP county committee positions each. Additional seats, later district changes, outcomes and current membership are unverified."
+  },
+  {
+   "slug": "erie-county",
+   "name": "Erie County",
+   "method": "candidate_listing",
+   "election": "June 23, 2026 Primary",
+   "as_of": "2026-07-28",
+   "checked_at": "2026-11-28",
+   "totals": {
+    "precincts": 652,
+    "seats": 1304,
+    "filled": 0,
+    "empty": 0,
+    "empty_no_filer": 740,
+    "unknown": 564
+   },
+   "coverage": "full",
+   "coverage_note": null
+  },
+  {
+   "slug": "essex-county",
+   "name": "Essex County",
+   "method": "seat_allocation",
+   "election": "Dated GIS district minimum; current Republican committee cycle unverified",
+   "as_of": "2025-06-12",
+   "checked_at": "2026-11-28",
+   "totals": {
+    "precincts": 33,
+    "seats": 66,
+    "filled": 0,
+    "empty": 0,
+    "empty_no_filer": 0,
+    "unknown": 66
+   },
+   "coverage": "partial",
+   "coverage_note": "Dated minimum: 33 unique GIS election districts as of June 12, 2025, at least two GOP county committee positions each. Additional seats, later district changes, outcomes and current membership are unverified."
+  },
+  {
+   "slug": "franklin-county",
+   "name": "Franklin County",
+   "method": "seat_allocation",
+   "election": "Dated GIS district minimum; current Republican committee cycle unverified",
+   "as_of": "2025-06-12",
+   "checked_at": "2026-11-28",
+   "totals": {
+    "precincts": 29,
+    "seats": 58,
+    "filled": 0,
+    "empty": 0,
+    "empty_no_filer": 0,
+    "unknown": 58
+   },
+   "coverage": "partial",
+   "coverage_note": "Dated minimum: 29 unique GIS election districts as of June 12, 2025, at least two GOP county committee positions each. Additional seats, later district changes, outcomes and current membership are unverified."
+  },
+  {
+   "slug": "fulton-county",
+   "name": "Fulton County",
+   "method": "seat_allocation",
+   "election": "Dated GIS district minimum; current Republican committee cycle unverified",
+   "as_of": "2025-06-12",
+   "checked_at": "2026-11-28",
+   "totals": {
+    "precincts": 42,
+    "seats": 84,
+    "filled": 0,
+    "empty": 0,
+    "empty_no_filer": 0,
+    "unknown": 84
+   },
+   "coverage": "partial",
+   "coverage_note": "Dated minimum: 42 unique GIS election districts as of June 12, 2025, at least two GOP county committee positions each. Additional seats, later district changes, outcomes and current membership are unverified."
+  },
+  {
+   "slug": "genesee-county",
+   "name": "Genesee County",
+   "method": "seat_allocation",
+   "election": "2026 Republican county committee cycle; membership unverified",
+   "as_of": "2026-06-23",
+   "checked_at": "2026-11-28",
+   "totals": {
+    "precincts": 52,
+    "seats": 104,
+    "filled": 0,
+    "empty": 0,
+    "empty_no_filer": 0,
+    "unknown": 104
+   },
+   "coverage": "partial",
+   "coverage_note": "The county official June 2026 primary result lists 52 election districts in its countywide Comptroller contest. State law guarantees at least two Republican county committee positions per district, establishing 104 positions at minimum. County party rules may authorize more; current occupancy and vacancies are unverified."
+  },
+  {
+   "slug": "greene-county",
+   "name": "Greene County",
+   "method": "seat_allocation",
+   "election": "Dated GIS district minimum; current Republican committee cycle unverified",
+   "as_of": "2025-06-12",
+   "checked_at": "2026-11-28",
+   "totals": {
+    "precincts": 52,
+    "seats": 104,
+    "filled": 0,
+    "empty": 0,
+    "empty_no_filer": 0,
+    "unknown": 104
+   },
+   "coverage": "partial",
+   "coverage_note": "Dated minimum: 52 unique GIS election districts as of June 12, 2025, at least two GOP county committee positions each. Additional seats, later district changes, outcomes and current membership are unverified."
+  },
+  {
+   "slug": "hamilton-county",
+   "name": "Hamilton County",
+   "method": "election_results",
+   "election": "June 23, 2026 Primary",
+   "as_of": "2026-07-01",
+   "checked_at": "2026-11-28",
+   "totals": {
+    "precincts": 9,
+    "seats": 18,
+    "filled": 15,
+    "empty": 0,
+    "empty_no_filer": 3,
+    "unknown": 0
+   },
+   "coverage": "full",
+   "coverage_note": null
+  },
+  {
+   "slug": "herkimer-county",
+   "name": "Herkimer County",
+   "method": "seat_allocation",
+   "election": "Dated GIS district minimum; current Republican committee cycle unverified",
+   "as_of": "2025-06-12",
+   "checked_at": "2026-11-28",
+   "totals": {
+    "precincts": 44,
+    "seats": 88,
+    "filled": 0,
+    "empty": 0,
+    "empty_no_filer": 0,
+    "unknown": 88
+   },
+   "coverage": "partial",
+   "coverage_note": "Dated minimum: 44 unique GIS election districts as of June 12, 2025, at least two GOP county committee positions each. Additional seats, later district changes, outcomes and current membership are unverified."
+  },
+  {
+   "slug": "jefferson-county",
+   "name": "Jefferson County",
+   "method": "seat_allocation",
+   "election": "Dated GIS district minimum; current Republican committee cycle unverified",
+   "as_of": "2025-06-12",
+   "checked_at": "2026-11-28",
+   "totals": {
+    "precincts": 65,
+    "seats": 130,
+    "filled": 0,
+    "empty": 0,
+    "empty_no_filer": 0,
+    "unknown": 130
+   },
+   "coverage": "partial",
+   "coverage_note": "Dated minimum: 65 unique GIS election districts as of June 12, 2025, at least two GOP county committee positions each. Additional seats, later district changes, outcomes and current membership are unverified."
+  },
+  {
+   "slug": "kings-county",
+   "name": "Kings County",
+   "method": "election_results",
+   "election": "June 24, 2025 Primary Election",
+   "as_of": "2025-07-29",
+   "checked_at": "2026-11-27",
+   "totals": {
+    "precincts": 52,
+    "seats": 130,
+    "filled": 106,
+    "empty": 0,
+    "empty_no_filer": 0,
+    "unknown": 24
+   },
+   "coverage": "partial",
+   "coverage_note": "Contested election districts only. The NYC Board of Elections does not publish who filed for uncontested county committee seats, so the rest of the county is not listed."
+  },
+  {
+   "slug": "lewis-county",
+   "name": "Lewis County",
+   "method": "seat_allocation",
+   "election": "Dated GIS district minimum; current Republican committee cycle unverified",
+   "as_of": "2025-06-12",
+   "checked_at": "2026-11-28",
+   "totals": {
+    "precincts": 32,
+    "seats": 64,
+    "filled": 0,
+    "empty": 0,
+    "empty_no_filer": 0,
+    "unknown": 64
+   },
+   "coverage": "partial",
+   "coverage_note": "Dated minimum: 32 unique GIS election districts as of June 12, 2025, at least two GOP county committee positions each. Additional seats, later district changes, outcomes and current membership are unverified."
+  },
+  {
+   "slug": "livingston-county",
+   "name": "Livingston County",
+   "method": "seat_allocation",
+   "election": "Dated GIS district minimum; current Republican committee cycle unverified",
+   "as_of": "2025-06-12",
+   "checked_at": "2026-11-28",
+   "totals": {
+    "precincts": 40,
+    "seats": 80,
+    "filled": 0,
+    "empty": 0,
+    "empty_no_filer": 0,
+    "unknown": 80
+   },
+   "coverage": "partial",
+   "coverage_note": "Dated minimum: 40 unique GIS election districts as of June 12, 2025, at least two GOP county committee positions each. Additional seats, later district changes, outcomes and current membership are unverified."
+  },
+  {
+   "slug": "madison-county",
+   "name": "Madison County",
+   "method": "seat_allocation",
+   "election": "2026 Republican county committee election; two-year elected term",
+   "as_of": "2026-11-28",
+   "checked_at": "2026-11-28",
+   "totals": {
+    "precincts": 53,
+    "seats": 106,
+    "filled": 0,
+    "empty": 0,
+    "empty_no_filer": 0,
+    "unknown": 106
+   },
+   "coverage": "full",
+   "coverage_note": "The county election office specifies two elected Republican county committee members per district; its current poll-site page enumerates all 53 districts. This is the full elected-seat allocation, not a membership roster."
+  },
+  {
+   "slug": "monroe-county",
+   "name": "Monroe County",
+   "method": "election_results",
+   "election": "June 24, 2025 Primary (full Republican county committee filing list not found)",
+   "as_of": "2026-02-10",
+   "checked_at": "2026-11-28",
+   "totals": {
+    "precincts": 659,
+    "seats": 1378,
+    "filled": 8,
+    "empty": 0,
+    "empty_no_filer": 0,
+    "unknown": 1370
+   },
+   "coverage": "partial",
+   "coverage_note": "The 2025 official canvass verifies eight election winners in two contested districts. Henrietta Republican Committee bylaws establish four allocated seats in each of its 28 election districts, but current occupants remain unverified. The two contested districts are also shown with four seats each. The remaining 629 election districts have only a statutory two-seat minimum inventory; uncontested filers and any seats above the minimum remain unverified. Named county officers are shown separately and do not increase district seat counts.",
+   "verified_leadership": [
+    {
+     "role": "County chair",
+     "name": "Peter Elder",
+     "source_url": "https://www.monroegop.com/about",
+     "checked_at": "2026-11-28"
+    },
+    {
+     "role": "Executive vice chair",
+     "name": "Jim VanBrederode",
+     "source_url": "https://www.monroegop.com/about",
+     "checked_at": "2026-11-28"
+    },
+    {
+     "role": "County secretary",
+     "name": "Phyllis Wickerham",
+     "source_url": "https://www.monroegop.com/about",
+     "checked_at": "2026-11-28"
+    },
+    {
+     "role": "County treasurer",
+     "name": "Scott Adair",
+     "source_url": "https://www.monroegop.com/about",
+     "checked_at": "2026-11-28"
+    }
+   ]
+  },
+  {
+   "slug": "montgomery-county",
+   "name": "Montgomery County",
+   "method": "seat_allocation",
+   "election": "2026 Republican county committee cycle; membership unverified",
+   "as_of": "2026-06-23",
+   "checked_at": "2026-11-28",
+   "totals": {
+    "precincts": 33,
+    "seats": 66,
+    "filled": 0,
+    "empty": 0,
+    "empty_no_filer": 0,
+    "unknown": 66
+   },
+   "coverage": "partial",
+   "coverage_note": "The county official June 2026 primary result lists 33 election districts in its countywide Comptroller contest; its November general report also shows 33 of 33 precincts. State law guarantees at least two Republican county committee positions per district, establishing 66 positions at minimum. County party rules may authorize more; current occupancy and vacancies are unverified."
+  },
+  {
+   "slug": "nassau-county",
+   "name": "Nassau County",
+   "method": "seat_allocation",
+   "election": "Dated GIS district minimum; current Republican committee cycle unverified",
+   "as_of": "2025-06-12",
+   "checked_at": "2026-11-28",
+   "totals": {
+    "precincts": 1122,
+    "seats": 2244,
+    "filled": 0,
+    "empty": 0,
+    "empty_no_filer": 0,
+    "unknown": 2244
+   },
+   "coverage": "partial",
+   "coverage_note": "Dated minimum: 1122 unique GIS election districts as of June 12, 2025, at least two GOP county committee positions each. Additional seats, later district changes, outcomes and current membership are unverified."
+  },
+  {
+   "slug": "new-york-county",
+   "name": "New York County",
+   "method": "seat_allocation",
+   "election": "Dated GIS district minimum; current Republican committee cycle unverified",
+   "as_of": "2025-06-12",
+   "checked_at": "2026-11-28",
+   "totals": {
+    "precincts": 851,
+    "seats": 1702,
+    "filled": 0,
+    "empty": 0,
+    "empty_no_filer": 0,
+    "unknown": 1702
+   },
+   "coverage": "partial",
+   "coverage_note": "Dated minimum: 851 unique GIS election districts as of June 12, 2025, at least two GOP county committee positions each. Additional seats, later district changes, outcomes and current membership are unverified."
+  },
+  {
+   "slug": "niagara-county",
+   "name": "Niagara County",
+   "method": "election_results",
+   "election": "June 23, 2026 Primary Election",
+   "as_of": "2026-07-09",
+   "checked_at": "2026-11-28",
+   "totals": {
+    "precincts": 121,
+    "seats": 242,
+    "filled": 6,
+    "empty": 0,
+    "empty_no_filer": 0,
+    "unknown": 236
+   },
+   "coverage": "full",
+   "coverage_note": null
+  },
+  {
+   "slug": "oneida-county",
+   "name": "Oneida County",
+   "method": "election_results",
+   "election": "June 23, 2026 Primary",
+   "as_of": "2026-07-07",
+   "checked_at": "2026-11-28",
+   "totals": {
+    "precincts": 193,
+    "seats": 386,
+    "filled": 349,
+    "empty": 0,
+    "empty_no_filer": 31,
+    "unknown": 6
+   },
+   "coverage": "full",
+   "coverage_note": null
+  },
+  {
+   "slug": "onondaga-county",
+   "name": "Onondaga County",
+   "method": "seat_allocation",
+   "election": "June 23, 2026 Primary (full Republican county committee filing list not found)",
+   "as_of": "2026-08-20",
+   "checked_at": "2026-11-28",
+   "totals": {
+    "precincts": 450,
+    "seats": 900,
+    "filled": 2,
+    "empty": 0,
+    "empty_no_filer": 0,
+    "unknown": 898
+   },
+   "coverage": "partial",
+   "coverage_note": "The 450 current election districts are inventoried at the statutory minimum of two Republican committee seats each. The official 2026 primary Election Book verifies two elected members in Pompey District 6. County party rules or an official full allocation were not found, so the 900 positions are a lower bound, not a complete county inventory."
+  },
+  {
+   "slug": "ontario-county",
+   "name": "Ontario County",
+   "method": "seat_allocation",
+   "election": "2026 Republican county committee cycle; membership unverified",
+   "as_of": "2026-04-01",
+   "checked_at": "2026-11-28",
+   "totals": {
+    "precincts": 92,
+    "seats": 184,
+    "filled": 0,
+    "empty": 0,
+    "empty_no_filer": 0,
+    "unknown": 184
+   },
+   "coverage": "partial",
+   "coverage_note": "The county GIS layer identifies 92 election districts, and its county map is effective April 1, 2026. State law guarantees at least two Republican county committee positions per district: 184 documented minimum. Local party rules may authorize more. All occupants and vacancies remain unverified."
+  },
+  {
+   "slug": "orange-county",
+   "name": "Orange County",
+   "method": "seat_allocation",
+   "election": "2025 Republican county committee cycle documented by Orange County BOE; district mapping incomplete",
+   "as_of": "2025-06-12",
+   "checked_at": "2026-11-28",
+   "totals": {
+    "precincts": 313,
+    "seats": 626,
+    "filled": 0,
+    "empty": 0,
+    "empty_no_filer": 0,
+    "unknown": 626
+   },
+   "coverage": "partial",
+   "coverage_note": "The 313 GIS-labeled election districts are 30 short of the Orange County BOE\u2019s 2025 Republican county committee count of 343 districts. The listed 626 seats are only a mapped statutory minimum; missing district identities, any seats above two per district, outcomes, and current occupants remain unverified."
+  },
+  {
+   "slug": "orleans-county",
+   "name": "Orleans County",
+   "method": "seat_allocation",
+   "election": "Dated GIS district minimum; current Republican committee cycle unverified",
+   "as_of": "2025-06-12",
+   "checked_at": "2026-11-28",
+   "totals": {
+    "precincts": 40,
+    "seats": 80,
+    "filled": 0,
+    "empty": 0,
+    "empty_no_filer": 0,
+    "unknown": 80
+   },
+   "coverage": "partial",
+   "coverage_note": "Dated minimum: 40 unique GIS election districts as of June 12, 2025, at least two GOP county committee positions each. Additional seats, later district changes, outcomes and current membership are unverified."
+  },
+  {
+   "slug": "oswego-county",
+   "name": "Oswego County",
+   "method": "seat_allocation",
+   "election": "Post-2025 county redistricting district minimum; current Republican committee allocation unverified",
+   "as_of": "2026-11-28",
+   "checked_at": "2026-11-28",
+   "totals": {
+    "precincts": 104,
+    "seats": 208,
+    "filled": 0,
+    "empty": 0,
+    "empty_no_filer": 0,
+    "unknown": 208
+   },
+   "coverage": "partial",
+   "coverage_note": "The county Board of Elections enumerates 104 current election districts after 2025 redistricting; state law establishes at least 208 Republican county committee positions. Party allocation above that minimum, outcomes and membership are unverified. The county GOP site still displays 110 election districts, so its representation-unit allocation is not reconciled to the BOE count."
+  },
+  {
+   "slug": "otsego-county",
+   "name": "Otsego County",
+   "method": "seat_allocation",
+   "election": "Dated GIS district minimum; current Republican committee cycle unverified",
+   "as_of": "2025-06-12",
+   "checked_at": "2026-11-28",
+   "totals": {
+    "precincts": 50,
+    "seats": 100,
+    "filled": 0,
+    "empty": 0,
+    "empty_no_filer": 0,
+    "unknown": 100
+   },
+   "coverage": "partial",
+   "coverage_note": "Dated minimum: 50 unique GIS election districts as of June 12, 2025, at least two GOP county committee positions each. Additional seats, later district changes, outcomes and current membership are unverified."
+  },
+  {
+   "slug": "putnam-county",
+   "name": "Putnam County",
+   "method": "seat_allocation",
+   "election": "Dated GIS district minimum; current Republican committee cycle unverified",
+   "as_of": "2025-06-12",
+   "checked_at": "2026-11-28",
+   "totals": {
+    "precincts": 81,
+    "seats": 162,
+    "filled": 0,
+    "empty": 0,
+    "empty_no_filer": 0,
+    "unknown": 162
+   },
+   "coverage": "partial",
+   "coverage_note": "Dated minimum: 81 unique GIS election districts as of June 12, 2025, at least two GOP county committee positions each. Additional seats, later district changes, outcomes and current membership are unverified."
+  },
+  {
+   "slug": "queens-county",
+   "name": "Queens County",
+   "method": "election_results",
+   "election": "June 24, 2025 Primary Election",
+   "as_of": "2025-07-29",
+   "checked_at": "2026-11-27",
+   "totals": {
+    "precincts": 32,
+    "seats": 64,
+    "filled": 55,
+    "empty": 0,
+    "empty_no_filer": 0,
+    "unknown": 9
+   },
+   "coverage": "partial",
+   "coverage_note": "Contested election districts only. The NYC Board of Elections does not publish who filed for uncontested county committee seats, so the rest of the county is not listed."
+  },
+  {
+   "slug": "rensselaer-county",
+   "name": "Rensselaer County",
+   "method": "seat_allocation",
+   "election": "Dated GIS district minimum; current Republican committee cycle unverified",
+   "as_of": "2025-06-12",
+   "checked_at": "2026-11-28",
+   "totals": {
+    "precincts": 123,
+    "seats": 246,
+    "filled": 0,
+    "empty": 0,
+    "empty_no_filer": 0,
+    "unknown": 246
+   },
+   "coverage": "partial",
+   "coverage_note": "Dated minimum: 123 unique GIS election districts as of June 12, 2025, at least two GOP county committee positions each. Additional seats, later district changes, outcomes and current membership are unverified."
+  },
+  {
+   "slug": "richmond-county",
+   "name": "Richmond County",
+   "method": "seat_allocation",
+   "election": "Dated GIS district minimum; current Republican committee cycle unverified",
+   "as_of": "2025-06-12",
+   "checked_at": "2026-11-28",
+   "totals": {
+    "precincts": 245,
+    "seats": 490,
+    "filled": 0,
+    "empty": 0,
+    "empty_no_filer": 0,
+    "unknown": 490
+   },
+   "coverage": "partial",
+   "coverage_note": "Dated minimum: 245 unique GIS election districts as of June 12, 2025, at least two GOP county committee positions each. Additional seats, later district changes, outcomes and current membership are unverified."
+  },
+  {
+   "slug": "rockland-county",
+   "name": "Rockland County",
+   "method": "seat_allocation",
+   "election": "June 23, 2026 Republican Primary",
+   "as_of": "2026-11-28",
+   "checked_at": "2026-11-28",
+   "totals": {
+    "precincts": 308,
+    "seats": 1067,
+    "filled": 29,
+    "empty": 0,
+    "empty_no_filer": 0,
+    "unknown": 1038
+   },
+   "coverage": "partial",
+   "coverage_note": "The BOE 2026 table lists 308 Republican district rows: 210 with four seats, 33 with three, 64 with two, and one with zero. Their sum is 1,067, but the PDF prints a 1,050-seat county subtotal. Allocation needs BOE reconciliation before county coverage can be certified full."
+  },
+  {
+   "slug": "saratoga-county",
+   "name": "Saratoga County",
+   "method": "seat_allocation",
+   "election": "Dated GIS district minimum; current Republican committee cycle unverified",
+   "as_of": "2025-06-12",
+   "checked_at": "2026-11-28",
+   "totals": {
+    "precincts": 204,
+    "seats": 408,
+    "filled": 0,
+    "empty": 0,
+    "empty_no_filer": 0,
+    "unknown": 408
+   },
+   "coverage": "partial",
+   "coverage_note": "Dated minimum: 204 unique GIS election districts as of June 12, 2025, at least two GOP county committee positions each. Additional seats, later district changes, outcomes and current membership are unverified."
+  },
+  {
+   "slug": "schenectady-county",
+   "name": "Schenectady County",
+   "method": "seat_allocation",
+   "election": "Dated GIS district minimum; current Republican committee cycle unverified",
+   "as_of": "2025-06-12",
+   "checked_at": "2026-11-28",
+   "totals": {
+    "precincts": 103,
+    "seats": 206,
+    "filled": 0,
+    "empty": 0,
+    "empty_no_filer": 0,
+    "unknown": 206
+   },
+   "coverage": "partial",
+   "coverage_note": "Dated minimum: 103 unique GIS election districts as of June 12, 2025, at least two GOP county committee positions each. Additional seats, later district changes, outcomes and current membership are unverified."
+  },
+  {
+   "slug": "schoharie-county",
+   "name": "Schoharie County",
+   "method": "seat_allocation",
+   "election": "June 23, 2026 Republican county committee primary; minimum district allocation",
+   "as_of": "2026-07-27",
+   "checked_at": "2026-11-28",
+   "totals": {
+    "precincts": 22,
+    "seats": 44,
+    "filled": 0,
+    "empty": 0,
+    "empty_no_filer": 0,
+    "unknown": 44
+   },
+   "coverage": "partial",
+   "coverage_note": "Current district count confirmed: the official June 23, 2026 Republican primary ballot lists the same 22 county election districts as the 2025 GIS layer. New York law guarantees at least two GOP county committee positions per district, giving 44 minimum seats. The party\u2019s exact allocation, election outcomes, appointments and current membership remain unverified."
+  },
+  {
+   "slug": "schuyler-county",
+   "name": "Schuyler County",
+   "method": "seat_allocation",
+   "election": "2026 county BOE election districts; current Republican committee allocation unverified",
+   "as_of": "2026-11-28",
+   "checked_at": "2026-11-28",
+   "totals": {
+    "precincts": 19,
+    "seats": 38,
+    "filled": 0,
+    "empty": 0,
+    "empty_no_filer": 0,
+    "unknown": 38
+   },
+   "coverage": "partial",
+   "coverage_note": "The 2026 county BOE petition-signature schedule enumerates 19 election districts, matching the 2025 GIS list; Election Law \u00a72-104 establishes at least two GOP county committee positions each. Additional seats, outcomes and current membership remain unverified.",
+   "verified_leadership": [
+    {
+     "role": "County chair",
+     "name": "Maryann J. Friebis",
+     "source_url": "https://www.schuylercountyny.gov/DocumentCenter/View/15762/2026-Running-for-Elected-Office",
+     "checked_at": "2026-11-28"
+    }
+   ]
+  },
+  {
+   "slug": "seneca-county",
+   "name": "Seneca County",
+   "method": "seat_allocation",
+   "election": "2025\u20132027 Republican county committee cycle; allocated seats verified, occupants unverified",
+   "as_of": "2025-06-12",
+   "checked_at": "2026-11-28",
+   "totals": {
+    "precincts": 27,
+    "seats": 54,
+    "filled": 0,
+    "empty": 0,
+    "empty_no_filer": 0,
+    "unknown": 54
+   },
+   "coverage": "partial",
+   "coverage_note": "The county GOP\u2019s currently posted Article II bylaws establish exactly two elected county committee seats in each of 27 2025 GIS election districts (54 district seats), and the county BOE reported 27 precincts in November 2026. The same bylaws make resident State Committee members ex-officio County Committee members; their current number and overlap with district seat-holders are unverified. Thus 54 is the complete district-elected allocation but not a verified full county committee membership inventory. Occupancy and intervening district-label changes remain unverified."
+  },
+  {
+   "slug": "st-lawrence-county",
+   "name": "St. Lawrence County",
+   "method": "seat_allocation",
+   "election": "Dated GIS district minimum; current Republican committee cycle unverified",
+   "as_of": "2025-06-12",
+   "checked_at": "2026-11-28",
+   "totals": {
+    "precincts": 70,
+    "seats": 140,
+    "filled": 0,
+    "empty": 0,
+    "empty_no_filer": 0,
+    "unknown": 140
+   },
+   "coverage": "partial",
+   "coverage_note": "Dated minimum: 70 unique GIS election districts as of June 12, 2025, at least two GOP county committee positions each. Additional seats, later district changes, outcomes and current membership are unverified."
+  },
+  {
+   "slug": "steuben-county",
+   "name": "Steuben County",
+   "method": "seat_allocation",
+   "election": "Dated GIS district minimum; current Republican committee cycle unverified",
+   "as_of": "2025-06-12",
+   "checked_at": "2026-11-28",
+   "totals": {
+    "precincts": 63,
+    "seats": 126,
+    "filled": 0,
+    "empty": 0,
+    "empty_no_filer": 0,
+    "unknown": 126
+   },
+   "coverage": "partial",
+   "coverage_note": "Dated minimum: 63 unique GIS election districts as of June 12, 2025, at least two GOP county committee positions each. Additional seats, later district changes, outcomes and current membership are unverified."
+  },
+  {
+   "slug": "suffolk-county",
+   "name": "Suffolk County",
+   "method": "election_results",
+   "election": "June 24, 2025 Republican Primary",
+   "as_of": "2026-11-28",
+   "checked_at": "2026-11-28",
+   "totals": {
+    "precincts": 4,
+    "seats": 8,
+    "filled": 8,
+    "empty": 0,
+    "empty_no_filer": 0,
+    "unknown": 0
+   },
+   "coverage": "partial",
+   "coverage_note": "Eight filled seats verified in four contested 2025 Republican committee districts; countywide committee inventory remains unverified."
+  },
+  {
+   "slug": "sullivan-county",
+   "name": "Sullivan County",
+   "method": "election_results",
+   "election": "June 24, 2025 Primary",
+   "as_of": "2025-07-02",
+   "checked_at": "2026-11-28",
+   "totals": {
+    "precincts": 96,
+    "seats": 192,
+    "filled": 2,
+    "empty": 0,
+    "empty_no_filer": 62,
+    "unknown": 128
+   },
+   "coverage": "partial",
+   "coverage_note": "The 96 election districts are assigned two seats each based on one contested county committee result and candidate filings. An official countywide allocation or county party rule confirming two seats for every district was not found, so 192 is a lower bound and this county is excluded from complete-inventory totals."
+  },
+  {
+   "slug": "tioga-county",
+   "name": "Tioga County",
+   "method": "seat_allocation",
+   "election": "June 23, 2026 Republican Primary; current party allocation and winners unverified",
+   "as_of": "2026-01-02",
+   "checked_at": "2026-11-28",
+   "totals": {
+    "precincts": 34,
+    "seats": 68,
+    "filled": 0,
+    "empty": 0,
+    "empty_no_filer": 0,
+    "unknown": 68
+   },
+   "coverage": "partial",
+   "coverage_note": "The 2026 county profile lists 34 election districts and state law requires at least two county committee members from each: 68 minimum positions. The valid-filing report confirms vote-for-two in 16 districts. Additional party-defined seats, winners, current membership and vacancies are unverified."
+  },
+  {
+   "slug": "tompkins-county",
+   "name": "Tompkins County",
+   "method": "seat_allocation",
+   "election": "Dated GIS district minimum; current Republican committee cycle unverified",
+   "as_of": "2025-06-12",
+   "checked_at": "2026-11-28",
+   "totals": {
+    "precincts": 62,
+    "seats": 124,
+    "filled": 0,
+    "empty": 0,
+    "empty_no_filer": 0,
+    "unknown": 124
+   },
+   "coverage": "partial",
+   "coverage_note": "Dated minimum: 62 unique GIS election districts as of June 12, 2025, at least two GOP county committee positions each. Additional seats, later district changes, outcomes and current membership are unverified."
+  },
+  {
+   "slug": "ulster-county",
+   "name": "Ulster County",
+   "method": "seat_allocation",
+   "election": "Dated GIS district minimum; current Republican committee cycle unverified",
+   "as_of": "2025-06-12",
+   "checked_at": "2026-11-28",
+   "totals": {
+    "precincts": 165,
+    "seats": 330,
+    "filled": 0,
+    "empty": 0,
+    "empty_no_filer": 0,
+    "unknown": 330
+   },
+   "coverage": "partial",
+   "coverage_note": "Dated minimum: 165 unique GIS election districts as of June 12, 2025, at least two GOP county committee positions each. Additional seats, later district changes, outcomes and current membership are unverified."
+  },
+  {
+   "slug": "warren-county",
+   "name": "Warren County",
+   "method": "seat_allocation",
+   "election": "Dated GIS district minimum; current Republican committee cycle unverified",
+   "as_of": "2025-06-12",
+   "checked_at": "2026-11-28",
+   "totals": {
+    "precincts": 37,
+    "seats": 74,
+    "filled": 0,
+    "empty": 0,
+    "empty_no_filer": 0,
+    "unknown": 74
+   },
+   "coverage": "partial",
+   "coverage_note": "Dated minimum: 37 unique GIS election districts as of June 12, 2025, at least two GOP county committee positions each. Additional seats, later district changes, outcomes and current membership are unverified."
+  },
+  {
+   "slug": "washington-county",
+   "name": "Washington County",
+   "method": "seat_allocation",
+   "election": "Dated GIS district minimum; current Republican committee cycle unverified",
+   "as_of": "2025-06-12",
+   "checked_at": "2026-11-28",
+   "totals": {
+    "precincts": 50,
+    "seats": 100,
+    "filled": 0,
+    "empty": 0,
+    "empty_no_filer": 0,
+    "unknown": 100
+   },
+   "coverage": "partial",
+   "coverage_note": "Dated minimum: 50 unique GIS election districts as of June 12, 2025, at least two GOP county committee positions each. Additional seats, later district changes, outcomes and current membership are unverified."
+  },
+  {
+   "slug": "wayne-county",
+   "name": "Wayne County",
+   "method": "roster",
+   "election": "County Republican committee term; 2026 county primary had no committee contests",
+   "as_of": "2026-11-28",
+   "checked_at": "2026-11-28",
+   "totals": {
+    "precincts": 67,
+    "seats": 134,
+    "filled": 96,
+    "empty": 0,
+    "empty_no_filer": 0,
+    "unknown": 38
+   },
+   "coverage": "partial",
+   "coverage_note": "The official 2026 polling notice establishes 67 election districts. State law guarantees at least two county committee positions in each, so 134 remains a countywide minimum; local party rules may add members. Ontario Town GOP independently confirms exactly two members in each of its six districts, as does Macedon for its five. Names currently published on 14 town GOP pages are marked filled at the website check date. Savannah says it has no active committee. Undated \u201cVacant\u201d labels and missing names remain unknown, not confirmed current vacancies."
+  },
+  {
+   "slug": "westchester-county",
+   "name": "Westchester County",
+   "method": "election_results",
+   "election": "June 24, 2025 Primary",
+   "as_of": "2025-06-24",
+   "checked_at": "2026-11-28",
+   "totals": {
+    "precincts": 906,
+    "seats": 1812,
+    "filled": 36,
+    "empty": 0,
+    "empty_no_filer": 1159,
+    "unknown": 617
+   },
+   "coverage": "partial",
+   "coverage_note": "The 906 election districts are assigned two seats each based on contested primary results and the party petition list. An official countywide allocation or county party rule confirming two seats for every district was not found, so 1,812 is a lower bound and this county is excluded from complete-inventory totals."
+  },
+  {
+   "slug": "wyoming-county",
+   "name": "Wyoming County",
+   "method": "seat_allocation",
+   "election": "Dated GIS district minimum and June 24, 2025 Eagle Republican Committee primary",
+   "as_of": "2025-06-24",
+   "checked_at": "2026-11-28",
+   "totals": {
+    "precincts": 40,
+    "seats": 80,
+    "filled": 2,
+    "empty": 0,
+    "empty_no_filer": 0,
+    "unknown": 78
+   },
+   "coverage": "partial",
+   "coverage_note": "Dated minimum: 40 unique GIS election districts as of June 12, 2025, at least two GOP county committee positions each. Additional seats, later district changes, outcomes and current membership are unverified."
+  },
+  {
+   "slug": "yates-county",
+   "name": "Yates County",
+   "method": "seat_allocation",
+   "election": "Statutory minimum for current election districts; committee term unverified",
+   "as_of": "2026-11-28",
+   "checked_at": "2026-11-28",
+   "totals": {
+    "precincts": 20,
+    "seats": 40,
+    "filled": 0,
+    "empty": 0,
+    "empty_no_filer": 0,
+    "unknown": 40
+   },
+   "coverage": "partial",
+   "coverage_note": "The county map and 2026 ballot index identify 20 election districts. State law requires at least two county committee members from each, establishing a 40-position minimum. County party rules may authorize additional positions; no current roster or certified committee results were found. Full capacity, occupancy, and vacancies remain unverified."
+  }
+ ],
+ "counties_total": 62,
+ "counties_counted": 5
+}

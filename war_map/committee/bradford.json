@@ -1,0 +1,1266 @@
+{
+  "county": "Bradford",
+  "checked_at": "2026-11-28",
+  "method": "election_results",
+  "election": "April 23, 2024 General Primary",
+  "as_of": "2024-04-29",
+  "seats_per_precinct": null,
+  "sources": [
+    {
+      "url": "https://www.bradfordcountypa.gov/DocumentCenter/View/358/2024-Primary-Results-PDF",
+      "title": "Bradford County April 23, 2024 Primary Election - Election Summary Report",
+      "type": "results",
+      "as_of": "2024-04-29",
+      "sha256": "ae1620c5ff56375af2565e554b57f37c2b40a55b4225d27bc9ec21c39021d637"
+    },
+    {
+      "url": "https://www.bradfordcountypa.gov/DocumentCenter/View/1559/2026-Primary----Final-Results",
+      "title": "Bradford County May 19, 2026 General Primary - Final Results (Democratic committee contests only)",
+      "type": "results",
+      "as_of": "2026-05-26"
+    },
+    {
+      "url": "https://www.bradfordcountypa.gov/302/Elections",
+      "title": "Bradford County Elections page",
+      "type": "results",
+      "as_of": "2026-11-24"
+    },
+    {
+      "url": "https://www.bradfordcountyrepublicancommittee.com/_files/ugd/ab353c_4015b8ab4548494a9d6403dee6257470.pdf",
+      "title": "Bradford County Republican Committee District Seats Representation, as of January 2025 (aggregate capacity table, not a precinct member roster)",
+      "type": "source_directory",
+      "as_of": "2025-01",
+      "sha256": "18b4d8ace35dfca9342c7b8680889993e019150d9f9293c22d080856ee0fede7"
+    }
+  ],
+  "precincts": [
+    {
+      "name": "ALBA BOROUGH",
+      "map_id": "420150010",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "ALBANY TOWNSHIP",
+      "map_id": "420150020",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "ARMENIA TOWNSHIP",
+      "map_id": "420150030",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "ASYLUM TOWNSHIP",
+      "map_id": "420150040",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "ATHENS BOROUGH 1ST WARD",
+      "map_id": "420150070",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "Julia Newman",
+          "source_url": "https://www.bradfordcountypa.gov/DocumentCenter/View/358/2024-Primary-Results-PDF",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Member",
+          "status": "empty"
+        }
+      ]
+    },
+    {
+      "name": "ATHENS BOROUGH 2ND WARD",
+      "map_id": "420150080",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "ATHENS BOROUGH 3RD WARD",
+      "map_id": "420150090",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "ATHENS BOROUGH 4TH WARD",
+      "map_id": "420150100",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "ATHENS TOWNSHIP 1ST DISTRICT",
+      "map_id": "420150050",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "Brian R. Harris",
+          "source_url": "https://www.bradfordcountypa.gov/DocumentCenter/View/358/2024-Primary-Results-PDF",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "ATHENS TOWNSHIP 2ND DISTRICT",
+      "map_id": "420150060",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "BURLINGTON BOROUGH",
+      "map_id": "420150120",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "empty"
+        }
+      ]
+    },
+    {
+      "name": "BURLINGTON TOWNSHIP",
+      "map_id": "420150110",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "Joyce Grant",
+          "source_url": "https://www.bradfordcountypa.gov/DocumentCenter/View/358/2024-Primary-Results-PDF",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "Edward Grant",
+          "source_url": "https://www.bradfordcountypa.gov/DocumentCenter/View/358/2024-Primary-Results-PDF",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "WEST BURLINGTON TOWNSHIP",
+      "map_id": "420150560",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "Gerald V. Allen",
+          "source_url": "https://www.bradfordcountypa.gov/DocumentCenter/View/358/2024-Primary-Results-PDF",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Member",
+          "status": "empty"
+        }
+      ]
+    },
+    {
+      "name": "CANTON BOROUGH",
+      "map_id": "420150140",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "CANTON TOWNSHIP",
+      "map_id": "420150130",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "Pamela A. Denlinger",
+          "source_url": "https://www.bradfordcountypa.gov/DocumentCenter/View/358/2024-Primary-Results-PDF",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "William R. Gowin",
+          "source_url": "https://www.bradfordcountypa.gov/DocumentCenter/View/358/2024-Primary-Results-PDF",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "Brent Mayek",
+          "source_url": "https://www.bradfordcountypa.gov/DocumentCenter/View/358/2024-Primary-Results-PDF",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "COLUMBIA TOWNSHIP",
+      "map_id": "420150150",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "James A. Van Blarcom",
+          "source_url": "https://www.bradfordcountypa.gov/DocumentCenter/View/358/2024-Primary-Results-PDF",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "Darlene A. Van Blarcom",
+          "source_url": "https://www.bradfordcountypa.gov/DocumentCenter/View/358/2024-Primary-Results-PDF",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "FRANKLIN TOWNSHIP",
+      "map_id": "420150160",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "GRANVILLE TOWNSHIP",
+      "map_id": "420150170",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "Timothy C. Wiker",
+          "source_url": "https://www.bradfordcountypa.gov/DocumentCenter/View/358/2024-Primary-Results-PDF",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "HERRICK TOWNSHIP",
+      "map_id": "420150180",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "DeeAnn Watts-Tokach",
+          "source_url": "https://www.bradfordcountypa.gov/DocumentCenter/View/358/2024-Primary-Results-PDF",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "Eric A. Chaffee",
+          "source_url": "https://www.bradfordcountypa.gov/DocumentCenter/View/358/2024-Primary-Results-PDF",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "LERAYSVILLE BOROUGH",
+      "map_id": "420150190",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "empty"
+        },
+        {
+          "seat": "Member",
+          "status": "empty"
+        }
+      ]
+    },
+    {
+      "name": "LEROY TOWNSHIP",
+      "map_id": "420150200",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "Jason C. Krise",
+          "source_url": "https://www.bradfordcountypa.gov/DocumentCenter/View/358/2024-Primary-Results-PDF",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "LITCHFIELD TOWNSHIP",
+      "map_id": "420150210",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "Bobette Friend",
+          "source_url": "https://www.bradfordcountypa.gov/DocumentCenter/View/358/2024-Primary-Results-PDF",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "MONROE BOROUGH",
+      "map_id": "420150230",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "empty"
+        },
+        {
+          "seat": "Member",
+          "status": "empty"
+        }
+      ]
+    },
+    {
+      "name": "MONROE TOWNSHIP",
+      "map_id": "420150220",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "David Hart",
+          "source_url": "https://www.bradfordcountypa.gov/DocumentCenter/View/358/2024-Primary-Results-PDF",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "Tammy J. Hart",
+          "source_url": "https://www.bradfordcountypa.gov/DocumentCenter/View/358/2024-Primary-Results-PDF",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "NEW ALBANY BOROUGH",
+      "map_id": "420150240",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "ORWELL TOWNSHIP",
+      "map_id": "420150260",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "Ann S. Eastabrook",
+          "source_url": "https://www.bradfordcountypa.gov/DocumentCenter/View/358/2024-Primary-Results-PDF",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "Sheila M. Johnson",
+          "source_url": "https://www.bradfordcountypa.gov/DocumentCenter/View/358/2024-Primary-Results-PDF",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "Norma Moore",
+          "source_url": "https://www.bradfordcountypa.gov/DocumentCenter/View/358/2024-Primary-Results-PDF",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "OVERTON TOWNSHIP",
+      "map_id": "420150270",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "empty"
+        },
+        {
+          "seat": "Member",
+          "status": "empty"
+        }
+      ]
+    },
+    {
+      "name": "PIKE TOWNSHIP",
+      "map_id": "420150280",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "RIDGEBURY TOWNSHIP",
+      "map_id": "420150290",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "Dean Cacciavillano",
+          "source_url": "https://www.bradfordcountypa.gov/DocumentCenter/View/358/2024-Primary-Results-PDF",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "Timothy Watkins",
+          "source_url": "https://www.bradfordcountypa.gov/DocumentCenter/View/358/2024-Primary-Results-PDF",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "Rebecca Aseline",
+          "source_url": "https://www.bradfordcountypa.gov/DocumentCenter/View/358/2024-Primary-Results-PDF",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "ROME BOROUGH",
+      "map_id": "420150310",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "empty"
+        },
+        {
+          "seat": "Member",
+          "status": "empty"
+        }
+      ]
+    },
+    {
+      "name": "ROME TOWNSHIP",
+      "map_id": "420150300",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "John P. George",
+          "source_url": "https://www.bradfordcountypa.gov/DocumentCenter/View/358/2024-Primary-Results-PDF",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "Grace George",
+          "source_url": "https://www.bradfordcountypa.gov/DocumentCenter/View/358/2024-Primary-Results-PDF",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "Diane Elliott",
+          "source_url": "https://www.bradfordcountypa.gov/DocumentCenter/View/358/2024-Primary-Results-PDF",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "SAYRE BOROUGH 1ST WARD",
+      "map_id": "420150320",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "SAYRE BOROUGH 2ND WARD",
+      "map_id": "420150330",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "SAYRE BOROUGH 3RD WARD",
+      "map_id": "420150340",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "SAYRE BOROUGH 4TH WARD",
+      "map_id": "420150350",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "SAYRE BOROUGH 5TH WARD",
+      "map_id": "420150360",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "empty"
+        }
+      ]
+    },
+    {
+      "name": "SHESHEQUIN TOWNSHIP",
+      "map_id": "420150370",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "Robert McLinko",
+          "source_url": "https://www.bradfordcountypa.gov/DocumentCenter/View/358/2024-Primary-Results-PDF",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "Eric Matthews",
+          "source_url": "https://www.bradfordcountypa.gov/DocumentCenter/View/358/2024-Primary-Results-PDF",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "Wende McLinko",
+          "source_url": "https://www.bradfordcountypa.gov/DocumentCenter/View/358/2024-Primary-Results-PDF",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "SMITHFIELD TOWNSHIP",
+      "map_id": "420150380",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "SOUTH CREEK TOWNSHIP",
+      "map_id": "420150390",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "Forrest M. Oldroyd",
+          "source_url": "https://www.bradfordcountypa.gov/DocumentCenter/View/358/2024-Primary-Results-PDF",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "SOUTH WAVERLY BOROUGH",
+      "map_id": "420150400",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "SPRINGFIELD TOWNSHIP",
+      "map_id": "420150410",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "Dale N. White",
+          "source_url": "https://www.bradfordcountypa.gov/DocumentCenter/View/358/2024-Primary-Results-PDF",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "STANDING STONE TOWNSHIP",
+      "map_id": "420150420",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "STEVENS TOWNSHIP",
+      "map_id": "420150430",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "Richard Harris",
+          "source_url": "https://www.bradfordcountypa.gov/DocumentCenter/View/358/2024-Primary-Results-PDF",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "Matthew D. Hilbert",
+          "source_url": "https://www.bradfordcountypa.gov/DocumentCenter/View/358/2024-Primary-Results-PDF",
+          "source_checked_at": "2026-11-28"
+        }
+      ]
+    },
+    {
+      "name": "SYLVANIA BOROUGH",
+      "map_id": "420150440",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "empty"
+        }
+      ]
+    },
+    {
+      "name": "TERRY TOWNSHIP",
+      "map_id": "420150450",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "Eric T. Shaw",
+          "source_url": "https://www.bradfordcountypa.gov/DocumentCenter/View/358/2024-Primary-Results-PDF",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "Daryl Miller",
+          "source_url": "https://www.bradfordcountypa.gov/DocumentCenter/View/358/2024-Primary-Results-PDF",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "Kay Miller",
+          "source_url": "https://www.bradfordcountypa.gov/DocumentCenter/View/358/2024-Primary-Results-PDF",
+          "source_checked_at": "2026-11-28"
+        }
+      ]
+    },
+    {
+      "name": "TOWANDA BOROUGH 1ST WARD",
+      "map_id": "420150470",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "TOWANDA BOROUGH 2ND WARD",
+      "map_id": "420150480",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "TOWANDA BOROUGH 3RD WARD",
+      "map_id": "420150490",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "Michael R. Hoffman",
+          "source_url": "https://www.bradfordcountypa.gov/DocumentCenter/View/358/2024-Primary-Results-PDF",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "TOWANDA TOWNSHIP",
+      "map_id": "420150460",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "NORTH TOWANDA TOWNSHIP",
+      "map_id": "420150250",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "Richard A. Wilson",
+          "source_url": "https://www.bradfordcountypa.gov/DocumentCenter/View/358/2024-Primary-Results-PDF",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Member",
+          "status": "empty"
+        },
+        {
+          "seat": "Member",
+          "status": "empty"
+        }
+      ]
+    },
+    {
+      "name": "TROY BOROUGH",
+      "map_id": "420150510",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "TROY TOWNSHIP",
+      "map_id": "420150500",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "Mark Burlingame",
+          "source_url": "https://www.bradfordcountypa.gov/DocumentCenter/View/358/2024-Primary-Results-PDF",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "Alisa Burlingame",
+          "source_url": "https://www.bradfordcountypa.gov/DocumentCenter/View/358/2024-Primary-Results-PDF",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "TUSCARORA TOWNSHIP",
+      "map_id": "420150520",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "ULSTER TOWNSHIP",
+      "map_id": "420150530",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "WARREN TOWNSHIP",
+      "map_id": "420150540",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "John M. Burns",
+          "source_url": "https://www.bradfordcountypa.gov/DocumentCenter/View/358/2024-Primary-Results-PDF",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "WELLS TOWNSHIP",
+      "map_id": "420150550",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "WILMOT TOWNSHIP",
+      "map_id": "420150570",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "WINDHAM TOWNSHIP",
+      "map_id": "420150580",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "WYALUSING BOROUGH",
+      "map_id": "420150600",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "WYALUSING TOWNSHIP",
+      "map_id": "420150590",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "WYSOX TOWNSHIP",
+      "map_id": "420150610",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "Doug McLinko",
+          "source_url": "https://www.bradfordcountypa.gov/DocumentCenter/View/358/2024-Primary-Results-PDF",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "Tina Pickett",
+          "source_url": "https://www.bradfordcountypa.gov/DocumentCenter/View/358/2024-Primary-Results-PDF",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    }
+  ],
+  "totals": {
+    "precincts": 61,
+    "seats": 181,
+    "filled": 43,
+    "empty": 15,
+    "empty_no_filer": 0,
+    "unknown": 123
+  },
+  "notes": "Bradford County Republicans elect committee members in presidential-year primaries: the April 23, 2024 primary had one REPUBLICAN COMMITTEE contest for each of 61 precincts, and the 2026 primary carried only Democratic committee contests. Seats per precinct vary from 1 to 6 (the Vote For number printed for each precinct), so seats_per_precinct is null. A named ballot candidate who received votes is filled; seats left only to write-ins are unknown, including where the report names write-in recipients marked (W), because it does not say whether a write-in qualified or accepted; seats with no votes at all are empty. The report prints No Candidate Filed in 35 precincts. The 2024 report (dated 2024-04-29) is the county-posted results file; it is not labelled official or unofficial in its header. Appointments since 2024 are not captured. The old bradfordcountypa.org site now redirects to bradfordcountypa.gov. The party’s January 2025 District Seats Representation table, checked 2026-11-28, reports 61 districts, 172 seats, 60 represented, and 112 available; the county 2024 election report prints 181 ballot seats. The nine-seat allocation difference is unresolved: the party table assigns one fewer seat than the election report to Athens Borough 4th Ward, Leroy, Overton, Smithfield, South Creek, Springfield, Ulster, Warren, Wells, and Wilmot townships, and one more to Rome Township. The party table gives aggregate district counts without member names or sex/seat identities, so it cannot reconcile individual election seats or verify current vacancies; it is linked for follow-up only and no statuses or seat inventory were changed. All 43 filled ballot-winner seats are named from the SHA-pinned April 29, 2024 FINAL county summary. That election result does not verify present-day occupancy."
+}

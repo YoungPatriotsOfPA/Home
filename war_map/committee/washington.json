@@ -1,0 +1,2307 @@
+{
+  "county": "Washington",
+  "checked_at": "2026-11-28",
+  "method": "election_results",
+  "election": "May 19, 2026 General Primary",
+  "as_of": "2026-06-01",
+  "seats_per_precinct": 2,
+  "sources": [
+    {
+      "url": "https://cms.washingtoncopa.gov/uploads/2026_Precinct_Committee_People_Republican_5b50b16b59.pdf",
+      "title": "2026 Precinct Committee People, Republican Party (unofficial candidate list for Member Local Political Party Committee, linked from Washington County 2026 Election Information page)",
+      "type": "candidate_listing",
+      "as_of": "2026-05-19"
+    },
+    {
+      "url": "https://www.washcopa.gov/elections/2026-election-information",
+      "title": "Washington County 2026 Election Information (lists offices on the May 19, 2026 primary ballot)",
+      "type": "candidate_listing",
+      "as_of": "2026-11-24"
+    },
+    {
+      "url": "https://www.washcopa.gov/news/wc-voting",
+      "title": "Washington County March 2026 proposal to consolidate 24 precincts in 14 named municipalities; later county polling list shows 156 precincts",
+      "type": "election_districts",
+      "as_of": "2026-03-17"
+    },
+    {
+      "url": "https://cms.washingtoncopa.gov/uploads/11_3_26_Washington_County_Polling_Locations_bd015faa2a.pdf",
+      "title": "Washington County November 2026 polling-place list confirms 156 districts, including East Bethlehem Wards 1-4",
+      "type": "election_districts",
+      "as_of": "2026-11-03"
+    },
+    {
+      "url": "https://cms.washingtoncopa.gov/uploads/2025_Municipal_Primary_Precinct_Summary_Official_2b256b8f30.pdf",
+      "title": "2025 Municipal Primary Precinct Summary, Official (source of the 180 precinct names in use before the post-primary consolidation)",
+      "type": "results",
+      "as_of": "2025-05-20"
+    },
+    {
+      "url": "https://cms.washingtoncopa.gov/uploads/2026_Primary_Election_Summary_Official_84fb840688.pdf",
+      "title": "2026 Primary Election Summary, Official (Washington County, June 1, 2026)",
+      "type": "results",
+      "as_of": "2026-06-01",
+      "sha256": "8c127d4b9bd142343555300e9c54cd9c025137954b74d0534fa109f22ee30e61"
+    },
+    {
+      "url": "https://ptgop.com/app.js",
+      "title": "Peters Township Republican Committee public roll-call data in site script; four named C1-C3 members verified, undated",
+      "type": "roster",
+      "as_of": "2026-11-28",
+      "sha256": "a3cf9ba4803ee6f96e7ec2d88676072d99c5c5bad854a71195020c7d095a885f"
+    },
+    {
+      "url": "https://ptgop.com/",
+      "title": "Peters Township Republican Committee public current roll call; page undated, checked 2026-11-28; A2 shows one unlabeled vacant position, B2 and D3 differ from June 2026 election names",
+      "type": "roster",
+      "as_of": "2026-11-28"
+    },
+    {
+      "url": "https://wcrppa.com/county-committee-members/",
+      "title": "Washington County Republican Party committee overview and school-district managers; lists older 180-precinct allocation but no current precinct-member roster (reviewed 2026-11-28)",
+      "type": "source_directory",
+      "as_of": "2026-11-28"
+    }
+  ],
+  "precincts": [
+    {
+      "name": "ALLENPORT",
+      "map_id": "421250010",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "AMWELL 1",
+      "map_id": "421250020",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "AMWELL 2",
+      "map_id": "421250030",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "filled",
+          "holder": "Donald W Blackert"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "filled",
+          "holder": "Natalie F Blackert"
+        }
+      ]
+    },
+    {
+      "name": "BEALLSVILLE",
+      "map_id": "421250040",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "filled",
+          "holder": "John R Hickman"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "BENTLEYVILLE",
+      "map_id": "421250050",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "filled",
+          "holder": "Ambur Ames"
+        }
+      ]
+    },
+    {
+      "name": "BLAINE",
+      "map_id": "421250070",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "BUFFALO",
+      "map_id": "421250080",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "filled",
+          "holder": "John M Gallick"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "filled",
+          "holder": "Kimberly L Oyler"
+        }
+      ]
+    },
+    {
+      "name": "BURGETTSTOWN",
+      "map_id": "421250095",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "CALIFORNIA 1",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "CALIFORNIA 3",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "CALIFORNIA 4",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "filled",
+          "holder": "Elizabeth Gabriel Hoffman"
+        }
+      ]
+    },
+    {
+      "name": "CANONSBURG 1W 3",
+      "map_id": "421250160",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "empty"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "empty"
+        }
+      ]
+    },
+    {
+      "name": "CANONSBURG 1W 4",
+      "map_id": "421250170",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "filled",
+          "holder": "Greg Sulc"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "filled",
+          "holder": "Sonia Stopperich Sulc"
+        }
+      ]
+    },
+    {
+      "name": "CANONSBURG 2W 1",
+      "map_id": "421250185",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "CANONSBURG 2W 2",
+      "map_id": "421250190",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "CANONSBURG 3W 1",
+      "map_id": "421250215",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "CANONSBURG 3W 3",
+      "map_id": "421250235",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "CANTON 1",
+      "map_id": "421250272",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "CANTON 2",
+      "map_id": "421250260",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "CANTON 4",
+      "map_id": "421250280",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "CANTON 5",
+      "map_id": "421250290",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "CARROLL 1",
+      "map_id": "421250300",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "filled",
+          "holder": "Paul Mountain"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "empty"
+        }
+      ]
+    },
+    {
+      "name": "CARROLL 2",
+      "map_id": "421250310",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "CARROLL 3",
+      "map_id": "421250320",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "CARROLL 4",
+      "map_id": "421250330",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "CARROLL 5",
+      "map_id": "421250340",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "filled",
+          "holder": "Anthony J Bottino Jr"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "filled",
+          "holder": "Heather Wilhelm"
+        }
+      ]
+    },
+    {
+      "name": "CECIL 1",
+      "map_id": "421250352",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "CECIL 2",
+      "map_id": "421250358",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "CECIL 3",
+      "map_id": "421250364",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "CECIL 4",
+      "map_id": "421250372",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "empty"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "empty"
+        }
+      ]
+    },
+    {
+      "name": "CECIL 5",
+      "map_id": "421250378",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "CECIL 6",
+      "map_id": "421250384",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "CECIL 7",
+      "map_id": "421250392",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "CECIL 8",
+      "map_id": "421250398",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "filled",
+          "holder": "Beau A Bouchard"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "filled",
+          "holder": "Tammy L Kerila"
+        }
+      ]
+    },
+    {
+      "name": "CENTERVILLE 1",
+      "map_id": "421250410",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "filled",
+          "holder": "Danny A White"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "filled",
+          "holder": "Claudia M White"
+        }
+      ]
+    },
+    {
+      "name": "CENTERVILLE 2",
+      "map_id": "421250420",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "CENTERVILLE 3",
+      "map_id": "421250430",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "empty"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "empty"
+        }
+      ]
+    },
+    {
+      "name": "CENTERVILLE 4",
+      "map_id": "421250440",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "CENTERVILLE 5",
+      "map_id": "421250450",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "empty"
+        }
+      ]
+    },
+    {
+      "name": "CENTERVILLE 6",
+      "map_id": "421250460",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "filled",
+          "holder": "Dustin J Despot"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "filled",
+          "holder": "Stephanie L Despot"
+        }
+      ]
+    },
+    {
+      "name": "CHARLEROI 1",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "filled",
+          "holder": "Walter Bianchi"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "filled",
+          "holder": "Diane Bianchi"
+        }
+      ]
+    },
+    {
+      "name": "CHARLEROI 2",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "CHARTIERS 1",
+      "map_id": "421250530",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "empty"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "CHARTIERS 2",
+      "map_id": "421250540",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "CHARTIERS 3",
+      "map_id": "421250550",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "filled",
+          "holder": "Scott Alan Moore"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "CHARTIERS 5",
+      "map_id": "421250570",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "CHARTIERS 6",
+      "map_id": "421250580",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "filled",
+          "holder": "Jeffrey S Elias"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "filled",
+          "holder": "Ashley Moss"
+        }
+      ]
+    },
+    {
+      "name": "CHARTIERS 7",
+      "map_id": "421250590",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "empty"
+        }
+      ]
+    },
+    {
+      "name": "CLAYSVILLE",
+      "map_id": "421250600",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "empty"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "empty"
+        }
+      ]
+    },
+    {
+      "name": "COAL CENTER",
+      "map_id": "421250610",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "empty"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "empty"
+        }
+      ]
+    },
+    {
+      "name": "COKEBURG",
+      "map_id": "421250620",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "filled",
+          "holder": "Paul Peternel"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "filled",
+          "holder": "Tracy A Edwards"
+        }
+      ]
+    },
+    {
+      "name": "CROSS CREEK",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "DEEMSTON",
+      "map_id": "421250670",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "filled",
+          "holder": "John Dieterle"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "filled",
+          "holder": "Jessica A Wright"
+        }
+      ]
+    },
+    {
+      "name": "DONEGAL 1",
+      "map_id": "421250682",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "filled",
+          "holder": "Chad Thomas"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "DONEGAL 2",
+      "map_id": "421250692",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "empty"
+        }
+      ]
+    },
+    {
+      "name": "DONORA 1",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "filled",
+          "holder": "Paul F Rick Macik"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "filled",
+          "holder": "Andrea C Macik"
+        }
+      ]
+    },
+    {
+      "name": "DONORA 2",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "DUNLEVY",
+      "map_id": "421250790",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "empty"
+        }
+      ]
+    },
+    {
+      "name": "EAST BETHLEHEM 1W",
+      "map_id": "421250800",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "empty"
+        }
+      ]
+    },
+    {
+      "name": "EAST BETHLEHEM 2W",
+      "map_id": "421250810",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "filled",
+          "holder": "Samuel Marcolini"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "filled",
+          "holder": "Leann Marcolini"
+        }
+      ]
+    },
+    {
+      "name": "EAST BETHLEHEM 3W",
+      "map_id": "421250820",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "empty"
+        }
+      ]
+    },
+    {
+      "name": "EAST BETHLEHEM 4W",
+      "map_id": "421250830",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "empty"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "empty"
+        }
+      ]
+    },
+    {
+      "name": "EAST FINLEY",
+      "map_id": "421250840",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "empty"
+        }
+      ]
+    },
+    {
+      "name": "EAST WASHINGTON",
+      "map_id": "421250860",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "ELCO",
+      "map_id": "421250880",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "filled",
+          "holder": "James J J Cullen"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "filled",
+          "holder": "Susan Cullen"
+        }
+      ]
+    },
+    {
+      "name": "ELLSWORTH",
+      "map_id": "421250890",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "empty"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "empty"
+        }
+      ]
+    },
+    {
+      "name": "FALLOWFIELD 1",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "filled",
+          "holder": "Christopher Duff"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "filled",
+          "holder": "Ashley Duff"
+        }
+      ]
+    },
+    {
+      "name": "FALLOWFIELD 2",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "FALLOWFIELD 3",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "FINLEYVILLE",
+      "map_id": "421250940",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "GREEN HILLS",
+      "map_id": "421250950",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "HANOVER 1",
+      "map_id": "421250960",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "HANOVER 2",
+      "map_id": "421250970",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "HOPEWELL",
+      "map_id": "421250980",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "HOUSTON",
+      "map_id": "421250995",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "filled",
+          "holder": "Dean A Petrone Jr"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "filled",
+          "holder": "Nicholle Renee Hollenbach"
+        }
+      ]
+    },
+    {
+      "name": "INDEPENDENCE",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "filled",
+          "holder": "Jacki Avolio"
+        }
+      ]
+    },
+    {
+      "name": "JEFFERSON",
+      "map_id": "421251030",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "empty"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "empty"
+        }
+      ]
+    },
+    {
+      "name": "LONG BRANCH",
+      "map_id": "421251040",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "filled",
+          "holder": "William Nutt"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "filled",
+          "holder": "Joyce Nutt"
+        }
+      ]
+    },
+    {
+      "name": "MARIANNA",
+      "map_id": "421251050",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "filled",
+          "holder": "Jeremy A Berardinelli"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "filled",
+          "holder": "Anita Kadlecek"
+        }
+      ]
+    },
+    {
+      "name": "MIDWAY",
+      "map_id": "421251090",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "MONONGAHELA 1W",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "MONONGAHELA 2W",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "MONONGAHELA 3W",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "filled",
+          "holder": "Anthony J Bottino III"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "MORRIS",
+      "map_id": "421251180",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "empty"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "empty"
+        }
+      ]
+    },
+    {
+      "name": "MT PLEASANT 1",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "filled",
+          "holder": "Eric Costello"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "filled",
+          "holder": "Sharon Little"
+        }
+      ]
+    },
+    {
+      "name": "MT PLEASANT 2",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "MCDONALD",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "NEW EAGLE 1",
+      "map_id": "421251230",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "NEW EAGLE 2",
+      "map_id": "421251240",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "filled",
+          "holder": "Hana Delsandro"
+        }
+      ]
+    },
+    {
+      "name": "NORTH BETHLEHEM",
+      "map_id": "421251250",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "filled",
+          "holder": "Lisa A Zelen"
+        }
+      ]
+    },
+    {
+      "name": "NORTH CHARLEROI",
+      "map_id": "421251270",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "filled",
+          "holder": "Chuck Calcek Jr"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "NORTH FRANKLIN 1",
+      "map_id": "421251290",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "NORTH FRANKLIN 2",
+      "map_id": "421251300",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "filled",
+          "holder": "Anthony Gennaccaro"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "filled",
+          "holder": "Gerilynn Gennaccaro"
+        }
+      ]
+    },
+    {
+      "name": "NORTH FRANKLIN 3",
+      "map_id": "421251310",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "NORTH STRABANE 1",
+      "map_id": "421251318",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "NORTH STRABANE 2",
+      "map_id": "421251324",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "filled",
+          "holder": "Nick Sherman"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "filled",
+          "holder": "Heather Hudock"
+        }
+      ]
+    },
+    {
+      "name": "NORTH STRABANE 3",
+      "map_id": "421251328",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "filled",
+          "holder": "Michael Palmieri"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "filled",
+          "holder": "Deborah L Coury"
+        }
+      ]
+    },
+    {
+      "name": "NORTH STRABANE 4",
+      "map_id": "421251332",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "NORTH STRABANE 5",
+      "map_id": "421251336",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "NORTH STRABANE 6",
+      "map_id": "421251348",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "filled",
+          "holder": "Tony Jacob Delost"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "filled",
+          "holder": "Sara J Oliverio"
+        }
+      ]
+    },
+    {
+      "name": "NORTH STRABANE 7",
+      "map_id": "421251356",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "NORTH STRABANE 8",
+      "map_id": "421251362",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "filled",
+          "holder": "Sandra McCall"
+        }
+      ]
+    },
+    {
+      "name": "NORTH STRABANE 9",
+      "map_id": "421251368",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "NOTTINGHAM 1",
+      "map_id": "421251375",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "filled",
+          "holder": "Clyde Wilhelm"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "NOTTINGHAM 2",
+      "map_id": "421251385",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "PETERS A 1",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "filled",
+          "holder": "Dave Ball"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "filled",
+          "holder": "Lucy Christoforetti"
+        }
+      ]
+    },
+    {
+      "name": "PETERS A 2",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "filled",
+          "holder": "Sam Perlmutter",
+          "source_url": "https://ptgop.com/",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "PETERS A 3",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "filled",
+          "holder": "Eric S Zeisloft"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "filled",
+          "holder": "Roxanne B Zeisloft"
+        }
+      ]
+    },
+    {
+      "name": "PETERS B 1",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "filled",
+          "holder": "Steve Renz"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "filled",
+          "holder": "Debra Weiss"
+        }
+      ]
+    },
+    {
+      "name": "PETERS B 2",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "filled",
+          "source_url": "https://ptgop.com/",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "filled",
+          "source_url": "https://ptgop.com/",
+          "source_checked_at": "2026-11-28"
+        }
+      ]
+    },
+    {
+      "name": "PETERS B 3",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "filled",
+          "holder": "Randy O'Connell"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "filled",
+          "holder": "Barbara R Trahern"
+        }
+      ]
+    },
+    {
+      "name": "PETERS C 1",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "filled"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "filled"
+        }
+      ]
+    },
+    {
+      "name": "PETERS C 2",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "filled"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "filled",
+          "holder": "Lori McElroy"
+        }
+      ]
+    },
+    {
+      "name": "PETERS C 3",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "filled"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "filled",
+          "holder": "Priscilla Sas Argentine"
+        }
+      ]
+    },
+    {
+      "name": "PETERS D 1",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "filled",
+          "holder": "Derek M Hensley"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "filled",
+          "holder": "Christina Romano"
+        }
+      ]
+    },
+    {
+      "name": "PETERS D 2",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "filled",
+          "holder": "Thomas E Tomasik"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "filled",
+          "holder": "Tracey Melograne"
+        }
+      ]
+    },
+    {
+      "name": "PETERS D 3",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "filled",
+          "source_url": "https://ptgop.com/",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "filled",
+          "holder": "Tammy Wagner",
+          "source_url": "https://ptgop.com/",
+          "source_checked_at": "2026-11-28"
+        }
+      ]
+    },
+    {
+      "name": "ROBINSON",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "filled",
+          "holder": "John Zilich"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "ROSCOE",
+      "map_id": "421251540",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "filled",
+          "holder": "Thomas J Wilkinson"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "SMITH 1",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "SMITH 2",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "empty"
+        }
+      ]
+    },
+    {
+      "name": "SMITH 3",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "SOMERSET 1",
+      "map_id": "421251620",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "filled",
+          "holder": "Ronald H Breide Jr"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "filled",
+          "holder": "Kristen Lenk Vanderman"
+        }
+      ]
+    },
+    {
+      "name": "SOMERSET 2",
+      "map_id": "421251630",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "SOUTH FRANKLIN 1",
+      "map_id": "421251635",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "SOUTH FRANKLIN 2",
+      "map_id": "421251645",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "SOUTH STRABANE 1",
+      "map_id": "421251652",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "SOUTH STRABANE 2",
+      "map_id": "421251662",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "SOUTH STRABANE 3",
+      "map_id": "421251672",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "SOUTH STRABANE 4",
+      "map_id": "421251682",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "filled",
+          "holder": "Lane M Turturice"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "filled",
+          "holder": "Janine D Turturice"
+        }
+      ]
+    },
+    {
+      "name": "SOUTH STRABANE 5",
+      "map_id": "421251688",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "filled",
+          "holder": "Tim O'Neal"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "SOUTH STRABANE 6",
+      "map_id": "421251692",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "SPEERS",
+      "map_id": "421251700",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "STOCKDALE",
+      "map_id": "421251710",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "TWILIGHT",
+      "map_id": "421251720",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "UNION 1",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "UNION 2",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "UNION 5",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "UNION 6",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "UNION 7",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "WEST BETHLEHEM",
+      "map_id": "421251970",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "WEST BROWNSVILLE 1",
+      "map_id": "421251980",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "empty"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "WEST BROWNSVILLE 2",
+      "map_id": "421251990",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "filled",
+          "holder": "Stephen Bucar"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "filled",
+          "holder": "Melonie Ochkie"
+        }
+      ]
+    },
+    {
+      "name": "WEST FINLEY",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "WEST MIDDLETOWN",
+      "map_id": "421252020",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "WEST PIKE RUN 1",
+      "map_id": "421252030",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "empty"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "empty"
+        }
+      ]
+    },
+    {
+      "name": "WEST PIKE RUN 2",
+      "map_id": "421252045",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "filled",
+          "holder": "Laura Hough"
+        }
+      ]
+    },
+    {
+      "name": "WASHINGTON 2W",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "WASHINGTON 3W",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "WASHINGTON 4W",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "WASHINGTON 5W 1",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "empty"
+        }
+      ]
+    },
+    {
+      "name": "WASHINGTON 5W 2",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "empty"
+        }
+      ]
+    },
+    {
+      "name": "WASHINGTON 6W",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "WASHINGTON 7W 1",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "WASHINGTON 7W 2",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "WASHINGTON 8W",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "unknown"
+        }
+      ]
+    }
+  ],
+  "totals": {
+    "precincts": 156,
+    "seats": 312,
+    "filled": 92,
+    "empty": 33,
+    "empty_no_filer": 0,
+    "unknown": 187
+  },
+  "notes": "The Washington County June 1, 2026 official primary summary reports 156 precincts, one Republican precinct Committeeman and one Committeewoman contest in each. This supersedes the prior unofficial candidate-listing file, which used 180 older precinct names. Filled means a named ballot candidate received more votes than all write-ins combined and more than any other ballot candidate. Empty means no ballot candidate and zero write-in votes. Unknown means a write-in or tie could determine the winner; although the report lists some write-in names, it does not establish acceptance/occupancy of those seats. The map precinct geometry still uses older precinct boundaries; map_id is omitted where a current contest cannot be matched exactly to an older map precinct. The county’s 2026 consolidation announcement names 14 affected municipalities; older map shapes there are omitted even when a current precinct retains the old name. East Bethlehem and Canonsburg labels have exact old-map counterparts and were not named in the consolidation announcement. Source checked November 28, 2026. Peters Township roster check: Public party roll call checked 2026-11-28 lists two named members in C1 and one additional named member in each of C2 and C3, resolving four previously unknown positions. The page is undated and does not label ballot sex positions, so newly confirmed positions carry no holder name. The currently rendered roll call lists one named A2 member and one unlabeled vacant position, so the previously elected Committeewoman is now unknown, not counted as a current vacancy. B2 and D3 list names different from the June election winners; those older holder names were removed where the sex-labeled seat cannot be matched, while two filled B2 positions and the named D3 Committeewoman remain supported by the current page. Other election-result statuses remain at their original source dates."
+}

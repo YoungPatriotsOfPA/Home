@@ -1,0 +1,489 @@
+{
+  "county": "Chenango County",
+  "checked_at": "2026-11-28",
+  "method": "seat_allocation",
+  "election": "Current 2026 county election-district list; Republican committee election cycle unverified",
+  "as_of": "2026-11-28",
+  "seats_per_precinct": 2,
+  "sources": [
+    {
+      "url": "https://publicreporting.elections.ny.gov/CountyBoardRoster/CountyBoardRoster",
+      "title": "New York State Board of Elections county board directory; contact directory only, not county committee seat evidence",
+      "type": "directory",
+      "as_of": "2026-11-28"
+    },
+    {
+      "url": "https://www.nysenate.gov/legislation/laws/ELN/2-104",
+      "title": "New York Election Law \u00a72-104: at least two county committee members per election district",
+      "type": "rules",
+      "as_of": "2026-11-28"
+    },
+    {
+      "url": "https://services6.arcgis.com/EbVsqZ18sv1kVJ3k/ArcGIS/rest/services/NYS_Elections_Districts_and_Polling_Locations/FeatureServer/4",
+      "title": "NYS election-district GIS layer; district data described as of June 12, 2025",
+      "type": "seat_allocation",
+      "as_of": "2025-06-12",
+      "sha256": "26c6c1a6c759a513f4c8062d7efb7b855f9c8e825556922b58fdb932ca45cc0a"
+    },
+    {
+      "url": "https://www.chenangocountyny.gov/770/Chenango-County-Poll-Sites",
+      "title": "Chenango County BOE 2026 poll-site list: six Norwich city wards and 25 town election districts (31 total)",
+      "type": "district_allocation",
+      "as_of": "2026-11-28"
+    },
+    {
+      "url": "https://www.chenangocountyny.gov/238/Elections-Results-Archive",
+      "title": "Chenango County BOE 2025 and 2026 official primary result archive; linked reports contain no county committee contests",
+      "type": "source_directory",
+      "as_of": "2026-11-28"
+    },
+    {
+      "url": "https://www.evesun.com/news/stories/2026-09-22/45606/Chenango-Republican-County-Committee-holds-ribbon-cutting-and-grand-opening-of-Republican-Headquarters",
+      "title": "Chenango Republican County Committee-submitted September 22, 2026 announcement naming four county officers and two district-unspecified committee members",
+      "type": "roster_context",
+      "as_of": "2026-09-22"
+    }
+  ],
+  "precincts": [
+    {
+      "name": "City of Norwich 1",
+      "seats": [
+        {
+          "seat": "Minimum member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Minimum member 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "City of Norwich 2",
+      "seats": [
+        {
+          "seat": "Minimum member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Minimum member 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "City of Norwich 3",
+      "seats": [
+        {
+          "seat": "Minimum member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Minimum member 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "City of Norwich 4",
+      "seats": [
+        {
+          "seat": "Minimum member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Minimum member 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "City of Norwich 5",
+      "seats": [
+        {
+          "seat": "Minimum member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Minimum member 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "City of Norwich 6",
+      "seats": [
+        {
+          "seat": "Minimum member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Minimum member 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Town of Afton",
+      "seats": [
+        {
+          "seat": "Minimum member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Minimum member 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Town of Bainbridge",
+      "seats": [
+        {
+          "seat": "Minimum member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Minimum member 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Town of Columbus",
+      "seats": [
+        {
+          "seat": "Minimum member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Minimum member 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Town of Coventry",
+      "seats": [
+        {
+          "seat": "Minimum member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Minimum member 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Town of German",
+      "seats": [
+        {
+          "seat": "Minimum member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Minimum member 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Town of Greene 1",
+      "seats": [
+        {
+          "seat": "Minimum member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Minimum member 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Town of Greene 2",
+      "seats": [
+        {
+          "seat": "Minimum member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Minimum member 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Town of Guilford",
+      "seats": [
+        {
+          "seat": "Minimum member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Minimum member 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Town of Lincklaen",
+      "seats": [
+        {
+          "seat": "Minimum member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Minimum member 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Town of McDonough",
+      "seats": [
+        {
+          "seat": "Minimum member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Minimum member 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Town of New Berlin",
+      "seats": [
+        {
+          "seat": "Minimum member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Minimum member 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Town of North Norwich",
+      "seats": [
+        {
+          "seat": "Minimum member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Minimum member 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Town of Norwich 1",
+      "seats": [
+        {
+          "seat": "Minimum member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Minimum member 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Town of Norwich 2",
+      "seats": [
+        {
+          "seat": "Minimum member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Minimum member 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Town of Otselic",
+      "seats": [
+        {
+          "seat": "Minimum member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Minimum member 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Town of Oxford 1",
+      "seats": [
+        {
+          "seat": "Minimum member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Minimum member 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Town of Oxford 2",
+      "seats": [
+        {
+          "seat": "Minimum member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Minimum member 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Town of Pharsalia",
+      "seats": [
+        {
+          "seat": "Minimum member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Minimum member 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Town of Pitcher",
+      "seats": [
+        {
+          "seat": "Minimum member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Minimum member 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Town of Plymouth",
+      "seats": [
+        {
+          "seat": "Minimum member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Minimum member 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Town of Preston",
+      "seats": [
+        {
+          "seat": "Minimum member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Minimum member 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Town of Sherburne 1",
+      "seats": [
+        {
+          "seat": "Minimum member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Minimum member 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Town of Sherburne 2",
+      "seats": [
+        {
+          "seat": "Minimum member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Minimum member 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Town of Smithville",
+      "seats": [
+        {
+          "seat": "Minimum member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Minimum member 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Town of Smyrna",
+      "seats": [
+        {
+          "seat": "Minimum member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Minimum member 2",
+          "status": "unknown"
+        }
+      ]
+    }
+  ],
+  "totals": {
+    "precincts": 31,
+    "seats": 62,
+    "filled": 0,
+    "empty": 0,
+    "empty_no_filer": 0,
+    "unknown": 62
+  },
+  "coverage": "partial",
+  "coverage_note": "The county BOE lists 31 current election districts, matching all listed unit names. New York law guarantees at least two county committee positions per district: 62 unknown minimum positions. Chenango GOP rules may authorize additional seats, and no district roster, certified winners, or current vacancies were verified.",
+  "notes": "The county BOE 2026 poll-site page lists six Norwich city wards and 25 town election districts, matching these 31 district names. Its official 2025 and 2026 primary-result archive links contain no Republican county committee contests; that omission does not prove that no members were selected or that seats are vacant. A September 22, 2026 announcement submitted by the Chenango Republican County Committee names Chair Bill Acee, Vice Chair Bernie McDermott, Secretary Gilda Ward, Treasurer Randy Lambrecht, and two other committee members. It gives no election-district assignments or full county apportionment, so these roles are shown separately and all 62 minimum district seat occupants remain unknown. New York Election Law \u00a72-104 permits party rules to authorize more than two members per district. Sources checked November 28, 2026.",
+  "verified_leadership": [
+    {
+      "role": "County chair",
+      "name": "Bill Acee",
+      "source_url": "https://www.evesun.com/news/stories/2026-09-22/45606/Chenango-Republican-County-Committee-holds-ribbon-cutting-and-grand-opening-of-Republican-Headquarters",
+      "checked_at": "2026-11-28"
+    },
+    {
+      "role": "County vice chair",
+      "name": "Bernie McDermott",
+      "source_url": "https://www.evesun.com/news/stories/2026-09-22/45606/Chenango-Republican-County-Committee-holds-ribbon-cutting-and-grand-opening-of-Republican-Headquarters",
+      "checked_at": "2026-11-28"
+    },
+    {
+      "role": "County secretary",
+      "name": "Gilda Ward",
+      "source_url": "https://www.evesun.com/news/stories/2026-09-22/45606/Chenango-Republican-County-Committee-holds-ribbon-cutting-and-grand-opening-of-Republican-Headquarters",
+      "checked_at": "2026-11-28"
+    },
+    {
+      "role": "County treasurer",
+      "name": "Randy Lambrecht",
+      "source_url": "https://www.evesun.com/news/stories/2026-09-22/45606/Chenango-Republican-County-Committee-holds-ribbon-cutting-and-grand-opening-of-Republican-Headquarters",
+      "checked_at": "2026-11-28"
+    }
+  ]
+}

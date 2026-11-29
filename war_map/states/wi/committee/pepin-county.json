@@ -1,0 +1,45 @@
+{
+  "county": "Pepin County",
+  "checked_at": "2026-11-28",
+  "method": "seat_allocation",
+  "election": "2026 Wisconsin partisan-primary county committee cycle; organization results unverified",
+  "as_of": "2026-04-07",
+  "sources": [
+    {
+      "url": "https://docs.legis.wisconsin.gov/statutes/statutes/8/17",
+      "title": "Wisconsin Statutes § 8.17(1)(b), (5): one party committeeman or committeewoman per defined election district",
+      "type": "rules",
+      "as_of": "2026-11-28"
+    },
+    {
+      "url": "https://www.co.pepin.wi.us/uploads/dm/8116/Type_D_Notice_for_April_7_2026__Location_and_Hours_of_Polling_Places",
+      "title": "Pepin County Clerk April 7, 2026 polling-place notice: eight towns, two villages, one city",
+      "type": "rules",
+      "as_of": "2026-04-07",
+      "sha256": "156bdd29bd78b5fd686f2a84b08764faf6a70571396b6fc307ed8705fa469149"
+    },
+    {
+      "url": "https://www.census.gov/quickfacts/fact/table/pepincountywisconsin/EDU685217",
+      "title": "U.S. Census Bureau 2020 Census: Pepin County population 7,318, below the § 8.17 municipality threshold of more than 7,500",
+      "type": "rules",
+      "as_of": "2020-04-01"
+    }
+  ],
+  "precincts": [
+    {"name": "Town of Albany", "seats": [{"seat": "Election-district committeeman or committeewoman", "status": "unknown"}]},
+    {"name": "Town of Durand", "seats": [{"seat": "Election-district committeeman or committeewoman", "status": "unknown"}]},
+    {"name": "Town of Frankfort", "seats": [{"seat": "Election-district committeeman or committeewoman", "status": "unknown"}]},
+    {"name": "Town of Lima", "seats": [{"seat": "Election-district committeeman or committeewoman", "status": "unknown"}]},
+    {"name": "Town of Pepin", "seats": [{"seat": "Election-district committeeman or committeewoman", "status": "unknown"}]},
+    {"name": "Town of Stockholm", "seats": [{"seat": "Election-district committeeman or committeewoman", "status": "unknown"}]},
+    {"name": "Town of Waterville", "seats": [{"seat": "Election-district committeeman or committeewoman", "status": "unknown"}]},
+    {"name": "Town of Waubeek", "seats": [{"seat": "Election-district committeeman or committeewoman", "status": "unknown"}]},
+    {"name": "Village of Pepin", "seats": [{"seat": "Election-district committeeman or committeewoman", "status": "unknown"}]},
+    {"name": "Village of Stockholm", "seats": [{"seat": "Election-district committeeman or committeewoman", "status": "unknown"}]},
+    {"name": "City of Durand", "seats": [{"seat": "Election-district committeeman or committeewoman", "status": "unknown"}]}
+  ],
+  "totals": {"precincts": 11, "seats": 11, "filled": 0, "empty": 0, "empty_no_filer": 0, "unknown": 11},
+  "coverage": "full",
+  "coverage_note": "All 11 statutory election-district positions are listed from the April 2026 county notice and § 8.17; no 2026 county party election return or current member roster was found. Every seat's occupant remains unverified. County party officer roles are separate and may overlap district members.",
+  "notes": "Wis. Stat. § 8.17(1)(b) makes each town, village, and city one party election district unless its population exceeds 7,500. Pepin County's entire 2020 census population was 7,318, so no constituent municipality can exceed that statutory threshold. The County Clerk's April 7, 2026 polling notice lists all eight towns, two villages, and one city before the statute's April 15 district reference date. Section 8.17(5)(a) defines the county committee as elected and appointed election-district representatives; officers can but need not be representatives under § 8.17(5)(b). This file inventories the 11 district positions, not the separate officer roles. Meeting returns, appointments, and vacancies were not published in the sources checked November 28, 2026. The verification script war_map/tools/verify-pepin-wi-districts.py checks the exact 2026 notice against these labels."
+}

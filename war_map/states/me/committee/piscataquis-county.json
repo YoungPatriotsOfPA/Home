@@ -1,0 +1,61 @@
+{
+  "county": "Piscataquis County",
+  "checked_at": "2026-11-28",
+  "method": "roster",
+  "election": "County party leadership; full municipal-delegate cycle unverified",
+  "as_of": "2026-11-28",
+  "sources": [
+    {
+      "url": "https://mainegop.com/party-resources-piscataquis-county/",
+      "title": "Maine GOP Piscataquis County leadership page; publication date not stated",
+      "type": "roster",
+      "as_of": "2026-11-28",
+      "sha256": "96726abdb77056a46374b5a9efef1d11adce606749bc14bd0beeb1e361d44915"
+    }
+  ],
+  "precincts": [
+    {
+      "name": "County party leadership roles displayed by state party",
+      "seats": [
+        {
+          "seat": "Chair",
+          "status": "filled",
+          "source_url": "https://mainegop.com/party-resources-piscataquis-county/",
+          "source_checked_at": "2026-11-28",
+          "holder": "Trisha White"
+        },
+        {
+          "seat": "Vice Chair",
+          "status": "unknown",
+          "source_url": "https://mainegop.com/party-resources-piscataquis-county/",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Secretary",
+          "status": "filled",
+          "source_url": "https://mainegop.com/party-resources-piscataquis-county/",
+          "source_checked_at": "2026-11-28",
+          "holder": "Bil Weidner"
+        },
+        {
+          "seat": "Treasurer",
+          "status": "filled",
+          "source_url": "https://mainegop.com/party-resources-piscataquis-county/",
+          "source_checked_at": "2026-11-28",
+          "holder": "Barbara Olmstead"
+        }
+      ]
+    }
+  ],
+  "totals": {
+    "precincts": 1,
+    "seats": 4,
+    "filled": 3,
+    "empty": 0,
+    "empty_no_filer": 0,
+    "unknown": 1
+  },
+  "coverage": "partial",
+  "coverage_note": "The state GOP page displays 3 named county leadership roles among 4 listed roles counted here. The page is undated; any VACANT label is unknown, not a verified current vacancy. Municipal delegate seats, full capacity, and vacancies are unverified.",
+  "notes": "Roles are current page display at the check date, not an election certification. An unnamed Events Coordinator listing is excluded as an ancillary role. The county committee may contain additional voting delegates from municipalities; no countywide capacity or vacancy inference is made."
+}

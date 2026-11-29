@@ -1,0 +1,26 @@
+.state-explorer [hidden] { display: none !important; }
+.state-explorer section { scroll-margin-top: 1rem; }
+.state-explorer section h2 { margin: 0 0 .45rem; }
+.state-explorer section p { margin: .4rem 0 .8rem; }
+.state-actions, .state-controls { display: flex; flex-wrap: wrap; gap: .65rem 1rem; margin-top: .85rem; }
+.state-actions a { border: 1px solid #c7cfdb; background: #fff; padding: .35rem .7rem; border-radius: .35rem; font-weight: 700; }
+.state-controls label { display: grid; gap: .15rem; font-weight: 700; color: var(--navy); }
+.state-controls :is(input, select) { font: inherit; color: var(--navy); background: #fff; border: 1px solid #9cacba; border-radius: .4rem; padding: .4rem .55rem; }
+.state-table { overflow-x: auto; border: 1px solid #cbd5df; border-radius: .65rem; background: #fff; }
+.state-table table { width: 100%; min-width: 38rem; border-collapse: collapse; margin: 0; }
+.state-table th { padding: .65rem .7rem; background: var(--navy); color: #fff; text-align: left; white-space: nowrap; }
+.state-table td { padding: .5rem .7rem; border-top: 1px solid #d7dee5; vertical-align: middle; }
+.state-table tr.republican { background: #fff1f0; }
+.state-table tr.democratic { background: #edf5ff; }
+.state-table th, .state-table td { font-size: .96rem; }
+.state-person { display: flex; align-items: center; gap: .65rem; min-width: 11rem; }
+.state-person img, .state-avatar { width: 40px; height: 40px; border-radius: 50%; object-fit: cover; flex: none; }
+.state-person img { margin: 0; }
+.state-avatar { display: grid; place-items: center; background: #dce7ef; color: var(--navy); font-weight: 700; }
+.state-person small { display: block; }
+.state-more { display: block; margin: 1rem auto 0; border: 1px solid var(--navy); background: var(--navy); color: #fff; border-radius: .4rem; padding: .5rem .95rem; font: inherit; font-weight: 700; cursor: pointer; }
+.state-record-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 16rem), 1fr)); gap: .75rem; }
+.state-record-grid article { border: 1px solid #dcd8cb; border-radius: .6rem; background: #fff; padding: .9rem 1rem; }
+.state-record-grid h3 { margin: 0 0 .3rem; font-size: 1.2rem; }
+.state-choice-list { columns: 2 15rem; }
+.state-explorer summary { cursor: pointer; font-weight: 700; color: var(--navy); }

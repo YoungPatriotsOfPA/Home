@@ -1,0 +1,618 @@
+{
+  "county": "Bedford",
+  "checked_at": "2026-11-24",
+  "method": "election_results",
+  "election": "April 23, 2024 General Primary",
+  "as_of": "2024-05-21",
+  "seats_per_precinct": 2,
+  "sources": [
+    {
+      "url": "https://www.bedfordcountypa.org/OfficialElectionSummaryDistrictReportRPT.pdf",
+      "title": "Bedford County 4.23.24 Official Primary Election Results (Precinct) - Election Summary Report",
+      "type": "results",
+      "as_of": "2024-05-21"
+    },
+    {
+      "url": "https://www.bedfordcountypa.org/Elections/2026/UNOFFICIAL%20ElectionSummaryReportRPT%2005.29.2026.pdf",
+      "title": "Bedford County May 19, 2026 Primary - Election Summary Report (unofficial; Democratic county committee contests only)",
+      "type": "results",
+      "as_of": "2026-05-29"
+    },
+    {
+      "url": "https://www.bedfordcountypa.org/departments/elections/election_results.php",
+      "title": "Bedford County Elections - Election Results",
+      "type": "results",
+      "as_of": "2026-11-24"
+    },
+    {
+      "url": "https://www.bedfordcountypa.org/OfficialElectionSummaryDistrictReportRPT.pdf",
+      "title": "Official results export, used for holder names (results.pdf)",
+      "type": "results",
+      "as_of": "2024-05-21",
+      "sha256": "edbb85055305325539dcc6b34760097b068c430bf631782fdca6357ba012f56e"
+    }
+  ],
+  "precincts": [
+    {
+      "name": "Bedford Borough East",
+      "map_id": "420090030",
+      "seats": [
+        {
+          "seat": "Committee Person",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committee Person",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Bedford Borough West",
+      "map_id": "420090040",
+      "seats": [
+        {
+          "seat": "Committee Person",
+          "status": "filled",
+          "holder": "Sandra L Geisel"
+        },
+        {
+          "seat": "Committee Person",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Bedford Township 1",
+      "map_id": "420090010",
+      "seats": [
+        {
+          "seat": "Committee Person",
+          "status": "filled",
+          "holder": "Christine Dallara Jones"
+        },
+        {
+          "seat": "Committee Person",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Bedford Township 2",
+      "map_id": "420090020",
+      "seats": [
+        {
+          "seat": "Committee Person",
+          "status": "filled",
+          "holder": "Sandra J Diehl"
+        },
+        {
+          "seat": "Committee Person",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Bloomfield Township",
+      "map_id": "420090050",
+      "seats": [
+        {
+          "seat": "Committee Person",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committee Person",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Broad Top Township",
+      "map_id": "420090065",
+      "seats": [
+        {
+          "seat": "Committee Person",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committee Person",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Coaldale Borough",
+      "map_id": "420090080",
+      "seats": [
+        {
+          "seat": "Committee Person",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committee Person",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Colerain Township",
+      "map_id": "420090090",
+      "seats": [
+        {
+          "seat": "Committee Person",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committee Person",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Cumberland Valley Township",
+      "map_id": "420090100",
+      "seats": [
+        {
+          "seat": "Committee Person",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committee Person",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Everett Borough",
+      "map_id": "420090130",
+      "seats": [
+        {
+          "seat": "Committee Person",
+          "status": "filled",
+          "holder": "Harry F Leonard Jr"
+        },
+        {
+          "seat": "Committee Person",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Harrison Township",
+      "map_id": "420090140",
+      "seats": [
+        {
+          "seat": "Committee Person",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committee Person",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Hopewell Borough",
+      "map_id": "420090160",
+      "seats": [
+        {
+          "seat": "Committee Person",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committee Person",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Hopewell Township",
+      "map_id": "420090150",
+      "seats": [
+        {
+          "seat": "Committee Person",
+          "status": "filled",
+          "holder": "Melissa A Cottle"
+        },
+        {
+          "seat": "Committee Person",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Hyndman Borough",
+      "map_id": "420090170",
+      "seats": [
+        {
+          "seat": "Committee Person",
+          "status": "empty"
+        },
+        {
+          "seat": "Committee Person",
+          "status": "empty"
+        }
+      ]
+    },
+    {
+      "name": "Juniata Township",
+      "map_id": "420090180",
+      "seats": [
+        {
+          "seat": "Committee Person",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committee Person",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Kimmel Township",
+      "map_id": "420090190",
+      "seats": [
+        {
+          "seat": "Committee Person",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committee Person",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "King Township",
+      "map_id": "420090200",
+      "seats": [
+        {
+          "seat": "Committee Person",
+          "status": "filled",
+          "holder": "Wanda Whitcomb"
+        },
+        {
+          "seat": "Committee Person",
+          "status": "filled",
+          "holder": "Randy Maxwell"
+        }
+      ]
+    },
+    {
+      "name": "Liberty Township",
+      "map_id": "420090210",
+      "seats": [
+        {
+          "seat": "Committee Person",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committee Person",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Lincoln Township",
+      "map_id": "420090220",
+      "seats": [
+        {
+          "seat": "Committee Person",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committee Person",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Londonderry Township",
+      "map_id": "420090230",
+      "seats": [
+        {
+          "seat": "Committee Person",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committee Person",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Mann Township",
+      "map_id": "420090240",
+      "seats": [
+        {
+          "seat": "Committee Person",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committee Person",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Manns Choice Borough",
+      "map_id": "420090250",
+      "seats": [
+        {
+          "seat": "Committee Person",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committee Person",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Monroe Township",
+      "map_id": "420090260",
+      "seats": [
+        {
+          "seat": "Committee Person",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committee Person",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Napier Township",
+      "map_id": "420090270",
+      "seats": [
+        {
+          "seat": "Committee Person",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committee Person",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "New Paris Borough",
+      "map_id": "420090280",
+      "seats": [
+        {
+          "seat": "Committee Person",
+          "status": "empty"
+        },
+        {
+          "seat": "Committee Person",
+          "status": "empty"
+        }
+      ]
+    },
+    {
+      "name": "Pleasantville Borough",
+      "map_id": "420090290",
+      "seats": [
+        {
+          "seat": "Committee Person",
+          "status": "empty"
+        },
+        {
+          "seat": "Committee Person",
+          "status": "empty"
+        }
+      ]
+    },
+    {
+      "name": "East Providence Township",
+      "map_id": "420090110",
+      "seats": [
+        {
+          "seat": "Committee Person",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committee Person",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "West Providence Township",
+      "map_id": "420090390",
+      "seats": [
+        {
+          "seat": "Committee Person",
+          "status": "filled",
+          "holder": "Jordan Teeters"
+        },
+        {
+          "seat": "Committee Person",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Rainsburg Borough",
+      "map_id": "420090300",
+      "seats": [
+        {
+          "seat": "Committee Person",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committee Person",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Saxton Borough",
+      "map_id": "420090310",
+      "seats": [
+        {
+          "seat": "Committee Person",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committee Person",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Schellsburg Borough",
+      "map_id": "420090320",
+      "seats": [
+        {
+          "seat": "Committee Person",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committee Person",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Snake Spring Township",
+      "map_id": "420090330",
+      "seats": [
+        {
+          "seat": "Committee Person",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committee Person",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Southampton Township",
+      "map_id": "420090355",
+      "seats": [
+        {
+          "seat": "Committee Person",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committee Person",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "St. Clairsville Borough",
+      "map_id": "420090370",
+      "seats": [
+        {
+          "seat": "Committee Person",
+          "status": "empty"
+        },
+        {
+          "seat": "Committee Person",
+          "status": "empty"
+        }
+      ]
+    },
+    {
+      "name": "East St. Clair Township",
+      "map_id": "420090120",
+      "seats": [
+        {
+          "seat": "Committee Person",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committee Person",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "West St. Clair Township",
+      "map_id": "420090400",
+      "seats": [
+        {
+          "seat": "Committee Person",
+          "status": "filled",
+          "holder": "Barry Dallara"
+        },
+        {
+          "seat": "Committee Person",
+          "status": "filled",
+          "holder": "Sharon L Dallara"
+        }
+      ]
+    },
+    {
+      "name": "Pavia Township",
+      "map_id": "420090380",
+      "seats": [
+        {
+          "seat": "Committee Person",
+          "status": "empty"
+        },
+        {
+          "seat": "Committee Person",
+          "status": "empty"
+        }
+      ]
+    },
+    {
+      "name": "Woodbury Borough",
+      "map_id": "420090420",
+      "seats": [
+        {
+          "seat": "Committee Person",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committee Person",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Woodbury Township",
+      "map_id": "420090410",
+      "seats": [
+        {
+          "seat": "Committee Person",
+          "status": "filled",
+          "holder": "Christine Hershberger Ebersole"
+        },
+        {
+          "seat": "Committee Person",
+          "status": "filled",
+          "holder": "Karen J Weaver"
+        }
+      ]
+    },
+    {
+      "name": "South Woodbury Township",
+      "map_id": "420090340",
+      "seats": [
+        {
+          "seat": "Committee Person",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committee Person",
+          "status": "unknown"
+        }
+      ]
+    }
+  ],
+  "totals": {
+    "precincts": 40,
+    "seats": 80,
+    "filled": 12,
+    "empty": 10,
+    "empty_no_filer": 0,
+    "unknown": 58
+  },
+  "notes": "Bedford County Republicans elect committee persons in presidential-year primaries: the official 2024 primary report lists one Republican Committee Person contest per precinct (40, Vote For 2, not gender-designated), while the 2026 primary carried only Democratic county committee contests (from the posted unofficial 2026 summary; no official 2026 file is linked). A named ballot candidate who received votes is filled. Seats left only to write-ins are unknown, including where the report lists named write-in recipients, because it does not show whether a write-in qualified or accepted. Seats with no candidate and zero votes are empty. Appointments since 2024 are not captured. Holder names come from the official results export: on each seat already counted as filled, the winning ballot candidate as printed (named write-ins are never used)."
+}

@@ -1,0 +1,178 @@
+{
+  "county": "Forest",
+  "checked_at": "2026-11-28",
+  "method": "seat_allocation",
+  "election": "May 19, 2026 General Primary; Republican committee member contest",
+  "as_of": "2026-05-19",
+  "seats_per_precinct": 2,
+  "sources": [
+    {
+      "url": "https://www.co.forest.pa.us/departments/election_results.php",
+      "title": "Forest County election results page (no 2026 primary results file found)",
+      "type": "results",
+      "as_of": "2026-11-24"
+    },
+    {
+      "url": "https://www.co.forest.pa.us/All%20Results.pdf",
+      "title": "Forest County Summary Results Report, Primary Election 2022 (scanned, marked UNOFFICIAL): 'Republican Committee Member <precinct>', vote for 2, in all 9 precincts",
+      "type": "results",
+      "as_of": "2022-06-08"
+    },
+    {
+      "url": "https://www.co.forest.pa.us/All%20Precincts.pdf",
+      "title": "Forest County Primary Election 2024 results (scanned, unofficial): no Republican committee member contests",
+      "type": "results",
+      "as_of": "2024-04-24"
+    },
+    {
+      "url": "https://www.co.forest.pa.us/Sample%20Ballots%202026%20Primary.pdf?t=202605011432000",
+      "title": "Forest County Board of Elections official May 19, 2026 Republican primary sample ballots: one male and one female committee member, vote for not more than two in each of nine precincts",
+      "type": "rules",
+      "as_of": "2026-05-19",
+      "sha256": "e2944eaf56ac28f10d15098a556b8862939f116f95aaa60af329a99a998bb15b"
+    },
+    {
+      "url": "https://www.co.forest.pa.us/departments/specimen_ballots.php",
+      "title": "Forest County Election Office specimen-ballot directory linking the 2026 primary PDF",
+      "type": "source_directory",
+      "as_of": "2026-11-28"
+    }
+  ],
+  "precincts": [
+    {
+      "name": "BARNETT TOWNSHIP",
+      "map_id": "420530010",
+      "seats": [
+        {
+          "seat": "Male member",
+          "status": "unknown"
+        },
+        {
+          "seat": "Female member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "GREEN TOWNSHIP",
+      "map_id": "420530020",
+      "seats": [
+        {
+          "seat": "Male member",
+          "status": "unknown"
+        },
+        {
+          "seat": "Female member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "HARMONY TOWNSHIP",
+      "map_id": "420530030",
+      "seats": [
+        {
+          "seat": "Male member",
+          "status": "unknown"
+        },
+        {
+          "seat": "Female member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "HICKORY TOWNSHIP",
+      "map_id": "420530050",
+      "seats": [
+        {
+          "seat": "Male member",
+          "status": "unknown"
+        },
+        {
+          "seat": "Female member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "HOWE TOWNSHIP",
+      "map_id": "420530060",
+      "seats": [
+        {
+          "seat": "Male member",
+          "status": "unknown"
+        },
+        {
+          "seat": "Female member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "JENKS TOWNSHIP",
+      "map_id": "420530080",
+      "seats": [
+        {
+          "seat": "Male member",
+          "status": "unknown"
+        },
+        {
+          "seat": "Female member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "KINGSLEY TOWNSHIP",
+      "map_id": "420530090",
+      "seats": [
+        {
+          "seat": "Male member",
+          "status": "unknown"
+        },
+        {
+          "seat": "Female member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "TIONESTA BOROUGH",
+      "map_id": "420530110",
+      "seats": [
+        {
+          "seat": "Male member",
+          "status": "unknown"
+        },
+        {
+          "seat": "Female member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "TIONESTA TOWNSHIP",
+      "map_id": "420530100",
+      "seats": [
+        {
+          "seat": "Male member",
+          "status": "unknown"
+        },
+        {
+          "seat": "Female member",
+          "status": "unknown"
+        }
+      ]
+    }
+  ],
+  "totals": {
+    "precincts": 9,
+    "seats": 18,
+    "filled": 0,
+    "empty": 0,
+    "empty_no_filer": 0,
+    "unknown": 18
+  },
+  "notes": "The Forest County Election Office 2026 Republican primary sample ballot PDF has nine precinct-specific Republican pages. Each displays a Republican Committee Member contest for one male and one female, Vote For Not More Than Two. This verifies 18 authorized election positions for the May 19, 2026 primary, consistent with the historical 2022 results. The sample ballots do not certify winners or later appointments. All 18 occupancy statuses remain unknown; no vacancy is inferred from blank candidate lines."
+}

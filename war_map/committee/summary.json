@@ -1,0 +1,3153 @@
+{
+ "built_from": "war_map/committee/*.json",
+ "schedule": {
+  "checked_at": "2026-11-25",
+  "rule": "When county committee seats appear on a primary ballot, the Pennsylvania general primary is the third Tuesday of May in even-numbered years, or the fourth Tuesday of April in presidential years. Nomination petitions circulate from the 13th Tuesday through the 10th Tuesday before the primary. County party rules set committee election cycles and methods; vacancies between elections may be filled under those rules.",
+  "sources": [
+   {
+    "url": "https://www.pa.gov/agencies/vote/elections/types-of-elections",
+    "title": "Pennsylvania Department of State: Types of Elections (primary dates)"
+   },
+   {
+    "url": "https://www.pa.gov/content/dam/copapwp-pagov/en/dos/programs/voting-and-elections/running-for-office/2026/2026-general-election-calendar.pdf",
+    "title": "Department of State 2026 election calendar (petition period ended March 10, 2026, the 10th Tuesday before the May 19 primary)"
+   },
+   {
+    "url": "https://www.palegis.us/statutes/unconsolidated/law-information/view-statute?txtType=PDF&SessYr=2019&ActNum=0077.&SessInd=0",
+    "title": "Pennsylvania Election Code as amended by Act 77 of 2019 (petition circulation period)"
+   }
+  ]
+ },
+ "total": {
+  "seats": 17946,
+  "filled": 5607,
+  "empty": 5639,
+  "empty_no_filer": 169,
+  "unknown": 6531,
+  "named": 5593,
+  "precincts": 8602,
+  "mapped": 8271
+ },
+ "partial_total": {
+  "seats": 1187,
+  "filled": 485,
+  "empty": 91,
+  "empty_no_filer": 0,
+  "unknown": 611,
+  "named": 481,
+  "precincts": 481,
+  "mapped": 470
+ },
+ "counties_counted": 64,
+ "counties_total": 67,
+ "counties": {
+  "Adams": {
+   "method": "election_results",
+   "election": "May 20, 2025 Municipal Primary",
+   "as_of": "2025-05-30",
+   "checked_at": "2026-11-28",
+   "coverage": "partial",
+   "coverage_note": "The May 2025 Republican committee election listed 51 precincts and 331 seats. The county created Straban Township Districts 3 and 4 for the May 19, 2026 primary, bringing the county to 53 precincts. Their committee seat allocations and occupants are unverified; they appear here without inferred seats. Historical 2025 seats remain on this county page but are excluded from the statewide complete-inventory total.",
+   "precincts": 53,
+   "seats": 331,
+   "filled": 115,
+   "empty": 0,
+   "empty_no_filer": 0,
+   "unknown": 216,
+   "named": 115,
+   "mapped": 49,
+   "next_election": {
+    "year": 2029,
+    "date": "2029-05-15",
+    "petitions_from": "2029-02-13",
+    "petitions_to": "2029-03-06",
+    "date_status": "projected_from_current_law",
+    "cycle_years": 4,
+    "cycle_confirmed": true,
+    "last_election_year": 2025
+   },
+   "sources": [
+    {
+     "url": "https://www.adamscountypa.gov/getmedia/26d20d82-6443-4d28-8390-deca1715b958/b-Precinct-Summary-Results.pdf",
+     "title": "Adams County 2025 Primary Precinct Summary Results (report header reads UNOFFICIAL RESULTS, generated 05/23/2025)",
+     "type": "results"
+    },
+    {
+     "url": "https://adamscountypa.gov/getmedia/f1d63c2d-481a-4d63-9170-b7f01c56a63a/2025-NOTICE-OF-MUNICIPAL-PRIMARY-ELECTION.pdf",
+     "title": "Adams County 2025 Notice of Municipal Primary Election (Republican Committee Member seats per election district, 4-year term, as set by party by-laws)",
+     "type": "rules"
+    },
+    {
+     "url": "https://www.adamscountypa.gov/getmedia/575d07bc-6b97-44d7-90ca-cd1aad4ae3ad/e_Republican-Committee-Write-Ins.pdf",
+     "title": "Adams County 2025 Primary Republican Committee Write-In Winners and unresolved tie draws",
+     "type": "results"
+    },
+    {
+     "url": "https://www.adamscountypa.gov/getmedia/8b4685ab-9f35-420a-81dc-0e6dab0caa4f/Official-Republican-General-Primary-Ballot.pdf",
+     "title": "Adams County Official Republican General Primary Ballot, May 19, 2026 (no county committee contest, confirming committee is not elected in 2026)",
+     "type": "rules"
+    },
+    {
+     "url": "https://www.adamscountypa.gov/getmedia/69c281a0-e196-4956-8e3e-d3108925c882/ElectionSummary2026Primary.pdf",
+     "title": "Adams County May 19, 2026 primary summary reports 53 election-day precincts; this 2025 committee inventory covers 51 source precincts",
+     "type": "district_allocation"
+    },
+    {
+     "url": "https://www.adamscountypa.gov/getmedia/26d20d82-6443-4d28-8390-deca1715b958/b-Precinct-Summary-Results.pdf",
+     "title": "County precinct PDF used to review ballot candidates (report header says UNOFFICIAL RESULTS)",
+     "type": "results"
+    },
+    {
+     "url": "https://www.adamscountypa.gov/getmedia/5565c4f3-36c4-44bb-bd7a-ba168542bed3/g_TGIF-APR-17-2026.pdf",
+     "title": "Adams County commissioner newsletter, April 17, 2026, page 2: Straban Districts 3 and 4 created for May 19, 2026 primary",
+     "type": "election_districts"
+    },
+    {
+     "url": "https://www.adamscountypa.gov/getmedia/d35ad4f5-eb29-45b7-84ee-d3cbdd7d78c3/2026-Adams-County-Polling-Places.pdf",
+     "title": "Adams County 2026 official polling places: 53 districts, including Straban Township 3 and 4",
+     "type": "election_districts"
+    },
+    {
+     "url": "https://www.adamscountypa.gov/getmedia/a9c8634d-d2fd-4e4d-9eb5-c9269fd4f7e9/2025-Republican-Candidates-w-out-Address.pdf",
+     "title": "Adams County 2025 Republican candidates list, prepared March 18, 2025; filed committee candidates only, not certified winners",
+     "type": "candidate_listing"
+    },
+    {
+     "url": "https://adamsgop.org/acrc-leadership",
+     "title": "Adams County Republican Committee region captain and co-captain directory; publication date not stated",
+     "type": "roster"
+    },
+    {
+     "url": "https://adamsgop.org/acrc-member-resources",
+     "title": "Adams County Republican Committee member handbook directory; publication date not stated, checked November 28, 2026",
+     "type": "source_directory"
+    },
+    {
+     "url": "https://img1.wsimg.com/blobby/go/9ec3f698-7572-4624-8852-6d426837a243/downloads/ACRC_ORGANIZATION.pdf?ver=1795104797259",
+     "title": "Adams County Republican Committee organization handbook: precinct members and regional structure; publication date not stated, checked November 28, 2026",
+     "type": "source_directory"
+    }
+   ],
+   "file": "adams.json"
+  },
+  "Allegheny": {
+   "method": "election_results",
+   "election": "May 19, 2026 General Primary",
+   "as_of": "2026-06-08",
+   "checked_at": "2026-11-28",
+   "coverage": "full",
+   "precincts": 1327,
+   "seats": 2654,
+   "filled": 430,
+   "empty": 731,
+   "empty_no_filer": 0,
+   "unknown": 1493,
+   "named": 428,
+   "mapped": 1327,
+   "later_roster_seats": 29,
+   "next_election": {
+    "year": 2030,
+    "date": "2030-05-21",
+    "petitions_from": "2030-02-19",
+    "petitions_to": "2030-03-12",
+    "date_status": "projected_from_current_law",
+    "cycle_years": 4,
+    "cycle_confirmed": true,
+    "last_election_year": 2026
+   },
+   "sources": [
+    {
+     "url": "https://results.enr.clarityelections.com/PA/Allegheny/126196/",
+     "title": "Allegheny County official results, May 19, 2026 General Primary (election 126196, version 374579)",
+     "type": "results"
+    },
+    {
+     "url": "https://results.enr.clarityelections.com/PA/Allegheny/126196/374579/reports/summary.zip",
+     "title": "Summary CSV export of those results (126196-374579-summary.zip, generated 2026-06-08)",
+     "type": "results"
+    },
+    {
+     "url": "https://web.archive.org/web/20261108004315id_/https://www.alleghenycounty.us/files/assets/county/v/13/government/elections/documents/candidates/2026-primary-write-in-results.xlsx",
+     "title": "Allegheny County 2026 Primary Write-in Results workbook, archived county copy (original county URL removed)",
+     "type": "results"
+    },
+    {
+     "url": "https://data.wprdc.org/dataset/ea85f4b5-0b95-41b8-86ee-f1e6d16fc409/resource/a956b1a0-cfb8-4188-8472-d096f83e38db/download/detailxml.zip",
+     "title": "Allegheny County 2026 Primary by Precinct XML, published by WPRDC",
+     "type": "results"
+    },
+    {
+     "url": "https://www.allegheny.gop/local-committees",
+     "title": "Republican Committee of Allegheny County local committee chair directory; not a precinct member or vacancy roster",
+     "type": "source_directory"
+    },
+    {
+     "url": "https://www.alleghenycounty.us/files/assets/county/v/1/government/elections/documents/board-of-elections/2026/06-08-2026-boe-meeting-minutes.pdf",
+     "title": "Allegheny County Board of Elections June 8, 2026 certification minutes: 39 Republican county committee write-in winners, without names or precinct assignments",
+     "type": "results"
+    },
+    {
+     "url": "https://www.bpgop.org/members",
+     "title": "Bethel Park Republican Committee live member roll: 33 names by ward and district; offices not sex-labeled",
+     "type": "roster"
+    }
+   ],
+   "file": "allegheny.json"
+  },
+  "Armstrong": {
+   "method": "election_results",
+   "election": "May 19, 2026 General Primary",
+   "as_of": "2026-06-08",
+   "checked_at": "2026-11-28",
+   "coverage": "full",
+   "precincts": 62,
+   "seats": 124,
+   "filled": 37,
+   "empty": 9,
+   "empty_no_filer": 0,
+   "unknown": 78,
+   "named": 37,
+   "mapped": 59,
+   "sources": [
+    {
+     "url": "https://www.co.armstrong.pa.us/index.php/county-government-m/elections-voters-registration-m/past-election-results-m-evr?catid=12&id=350%3Aelection-results-official-may-2026-a&layout=edit&view=article",
+     "title": "Armstrong County Official Results, General Primary May 2026: links to each of the 62 precinct reports",
+     "type": "results"
+    },
+    {
+     "url": "https://www.co.armstrong.pa.us/images/resources/pastelectionresults/2026/2026may/official/totals.pdf",
+     "title": "Armstrong County 2026 Official Total Precinct Results, generated June 8, 2026",
+     "type": "results"
+    }
+   ],
+   "file": "armstrong.json"
+  },
+  "Beaver": {
+   "method": "election_results",
+   "election": "April 23, 2024 General Primary",
+   "as_of": "2024-05-09",
+   "checked_at": "2026-11-28",
+   "coverage": "full",
+   "precincts": 129,
+   "seats": 327,
+   "filled": 23,
+   "empty": 27,
+   "empty_no_filer": 0,
+   "unknown": 277,
+   "named": 23,
+   "mapped": 120,
+   "at_large_units": 20,
+   "at_large_seats": 69,
+   "sources": [
+    {
+     "url": "https://www.beavercountypa.gov/getmedia/2145b2e1-e2ae-4e76-a59e-7d5ceb30769d/April-2024-Summary-Report.pdf",
+     "title": "2024 General Primary Summary Results Report, Official Results including write-in votes (Beaver County Bureau of Elections, Electionware, generated 05/09/2024)",
+     "type": "results"
+    },
+    {
+     "url": "https://beavercountypa.gov/getmedia/e72824a5-d3a3-4ef7-ab27-43b3e8106f5c/2026-General-Primary-Beaver-County-Precinct-Report-Upload6_Certified.pdf",
+     "title": "2026 General Primary certified precinct report (checked: contains no Republican county committee contests)",
+     "type": "results"
+    },
+    {
+     "url": "https://www.beavercountypa.gov/getmedia/2145b2e1-e2ae-4e76-a59e-7d5ceb30769d/April-2024-Summary-Report.pdf",
+     "title": "Official results export, used for holder names (results.pdf, generated 2024-05-09)",
+     "type": "results"
+    }
+   ],
+   "file": "beaver.json"
+  },
+  "Bedford": {
+   "method": "election_results",
+   "election": "April 23, 2024 General Primary",
+   "as_of": "2024-05-21",
+   "checked_at": "2026-11-24",
+   "coverage": "full",
+   "precincts": 40,
+   "seats": 80,
+   "filled": 12,
+   "empty": 10,
+   "empty_no_filer": 0,
+   "unknown": 58,
+   "named": 12,
+   "mapped": 40,
+   "sources": [
+    {
+     "url": "https://www.bedfordcountypa.org/OfficialElectionSummaryDistrictReportRPT.pdf",
+     "title": "Bedford County 4.23.24 Official Primary Election Results (Precinct) - Election Summary Report",
+     "type": "results"
+    },
+    {
+     "url": "https://www.bedfordcountypa.org/Elections/2026/UNOFFICIAL%20ElectionSummaryReportRPT%2005.29.2026.pdf",
+     "title": "Bedford County May 19, 2026 Primary - Election Summary Report (unofficial; Democratic county committee contests only)",
+     "type": "results"
+    },
+    {
+     "url": "https://www.bedfordcountypa.org/departments/elections/election_results.php",
+     "title": "Bedford County Elections - Election Results",
+     "type": "results"
+    },
+    {
+     "url": "https://www.bedfordcountypa.org/OfficialElectionSummaryDistrictReportRPT.pdf",
+     "title": "Official results export, used for holder names (results.pdf)",
+     "type": "results"
+    }
+   ],
+   "file": "bedford.json"
+  },
+  "Berks": {
+   "method": "election_results",
+   "election": "May 19, 2026 General Primary",
+   "as_of": "2026-06-05",
+   "checked_at": "2026-11-28",
+   "coverage": "full",
+   "precincts": 202,
+   "seats": 548,
+   "filled": 95,
+   "empty": 431,
+   "empty_no_filer": 0,
+   "unknown": 22,
+   "named": 95,
+   "mapped": 188,
+   "next_election": {
+    "year": 2030,
+    "date": "2030-05-21",
+    "petitions_from": "2030-02-19",
+    "petitions_to": "2030-03-12",
+    "date_status": "projected_from_current_law",
+    "cycle_years": 4,
+    "cycle_confirmed": true,
+    "last_election_year": 2026
+   },
+   "sources": [
+    {
+     "url": "https://www.berkspa.gov/getmedia/b3a59209-144f-48fa-b95b-16033293fc49/1.Candidate-Instructions-2026.pdf",
+     "title": "Berks County Election Services 2026 candidate instructions: all county committee positions have four-year terms; applies to the May 19, 2026 primary",
+     "type": "rules"
+    },
+    {
+     "url": "https://www.berkspa.gov/getmedia/3b6ee6f8-7498-47d9-bf3c-ab7203d0517e/Summary-Report-5-19-2026.pdf",
+     "title": "Berks County Summary Results Report, 2026 General Primary, Official Results (report dated 06/05/2026)",
+     "type": "results"
+    },
+    {
+     "url": "https://www.berkspa.gov/departments/election-services/election-results",
+     "title": "Berks County Election Services: Election Results index",
+     "type": "results"
+    },
+    {
+     "url": "https://www.berkspa.gov/getmedia/3b6ee6f8-7498-47d9-bf3c-ab7203d0517e/Summary-Report-5-19-2026.pdf",
+     "title": "Official results export, used for holder names (results.pdf, generated 2026-06-05)",
+     "type": "results"
+    },
+    {
+     "url": "https://www.berkspa.gov/departments/election-services/election-results/2024-general-primary-write-ins-7ba52d3353df3577294b5e04dd141583",
+     "title": "Berks County 2026 General Primary Write-Ins certification notice",
+     "type": "results"
+    },
+    {
+     "url": "https://berksgop.org/wp-content/uploads/2026/03/BCRC-Bylaws-3-14-2026.pdf",
+     "title": "Berks County Republican Committee Bylaws, adopted March 14, 2026, Article 2.2(b): committeeperson candidates need a minimum of ten votes to be elected",
+     "type": "rules"
+    }
+   ],
+   "file": "berks.json"
+  },
+  "Blair": {
+   "method": "election_results",
+   "election": "May 20, 2025 Municipal Primary",
+   "as_of": "2025-06-02",
+   "checked_at": "2026-11-28",
+   "coverage": "full",
+   "precincts": 93,
+   "seats": 186,
+   "filled": 103,
+   "empty": 3,
+   "empty_no_filer": 0,
+   "unknown": 80,
+   "named": 103,
+   "mapped": 93,
+   "later_roster_seats": 27,
+   "sources": [
+    {
+     "url": "https://www.blaircountypa.gov/getmedia/d0d60212-69ad-4f36-af9d-7c26e2319bc4/Official-Summary-Results-Report.pdf",
+     "title": "Blair County 2025 Primary Election - Official Summary Results Report",
+     "type": "results"
+    },
+    {
+     "url": "https://www.blaircountypa.gov/departments/elections-voter-registration/election-results/2025-primary",
+     "title": "Blair County Election Results - 2025 Primary Election",
+     "type": "results"
+    },
+    {
+     "url": "https://www.blaircountypa.gov/getmedia/06b3fbef-4fc1-4420-beb7-52a64ef0a171/Official-Precinct-Summary-Results-Report.pdf",
+     "title": "Blair County 2026 Primary - Official Precinct Summary Results Report (no Republican county committee contests on 2026 ballot)",
+     "type": "results"
+    },
+    {
+     "url": "https://www.blaircountypa.gov/getmedia/d0d60212-69ad-4f36-af9d-7c26e2319bc4/Official-Summary-Results-Report.pdf",
+     "title": "Official results export, used for holder names (results.pdf, generated 2025-06-02)",
+     "type": "results"
+    },
+    {
+     "url": "https://www.blaircogop.com/_files/ugd/bade8e_d77f2eb32bd745fc99474ea83045f15a.pdf",
+     "title": "Blair County Republican Committee 2025 Committee List; five-page party roster (PDF created November 17, 2025)",
+     "type": "roster"
+    }
+   ],
+   "file": "blair.json"
+  },
+  "Bradford": {
+   "method": "election_results",
+   "election": "April 23, 2024 General Primary",
+   "as_of": "2024-04-29",
+   "checked_at": "2026-11-28",
+   "coverage": "full",
+   "precincts": 61,
+   "seats": 181,
+   "filled": 43,
+   "empty": 15,
+   "empty_no_filer": 0,
+   "unknown": 123,
+   "named": 43,
+   "mapped": 61,
+   "sources": [
+    {
+     "url": "https://www.bradfordcountypa.gov/DocumentCenter/View/358/2024-Primary-Results-PDF",
+     "title": "Bradford County April 23, 2024 Primary Election - Election Summary Report",
+     "type": "results"
+    },
+    {
+     "url": "https://www.bradfordcountypa.gov/DocumentCenter/View/1559/2026-Primary----Final-Results",
+     "title": "Bradford County May 19, 2026 General Primary - Final Results (Democratic committee contests only)",
+     "type": "results"
+    },
+    {
+     "url": "https://www.bradfordcountypa.gov/302/Elections",
+     "title": "Bradford County Elections page",
+     "type": "results"
+    },
+    {
+     "url": "https://www.bradfordcountyrepublicancommittee.com/_files/ugd/ab353c_4015b8ab4548494a9d6403dee6257470.pdf",
+     "title": "Bradford County Republican Committee District Seats Representation, as of January 2025 (aggregate capacity table, not a precinct member roster)",
+     "type": "source_directory"
+    }
+   ],
+   "file": "bradford.json"
+  },
+  "Bucks": {
+   "method": "election_results",
+   "election": "May 19, 2026 General Primary",
+   "as_of": "2026-06-09",
+   "checked_at": "2026-11-28",
+   "coverage": "full",
+   "precincts": 304,
+   "seats": 608,
+   "filled": 474,
+   "empty": 7,
+   "empty_no_filer": 0,
+   "unknown": 127,
+   "named": 474,
+   "mapped": 304,
+   "later_roster_seats": 51,
+   "next_election": {
+    "year": 2028,
+    "date": "2028-04-25",
+    "petitions_from": "2028-01-25",
+    "petitions_to": "2028-02-15",
+    "date_status": "projected_from_current_law",
+    "cycle_years": 2,
+    "cycle_confirmed": true,
+    "last_election_year": 2026
+   },
+   "sources": [
+    {
+     "url": "https://www.buckscounty.gov/DocumentCenter/View/27504",
+     "title": "2026 General Primary Certified Returns - Summary Totals (Statement of Votes Cast by Geography, 2026-06-09)",
+     "type": "results"
+    },
+    {
+     "url": "https://www.buckscounty.gov/1206/Election-Results",
+     "title": "Bucks County Election Results page",
+     "type": "results"
+    },
+    {
+     "url": "https://www.buckscounty.gov/DocumentCenter/View/27504",
+     "title": "Official results export, used for holder names (results.pdf, generated 2026-06-09)",
+     "type": "results"
+    },
+    {
+     "url": "https://www.buckscounty.gov/DocumentCenter/View/27433/2026-General-Primary---Qualified-Write-In-Candidate-Listing?bidId=",
+     "title": "Bucks County 2026 General Primary Qualified Write-In Candidates, eight listed Republican committee write-in winners (undated PDF checked 2026-11-28)",
+     "type": "results"
+    },
+    {
+     "url": "https://www.buckscounty.gov/DocumentCenter/View/25920/2026-General-Primary---Official-Candidate-Listing---UPD-4-9-2026",
+     "title": "Bucks County Board of Elections official April 9, 2026 primary candidate listing labels Republican Committeeman and Committeewoman contests as two-year terms",
+     "type": "rules"
+    },
+    {
+     "url": "https://northamptongop.org/",
+     "title": "Northampton Township Republican Committee live district roster names 35 current committee people and labels District 10 Committeeman an open seat; checked 2026-11-28",
+     "type": "roster"
+    },
+    {
+     "url": "https://buckinghamgop.com/",
+     "title": "Buckingham Township Republican Club precinct committee member roster, checked November 28, 2026",
+     "type": "roster"
+    }
+   ],
+   "file": "bucks.json"
+  },
+  "Butler": {
+   "method": "election_results",
+   "election": "May 19, 2026 General Primary",
+   "as_of": "2026-11-28",
+   "checked_at": "2026-11-28",
+   "coverage": "full",
+   "precincts": 95,
+   "seats": 190,
+   "filled": 82,
+   "empty": 11,
+   "empty_no_filer": 0,
+   "unknown": 97,
+   "named": 82,
+   "mapped": 81,
+   "sources": [
+    {
+     "url": "https://butlercountypa.gov/DocumentCenter/View/13313/SUMMARY-REPORT-PDF",
+     "title": "2026 General Primary Summary Results Report, OFFICIAL RESULTS, generated June 9, 2026 (Butler County Bureau of Elections)",
+     "type": "results"
+    },
+    {
+     "url": "https://butlercountypa.gov/683/Archived-Election-Returns-2021---2026",
+     "title": "Butler County archived 2026 General Primary election returns",
+     "type": "results"
+    },
+    {
+     "url": "https://www.butler.gop/our-committee",
+     "title": "Butler County Republican Committee public precinct roster (undated page; checked 2026-11-28)",
+     "type": "roster"
+    }
+   ],
+   "file": "butler.json"
+  },
+  "Cambria": {
+   "method": "election_results",
+   "election": "May 19, 2026 General Primary",
+   "as_of": "2026-06-08",
+   "checked_at": "2026-11-28",
+   "coverage": "full",
+   "precincts": 125,
+   "seats": 250,
+   "filled": 33,
+   "empty": 23,
+   "empty_no_filer": 0,
+   "unknown": 194,
+   "named": 33,
+   "mapped": 124,
+   "sources": [
+    {
+     "url": "https://www.cambriacountypa.gov/download/515/2026-general-primary/14981/cambria_pa_dos_official_summary_text_groups_6-8-26.pdf",
+     "title": "Cambria County official results, May 19, 2026 General Primary (Electionware election summary report dated 2026-06-08, summary.pdf)",
+     "type": "results"
+    },
+    {
+     "url": "https://www.cambriacountypa.gov/election-office/",
+     "title": "Cambria County election office and results directory; no named 2026 primary committee write-in winners or current precinct roster found (reviewed 2026-11-28)",
+     "type": "source_directory"
+    }
+   ],
+   "file": "cambria.json"
+  },
+  "Cameron": {
+   "method": "election_results",
+   "election": "May 19, 2026 General Primary (unofficial results)",
+   "as_of": "2026-05-19",
+   "checked_at": "2026-11-28",
+   "coverage": "full",
+   "precincts": 10,
+   "seats": 10,
+   "filled": 0,
+   "empty": 0,
+   "empty_no_filer": 0,
+   "unknown": 10,
+   "named": 0,
+   "mapped": 6,
+   "sources": [
+    {
+     "url": "https://www.cameroncountypa.com/2026%20Primary%20Unofficial%20Results%20Precinct%20Summary.pdf",
+     "title": "Cameron County 2026 Primary Unofficial Results Precinct Summary (Electionware, 05/19/2026 9:13 PM)",
+     "type": "results"
+    },
+    {
+     "url": "https://www.cameroncountypa.com/2026Primary_UnofficialResults.pdf",
+     "title": "Cameron County 2026 Primary Unofficial Results, scanned summary (05/19/2026 9:27 PM, posted 6/3/2026); same committee figures",
+     "type": "results"
+    },
+    {
+     "url": "https://www.cameroncountypa.com/OFFICIAL%20RESULTS%20PRIMARY%20SUMMARY.pdf",
+     "title": "Cameron County Official Results, Primary Election May 17, 2022 (prior 'Republican Committee Person' contests, for comparison)",
+     "type": "results"
+    },
+    {
+     "url": "https://www.cameroncountypa.com/resident/elections/official_canvass_results.php",
+     "title": "Cameron County official canvass results page (no certified 2026 primary committee results posted as checked 2026-11-28)",
+     "type": "results"
+    }
+   ],
+   "file": "cameron.json"
+  },
+  "Carbon": {
+   "method": "election_results",
+   "election": "May 19, 2026 General Primary",
+   "as_of": "2026-06-02",
+   "checked_at": "2026-11-28",
+   "coverage": "full",
+   "precincts": 24,
+   "seats": 99,
+   "filled": 57,
+   "empty": 0,
+   "empty_no_filer": 0,
+   "unknown": 42,
+   "named": 57,
+   "mapped": 8,
+   "sources": [
+    {
+     "url": "https://www.carboncountypa.gov/Document%20Center/Service/Elections%20Voter%20Registration/2026%20General%20Primary%205-19-2026/ElectionSummaryReportRPT%20Final%20Official%20060226.pdf",
+     "title": "Carbon County 2026 General Primary, 61-page OFFICIAL RESULTS report, generated June 2, 2026; 24 Republican Committee Person municipal contests, each with printed Vote for allocation. Linked from the county Results Current page; direct curl returned HTTP 404 on November 28, 2026.",
+     "type": "results"
+    },
+    {
+     "url": "https://www.carboncountypa.gov/services/elections_voter_registration/results/past.php",
+     "title": "Carbon County official past election results directory; checked November 28, 2026, but the live directory did not list the 2026 primary report",
+     "type": "source_directory"
+    },
+    {
+     "url": "https://www.carboncountypa.gov/Document%20Center/Service/Elections%20Voter%20Registration/Results/Past/2022/Official%20May%2017,%202022%20General%20PrimaryRPT.pdf",
+     "title": "Carbon County Official Election Summary Report, May 17, 2022 General Primary: source of the municipal seat structure",
+     "type": "results"
+    },
+    {
+     "url": "https://carbongop.com/about/",
+     "title": "Carbon County Republican Committee member directory; undated and contains conflicting or stale entries, so it is not used for current seat status",
+     "type": "roster"
+    }
+   ],
+   "file": "carbon.json"
+  },
+  "Centre": {
+   "method": "seat_allocation",
+   "election": "Appointed by the county chair under party bylaws; no 2026 precinct committee ballot",
+   "as_of": "2026-06-04",
+   "checked_at": "2026-11-28",
+   "coverage": "full",
+   "precincts": 87,
+   "seats": 174,
+   "filled": 0,
+   "empty": 0,
+   "empty_no_filer": 0,
+   "unknown": 174,
+   "named": 0,
+   "mapped": 79,
+   "sources": [
+    {
+     "url": "https://centrecountypa.gov/DocumentCenter/View/43878/Election-Summary",
+     "title": "Centre County 2026 Gubernatorial Primary - Official Election Summary (87 of 87 election day precincts reporting)",
+     "type": "results"
+    },
+    {
+     "url": "https://www.centrecountypa.gov/DocumentCenter/View/43879/Precinct-Summary",
+     "title": "Centre County 2026 Gubernatorial Primary - Official Precinct Summary (Republican contests: county chair and vice-chair only; no precinct committee contests)",
+     "type": "results"
+    },
+    {
+     "url": "https://www.centrecountypa.gov/3699/2026-General-Primary-Unofficial-Results",
+     "title": "Centre County 2026 General Primary Results page",
+     "type": "results"
+    },
+    {
+     "url": "https://www.centrecountypa.gov/DocumentCenter/View/27257/Precinct-Summary",
+     "title": "Centre County 2024 General Primary - Official Precinct Summary (no Republican committee contests)",
+     "type": "results"
+    },
+    {
+     "url": "https://www.centrecountypa.gov/DocumentCenter/View/31108/election-summary",
+     "title": "Centre County 2025 Municipal Primary - Official Election Summary (no committee contests)",
+     "type": "results"
+    },
+    {
+     "url": "https://centre.gop/the-bylaws-of-the-ccrc/",
+     "title": "Centre County Republican Committee bylaws, Article III sections 1 and 3 (two members per precinct, appointed by chair)",
+     "type": "rules"
+    },
+    {
+     "url": "https://centre.gop/operational-procedures/",
+     "title": "Centre County Republican Committee operational procedures (chair appoints a precinct chair and vice-chair for each voting precinct; secretary maintains the membership list internally; reviewed 2026-11-28)",
+     "type": "party_rules"
+    }
+   ],
+   "file": "centre.json"
+  },
+  "Chester": {
+   "method": "election_results",
+   "election": "May 19, 2026 General Primary",
+   "as_of": "2026-06-03",
+   "checked_at": "2026-11-28",
+   "coverage": "full",
+   "precincts": 230,
+   "seats": 460,
+   "filled": 273,
+   "empty": 5,
+   "empty_no_filer": 0,
+   "unknown": 182,
+   "named": 273,
+   "mapped": 230,
+   "later_roster_seats": 11,
+   "next_election": {
+    "year": 2028,
+    "date": "2028-04-25",
+    "petitions_from": "2028-01-25",
+    "petitions_to": "2028-02-15",
+    "date_status": "projected_from_current_law",
+    "cycle_years": 2,
+    "cycle_confirmed": true,
+    "last_election_year": 2026
+   },
+   "sources": [
+    {
+     "url": "https://www.chesco.org/DocumentCenter/View/85012",
+     "title": "CHESTER 2026 PRIMARY OFFICIAL SUMMARY RESULTS",
+     "type": "results"
+    },
+    {
+     "url": "https://www.chesco.org/3979/Archived-Election-Results",
+     "title": "Chester County Archived Election Results",
+     "type": "results"
+    },
+    {
+     "url": "https://www.chesco.org/DocumentCenter/View/85012",
+     "title": "Official results export, used for holder names (results.pdf, generated 2026-06-03)",
+     "type": "results"
+    },
+    {
+     "url": "https://www.chescoarea1gop.com/",
+     "title": "Chester Area 1 GOP current committee people: Jim Subach and Steven Phillips, West Nantmeal",
+     "type": "roster"
+    },
+    {
+     "url": "https://www.ksqareagop.com/precinct-315",
+     "title": "Chester Area 17 GOP precinct 315 committee member listing; undated live page with November 2026 general-election content, checked 2026-11-28",
+     "type": "roster"
+    },
+    {
+     "url": "https://www.ksqareagop.com/precinct-320",
+     "title": "Chester Area 17 GOP precinct 320 committee member listing; undated live page with November 2026 general-election content, checked 2026-11-28",
+     "type": "roster"
+    },
+    {
+     "url": "https://www.ksqareagop.com/precinct-328",
+     "title": "Chester Area 17 GOP precinct 328 committee member listing; undated live page with November 2026 general-election content, checked 2026-11-28",
+     "type": "roster"
+    },
+    {
+     "url": "https://www.ksqareagop.com/precinct-329",
+     "title": "Chester Area 17 GOP precinct 329 committee member listing; undated live page with November 2026 general-election content, checked 2026-11-28",
+     "type": "roster"
+    },
+    {
+     "url": "https://www.ksqareagop.com/precinct-390",
+     "title": "Chester Area 17 GOP precinct 390 committee member listing; undated live page with November 2026 general-election content, checked 2026-11-28",
+     "type": "roster"
+    },
+    {
+     "url": "https://www.ksqareagop.com/precinct-391",
+     "title": "Chester Area 17 GOP precinct 391 committee member listing; undated live page with November 2026 general-election content, checked 2026-11-28",
+     "type": "roster"
+    },
+    {
+     "url": "https://www.republicanccc.com/committee-people",
+     "title": "Republican Committee of Chester County committee members page: states 456 committee positions and 230 precincts; conflicts with the 230 vote-for-two contests in official 2026 results",
+     "type": "source_directory"
+    },
+    {
+     "url": "https://www.chesco.org/DocumentCenter/View/82339/Beyond-the-Ballot-2026?bidId=",
+     "title": "Chester County Voter Services 2026 committee-member guide, page 5: quotes Republican bylaw requiring two qualified Republican electors elected in each election precinct",
+     "type": "rules"
+    }
+   ],
+   "file": "chester.json"
+  },
+  "Clarion": {
+   "method": "election_results",
+   "election": "April 23, 2024 General Primary",
+   "as_of": "2024-05-14",
+   "checked_at": "2026-11-28",
+   "coverage": "full",
+   "precincts": 40,
+   "seats": 80,
+   "filled": 21,
+   "empty": 5,
+   "empty_no_filer": 0,
+   "unknown": 54,
+   "named": 21,
+   "mapped": 37,
+   "sources": [
+    {
+     "url": "https://cms9files.revize.com/clarioncountypa/calendar_app/Document%20Center/Department/Election/Archived%20Election%20Results/2024%20Primary%20County%20Wide%20Election%20Results.pdf",
+     "title": "Clarion County Election Summary Report, Closed Primary, April 23, 2024 (5/14/2024)",
+     "type": "results"
+    },
+    {
+     "url": "https://cms9files.revize.com/clarioncountypa/calendar_app/Document%20Center/Department/Election/Archived%20Election%20Results/OFFICIAL%20ELECTION%20RESULTS%20COUNTYWIDE.pdf",
+     "title": "Clarion County Election Summary Report, Closed Primary, May 19, 2026 (no Republican county committee contests on the ballot)",
+     "type": "results"
+    },
+    {
+     "url": "https://www.co.clarion.pa.us/government/departments/elections__voter_registration/archived_election_results.php",
+     "title": "Clarion County archived election results page",
+     "type": "results"
+    }
+   ],
+   "file": "clarion.json"
+  },
+  "Clearfield": {
+   "method": "election_results",
+   "election": "April 23, 2024 General Primary",
+   "as_of": "2024-05-08",
+   "checked_at": "2026-11-28",
+   "coverage": "full",
+   "precincts": 70,
+   "seats": 140,
+   "filled": 14,
+   "empty": 10,
+   "empty_no_filer": 0,
+   "unknown": 116,
+   "named": 14,
+   "mapped": 59,
+   "sources": [
+    {
+     "url": "https://clearfieldcountypa.gov/DocumentCenter/View/129/Precinct-Report-PDF",
+     "title": "Clearfield County 2024 General Primary Precinct Summary Results Report, Official Results (05/08/2024)",
+     "type": "results"
+    },
+    {
+     "url": "https://clearfieldcountypa.gov/Archive.aspx?ADID=91",
+     "title": "Clearfield County results archive: 2024 General Primary",
+     "type": "results"
+    },
+    {
+     "url": "https://clearfieldcountypa.gov/DocumentCenter/View/1199/Precinct-Report---Official-Results_202606170905302437",
+     "title": "Clearfield County 2026 General Primary Precinct Report, Official Results (no Republican county committee contests on the ballot)",
+     "type": "results"
+    },
+    {
+     "url": "https://clearfieldcountygop.com/",
+     "title": "Clearfield County Republican Committee public site; no precinct-member roster published (reviewed 2026-11-28)",
+     "type": "source_directory"
+    }
+   ],
+   "file": "clearfield.json"
+  },
+  "Clinton": {
+   "method": "election_results",
+   "election": "May 19, 2026 General Primary",
+   "as_of": "2026-05-22",
+   "checked_at": "2026-11-28",
+   "coverage": "full",
+   "precincts": 33,
+   "seats": 66,
+   "filled": 11,
+   "empty": 13,
+   "empty_no_filer": 0,
+   "unknown": 42,
+   "named": 11,
+   "mapped": 33,
+   "sources": [
+    {
+     "url": "https://www.clintoncountypa.gov/home/showpublisheddocument/9291",
+     "title": "Clinton County official 2026 primary precinct report: Leidy Township",
+     "type": "results"
+    },
+    {
+     "url": "https://www.clintoncountypa.gov/home/showpublisheddocument/9293",
+     "title": "Clinton County official 2026 primary precinct report: Lock Haven First Ward",
+     "type": "results"
+    },
+    {
+     "url": "https://www.clintoncountypa.gov/home/showpublisheddocument/9295",
+     "title": "Clinton County official 2026 primary precinct report: Lock Haven Second Ward",
+     "type": "results"
+    },
+    {
+     "url": "https://www.clintoncountypa.gov/home/showpublisheddocument/9297",
+     "title": "Clinton County official 2026 primary precinct report: Lock Haven Third Ward",
+     "type": "results"
+    },
+    {
+     "url": "https://www.clintoncountypa.gov/home/showpublisheddocument/9299",
+     "title": "Clinton County official 2026 primary precinct report: Lock Haven Fourth Ward",
+     "type": "results"
+    },
+    {
+     "url": "https://www.clintoncountypa.gov/home/showpublisheddocument/9301",
+     "title": "Clinton County official 2026 primary precinct report: Lock Haven Fifth Ward",
+     "type": "results"
+    },
+    {
+     "url": "https://www.clintoncountypa.gov/home/showpublisheddocument/9303",
+     "title": "Clinton County official 2026 primary precinct report: Logan Township",
+     "type": "results"
+    },
+    {
+     "url": "https://www.clintoncountypa.gov/home/showpublisheddocument/9305",
+     "title": "Clinton County official 2026 primary precinct report: Loganton Borough",
+     "type": "results"
+    },
+    {
+     "url": "https://www.clintoncountypa.gov/home/showpublisheddocument/9307",
+     "title": "Clinton County official 2026 primary precinct report: Mill Hall Borough",
+     "type": "results"
+    },
+    {
+     "url": "https://www.clintoncountypa.gov/home/showpublisheddocument/9309",
+     "title": "Clinton County official 2026 primary precinct report: Noyes Township",
+     "type": "results"
+    },
+    {
+     "url": "https://www.clintoncountypa.gov/home/showpublisheddocument/9311",
+     "title": "Clinton County official 2026 primary precinct report: Pine Creek Township I",
+     "type": "results"
+    },
+    {
+     "url": "https://www.clintoncountypa.gov/home/showpublisheddocument/9313",
+     "title": "Clinton County official 2026 primary precinct report: Pine Creek Township Ii",
+     "type": "results"
+    },
+    {
+     "url": "https://www.clintoncountypa.gov/home/showpublisheddocument/9315",
+     "title": "Clinton County official 2026 primary precinct report: Porter Township",
+     "type": "results"
+    },
+    {
+     "url": "https://www.clintoncountypa.gov/home/showpublisheddocument/9317",
+     "title": "Clinton County official 2026 primary precinct report: Renovo Borough",
+     "type": "results"
+    },
+    {
+     "url": "https://www.clintoncountypa.gov/home/showpublisheddocument/9319",
+     "title": "Clinton County official 2026 primary precinct report: South Renovo Borough",
+     "type": "results"
+    },
+    {
+     "url": "https://www.clintoncountypa.gov/home/showpublisheddocument/9321",
+     "title": "Clinton County official 2026 primary precinct report: Wayne Township",
+     "type": "results"
+    },
+    {
+     "url": "https://www.clintoncountypa.gov/home/showpublisheddocument/9323",
+     "title": "Clinton County official 2026 primary precinct report: Woodward Township",
+     "type": "results"
+    },
+    {
+     "url": "https://www.clintoncountypa.gov/home/showpublisheddocument/9325",
+     "title": "Clinton County official 2026 primary precinct report: Allison Township",
+     "type": "results"
+    },
+    {
+     "url": "https://www.clintoncountypa.gov/home/showpublisheddocument/9327",
+     "title": "Clinton County official 2026 primary precinct report: Avis Borough",
+     "type": "results"
+    },
+    {
+     "url": "https://www.clintoncountypa.gov/home/showpublisheddocument/9329",
+     "title": "Clinton County official 2026 primary precinct report: Bald Eagle Township",
+     "type": "results"
+    },
+    {
+     "url": "https://www.clintoncountypa.gov/home/showpublisheddocument/9331",
+     "title": "Clinton County official 2026 primary precinct report: Beech Creek Borough",
+     "type": "results"
+    },
+    {
+     "url": "https://www.clintoncountypa.gov/home/showpublisheddocument/9333",
+     "title": "Clinton County official 2026 primary precinct report: Beech Creek Township",
+     "type": "results"
+    },
+    {
+     "url": "https://www.clintoncountypa.gov/home/showpublisheddocument/9335",
+     "title": "Clinton County official 2026 primary precinct report: Castanea Township",
+     "type": "results"
+    },
+    {
+     "url": "https://www.clintoncountypa.gov/home/showpublisheddocument/9337",
+     "title": "Clinton County official 2026 primary precinct report: Chapman Township",
+     "type": "results"
+    },
+    {
+     "url": "https://www.clintoncountypa.gov/home/showpublisheddocument/9339",
+     "title": "Clinton County official 2026 primary precinct report: Colebrook Township",
+     "type": "results"
+    },
+    {
+     "url": "https://www.clintoncountypa.gov/home/showpublisheddocument/9341",
+     "title": "Clinton County official 2026 primary precinct report: Crawford Township",
+     "type": "results"
+    },
+    {
+     "url": "https://www.clintoncountypa.gov/home/showpublisheddocument/9343",
+     "title": "Clinton County official 2026 primary precinct report: Dunnstable Township",
+     "type": "results"
+    },
+    {
+     "url": "https://www.clintoncountypa.gov/home/showpublisheddocument/9345",
+     "title": "Clinton County official 2026 primary precinct report: Flemington Borough",
+     "type": "results"
+    },
+    {
+     "url": "https://www.clintoncountypa.gov/home/showpublisheddocument/9347",
+     "title": "Clinton County official 2026 primary precinct report: Gallagher Township",
+     "type": "results"
+    },
+    {
+     "url": "https://www.clintoncountypa.gov/home/showpublisheddocument/9349",
+     "title": "Clinton County official 2026 primary precinct report: Greene Township",
+     "type": "results"
+    },
+    {
+     "url": "https://www.clintoncountypa.gov/home/showpublisheddocument/9351",
+     "title": "Clinton County official 2026 primary precinct report: Grugan Township",
+     "type": "results"
+    },
+    {
+     "url": "https://www.clintoncountypa.gov/home/showpublisheddocument/9353",
+     "title": "Clinton County official 2026 primary precinct report: West Keating Township",
+     "type": "results"
+    },
+    {
+     "url": "https://www.clintoncountypa.gov/home/showpublisheddocument/9355",
+     "title": "Clinton County official 2026 primary precinct report: Lamar Township",
+     "type": "results"
+    }
+   ],
+   "file": "clinton.json"
+  },
+  "Columbia": {
+   "method": "election_results",
+   "election": "May 19, 2026 General Primary",
+   "as_of": "2026-06-04",
+   "checked_at": "2026-11-28",
+   "coverage": "full",
+   "precincts": 42,
+   "seats": 84,
+   "filled": 26,
+   "empty": 9,
+   "empty_no_filer": 0,
+   "unknown": 49,
+   "named": 26,
+   "mapped": 31,
+   "sources": [
+    {
+     "url": "https://columbiapa.org/voter/2026/2026GeneralPrimaryCertifiedResults.pdf",
+     "title": "Columbia County 2026 General Primary Election Certified Results (Election Summary Report)",
+     "type": "results"
+    },
+    {
+     "url": "https://columbiapa.org/voter/index.php",
+     "title": "Columbia County Voter Registrations/Elections",
+     "type": "results"
+    }
+   ],
+   "file": "columbia.json"
+  },
+  "Crawford": {
+   "method": "election_results",
+   "election": "May 19, 2026 General Primary",
+   "as_of": "2026-08-14",
+   "checked_at": "2026-11-28",
+   "coverage": "full",
+   "precincts": 61,
+   "seats": 122,
+   "filled": 15,
+   "empty": 2,
+   "empty_no_filer": 0,
+   "unknown": 105,
+   "named": 15,
+   "mapped": 61,
+   "next_election": {
+    "year": 2030,
+    "date": "2030-05-21",
+    "petitions_from": "2030-02-19",
+    "petitions_to": "2030-03-12",
+    "date_status": "projected_from_current_law",
+    "cycle_years": 4,
+    "cycle_confirmed": true,
+    "last_election_year": 2026
+   },
+   "sources": [
+    {
+     "url": "https://results.enr.clarityelections.com/PA/Crawford/126362/web.345435/#/summary",
+     "title": "Crawford County Complete 2026 Official Online Primary Results (Clarity; precinct detail XML, timestamp 8/14/2026)",
+     "type": "results"
+    },
+    {
+     "url": "https://crawfordcountypa.net/government/election-result-archives/",
+     "title": "Crawford County election result archives (links the 2026 official primary results)",
+     "type": "results"
+    },
+    {
+     "url": "https://crawfordcountypa.net/wp-content/uploads/2026/04/2026-Primary-UMOVA-Notice.pdf",
+     "title": "Crawford County 2026 Primary notice: Republican County Committee, four-year term, not more than two committee people per precinct without distinction of gender",
+     "type": "rules"
+    },
+    {
+     "url": "https://results.enr.clarityelections.com/PA/Crawford/126362/378478/reports/summary.zip",
+     "title": "Summary CSV export of the official results, used for holder names (summary.zip, generated 2026-08-14)",
+     "type": "results"
+    },
+    {
+     "url": "https://crawfordcountypa.net/wp-content/uploads/2026/02/final-signing-Republican-Local-Races.pdf",
+     "title": "Crawford County General Certificate of Result, 2026 Republican primary local races; names three write-in committee winners and records zero votes in Conneautville Borough",
+     "type": "results"
+    }
+   ],
+   "file": "crawford.json"
+  },
+  "Cumberland": {
+   "method": "election_results",
+   "election": "May 19, 2026 General Primary",
+   "as_of": "2026-06-16",
+   "checked_at": "2026-11-28",
+   "coverage": "full",
+   "precincts": 118,
+   "seats": 236,
+   "filled": 123,
+   "empty": 94,
+   "empty_no_filer": 0,
+   "unknown": 19,
+   "named": 123,
+   "mapped": 105,
+   "next_election": {
+    "year": 2030,
+    "date": "2030-05-21",
+    "petitions_from": "2030-02-19",
+    "petitions_to": "2030-03-12",
+    "date_status": "projected_from_current_law",
+    "cycle_years": 4,
+    "cycle_confirmed": true,
+    "last_election_year": 2026
+   },
+   "sources": [
+    {
+     "url": "https://records.ccpa.net/Weblink_Public/ElectronicFile.aspx?docid=1897331&dbid=7&repo=County-of-Cumberland-8",
+     "title": "Cumberland County 2026 General Primary, Summary Results - Republican (with write-ins), Election Results Archive",
+     "type": "results"
+    },
+    {
+     "url": "https://records.ccpa.net/Weblink_Public/ElectronicFile.aspx?docid=1897329&dbid=7&repo=County-of-Cumberland-8",
+     "title": "Cumberland County 2026 General Primary, Precinct Report - Republican",
+     "type": "results"
+    },
+    {
+     "url": "https://www.cumberlandcountypa.gov/3135/Election-Results",
+     "title": "Cumberland County Election Results page (links to the Election Results Archive)",
+     "type": "results"
+    },
+    {
+     "url": "https://records.ccpa.net/Weblink_Public/ElectronicFile.aspx?docid=1897331&dbid=7&repo=County-of-Cumberland-8",
+     "title": "Official results export, used for holder names (results.pdf)",
+     "type": "results"
+    },
+    {
+     "url": "https://gopccpa.org/about/",
+     "title": "Cumberland County Republican Committee About page: undated Open Committee Positions list and 118 precincts/up to 236 seats; the open list conflicts with some June 2026 official results, so it is not used for seat status",
+     "type": "source_directory"
+    },
+    {
+     "url": "https://gopccpa.org/wp-content/uploads/2026/02/2.9.26_CCRC_Newsletter_sized.pdf",
+     "title": "Cumberland County Republican Committee newsletter, February 9, 2026: committee people elected for four years at May 19, 2026 primary",
+     "type": "rules"
+    },
+    {
+     "url": "https://www.cumberlandcountypa.gov/DocumentCenter/View/52876/Nomination-Petition-Instructions?bidId=",
+     "title": "Cumberland County 2026 nomination-petition instructions: ten signatures for committee offices",
+     "type": "rules"
+    },
+    {
+     "url": "https://gopccpa.org/wp-content/uploads/2024/09/2022-02-08_ccrc_bylaws.pdf",
+     "title": "Cumberland GOP bylaws Rule 1 §3: write-in members need the petition-signature number of votes",
+     "type": "rules"
+    }
+   ],
+   "file": "cumberland.json"
+  },
+  "Dauphin": {
+   "method": "election_results",
+   "election": "May 19, 2026 General Primary",
+   "as_of": "2026-05-29",
+   "checked_at": "2026-11-28",
+   "coverage": "full",
+   "precincts": 158,
+   "seats": 316,
+   "filled": 114,
+   "empty": 21,
+   "empty_no_filer": 0,
+   "unknown": 181,
+   "named": 114,
+   "mapped": 158,
+   "next_election": {
+    "year": 2030,
+    "date": "2030-05-21",
+    "petitions_from": "2030-02-19",
+    "petitions_to": "2030-03-12",
+    "date_status": "projected_from_current_law",
+    "cycle_years": 4,
+    "cycle_confirmed": true,
+    "last_election_year": 2026
+   },
+   "sources": [
+    {
+     "url": "https://elections.dauphincounty.gov/?key=41",
+     "title": "Dauphin County Elections, 2026 Primary Election Results (marked OFFICIAL RESULTS, last update 5/29/2026); Local Party Committee races by municipality, e.g. ?key=41&race=HARRISBURG",
+     "type": "results"
+    },
+    {
+     "url": "https://dauphingop.org/wp-content/uploads/2025/03/DCRC_bylaws.pdf",
+     "title": "Dauphin County Republican Committee bylaws, Article II(A)-(B): one committeeman and one committeewoman per election district, elected at gubernatorial primaries for four-year terms; Article II(D) permits later vacancy appointments",
+     "type": "rules"
+    },
+    {
+     "url": "https://www.dauphincounty.gov/docs/default-source/registration-elections/may-19-2026-party-officers-to-elect.pdf",
+     "title": "Dauphin County 2026 Party Offices to Elect at Primary, district-level Republican committeeman and committeewoman, Vote For 1 each, term 4 years",
+     "type": "rules"
+    },
+    {
+     "url": "https://www.dauphincounty.gov/docs/default-source/registration-elections/tiebreakernotice.pdf",
+     "title": "Dauphin County Board of Elections June 5, 2026 casting-of-lots notice for tied primary candidates; the notice does not identify races or winners",
+     "type": "notice"
+    },
+    {
+     "url": "https://elections.dauphincounty.gov/?key=41&race=DAUPHIN",
+     "title": "Dauphin County 2026 official Republican local committee results, DAUPHIN race filter; named ballot winners",
+     "type": "results"
+    },
+    {
+     "url": "https://elections.dauphincounty.gov/?key=41&race=HUMMELSTOWN",
+     "title": "Dauphin County 2026 official Republican local committee results, HUMMELSTOWN race filter; named ballot winners",
+     "type": "results"
+    },
+    {
+     "url": "https://elections.dauphincounty.gov/Precinct?key=41",
+     "title": "Dauphin County official 2026 primary precinct result list, with named Republican committee ballot candidates and vote totals",
+     "type": "results"
+    }
+   ],
+   "file": "dauphin.json"
+  },
+  "Delaware": {
+   "method": "election_results",
+   "election": "April 23, 2024 General Primary",
+   "as_of": "2024-05-20",
+   "checked_at": "2026-11-28",
+   "coverage": "partial",
+   "coverage_note": "The 2024 Republican committee election covered 428 precincts and 856 seats. Delaware County reduced its election precincts to 383 effective before the May 19, 2026 primary. No public Republican committee rule or current countywide roster found reconciles the surviving 2024 committee positions to the consolidated precincts. This historical inventory is excluded from the statewide complete-inventory total until current allocations are verified.",
+   "precincts": 428,
+   "seats": 856,
+   "filled": 370,
+   "empty": 91,
+   "empty_no_filer": 0,
+   "unknown": 395,
+   "named": 366,
+   "mapped": 421,
+   "later_roster_seats": 14,
+   "next_election": {
+    "year": 2028,
+    "date": "2028-04-25",
+    "petitions_from": "2028-01-25",
+    "petitions_to": "2028-02-15",
+    "date_status": "projected_from_current_law",
+    "cycle_years": 4,
+    "cycle_confirmed": true,
+    "last_election_year": 2024
+   },
+   "sources": [
+    {
+     "url": "https://results.enr.clarityelections.com/PA/Delaware/120839/web.317647/#/summary",
+     "title": "Delaware County Official Results: 2024 Primary Election (Clarity, data version 338133)",
+     "type": "results"
+    },
+    {
+     "url": "https://www.delcopa.gov/delco-votes/election-results-archive",
+     "title": "Delaware County Election Results Archive",
+     "type": "results"
+    },
+    {
+     "url": "https://delcopa.gov/sites/default/files/2026-02/2026-Precinct-Consolidation-Overview-and-Maps-2-19-2026.pdf",
+     "title": "Delaware County Board of Elections 2026 precinct consolidation overview (428 precincts through 2025; 383 effective before May 19, 2026 primary)",
+     "type": "district_allocation"
+    },
+    {
+     "url": "https://www.delcopa.gov/sites/default/files/media/REP_MORTON_BOR_MAY-2026.pdf",
+     "title": "Republican preview ballot, Morton Borough, May 19, 2026 (no county committee contest)",
+     "type": "candidate_listing"
+    },
+    {
+     "url": "https://delcopa.gov/sites/default/files/2026-05/Write-in-Cumulative-Results-Updated_5-27-2026.pdf",
+     "title": "2026 Primary write-in cumulative results (only Democratic county committee and Republican state committee contests appear)",
+     "type": "results"
+    },
+    {
+     "url": "https://results.enr.clarityelections.com/PA/Delaware/120839/338133/reports/summary.zip",
+     "title": "Summary CSV export of the official results, used for holder names (summary.zip, generated 2024-05-20)",
+     "type": "results"
+    },
+    {
+     "url": "https://www.delcopa.gov/sites/default/files/2025-07/Write-in%20Cumulative%20Results%20with%20Aliases-5-1-2024%2004-55-31%20PM.pdf",
+     "title": "May 1, 2024 write-in resolution report with candidate names; marked unofficial and insufficient to establish certified winners or current occupancy (reviewed 2026-11-28)",
+     "type": "results"
+    },
+    {
+     "url": "https://www.concordrepublicans.com/our-team",
+     "title": "Republicans for Concord, Members by Precinct (undated roster; checked November 28, 2026)",
+     "type": "roster"
+    },
+    {
+     "url": "https://www.betheltownshiprepublicanparty.com/committee-people",
+     "title": "Bethel Township Republican Party committee people by precinct (undated live roster; checked November 28, 2026)",
+     "type": "roster"
+    },
+    {
+     "url": "https://www.ridleygop.com/committeepeople",
+     "title": "Ridley Township Republican Organization, Committee People by Ward and Precinct (undated live roster; checked November 28, 2026)",
+     "type": "roster"
+    }
+   ],
+   "file": "delaware.json"
+  },
+  "Elk": {
+   "method": "none_found",
+   "election": "Republican county committee selection method unverified",
+   "as_of": "2026-11-28",
+   "checked_at": "2026-11-28",
+   "coverage": "partial",
+   "precincts": 29,
+   "seats": 0,
+   "filled": 0,
+   "empty": 0,
+   "empty_no_filer": 0,
+   "unknown": 0,
+   "named": 0,
+   "mapped": 21,
+   "sources": [
+    {
+     "url": "https://countyofelkpa.gov/wp-content/uploads/2026_PPrecinct.pdf",
+     "title": "Elk County General Primary 2026 precinct results (Official): Republican ballot lists Elk County Republican Chairperson and State Committee, no county committee members",
+     "type": "results"
+    },
+    {
+     "url": "https://countyofelkpa.gov/wp-content/uploads/2026_PMedia.pdf",
+     "title": "Elk County General Primary 2026 official media report, page 30: Sally Geyer won the one countywide Republican Chairperson contest with 2,303 votes; no Republican precinct committee contests appear",
+     "type": "results"
+    },
+    {
+     "url": "https://countyofelkpa.gov/wp-content/uploads/elk2024Pprecinct.pdf",
+     "title": "Elk County 2024 primary precinct results: no Republican county committee member contests",
+     "type": "results"
+    },
+    {
+     "url": "https://countyofelkpa.gov/wp-content/uploads/2025_PPrecinct.pdf",
+     "title": "Elk County official May 20, 2025 municipal primary precinct report: no Republican county committee member contests",
+     "type": "results"
+    },
+    {
+     "url": "https://countyofelkpa.gov/wp-content/uploads/elk2022pprecinct.pdf",
+     "title": "Elk County 2022 primary precinct results: no Republican county committee member contests",
+     "type": "results"
+    },
+    {
+     "url": "https://countyofelkpa.gov/elk-county-offices/elections-voter-registration/election-results/",
+     "title": "Elk County election results page",
+     "type": "results"
+    },
+    {
+     "url": "https://www.legis.state.pa.us/WU01/LI/LI/US/HTM/1937/0/0320..HTM",
+     "title": "Pennsylvania Election Code Section 807: county party rules govern committee election or appointment and certified rules must be filed with county board of elections",
+     "type": "rules"
+    }
+   ],
+   "file": "elk.json"
+  },
+  "Erie": {
+   "method": "election_results",
+   "election": "May 19, 2026 General Primary",
+   "as_of": "2026-06-08",
+   "checked_at": "2026-11-28",
+   "coverage": "full",
+   "precincts": 149,
+   "seats": 298,
+   "filled": 49,
+   "empty": 21,
+   "empty_no_filer": 0,
+   "unknown": 228,
+   "named": 49,
+   "mapped": 144,
+   "later_roster_seats": 2,
+   "sources": [
+    {
+     "url": "https://www.eriecountycouncilpa.gov/uploads/modules/resources/031365_2026_general_primary_official_results.pdf",
+     "title": "Erie County May 19, 2026 General Primary Official Election Results (summary by contest)",
+     "type": "results"
+    },
+    {
+     "url": "https://www.eriecountycouncilpa.gov/uploads/modules/resources/842773_2026_general_primary_official_candidate_listing.pdf",
+     "title": "Erie County Official Candidate Listing - 2026 General Primary",
+     "type": "candidate_listing"
+    },
+    {
+     "url": "https://www.eriecountycouncilpa.gov/uploads/modules/resources/031365_2026_general_primary_official_results.pdf",
+     "title": "Official results export, used for holder names (results.pdf)",
+     "type": "results"
+    },
+    {
+     "url": "https://eriepa.gop/leadership/",
+     "title": "Erie County GOP current leadership page; officers and regional chairs, not a precinct committee roster",
+     "type": "source_directory"
+    },
+    {
+     "url": "https://www.eriecountycouncilpa.gov/uploads/modules/resources/618899_erie_republican_committee_members_2026_pri..pdf",
+     "title": "Erie County 2026 Republican Committee Members, elected in the 2026 General Primary; updated June 8, 2026",
+     "type": "roster"
+    }
+   ],
+   "file": "erie.json"
+  },
+  "Fayette": {
+   "method": "election_results",
+   "election": "May 19, 2026 General Primary; four-year county committee term",
+   "as_of": "2026-06-08",
+   "checked_at": "2026-11-28",
+   "coverage": "full",
+   "precincts": 66,
+   "seats": 198,
+   "filled": 45,
+   "empty": 4,
+   "empty_no_filer": 0,
+   "unknown": 149,
+   "named": 45,
+   "mapped": 55,
+   "next_election": {
+    "year": 2030,
+    "date": "2030-05-21",
+    "petitions_from": "2030-02-19",
+    "petitions_to": "2030-03-12",
+    "date_status": "projected_from_current_law",
+    "cycle_years": 4,
+    "cycle_confirmed": true,
+    "last_election_year": 2026
+   },
+   "sources": [
+    {
+     "url": "https://results.enr.clarityelections.com/PA/Fayette/126353/web.345435/#/summary?category=C_2",
+     "title": "Fayette County 2026 General Primary official results, certified June 8, 2026; 66 Republican committee contests labeled Vote For 3",
+     "type": "results"
+    },
+    {
+     "url": "https://www.fayettecountypa.org/235/Election-Results",
+     "title": "Fayette County Election Results (2026 primary results posted only on Clarity/Scytl)",
+     "type": "results"
+    },
+    {
+     "url": "https://www.fayettecountypa.org/612/Election-Bureau",
+     "title": "Fayette County Election Bureau (links 'May 19 Primary Official Results' at results.enr.clarityelections.com/PA/Fayette/126353)",
+     "type": "results"
+    },
+    {
+     "url": "https://www.fayettecountypa.org/DocumentCenter/View/9115",
+     "title": "Official Results of May 18, 2021 Municipal Primary (checked: no committee contests)",
+     "type": "results"
+    },
+    {
+     "url": "https://www.fayettecountypa.org/DocumentCenter/View/6591",
+     "title": "Primary 2023 Final Certified County and Local Results (checked: no committee contests)",
+     "type": "results"
+    },
+    {
+     "url": "https://img1.wsimg.com/blobby/go/86907e03-7862-4e3f-8260-e06fdbe92a5a/downloads/138926bf-54da-4082-923e-a2d29a804ea5/FCRCbylaws2024-10-15.pdf?ver=1740688229400",
+     "title": "Fayette County Republican Committee bylaws, filed October 15, 2024, Article II section 2.3(a): each precinct elects up to two members every gubernatorial primary",
+     "type": "rules"
+    },
+    {
+     "url": "https://www.fayettecountypa.org/DocumentCenter/View/10894/UMOVA-NOTICE-2026?bidId=",
+     "title": "Fayette County official 2026 General Primary notice lists Republican County Committeeperson, vote for not more than three in each precinct",
+     "type": "rules"
+    },
+    {
+     "url": "https://fayettepagop.com/wp-content/uploads/2026/06/FCRC-by-laws-2026-03.pdf",
+     "title": "Fayette County Republican Committee current bylaws, Article II §2.3: up to three members elected per precinct every gubernatorial primary",
+     "type": "rules"
+    },
+    {
+     "url": "https://www.fayettecountypa.org/832/NOVEMBER-3-2026-Sample-Ballots-Precinct-",
+     "title": "Fayette County Election Bureau November 2026 sample-ballot precinct list: 66 distinct current precincts",
+     "type": "source_directory"
+    },
+    {
+     "url": "https://results.enr.clarityelections.com/PA/Fayette/126353/374669/reports/summary.zip",
+     "title": "Fayette County certified May 19, 2026 primary Summary CSV: 66 Republican committee precinct contests, each Vote For 3",
+     "type": "results"
+    },
+    {
+     "url": "https://www.fayettecountypa.org/230/Election-Bureau",
+     "title": "Fayette County Election Bureau 2026 precinct-consolidation list, including unchanged-boundary renumberings; checked November 28, 2026",
+     "type": "election_districts"
+    }
+   ],
+   "file": "fayette.json"
+  },
+  "Forest": {
+   "method": "seat_allocation",
+   "election": "May 19, 2026 General Primary; Republican committee member contest",
+   "as_of": "2026-05-19",
+   "checked_at": "2026-11-28",
+   "coverage": "full",
+   "precincts": 9,
+   "seats": 18,
+   "filled": 0,
+   "empty": 0,
+   "empty_no_filer": 0,
+   "unknown": 18,
+   "named": 0,
+   "mapped": 9,
+   "sources": [
+    {
+     "url": "https://www.co.forest.pa.us/departments/election_results.php",
+     "title": "Forest County election results page (no 2026 primary results file found)",
+     "type": "results"
+    },
+    {
+     "url": "https://www.co.forest.pa.us/All%20Results.pdf",
+     "title": "Forest County Summary Results Report, Primary Election 2022 (scanned, marked UNOFFICIAL): 'Republican Committee Member <precinct>', vote for 2, in all 9 precincts",
+     "type": "results"
+    },
+    {
+     "url": "https://www.co.forest.pa.us/All%20Precincts.pdf",
+     "title": "Forest County Primary Election 2024 results (scanned, unofficial): no Republican committee member contests",
+     "type": "results"
+    },
+    {
+     "url": "https://www.co.forest.pa.us/Sample%20Ballots%202026%20Primary.pdf?t=202605011432000",
+     "title": "Forest County Board of Elections official May 19, 2026 Republican primary sample ballots: one male and one female committee member, vote for not more than two in each of nine precincts",
+     "type": "rules"
+    },
+    {
+     "url": "https://www.co.forest.pa.us/departments/specimen_ballots.php",
+     "title": "Forest County Election Office specimen-ballot directory linking the 2026 primary PDF",
+     "type": "source_directory"
+    }
+   ],
+   "file": "forest.json"
+  },
+  "Franklin": {
+   "method": "roster",
+   "election": "May 19, 2026 General Primary",
+   "as_of": "2026-11-28",
+   "checked_at": "2026-11-28",
+   "coverage": "full",
+   "precincts": 73,
+   "seats": 146,
+   "filled": 55,
+   "empty": 91,
+   "empty_no_filer": 0,
+   "unknown": 0,
+   "named": 55,
+   "mapped": 71,
+   "sources": [
+    {
+     "url": "https://www.livevoterturnout.com/ENR/franklinpaenr/14/en/Index_14.html",
+     "title": "Franklin County 2026 May Primary results (county's results vendor page; website updated 6/4/2026)",
+     "type": "results"
+    },
+    {
+     "url": "https://www.franklincountypa.gov/wp-content/uploads/2026/02/UMOVA-Notice-General-Primary-2026.pdf",
+     "title": "Franklin County UMOVA Notice, General Primary 2026 (Committeeperson, vote for not more than two, all precincts)",
+     "type": "rules"
+    },
+    {
+     "url": "https://www.franklincountypa.gov/departments/elections-voter-registration/",
+     "title": "Franklin County Elections & Voter Registration page (links the results vendor; the county's fixed-name Precinct Results and Write-In Report PDFs now hold the November 2026 general)",
+     "type": "results"
+    },
+    {
+     "url": "https://www.franklincountyrepublicans.org/about-fcrc",
+     "title": "Franklin County Republican Committee live Committeepersons directory, 11 pages and 146 cards; undated page checked November 28, 2026 (reviewed extract SHA-256 pinned in importer)",
+     "type": "roster"
+    }
+   ],
+   "file": "franklin.json"
+  },
+  "Fulton": {
+   "method": "seat_allocation",
+   "election": "Appointment permitted; committee election cycle not stated by the party",
+   "as_of": "2026-11-28",
+   "checked_at": "2026-11-28",
+   "coverage": "full",
+   "precincts": 13,
+   "seats": 39,
+   "filled": 0,
+   "empty": 0,
+   "empty_no_filer": 0,
+   "unknown": 39,
+   "named": 0,
+   "mapped": 13,
+   "sources": [
+    {
+     "url": "https://www.co.fulton.pa.us/elections.php",
+     "title": "Fulton County Elections & Voter Registration page and certified 2026 results archive",
+     "type": "results"
+    },
+    {
+     "url": "https://www.co.fulton.pa.us/files/elections/results/2026a%20Certified%20Results.pdf",
+     "title": "Fulton County 2026 General Primary certified cumulative report, generated June 8; Democratic committee contests appear but no Republican municipal committee contest",
+     "type": "results"
+    },
+    {
+     "url": "https://fultonpagop.com/",
+     "title": "Fulton County Republican Committee, Municipalities (three committee members per municipality; appointments invited)",
+     "type": "rules"
+    }
+   ],
+   "file": "fulton.json"
+  },
+  "Greene": {
+   "method": "election_results",
+   "election": "May 19, 2026 General Primary",
+   "as_of": "2026-11-24",
+   "checked_at": "2026-11-28",
+   "coverage": "full",
+   "precincts": 42,
+   "seats": 84,
+   "filled": 25,
+   "empty": 0,
+   "empty_no_filer": 41,
+   "unknown": 18,
+   "named": 25,
+   "mapped": 41,
+   "sources": [
+    {
+     "url": "https://greenecountypa.gov/Elections/Default.aspx?PageLayout=SUMMARY&Election=30067",
+     "title": "Greene County election results, 2026 Primary Election summary (county-hosted results site)",
+     "type": "results"
+    },
+    {
+     "url": "https://greenecountypa.gov/resources/58491",
+     "title": "Unofficial 2026 Primary Election Candidate Listing (May 19th, 2026), Member of the Republican County Committee, vote for one male and one female per precinct",
+     "type": "candidate_listing"
+    },
+    {
+     "url": "https://greenecountypa.gov/Elections/Default.aspx?PageLayout=PRECINCTS&Election=30067",
+     "title": "Greene County 2026 Primary precinct list (42 precincts)",
+     "type": "results"
+    }
+   ],
+   "file": "greene.json"
+  },
+  "Huntingdon": {
+   "method": "election_results",
+   "election": "May 19, 2026 General Primary",
+   "as_of": "2026-05-22",
+   "checked_at": "2026-11-28",
+   "coverage": "full",
+   "precincts": 58,
+   "seats": 116,
+   "filled": 0,
+   "empty": 0,
+   "empty_no_filer": 0,
+   "unknown": 116,
+   "named": 0,
+   "mapped": 53,
+   "sources": [
+    {
+     "url": "https://www.huntingdoncountypa.gov/getmedia/d4f9a9cb-a099-4ce3-ae35-811271050617/Final-Precinct-Summary.pdf",
+     "title": "Huntingdon County May 19, 2026 Primary, Final Precinct Summary (report header reads UNOFFICIAL RESULTS, generated 05/22/2026)",
+     "type": "results"
+    },
+    {
+     "url": "https://www.huntingdoncountypa.gov/departments/elections",
+     "title": "Huntingdon County Elections page (its '2026 FINAL Precinct Summary' link is the November general election, not the primary)",
+     "type": "results"
+    },
+    {
+     "url": "https://www.huntingdoncountypa.gov/getmedia/d4f9a9cb-a099-4ce3-ae35-811271050617/Final-Precinct-Summary.pdf",
+     "title": "County PDF used for holder names (report header says UNOFFICIAL RESULTS)",
+     "type": "results"
+    }
+   ],
+   "file": "huntingdon.json"
+  },
+  "Indiana": {
+   "method": "election_results",
+   "election": "May 19, 2026 General Primary",
+   "as_of": "2026-06-03",
+   "checked_at": "2026-11-28",
+   "coverage": "full",
+   "precincts": 69,
+   "seats": 138,
+   "filled": 58,
+   "empty": 10,
+   "empty_no_filer": 0,
+   "unknown": 70,
+   "named": 58,
+   "mapped": 63,
+   "later_roster_seats": 12,
+   "next_election": {
+    "year": 2030,
+    "date": "2030-05-21",
+    "petitions_from": "2030-02-19",
+    "petitions_to": "2030-03-12",
+    "date_status": "projected_from_current_law",
+    "cycle_years": 4,
+    "cycle_confirmed": true,
+    "last_election_year": 2026
+   },
+   "sources": [
+    {
+     "url": "https://www.indianacountypa.gov/wp-content/uploads/May-19-2026-Summary-Report-Second-Signing.pdf",
+     "title": "2026 General Primary Election Summary Results Report, Official Results, second signing (Indiana County, Electionware, generated 06/03/2026)",
+     "type": "results"
+    },
+    {
+     "url": "https://www.indianacountypa.gov/wp-content/uploads/Republican-Candidates-May-19-2026.pdf",
+     "title": "Republican Candidates, May 19, 2026 Primary (lists County Committee, 4-year term, 2 per precinct)",
+     "type": "candidate_listing"
+    },
+    {
+     "url": "https://www.indianacountypa.gov/wp-content/uploads/May-19-2026-Summary-Report-Second-Signing.pdf",
+     "title": "Official results export, used for holder names (results.pdf, generated 2026-06-03)",
+     "type": "results"
+    },
+    {
+     "url": "https://www.indcopagop.com/leadership",
+     "title": "Indiana County Republican Committee public precinct member roster (undated roster on 2026 leadership page; checked 2026-11-28)",
+     "type": "roster"
+    }
+   ],
+   "file": "indiana.json"
+  },
+  "Jefferson": {
+   "method": "election_results",
+   "election": "April 23, 2024 General Primary",
+   "as_of": "2024-05-01",
+   "checked_at": "2026-11-24",
+   "coverage": "full",
+   "precincts": 37,
+   "seats": 74,
+   "filled": 17,
+   "empty": 2,
+   "empty_no_filer": 0,
+   "unknown": 55,
+   "named": 17,
+   "mapped": 37,
+   "sources": [
+    {
+     "url": "https://www.jeffersoncountypa.gov/wp-content/uploads/2024/05/ElectionSummaryReportRPTOfficial.pdf",
+     "title": "Jefferson County Election Summary Report, Closed Primary, April 23, 2024, Official Results (5/1/2024)",
+     "type": "results"
+    },
+    {
+     "url": "https://www.jeffersoncountypa.gov/wp-content/uploads/2026/05/ElectionSummaryReportRPTADJ-Final.pdf",
+     "title": "Jefferson County Election Summary Report, May 19, 2026 primary (no Republican county committee contests on the ballot)",
+     "type": "results"
+    },
+    {
+     "url": "https://www.jeffersoncountypa.gov/wp-content/uploads/2024/05/ElectionSummaryReportRPTOfficial.pdf",
+     "title": "Official results export, used for holder names (results.pdf)",
+     "type": "results"
+    }
+   ],
+   "file": "jefferson.json"
+  },
+  "Juniata": {
+   "method": "election_results",
+   "election": "May 19, 2026 General Primary",
+   "as_of": "2026-06-05",
+   "checked_at": "2026-11-24",
+   "coverage": "full",
+   "precincts": 18,
+   "seats": 45,
+   "filled": 13,
+   "empty": 0,
+   "empty_no_filer": 0,
+   "unknown": 32,
+   "named": 13,
+   "mapped": 18,
+   "sources": [
+    {
+     "url": "https://www.juniatacountypa.gov/DocumentCenter/View/417/2026-Primary-Precinct-Report-PDF",
+     "title": "Juniata County 2026 Primary Precinct Report (OFFICIAL RESULTS, created 2026-06-05)",
+     "type": "results"
+    },
+    {
+     "url": "https://www.juniatacountypa.gov/238/Latest-Election-Results",
+     "title": "Juniata County Latest Election Results page",
+     "type": "results"
+    },
+    {
+     "url": "https://www.juniatacountypa.gov/DocumentCenter/View/417/2026-Primary-Precinct-Report-PDF",
+     "title": "Official results export, used for holder names (results.pdf)",
+     "type": "results"
+    }
+   ],
+   "file": "juniata.json"
+  },
+  "Lackawanna": {
+   "method": "election_results",
+   "election": "May 19, 2026 General Primary",
+   "as_of": "2026-06-08",
+   "checked_at": "2026-11-28",
+   "coverage": "full",
+   "precincts": 163,
+   "seats": 326,
+   "filled": 193,
+   "empty": 33,
+   "empty_no_filer": 0,
+   "unknown": 100,
+   "named": 193,
+   "mapped": 151,
+   "sources": [
+    {
+     "url": "https://www.lackawannacounty.org/Document_center/Department/Elections/P26.SUM.Certified.pdf",
+     "title": "Lackawanna County Summary Results Report, General Primary May 19, 2026, CERTIFIED RESULTS (report dated 06/08/2026)",
+     "type": "results"
+    },
+    {
+     "url": "https://www.lackawannacounty.org/government/departments/elections/certified_election_results.php",
+     "title": "Lackawanna County Elections: Certified Election Results",
+     "type": "results"
+    },
+    {
+     "url": "https://www.lackawannacounty.org/Document_center/Department/Elections/P26.SUM.Certified.pdf",
+     "title": "Official results export, used for holder names (results.pdf)",
+     "type": "results"
+    },
+    {
+     "url": "https://www.lackawannacounty.org/Document_center/Department/Elections/WI.6.8.2026.pdf",
+     "title": "Lackawanna County certified 2026 Primary Write-in Names Report, June 8, 2026; 128 positive-vote Republican district committee rows explicitly marked WINNER",
+     "type": "results"
+    }
+   ],
+   "file": "lackawanna.json"
+  },
+  "Lancaster": {
+   "method": "election_results",
+   "election": "May 19, 2026 General Primary",
+   "as_of": "2026-06-02",
+   "checked_at": "2026-11-28",
+   "coverage": "full",
+   "precincts": 240,
+   "seats": 480,
+   "filled": 318,
+   "empty": 128,
+   "empty_no_filer": 0,
+   "unknown": 34,
+   "named": 318,
+   "mapped": 239,
+   "later_roster_seats": 3,
+   "next_election": {
+    "year": 2028,
+    "date": "2028-04-25",
+    "petitions_from": "2028-01-25",
+    "petitions_to": "2028-02-15",
+    "date_status": "projected_from_current_law",
+    "cycle_years": 2,
+    "cycle_confirmed": true,
+    "last_election_year": 2026
+   },
+   "sources": [
+    {
+     "url": "https://electionresults.lancastercountypa.gov/cdn/results/01000000-0c90-bed5-2b89-08dc580b8c0e/Detailed%20Results_2b17c9e4-4bdc-46c9-8fac-fd472d371665.PDF",
+     "title": "Lancaster County 2026 Primary Election, Detailed Results Report (Precinct/District Results), official",
+     "type": "results"
+    },
+    {
+     "url": "https://electionresults.lancastercountypa.gov/results/public/lancaster-county-pa/elections/2026GeneralPrimary",
+     "title": "Lancaster County election results portal, 2026 Primary Election (marked official)",
+     "type": "results"
+    },
+    {
+     "url": "https://www.lancastercountypa.gov/DocumentCenter/View/20672",
+     "title": "Candidate Listing, May 2026 General Primary (Republican Committeeman/Committeewoman, 2-year term, vote for 1 each)",
+     "type": "candidate_listing"
+    },
+    {
+     "url": "https://electionresults.lancastercountypa.gov/cdn/results/01000000-0c90-bed5-2b89-08dc580b8c0e/Detailed%20Results_2b17c9e4-4bdc-46c9-8fac-fd472d371665.PDF",
+     "title": "Official results export, used for holder names (results.pdf, generated 2026-06-02)",
+     "type": "results"
+    },
+    {
+     "url": "https://www.warwick-republicans.com/about",
+     "title": "Warwick Area Republican Committee public member roster (undated; checked 2026-11-28)",
+     "type": "roster"
+    },
+    {
+     "url": "https://www.co.lancaster.pa.us/DocumentCenter/View/19895/2026-Nomination-Petition-Instructions-and-documents",
+     "title": "Lancaster County 2026 nomination petition packet: Republican Party Seat requires ten valid signatures",
+     "type": "rules"
+    },
+    {
+     "url": "https://lancasterrepublicans.com/wp-content/uploads/2016/10/RCLC-Rules-as-Adopted-2-14-17.pdf",
+     "title": "Republican Committee of Lancaster County 2017 bylaws, Article I §1(B): write-in member vote minimum equals petition signature minimum",
+     "type": "rules"
+    },
+    {
+     "url": "https://lancasterrepublicans.com/about/rclc-bylaws/",
+     "title": "Republican Committee of Lancaster County current posted bylaws (amended 2026), Article I §1(B)-(C): write-in vote minimum and two-year committee member term; checked 2026-11-28",
+     "type": "rules"
+    }
+   ],
+   "file": "lancaster.json"
+  },
+  "Lawrence": {
+   "method": "roster",
+   "election": "May 20, 2025 Municipal Primary (committee term 2025-2029)",
+   "as_of": "2026-11-19",
+   "checked_at": "2026-11-28",
+   "coverage": "full",
+   "precincts": 75,
+   "seats": 150,
+   "filled": 102,
+   "empty": 46,
+   "empty_no_filer": 0,
+   "unknown": 2,
+   "named": 102,
+   "mapped": 74,
+   "later_roster_seats": 6,
+   "sources": [
+    {
+     "url": "https://www.lawrencecountypa.gov/getmedia/f37ec8d4-fe7c-4145-a6df-64b489157db8/POLLING-SITES-2026-UPDATED.pdf",
+     "title": "Lawrence County 2026 election district and polling-site list: New Castle Sixth Ward has one First District; checked November 28, 2026",
+     "type": "election_districts"
+    },
+    {
+     "url": "https://lawrencecountypa.gov/getmedia/22a187c1-6e6d-4ea9-88a4-d7db094171e9/REPUBLICAN-COUNTY-COMMITTEE-2026-updated-NOV-19-2026.pdf",
+     "title": "Republican County Committee, elected May 20, 2025, revised November 19, 2026 (Lawrence County Voter Registration & Elections)",
+     "type": "roster"
+    },
+    {
+     "url": "https://lawrencecountypa.gov/departments/voter-elections/elected-officials",
+     "title": "Lawrence County Elected Officials page (links the current roster)",
+     "type": "roster"
+    },
+    {
+     "url": "https://lawrencecountypa.gov/getmedia/22a187c1-6e6d-4ea9-88a4-d7db094171e9/REPUBLICAN-COUNTY-COMMITTEE-2026-updated-NOV-19-2026.pdf",
+     "title": "Official results export, used for holder names (results.pdf)",
+     "type": "results"
+    }
+   ],
+   "file": "lawrence.json"
+  },
+  "Lebanon": {
+   "method": "election_results",
+   "election": "April 23, 2024 Presidential Primary",
+   "as_of": "2026-11-28",
+   "checked_at": "2026-11-28",
+   "coverage": "full",
+   "precincts": 60,
+   "seats": 180,
+   "filled": 170,
+   "empty": 6,
+   "empty_no_filer": 0,
+   "unknown": 4,
+   "named": 168,
+   "mapped": 60,
+   "next_election": {
+    "year": 2028,
+    "date": "2028-04-25",
+    "petitions_from": "2028-01-25",
+    "petitions_to": "2028-02-15",
+    "date_status": "projected_from_current_law",
+    "cycle_years": 4,
+    "cycle_confirmed": true,
+    "last_election_year": 2024
+   },
+   "sources": [
+    {
+     "url": "https://www.lebanoncountypa.gov/getmedia/e9cee5d6-e6e1-4548-87fe-3d4c532e06ac/Official-Primary-Precicint-Summary-Report-v-5.pdf",
+     "title": "Lebanon County 2024 Presidential Primary, Precinct Summary Results Report (Official Results, generated 05/02/2024)",
+     "type": "results"
+    },
+    {
+     "url": "https://www.lebanoncountypa.gov/getmedia/45bfdd50-c238-42f7-a25f-dd413f5786eb/2024-Lebanon-Primary-Tie-Breaker-Results.xlsx",
+     "title": "Lebanon County 2024 Primary Tie Breaker Results (drawing of lots)",
+     "type": "results"
+    },
+    {
+     "url": "https://www.lebanoncountypa.gov/getmedia/84cb982f-c59b-4257-a300-2198a95628f2/Precinct_Summary_Report_4.pdf",
+     "title": "Lebanon County 2026 Primary Precinct Summary Report (no Republican county committee contest; only Democratic county committee was elected in 2026)",
+     "type": "results"
+    },
+    {
+     "url": "https://www.lebanoncountypa.gov/getmedia/e9cee5d6-e6e1-4548-87fe-3d4c532e06ac/Official-Primary-Precicint-Summary-Report-v-5.pdf",
+     "title": "Official results export, used for holder names (results.pdf)",
+     "type": "results"
+    },
+    {
+     "url": "https://www.lebanoncountygop.org/lcrc-members-by-laws/",
+     "title": "Lebanon County Republican Committee public member roster, undated page checked November 28, 2026",
+     "type": "roster"
+    },
+    {
+     "url": "https://www.lebanoncountygop.org/wp-content/uploads/2021/10/2015LCRC-By-Laws.pdf",
+     "title": "Lebanon County Republican Committee bylaws amended October 28, 2015, Article I sections 1–3: three members per district, four-year election cycle beginning 2020, and appointment to fill vacancies; posted on county party site and checked November 28, 2026",
+     "type": "party_rules"
+    }
+   ],
+   "file": "lebanon.json"
+  },
+  "Lehigh": {
+   "method": "election_results",
+   "election": "May 19, 2026 General Primary",
+   "as_of": "2026-06-08",
+   "checked_at": "2026-11-28",
+   "coverage": "full",
+   "precincts": 158,
+   "seats": 316,
+   "filled": 81,
+   "empty": 0,
+   "empty_no_filer": 0,
+   "unknown": 235,
+   "named": 81,
+   "mapped": 158,
+   "next_election": {
+    "year": 2028,
+    "date": "2028-04-25",
+    "petitions_from": "2028-01-25",
+    "petitions_to": "2028-02-15",
+    "date_status": "projected_from_current_law",
+    "cycle_years": 2,
+    "cycle_confirmed": true,
+    "last_election_year": 2026
+   },
+   "sources": [
+    {
+     "url": "https://www.livevoterturnout.com/ENR/lehighpaenr/12/en/Index_12.html",
+     "title": "County of Lehigh Election Night Results, 2026 Primary, labeled 'Official Election Results' (website updated 6/8/2026); lists only contests with filed candidates",
+     "type": "results"
+    },
+    {
+     "url": "https://www.lehighcounty.org/Portals/0/PDF/Voter/Election%20Results/ResultsSummary060126a.pdf",
+     "title": "Lehigh County Summary Results Report by precinct, General Primary May 19, 2026 (labeled UNOFFICIAL, generated 06/02/2026), used for contests without filed candidates and write-in totals",
+     "type": "results"
+    },
+    {
+     "url": "https://www.lehighcounty.org/Departments/Voter-Registration/Election-Results",
+     "title": "Lehigh County Voter Registration: Election Results index",
+     "type": "results"
+    },
+    {
+     "url": "https://www.lehighcounty.org/Portals/0/PDF/Voter/Election%20Results/ResultsSummary060126a.pdf",
+     "title": "County PDF used for holder names (report header says UNOFFICIAL RESULTS)",
+     "type": "results"
+    },
+    {
+     "url": "https://lehighgop.com/become-a-committee-member/",
+     "title": "Lehigh County Republican Committee: two members elected per precinct in midterm primaries",
+     "type": "party_rules"
+    },
+    {
+     "url": "https://www.lehighcounty.org/Portals/0/PDF/Voter/ElectionBoard/FinalCertificationMeeting_June2026.pdf",
+     "title": "Lehigh County Election Board June 8, 2026 final certification meeting agenda; lists a casting of lots for Republican County Committee Lower Macungie 3, but no winner",
+     "type": "notice"
+    }
+   ],
+   "file": "lehigh.json"
+  },
+  "Luzerne": {
+   "method": "election_results",
+   "election": "April 23, 2024 General Primary",
+   "as_of": "2025-04-09",
+   "checked_at": "2026-11-28",
+   "coverage": "full",
+   "precincts": 186,
+   "seats": 372,
+   "filled": 186,
+   "empty": 0,
+   "empty_no_filer": 0,
+   "unknown": 186,
+   "named": 186,
+   "mapped": 179,
+   "sources": [
+    {
+     "url": "https://www.luzernecounty.org/DocumentCenter/View/43924/2024-Primary-Election-Results",
+     "title": "Luzerne County Election Summary Report, Closed Primary April 23, 2024 (report dated 4/9/2025), listed as 'General Primary Election Results 2024' in the county's results archive",
+     "type": "results"
+    },
+    {
+     "url": "https://www.luzernecounty.org/404/Election-Results-Archive",
+     "title": "Luzerne County Election Results Archive",
+     "type": "results"
+    },
+    {
+     "url": "https://results.enr.clarityelections.com/PA/Luzerne/126281/",
+     "title": "Luzerne County 2026 Primary Election results (Clarity, detail XML timestamp 5/26/2026): contains Democratic county committee contests and no Republican county committee contests",
+     "type": "results"
+    },
+    {
+     "url": "https://www.luzernecounty.org/DocumentCenter/View/43924/2024-Primary-Election-Results",
+     "title": "Official results export, used for holder names (results.pdf)",
+     "type": "results"
+    }
+   ],
+   "file": "luzerne.json"
+  },
+  "Lycoming": {
+   "method": "roster",
+   "election": "May 19, 2026 General Primary",
+   "as_of": "2026-11-24",
+   "checked_at": "2026-11-28",
+   "coverage": "full",
+   "precincts": 80,
+   "seats": 160,
+   "filled": 109,
+   "empty": 51,
+   "empty_no_filer": 0,
+   "unknown": 0,
+   "named": 109,
+   "mapped": 78,
+   "sources": [
+    {
+     "url": "https://www.lycomingcountypa.gov/Documents/Government/Departments/Voter%20Services/PreviousResults/2026GPOfficial.pdf",
+     "title": "Lycoming County May 19, 2026 General Primary - Official Results",
+     "type": "results"
+    },
+    {
+     "url": "https://www.lycomingcountypa.gov/government/departments/voter_services/previouselectionresults.php",
+     "title": "Lycoming County Voter Services - Previous Election Results",
+     "type": "results"
+    },
+    {
+     "url": "https://www.lycomingcountypa.gov/Documents/Government/Departments/Voter%20Services/PreviousResults/2026GPOfficial.pdf",
+     "title": "Official results export, used for holder names (results.pdf)",
+     "type": "results"
+    },
+    {
+     "url": "https://www.lycomingcountypa.gov/Documents/Government/Departments/Voter%20Services/RepublicanCommittee.pdf",
+     "title": "Lycoming County Office of Voter Services, Republican Committee roster, 2026-2030 term, printed 2026-11-24",
+     "type": "roster"
+    }
+   ],
+   "file": "lycoming.json"
+  },
+  "McKean": {
+   "method": "seat_allocation",
+   "election": "May 19, 2026 General Primary",
+   "as_of": "2026-05-19",
+   "checked_at": "2026-11-27",
+   "coverage": "full",
+   "precincts": 42,
+   "seats": 84,
+   "filled": 0,
+   "empty": 0,
+   "empty_no_filer": 0,
+   "unknown": 84,
+   "named": 0,
+   "mapped": 42,
+   "sources": [
+    {
+     "url": "https://www.pa.gov/content/dam/copapwp-pagov/en/vote/elections/pados_enrsupplementalboard_2026primary.pdf",
+     "title": "Pennsylvania Department of State 2026 primary supplemental report: McKean 42 of 42 election districts reporting",
+     "type": "results"
+    },
+    {
+     "url": "https://www.pa.gov/content/dam/copapwp-pagov/en/dos/resources/voting-and-elections/reports/2026-postprimary-election-reports/mckean-2-percent-statistical-sample.pdf",
+     "title": "Pennsylvania Department of State McKean 2026 postprimary statistical sample: Bradford Township 3rd District separately lists male and female Republican county committee candidates; sample is not a full certified results roster",
+     "type": "results"
+    },
+    {
+     "url": "https://www.mckeancountypa.gov/departments/voter_registration___elections/index.php",
+     "title": "McKean County Voter Registration & Elections page (no published primary results files found)",
+     "type": "results"
+    },
+    {
+     "url": "https://gismaps.mckeancountypa.org/portal/apps/webappviewer/index.html?id=13a73720a3874314bbd58c753094b7bc",
+     "title": "McKean County Unofficial Election Results Viewer (GIS map; did not respond to automated access)",
+     "type": "results"
+    },
+    {
+     "url": "https://cms6.revize.com/revize/mckeancountypa/2026%20UMOVA%20NOTICE%20OF%20GENERAL%20PRIMARY1.pdf",
+     "title": "McKean County Board of Elections 2026 General Primary official notice: Republican county committee member, one male and one female, vote for two per precinct",
+     "type": "rules"
+    }
+   ],
+   "file": "mckean.json"
+  },
+  "Mercer": {
+   "method": "election_results",
+   "election": "May 19, 2026 General Primary",
+   "as_of": "2026-06-05",
+   "checked_at": "2026-11-24",
+   "coverage": "full",
+   "precincts": 90,
+   "seats": 180,
+   "filled": 62,
+   "empty": 26,
+   "empty_no_filer": 0,
+   "unknown": 92,
+   "named": 62,
+   "mapped": 90,
+   "sources": [
+    {
+     "url": "https://www.mercercountypa.gov/election/Election.Results/2026/PRIMARY/PRECINCT.pdf",
+     "title": "Mercer County 2026 Primary Election Precinct Summary (marked OFFICIAL RESULTS, generated 06/05/2026)",
+     "type": "results"
+    },
+    {
+     "url": "https://www.mercercountypa.gov/election/Election.Results/2026/PRIMARY/PRECINCT.pdf",
+     "title": "Official results export, used for holder names (results.pdf)",
+     "type": "results"
+    }
+   ],
+   "file": "mercer.json"
+  },
+  "Mifflin": {
+   "method": "election_results",
+   "election": "May 19, 2026 General Primary",
+   "as_of": "2026-06-04",
+   "checked_at": "2026-11-28",
+   "coverage": "full",
+   "precincts": 26,
+   "seats": 109,
+   "filled": 36,
+   "empty": 3,
+   "empty_no_filer": 0,
+   "unknown": 70,
+   "named": 36,
+   "mapped": 26,
+   "sources": [
+    {
+     "url": "https://www.mifflincountypa.gov/getmedia/1c448b72-97ad-43ff-8e51-973cc96ef3bf/2026-Primary-Election-Official-Results",
+     "title": "Mifflin County 2026 Primary Election Official Results (Summary Results Report, OFFICIAL RESULTS, 06/04/2026)",
+     "type": "results"
+    },
+    {
+     "url": "https://mifflincountypa.gov/getmedia/ff97709d-d0c7-4f12-8c7e-c7bac9a2eb9a/2024-Primary-Official-Election-Results",
+     "title": "Mifflin County 2024 Primary Official Election Results (earlier Republican committee contest, for context only)",
+     "type": "results"
+    }
+   ],
+   "file": "mifflin.json"
+  },
+  "Monroe": {
+   "method": "roster",
+   "election": "May 19, 2026 General Primary",
+   "as_of": "2026-11-28",
+   "checked_at": "2026-11-28",
+   "coverage": "full",
+   "precincts": 55,
+   "seats": 114,
+   "filled": 91,
+   "empty": 0,
+   "empty_no_filer": 0,
+   "unknown": 23,
+   "named": 91,
+   "mapped": 49,
+   "sources": [
+    {
+     "url": "https://agencies2.monroecountypa.gov/ElectionResults/Committee?party=Republican&id=9",
+     "title": "Monroe County PA Election Results: 2026 General Primary, Republican County Committee (page states 'Results are OFFICIAL')",
+     "type": "results"
+    },
+    {
+     "url": "https://agencies2.monroecountypa.gov/ElectionResults/Primary?id=9",
+     "title": "Monroe County PA Election Results: 2026 General Primary overview",
+     "type": "results"
+    },
+    {
+     "url": "https://agencies2.monroecountypa.gov/ElectionResults/Committee?party=Republican&id=9",
+     "title": "Official results export, used for holder names (committee.html)",
+     "type": "results"
+    },
+    {
+     "url": "https://www.monroecountygop.com/members",
+     "title": "Monroe County Republican Committee, current precinct member roster (term expires May 2030; page undated)",
+     "type": "roster"
+    }
+   ],
+   "file": "monroe.json"
+  },
+  "Montgomery": {
+   "method": "election_results",
+   "election": "May 19, 2026 General Primary",
+   "as_of": "2026-06-08",
+   "checked_at": "2026-11-28",
+   "coverage": "full",
+   "precincts": 428,
+   "seats": 856,
+   "filled": 329,
+   "empty": 455,
+   "empty_no_filer": 0,
+   "unknown": 72,
+   "named": 329,
+   "mapped": 426,
+   "sources": [
+    {
+     "url": "https://webapp07.montcopa.org/election/2026UnofficialPrimaryElectionSummaryReport.pdf",
+     "title": "Montgomery County Election Summary Report, Closed Primary May 19, 2026 (pages marked OFFICIAL RESULTS, 6/8/2026), with appended Notice Concerning Offices Eligible for Write-in Adjudication",
+     "type": "results"
+    },
+    {
+     "url": "https://webapp07.montcopa.org/election/2026UnofficialPrimaryElectionSummaryReport.pdf",
+     "title": "Official results export, used for holder names (results.pdf)",
+     "type": "results"
+    },
+    {
+     "url": "https://atrogop.org/committee-members/",
+     "title": "Abington Township Rockledge Borough Republican Organization committee-member page; undated roll call conflicts with multiple county-certified 2026 precinct results, so not used for current seat status",
+     "type": "source_directory"
+    }
+   ],
+   "file": "montgomery.json"
+  },
+  "Montour": {
+   "method": "election_results",
+   "election": "May 19, 2026 General Primary",
+   "as_of": "2026-05-27",
+   "checked_at": "2026-11-24",
+   "coverage": "full",
+   "precincts": 14,
+   "seats": 28,
+   "filled": 4,
+   "empty": 5,
+   "empty_no_filer": 0,
+   "unknown": 19,
+   "named": 4,
+   "mapped": 13,
+   "sources": [
+    {
+     "url": "https://montourcounty.gov/getmedia/95249aa6-64cd-4f46-b216-4e94692e4604/19-May-2026-Official-Election-Summary.pdf",
+     "title": "Montour County May 19, 2026 General Primary - Official Election Summary",
+     "type": "results"
+    },
+    {
+     "url": "https://montourcounty.gov/getmedia/95249aa6-64cd-4f46-b216-4e94692e4604/19-May-2026-Official-Election-Summary.pdf",
+     "title": "Official results export, used for holder names (results.pdf, generated 2026-05-27)",
+     "type": "results"
+    }
+   ],
+   "file": "montour.json"
+  },
+  "Northampton": {
+   "method": "election_results",
+   "election": "May 19, 2026 General Primary",
+   "as_of": "2026-06-09",
+   "checked_at": "2026-11-28",
+   "coverage": "full",
+   "precincts": 155,
+   "seats": 310,
+   "filled": 108,
+   "empty": 22,
+   "empty_no_filer": 0,
+   "unknown": 180,
+   "named": 108,
+   "mapped": 112,
+   "sources": [
+    {
+     "url": "https://www.norcopa.gov/corecode/uploads/document6/uploaded_pdfs/corecode/PE26%20Precinct%20Level%20Summary%20Results_2715.pdf",
+     "title": "Northampton County Summary Results Report by precinct, General Primary Election May 19, 2026, OFFICIAL RESULTS (generated 06/09/2026)",
+     "type": "results"
+    },
+    {
+     "url": "https://www.norcopa.gov/election-result",
+     "title": "Northampton County Election Results page",
+     "type": "results"
+    },
+    {
+     "url": "https://www.norcopa.gov/corecode/uploads/document6/uploaded_pdfs/corecode/PE26%20Precinct%20Level%20Summary%20Results_2715.pdf",
+     "title": "Official results export, used for holder names (results.pdf)",
+     "type": "results"
+    },
+    {
+     "url": "https://northamptoncountygop.com/about/",
+     "title": "Northampton County Republican Committee describes two committee people per precinct and their party governance role; no current precinct roster (reviewed 2026-11-28)",
+     "type": "party_rules"
+    },
+    {
+     "url": "https://www.norcopa.gov/index.php?prrid=272&section=press-releases",
+     "title": "Northampton County Elections Office June 15, 2026 press release: board certified May 19 primary results on June 8, 2026; checked November 28, 2026",
+     "type": "results"
+    }
+   ],
+   "file": "northampton.json"
+  },
+  "Northumberland": {
+   "method": "election_results",
+   "election": "May 19, 2026 General Primary",
+   "as_of": "2026-06-02",
+   "checked_at": "2026-11-28",
+   "coverage": "full",
+   "precincts": 74,
+   "seats": 148,
+   "filled": 33,
+   "empty": 20,
+   "empty_no_filer": 0,
+   "unknown": 95,
+   "named": 33,
+   "mapped": 58,
+   "sources": [
+    {
+     "url": "https://northumberlandcountypa.gov/htdocs/wp-content/uploads/documents/elections/polling_places20260225.pdf",
+     "title": "Northumberland County 2026 polling locations identify Locust Gap as Mount Carmel Township's Locust Gap district; checked November 28, 2026",
+     "type": "election_districts"
+    },
+    {
+     "url": "https://www.northumberlandcountypa.gov/htdocs/wp-content/uploads/documents/elections/2026_0519_official/overall.pdf",
+     "title": "Northumberland County May 19, 2026 General Primary - Summary Results Report (Official Reports)",
+     "type": "results"
+    },
+    {
+     "url": "https://northumberlandcountypa.gov/prior-results/",
+     "title": "Northumberland County Board of Elections - Prior Results",
+     "type": "results"
+    },
+    {
+     "url": "https://www.northumberlandcountypa.gov/htdocs/wp-content/uploads/documents/elections/2026_0519_official/overall.pdf",
+     "title": "Official results export, used for holder names (results.pdf, generated 2026-06-02)",
+     "type": "results"
+    }
+   ],
+   "file": "northumberland.json"
+  },
+  "Perry": {
+   "method": "election_results",
+   "election": "April 23, 2024 General Primary",
+   "as_of": "2024-05-02",
+   "checked_at": "2026-11-28",
+   "coverage": "full",
+   "precincts": 31,
+   "seats": 120,
+   "filled": 42,
+   "empty": 5,
+   "empty_no_filer": 0,
+   "unknown": 73,
+   "named": 42,
+   "mapped": 28,
+   "sources": [
+    {
+     "url": "https://perryco.org/wp-content/uploads/2025/04/Statement-of-Votes-Cast-by-Precincts-for-PA_Perry_2024P_Official-198.pdf",
+     "title": "Perry County Statement of Votes Cast by Precinct, PA_Perry_2024P Official (April 23, 2024 primary; report dated 2024-05-02)",
+     "type": "results"
+    },
+    {
+     "url": "https://perryco.org/departments/elections-voter-registration/historical-election-results/",
+     "title": "Perry County Historical Election Results page",
+     "type": "results"
+    },
+    {
+     "url": "https://perryco.org/wp-content/uploads/2025/04/Statement-of-Votes-Cast-by-Precincts-for-PA_Perry_2024P_Official-198.pdf",
+     "title": "Official results export, used for holder names (results.pdf)",
+     "type": "results"
+    },
+    {
+     "url": "https://perryco.org/wp-content/uploads/2026/04/5-19-2026-proclamation-PRIMARY-ELECTION-FOR-AD.pdf",
+     "title": "Perry County official May 19, 2026 primary proclamation: Democratic county committee on ballot; Republican ballot lists only state committee",
+     "type": "rules"
+    }
+   ],
+   "file": "perry.json"
+  },
+  "Philadelphia": {
+   "method": "election_results",
+   "election": "May 19, 2026 General Primary",
+   "as_of": "2026-06-02",
+   "checked_at": "2026-11-28",
+   "coverage": "full",
+   "precincts": 1703,
+   "seats": 3406,
+   "filled": 304,
+   "empty": 3101,
+   "empty_no_filer": 0,
+   "unknown": 1,
+   "named": 304,
+   "mapped": 1703,
+   "sources": [
+    {
+     "url": "https://vote.phila.gov/media/2026_PRI_COMMITTEEPEOPLE_WINNERS_REPUBLICAN.xlsx",
+     "title": "2026 Primary Republican Committeeperson Winners (Philadelphia City Commissioners)",
+     "type": "results"
+    },
+    {
+     "url": "https://vote.phila.gov/media/2026_Primary_Committeepeople_Results.xlsx",
+     "title": "2026 Primary Member of the Ward Executive Committee Results, by division",
+     "type": "results"
+    },
+    {
+     "url": "https://vote.phila.gov/media/2026_PRI_COMMITTEEPEOPLE_TIES_FOR_2ND_PLACE.pdf",
+     "title": "2026 Primary Committeeperson Ties for 2nd Place (unofficial)",
+     "type": "results"
+    },
+    {
+     "url": "https://vote.phila.gov/news/2026/06/02/2026-primary-committeepeople-write-in-results-reports/",
+     "title": "2026 Primary Committeepeople & Write-In Results Reports (news post linking the files)",
+     "type": "results"
+    },
+    {
+     "url": "https://vote.phila.gov/media/2026_PRI_COMMITTEEPEOPLE_WINNERS_REPUBLICAN.xlsx",
+     "title": "Official results export, used for holder names (winners.xlsx)",
+     "type": "results"
+    },
+    {
+     "url": "https://vote.phila.gov/media/2026_REPUBLICAN_COMMITTEEPEOPLE.xlsx",
+     "title": "Philadelphia City Commissioners Republican committeepeople workbook, HTTP last-modified June 24, 2026; 304 listed members, checked November 28, 2026",
+     "type": "roster"
+    }
+   ],
+   "file": "philadelphia.json"
+  },
+  "Pike": {
+   "method": "election_results",
+   "election": "May 19, 2026 General Primary",
+   "as_of": "2026-06-01",
+   "checked_at": "2026-11-28",
+   "coverage": "full",
+   "precincts": 13,
+   "seats": 70,
+   "filled": 63,
+   "empty": 0,
+   "empty_no_filer": 0,
+   "unknown": 7,
+   "named": 63,
+   "mapped": 9,
+   "at_large_units": 1,
+   "at_large_seats": 5,
+   "sources": [
+    {
+     "url": "https://www.pikepa.org/Document%20Center/Government/Election%20Office/2026/MAY%2019%202026%20OFFICIAL%20RESULTS.pdf",
+     "title": "Pike County Election Summary Report, May 19, 2026 Official Results (report dated 6/1/2026)",
+     "type": "results"
+    },
+    {
+     "url": "https://www.pikepa.org/government/elections_office/past_election_results.php",
+     "title": "Pike County Elections Office: Past Election Results",
+     "type": "results"
+    }
+   ],
+   "file": "pike.json"
+  },
+  "Potter": {
+   "method": "election_results",
+   "election": "May 19, 2026 General Primary; Republican committeeman and committeewoman contests",
+   "as_of": "2026-06-03",
+   "checked_at": "2026-11-28",
+   "coverage": "full",
+   "precincts": 32,
+   "seats": 64,
+   "filled": 5,
+   "empty": 3,
+   "empty_no_filer": 0,
+   "unknown": 56,
+   "named": 5,
+   "mapped": 32,
+   "sources": [
+    {
+     "url": "https://www.pa.gov/content/dam/copapwp-pagov/en/dos/resources/voting-and-elections/reports/2026-postprimary-election-reports/potter-2-percent-statistical-sample.pdf",
+     "title": "Pennsylvania Department of State Potter 2026 postprimary statistical sample: Republican committeeman and committeewoman ballot rows; sample is not a countywide certified winner roster",
+     "type": "results"
+    },
+    {
+     "url": "https://pottercountypa.gov/Documents/Departments/Voter%20Registration%20and%20Elections/2026/Summary_Potter_Official_Results.pdf?t=202606041042480",
+     "title": "Potter County official May 19, 2026 primary summary, generated June 3; all 64 Republican committee contests reviewed from indexed PDF text",
+     "type": "results"
+    },
+    {
+     "url": "https://pottercountypa.gov/Documents/Departments/Voter%20Registration%20and%20Elections/2024%20Primary%20Election%20-%20Summary.pdf",
+     "title": "Potter County Summary Results Report, Primary Election April 23, 2024, Official Results (Election Summary 05/09/2024)",
+     "type": "results"
+    },
+    {
+     "url": "https://pottercountypa.gov/departments/voter_registration_and_elections.php",
+     "title": "Potter County Voter Registration and Elections page (results links)",
+     "type": "results"
+    }
+   ],
+   "file": "potter.json"
+  },
+  "Schuylkill": {
+   "method": "election_results",
+   "election": "May 19, 2026 General Primary",
+   "as_of": "2026-06-08",
+   "checked_at": "2026-11-28",
+   "coverage": "full",
+   "precincts": 125,
+   "seats": 125,
+   "filled": 37,
+   "empty": 5,
+   "empty_no_filer": 0,
+   "unknown": 83,
+   "named": 37,
+   "mapped": 100,
+   "sources": [
+    {
+     "url": "https://www.schuylkillcountypa.gov/departments/election_bureau/election_results.php",
+     "title": "Schuylkill County Election Bureau: Election Results",
+     "type": "results"
+    },
+    {
+     "url": "https://www.schuylkillcountypa.gov/Document_Center/Departments/Election%20Bureau/2026/Primary/Election%20Results/2026%20Primary%20Official%20Final%20Results.pdf",
+     "title": "Schuylkill County Election Bureau 2026 Primary Official Final Results, election summary, generated June 8, 2026",
+     "type": "results"
+    }
+   ],
+   "file": "schuylkill.json"
+  },
+  "Snyder": {
+   "method": "roster",
+   "election": "April 23, 2024 General Primary (term 2024-2027)",
+   "as_of": "2024-05-21",
+   "checked_at": "2026-11-28",
+   "coverage": "full",
+   "precincts": 25,
+   "seats": 50,
+   "filled": 36,
+   "empty": 14,
+   "empty_no_filer": 0,
+   "unknown": 0,
+   "named": 36,
+   "mapped": 25,
+   "later_roster_seats": 36,
+   "sources": [
+    {
+     "url": "https://www.snydercounty.org/wp-content/uploads/2024/08/Republican-Committee.Snyder.County.8.16.2024.pdf",
+     "title": "Snyder County Republican Committee Membership Directory 2024-2027 (updated 5/21/2024), posted by Snyder County Elections",
+     "type": "roster"
+    },
+    {
+     "url": "https://www.snydercounty.org/wp-content/uploads/2024/05/Official-Election-Summary-5.8.2024.pdf",
+     "title": "Snyder County 2024 General Primary Official Election Summary (25 REP MEMBER OF THE REPUBLICAN COUNTY COMMITTEE contests, Vote For 2)",
+     "type": "results"
+    },
+    {
+     "url": "https://www.snydercounty.org/wp-content/uploads/2026/05/Snyder-County-Election-Summary-5.21.2026.pdf",
+     "title": "Snyder County 2026 General Primary Election Summary (county committee contests are Democratic only)",
+     "type": "results"
+    },
+    {
+     "url": "https://www.snydercounty.org/departments/elections/",
+     "title": "Snyder County Elections page",
+     "type": "roster"
+    }
+   ],
+   "file": "snyder.json"
+  },
+  "Somerset": {
+   "method": "candidate_listing",
+   "election": "May 19, 2026 General Primary",
+   "as_of": "2026-05-05",
+   "checked_at": "2026-11-28",
+   "coverage": "full",
+   "precincts": 67,
+   "seats": 134,
+   "filled": 0,
+   "empty": 0,
+   "empty_no_filer": 128,
+   "unknown": 6,
+   "named": 0,
+   "mapped": 63,
+   "sources": [
+    {
+     "url": "http://www.co.somerset.pa.us/pages/voters/electionresults.asp",
+     "title": "Somerset County Election Results page (only November 3, 2026 general election files posted)",
+     "type": "results"
+    },
+    {
+     "url": "http://www.co.somerset.pa.us/files/voter_files/ElectionResultsUpload/Precient%20by%20Precient%20Report.pdf",
+     "title": "Somerset County 2026 General Election official precinct report (source of precinct names)",
+     "type": "results"
+    },
+    {
+     "url": "https://www.co.somerset.pa.us/files/voter_files/Notices/S2026UMOVA.pdf",
+     "title": "Somerset County 2026 General Primary official military and overseas ballot notice: two county committee members per election precinct",
+     "type": "rules"
+    },
+    {
+     "url": "https://www.co.somerset.pa.us/files/voter_files/Notices/Candidates.pdf",
+     "title": "Somerset County Board of Elections May 5, 2026 official list of candidates filed for Republican county committee seats",
+     "type": "candidate_listing"
+    },
+    {
+     "url": "https://www.co.somerset.pa.us/files/voter_files/ElectionResults/2026/Unofficial%20Precinct%20Results.pdf",
+     "title": "Somerset County Board of Elections May 19, 2026 general primary unofficial precinct results: all 67 Republican county committee contests; 63 precincts report write-in votes",
+     "type": "results"
+    }
+   ],
+   "file": "somerset.json"
+  },
+  "Sullivan": {
+   "method": "election_results",
+   "election": "April 23, 2024 Presidential Primary",
+   "as_of": "2024-04-23",
+   "checked_at": "2026-11-24",
+   "coverage": "full",
+   "precincts": 15,
+   "seats": 30,
+   "filled": 16,
+   "empty": 4,
+   "empty_no_filer": 0,
+   "unknown": 10,
+   "named": 16,
+   "mapped": 15,
+   "sources": [
+    {
+     "url": "https://www.sullivancountypa.gov/s/SOVC2-OFFICIAL_PA_Sullivan_2024_Primary_bdfx.pdf",
+     "title": "Sullivan County 2024 Primary - Official Statement of Votes Cast with Precincts",
+     "type": "results"
+    },
+    {
+     "url": "https://www.sullivancountypa.gov/s/General-Primary-Official-Results-51926-xgs9.pdf",
+     "title": "Sullivan County 2026 General Primary - Official Results (scanned; OCR shows Democratic committee contests only)",
+     "type": "results"
+    },
+    {
+     "url": "https://www.sullivancountypa.gov/s/RECOUNT_OFFICIAL-Results-Primary-2022xlsx-Republican-Results.pdf",
+     "title": "Sullivan County 2022 Primary - Official Republican Results (no county committee contests)",
+     "type": "results"
+    },
+    {
+     "url": "https://www.sullivancountypa.gov/offices/election-bureau",
+     "title": "Sullivan County Elections & Voter Registration",
+     "type": "results"
+    },
+    {
+     "url": "https://www.sullivancountypa.gov/s/SOVC2-OFFICIAL_PA_Sullivan_2024_Primary_bdfx.pdf",
+     "title": "Official results export, used for holder names (results.pdf)",
+     "type": "results"
+    }
+   ],
+   "file": "sullivan.json"
+  },
+  "Susquehanna": {
+   "method": "election_results",
+   "election": "May 19, 2026 General Primary",
+   "as_of": "2026-06-08",
+   "checked_at": "2026-11-28",
+   "coverage": "full",
+   "precincts": 41,
+   "seats": 82,
+   "filled": 20,
+   "empty": 3,
+   "empty_no_filer": 0,
+   "unknown": 59,
+   "named": 20,
+   "mapped": 38,
+   "sources": [
+    {
+     "url": "https://susqco.com/getmedia/d5a1316c-a32e-496d-bd3c-9a0cac859a2c/2026-Primary-Official-Summary-Report.pdf",
+     "title": "Susquehanna County Election Summary Report, Primary Election May 19, 2026, Official Results (dated 6/8/2026)",
+     "type": "results"
+    }
+   ],
+   "file": "susquehanna.json"
+  },
+  "Tioga": {
+   "method": "election_results",
+   "election": "May 19, 2026 General Primary",
+   "as_of": "2026-06-11",
+   "checked_at": "2026-11-28",
+   "coverage": "full",
+   "precincts": 41,
+   "seats": 82,
+   "filled": 18,
+   "empty": 18,
+   "empty_no_filer": 0,
+   "unknown": 46,
+   "named": 15,
+   "mapped": 41,
+   "sources": [
+    {
+     "url": "https://tiogacountypa.us/getmedia/323fceeb-bb07-486c-9912-75a93b4bae7b/Official-Primary-Election-Results-2026.pdf",
+     "title": "Tioga County General Primary May 19 2026 - Official Results (Summary Results Report)",
+     "type": "results"
+    },
+    {
+     "url": "https://tiogacountypa.us/getmedia/323fceeb-bb07-486c-9912-75a93b4bae7b/Official-Primary-Election-Results-2026.pdf",
+     "title": "Official results export, used for holder names (results.pdf, generated 2026-06-11)",
+     "type": "results"
+    },
+    {
+     "url": "https://www.tiogacountypa.gop/about-us",
+     "title": "Tioga County Republican Committee precinct member roster (undated page; checked 2026-11-28, appointed members in Morris and Ward Townships)",
+     "type": "roster"
+    }
+   ],
+   "file": "tioga.json"
+  },
+  "Union": {
+   "method": "seat_allocation",
+   "election": "May 19, 2026 General Primary; Republican county committee contest",
+   "as_of": "2026-05-19",
+   "checked_at": "2026-11-28",
+   "coverage": "full",
+   "precincts": 26,
+   "seats": 52,
+   "filled": 0,
+   "empty": 0,
+   "empty_no_filer": 0,
+   "unknown": 52,
+   "named": 0,
+   "mapped": 26,
+   "sources": [
+    {
+     "url": "https://www.pa.gov/content/dam/copapwp-pagov/en/dos/resources/voting-and-elections/reports/2026-postprimary-election-reports/union---2-percent-statistical-sample-reporting-gp26.pdf",
+     "title": "Pennsylvania Department of State Union 2026 postprimary statistical sample: White Deer 3 Republican County Committee contest has two candidate slots; sample is not full certified results",
+     "type": "results"
+    },
+    {
+     "url": "https://www.pa.gov/content/dam/copapwp-pagov/en/vote/elections/pados_enrsupplementalboard_2026primary.pdf",
+     "title": "Pennsylvania Department of State 2026 primary supplemental report: Union 26 of 26 election districts reporting",
+     "type": "results"
+    },
+    {
+     "url": "https://www.pa.gov/content/dam/copapwp-pagov/en/vote/elections/pados_enrsupplementalboard_2026general.pdf",
+     "title": "Pennsylvania Department of State 2026 general supplemental report: Union 26 of 26 election districts reporting",
+     "type": "results"
+    },
+    {
+     "url": "https://sites.google.com/unionco.org/unioncoelections/election-information/election-results-archive",
+     "title": "Union County Elections - Election Results Archive (2018-2025; no 2026 primary)",
+     "type": "results"
+    },
+    {
+     "url": "https://sites.google.com/unionco.org/unioncoelections/election-information/election-results-by-precinct",
+     "title": "Union County Elections - Election Results by Precinct (now shows the November 3, 2026 general election only)",
+     "type": "results"
+    },
+    {
+     "url": "https://drive.google.com/uc?id=1IQH3tvdX223zevJ6TFLmB1-FnRel4Rly&export=download",
+     "title": "Union County May 2022 Precinct Totals (scanned; OCR shows precinct REP COMMITTEE contests, e.g. Buffalo 1)",
+     "type": "results"
+    },
+    {
+     "url": "https://unioncountypa.org/wp-content/uploads/2022/04/UMOVA-combined-NOTICE-Primary-Election-2022-Primary-Copy-2-Copy.pdf",
+     "title": "Union County 2022 primary official notice: Republican county committee member, vote for no more than two in each precinct; historical allocation only",
+     "type": "rules"
+    },
+    {
+     "url": "https://jointherepublicans.com/leadership/",
+     "title": "Union County Republican Committee leadership directory; four county officers but no precinct committee roster",
+     "type": "source_directory"
+    },
+    {
+     "url": "https://sites.google.com/unionco.org/unioncoelections/about-us",
+     "title": "Union County Elections Office About Us: 27 current election precincts and 26 polling places",
+     "type": "source_directory"
+    },
+    {
+     "url": "https://pasda.psu.edu/uci/FullMetadataDisplay.aspx?file=UnionCounty_VotingPrecincts202601.xml",
+     "title": "County-origin 2026 Union County voting precinct GIS metadata: 27 polygon features",
+     "type": "source_directory"
+    }
+   ],
+   "file": "union.json"
+  },
+  "Venango": {
+   "method": "election_results",
+   "election": "April 23, 2024 General Primary",
+   "as_of": "2024-05-30",
+   "checked_at": "2026-11-28",
+   "coverage": "full",
+   "precincts": 44,
+   "seats": 88,
+   "filled": 15,
+   "empty": 6,
+   "empty_no_filer": 0,
+   "unknown": 67,
+   "named": 15,
+   "mapped": 43,
+   "sources": [
+    {
+     "url": "https://www.venangocountypa.gov/Documents/Government/Voters%20and%20Elections/Election%20Results%20Archive/2024%20Generl%20Primary%20Summary%20Report%20with%20write-ins.pdf",
+     "title": "Venango County Election Summary Report with Write-in Names, General Primary 2024 (April 23, 2024), Official Results (05/30/2024)",
+     "type": "results"
+    },
+    {
+     "url": "https://www.venangocountypa.gov/Documents/Government/Voters%20and%20Elections/Election%20Results%20Archive/2026%20General%20Primary%20Election%20Summary%20with%20Writeins%20OFFICIAL.pdf",
+     "title": "Venango County General Primary 2026 Election Summary with Write-ins, Official (no Republican county committee contests on the ballot)",
+     "type": "results"
+    },
+    {
+     "url": "https://www.venangocountypa.gov/departments/voters_elections/election_results_archive.php",
+     "title": "Venango County election results archive",
+     "type": "results"
+    }
+   ],
+   "file": "venango.json"
+  },
+  "Warren": {
+   "method": "election_results",
+   "election": "May 19, 2026 General Primary",
+   "as_of": "2026-06-08",
+   "checked_at": "2026-11-24",
+   "coverage": "full",
+   "precincts": 33,
+   "seats": 66,
+   "filled": 20,
+   "empty": 7,
+   "empty_no_filer": 0,
+   "unknown": 39,
+   "named": 20,
+   "mapped": 27,
+   "sources": [
+    {
+     "url": "https://warrencountypa.gov/DocumentCenter/View/3832/Official-Results-2026-General-Primary",
+     "title": "Warren County Official Results, 2026 General Primary (Election Summary Report, 6/8/2026)",
+     "type": "results"
+    },
+    {
+     "url": "https://warrencountypa.gov/1192",
+     "title": "Warren County elections page listing official 2026 primary results",
+     "type": "results"
+    },
+    {
+     "url": "https://warrencountypa.gov/DocumentCenter/View/3832/Official-Results-2026-General-Primary",
+     "title": "Official results export, used for holder names (results.pdf)",
+     "type": "results"
+    }
+   ],
+   "file": "warren.json"
+  },
+  "Washington": {
+   "method": "election_results",
+   "election": "May 19, 2026 General Primary",
+   "as_of": "2026-06-01",
+   "checked_at": "2026-11-28",
+   "coverage": "full",
+   "precincts": 156,
+   "seats": 312,
+   "filled": 92,
+   "empty": 33,
+   "empty_no_filer": 0,
+   "unknown": 187,
+   "named": 85,
+   "mapped": 107,
+   "later_roster_seats": 5,
+   "sources": [
+    {
+     "url": "https://cms.washingtoncopa.gov/uploads/2026_Precinct_Committee_People_Republican_5b50b16b59.pdf",
+     "title": "2026 Precinct Committee People, Republican Party (unofficial candidate list for Member Local Political Party Committee, linked from Washington County 2026 Election Information page)",
+     "type": "candidate_listing"
+    },
+    {
+     "url": "https://www.washcopa.gov/elections/2026-election-information",
+     "title": "Washington County 2026 Election Information (lists offices on the May 19, 2026 primary ballot)",
+     "type": "candidate_listing"
+    },
+    {
+     "url": "https://www.washcopa.gov/news/wc-voting",
+     "title": "Washington County March 2026 proposal to consolidate 24 precincts in 14 named municipalities; later county polling list shows 156 precincts",
+     "type": "election_districts"
+    },
+    {
+     "url": "https://cms.washingtoncopa.gov/uploads/11_3_26_Washington_County_Polling_Locations_bd015faa2a.pdf",
+     "title": "Washington County November 2026 polling-place list confirms 156 districts, including East Bethlehem Wards 1-4",
+     "type": "election_districts"
+    },
+    {
+     "url": "https://cms.washingtoncopa.gov/uploads/2025_Municipal_Primary_Precinct_Summary_Official_2b256b8f30.pdf",
+     "title": "2025 Municipal Primary Precinct Summary, Official (source of the 180 precinct names in use before the post-primary consolidation)",
+     "type": "results"
+    },
+    {
+     "url": "https://cms.washingtoncopa.gov/uploads/2026_Primary_Election_Summary_Official_84fb840688.pdf",
+     "title": "2026 Primary Election Summary, Official (Washington County, June 1, 2026)",
+     "type": "results"
+    },
+    {
+     "url": "https://ptgop.com/app.js",
+     "title": "Peters Township Republican Committee public roll-call data in site script; four named C1-C3 members verified, undated",
+     "type": "roster"
+    },
+    {
+     "url": "https://ptgop.com/",
+     "title": "Peters Township Republican Committee public current roll call; page undated, checked 2026-11-28; A2 shows one unlabeled vacant position, B2 and D3 differ from June 2026 election names",
+     "type": "roster"
+    },
+    {
+     "url": "https://wcrppa.com/county-committee-members/",
+     "title": "Washington County Republican Party committee overview and school-district managers; lists older 180-precinct allocation but no current precinct-member roster (reviewed 2026-11-28)",
+     "type": "source_directory"
+    }
+   ],
+   "file": "washington.json"
+  },
+  "Wayne": {
+   "method": "seat_allocation",
+   "election": "April 23, 2024 General Primary county committee allocation",
+   "as_of": "2024-03-13",
+   "checked_at": "2026-11-28",
+   "coverage": "full",
+   "precincts": 35,
+   "seats": 70,
+   "filled": 0,
+   "empty": 0,
+   "empty_no_filer": 0,
+   "unknown": 70,
+   "named": 0,
+   "mapped": 35,
+   "sources": [
+    {
+     "url": "https://www.waynecountypa.gov/1089/2026-General-Primary-Election-Official-R",
+     "title": "Wayne County Bureau of Elections 2026 General Primary Election Official Results page (the separate Statement of Votes Cast PDF was accessible through county DocumentCenter on November 28, 2026)",
+     "type": "results"
+    },
+    {
+     "url": "https://www.waynecountypa.gov/Archive.aspx?AMID=36",
+     "title": "Wayne County archive of general and primary results (no 2024 primary results listed)",
+     "type": "results"
+    },
+    {
+     "url": "https://www.waynecountypa.gov/Archive.aspx?ADID=184",
+     "title": "Wayne County June 2, 2020 General Primary results by precinct (unofficial election-night returns) showing male and female Republican County Committee Member contests per precinct",
+     "type": "results"
+    },
+    {
+     "url": "https://www.waynecountypa.gov/Archive.aspx?ADID=359",
+     "title": "Wayne County November 5, 2024 General Election results by precinct, source of the 35 precinct names",
+     "type": "results"
+    },
+    {
+     "url": "https://www.waynecountypa.gov/DocumentCenter/View/8328/Statement-of-Votes-Cast-by-Precincts-for-MAY_19_2026_GENERAL_PRIMARY-ZERO2",
+     "title": "Wayne County May 19, 2026 General Primary Statement of Votes Cast by Geography (35 precincts; Democratic county committee contests but no Republican county committee contests)",
+     "type": "results"
+    },
+    {
+     "url": "https://aging.waynecountypa.gov/DocumentCenter/View/6426/UMOVA-and-FWAB-primary-notice-3-13-2024pdf",
+     "title": "Wayne County Board of Elections updated March 13, 2024 primary notice: one female and one male Republican County Committee member for each of 35 districts",
+     "type": "rules"
+    }
+   ],
+   "file": "wayne.json"
+  },
+  "Westmoreland": {
+   "method": "election_results",
+   "election": "May 19, 2026 General Primary",
+   "as_of": "2026-06-08",
+   "checked_at": "2026-11-28",
+   "coverage": "full",
+   "precincts": 306,
+   "seats": 913,
+   "filled": 745,
+   "empty": 75,
+   "empty_no_filer": 0,
+   "unknown": 93,
+   "named": 745,
+   "mapped": 306,
+   "sources": [
+    {
+     "url": "https://www.westmorelandcountypa.gov/DocumentCenter/View/35896/Official-Results",
+     "title": "Westmoreland County Official Summary Results Report, 2026 General Primary (June 8, 2026)",
+     "type": "results"
+    },
+    {
+     "url": "https://www.westmorelandcountypa.gov/DocumentCenter/View/35893/Certification-of-The-Republican-Ballot-Results-2026-General-Primary",
+     "title": "Westmoreland County Official Republican Ballot Results, green winners and blue won tie-breakers (June 8, 2026)",
+     "type": "results"
+    }
+   ],
+   "file": "westmoreland.json"
+  },
+  "Wyoming": {
+   "method": "election_results",
+   "election": "April 23, 2024 General Primary",
+   "as_of": "2024-06-10",
+   "checked_at": "2026-11-28",
+   "coverage": "full",
+   "precincts": 28,
+   "seats": 56,
+   "filled": 23,
+   "empty": 0,
+   "empty_no_filer": 0,
+   "unknown": 33,
+   "named": 23,
+   "mapped": 28,
+   "sources": [
+    {
+     "url": "https://wyomingcountypa.gov/wp-content/uploads/2024-OFFICIAL-Presidential-primary.pdf",
+     "title": "Wyoming County PA official results, April 23, 2024 primary, 'REPUBLICAN COMMITTEE' section (file uploaded 2024-06-10)",
+     "type": "results"
+    },
+    {
+     "url": "https://wyomingcountypa.gov/wp-content/uploads/2026-WYCOPA-Primary-Election-Results-5-19-26-OFFICIAL.pdf",
+     "title": "Wyoming County official 2026 primary results (lists Democratic committee contests only; no Republican county committee contests)",
+     "type": "results"
+    },
+    {
+     "url": "https://wyomingcountypa.gov/wp-content/uploads/2020-OFFICIAL-Presidential-primary-1.pdf",
+     "title": "Wyoming County official 2020 primary results, 'REPUBLICAN COMMITTEE' section (shows two members per precinct)",
+     "type": "results"
+    },
+    {
+     "url": "https://www.wyomingcountyparepublicancommittee.org/meet",
+     "title": "Wyoming County PA Republican Committee About page: two representatives from each of 28 electing precincts",
+     "type": "rules"
+    }
+   ],
+   "file": "wyoming.json"
+  },
+  "York": {
+   "method": "election_results",
+   "election": "May 19, 2026 General Primary",
+   "as_of": "2026-06-11",
+   "checked_at": "2026-11-28",
+   "coverage": "full",
+   "precincts": 161,
+   "seats": 322,
+   "filled": 101,
+   "empty": 16,
+   "empty_no_filer": 0,
+   "unknown": 205,
+   "named": 101,
+   "mapped": 161,
+   "sources": [
+    {
+     "url": "https://results.enr.clarityelections.com/PA/York/126283/",
+     "title": "York County 2026 General Primary results (Clarity Elections, linked from the county's Previous Election Results page); precinct detail XML last updated 6/11/2026",
+     "type": "results"
+    },
+    {
+     "url": "https://results.enr.clarityelections.com/PA/York/126283/375422/reports/detailxml.zip",
+     "title": "York County 2026 General Primary detailed results XML (all contests, by precinct)",
+     "type": "results"
+    },
+    {
+     "url": "https://yorkcountypa.gov/978/Previous-Election-Results",
+     "title": "York County Previous Election Results page (links to the Clarity results)",
+     "type": "results"
+    },
+    {
+     "url": "https://results.enr.clarityelections.com/PA/York/126283/375422/reports/summary.zip",
+     "title": "Summary CSV export of the official results, used for holder names (summary.zip, generated 2026-06-11)",
+     "type": "results"
+    },
+    {
+     "url": "https://yorkpagop.org/officers-officials",
+     "title": "York County Republican Committee 2026 officers and executive committee; no precinct assignments or full committee roster (reviewed 2026-11-28)",
+     "type": "source_directory"
+    },
+    {
+     "url": "https://yorkcountypa.gov/DocumentCenter/View/9263/5-29-26-BOE-Minutes-Initial-Cert?bidId=",
+     "title": "York County Board of Elections May 29, 2026 minutes: initial certification and write-in name cumulation discussion",
+     "type": "results"
+    },
+    {
+     "url": "https://yorkcountypa.gov/DocumentCenter/View/9265/6-5-26-BOE-Minutes-11-am---Final-Certification?bidId=",
+     "title": "York County Board of Elections June 5, 2026 minutes: final certification of May 19 primary",
+     "type": "results"
+    },
+    {
+     "url": "https://yorkcountypa.gov/DocumentCenter/View/8786/5-29-26-BOE-Tie-Breaker-Agenda---Combined?bidId=",
+     "title": "York County Board of Elections 2026 primary tie-breaker agenda; no Republican committee contest listed",
+     "type": "results"
+    }
+   ],
+   "file": "york.json"
+  }
+ }
+}

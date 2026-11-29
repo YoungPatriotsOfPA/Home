@@ -1,0 +1,659 @@
+{
+  "county": "Susquehanna",
+  "checked_at": "2026-11-28",
+  "method": "election_results",
+  "election": "May 19, 2026 General Primary",
+  "as_of": "2026-06-08",
+  "seats_per_precinct": 2,
+  "sources": [
+    {
+      "url": "https://susqco.com/getmedia/d5a1316c-a32e-496d-bd3c-9a0cac859a2c/2026-Primary-Official-Summary-Report.pdf",
+      "title": "Susquehanna County Election Summary Report, Primary Election May 19, 2026, Official Results (dated 6/8/2026)",
+      "type": "results",
+      "as_of": "2026-06-08",
+      "sha256": "966bb2d346d37ab5f557f2c424db174ad3403f3536c8d616b0dd1bf6c15428ff"
+    }
+  ],
+  "precincts": [
+    {
+      "name": "APOLACON",
+      "map_id": "421150010",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "ARARAT",
+      "map_id": "421150020",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "AUBURN",
+      "map_id": "421150030",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "BRIDGEWATER",
+      "map_id": "421150040",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "JAN KRUPINSKI",
+          "source_url": "https://susqco.com/getmedia/d5a1316c-a32e-496d-bd3c-9a0cac859a2c/2026-Primary-Official-Summary-Report.pdf",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "BROOKLYN",
+      "map_id": "421150050",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "BEVERLY A STEPNIAK",
+          "source_url": "https://susqco.com/getmedia/d5a1316c-a32e-496d-bd3c-9a0cac859a2c/2026-Primary-Official-Summary-Report.pdf",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "JENNY L PAYNE",
+          "source_url": "https://susqco.com/getmedia/d5a1316c-a32e-496d-bd3c-9a0cac859a2c/2026-Primary-Official-Summary-Report.pdf",
+          "source_checked_at": "2026-11-28"
+        }
+      ]
+    },
+    {
+      "name": "CHOCONUT",
+      "map_id": "421150060",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "EDWARD SHELP",
+          "source_url": "https://susqco.com/getmedia/d5a1316c-a32e-496d-bd3c-9a0cac859a2c/2026-Primary-Official-Summary-Report.pdf",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "WENDY ZAPOLSKI",
+          "source_url": "https://susqco.com/getmedia/d5a1316c-a32e-496d-bd3c-9a0cac859a2c/2026-Primary-Official-Summary-Report.pdf",
+          "source_checked_at": "2026-11-28"
+        }
+      ]
+    },
+    {
+      "name": "CLIFFORD",
+      "map_id": "421150070",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "DIMOCK",
+      "map_id": "421150080",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "FOREST CITY",
+      "map_id": "421150092",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "JOHN KAMEEN",
+          "source_url": "https://susqco.com/getmedia/d5a1316c-a32e-496d-bd3c-9a0cac859a2c/2026-Primary-Official-Summary-Report.pdf",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "FOREST LAKE",
+      "map_id": "421150110",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "KENNETH E CLARK",
+          "source_url": "https://susqco.com/getmedia/d5a1316c-a32e-496d-bd3c-9a0cac859a2c/2026-Primary-Official-Summary-Report.pdf",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Member",
+          "status": "empty"
+        }
+      ]
+    },
+    {
+      "name": "FRANKLIN",
+      "map_id": "421150120",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "FRIENDSVILLE",
+      "map_id": "421150130",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "GIBSON",
+      "map_id": "421150140",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "GREAT BEND BORO",
+      "map_id": "421150160",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "GREAT BEND TWP",
+      "map_id": "421150150",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "HALLSTEAD",
+      "map_id": "421150170",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "ANGIE HALL",
+          "source_url": "https://susqco.com/getmedia/d5a1316c-a32e-496d-bd3c-9a0cac859a2c/2026-Primary-Official-Summary-Report.pdf",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "HARFORD",
+      "map_id": "421150180",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "JOY PAYNE ALLEN",
+          "source_url": "https://susqco.com/getmedia/d5a1316c-a32e-496d-bd3c-9a0cac859a2c/2026-Primary-Official-Summary-Report.pdf",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "HARMONY",
+      "map_id": "421150190",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "HERRICK",
+      "map_id": "421150200",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "ROSEANN SWEGEL",
+          "source_url": "https://susqco.com/getmedia/d5a1316c-a32e-496d-bd3c-9a0cac859a2c/2026-Primary-Official-Summary-Report.pdf",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "HOP BOTTOM",
+      "map_id": "421150210",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "JACKSON",
+      "map_id": "421150220",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "CAROL CARPENTER",
+          "source_url": "https://susqco.com/getmedia/d5a1316c-a32e-496d-bd3c-9a0cac859a2c/2026-Primary-Official-Summary-Report.pdf",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "JESSUP",
+      "map_id": "421150230",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "LANESBORO",
+      "map_id": "421150240",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "LATHROP",
+      "map_id": "421150250",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "NONA WILLIAMS",
+          "source_url": "https://susqco.com/getmedia/d5a1316c-a32e-496d-bd3c-9a0cac859a2c/2026-Primary-Official-Summary-Report.pdf",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "LENOX",
+      "map_id": "421150260",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "LEONARD WHEATLEY",
+          "source_url": "https://susqco.com/getmedia/d5a1316c-a32e-496d-bd3c-9a0cac859a2c/2026-Primary-Official-Summary-Report.pdf",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "TRESSA WITIAK",
+          "source_url": "https://susqco.com/getmedia/d5a1316c-a32e-496d-bd3c-9a0cac859a2c/2026-Primary-Official-Summary-Report.pdf",
+          "source_checked_at": "2026-11-28"
+        }
+      ]
+    },
+    {
+      "name": "LIBERTY",
+      "map_id": "421150270",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "CHERYL J CAMPBELL",
+          "source_url": "https://susqco.com/getmedia/d5a1316c-a32e-496d-bd3c-9a0cac859a2c/2026-Primary-Official-Summary-Report.pdf",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "LITTLE MDWS",
+      "map_id": "421150280",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "MIDDLETOWN",
+      "map_id": "421150290",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "MONTROSE 1W",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "DAVID DARROW",
+          "source_url": "https://susqco.com/getmedia/d5a1316c-a32e-496d-bd3c-9a0cac859a2c/2026-Primary-Official-Summary-Report.pdf",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "MONTROSE 2W",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "KAREN HINDS-STANKIEWICZ",
+          "source_url": "https://susqco.com/getmedia/d5a1316c-a32e-496d-bd3c-9a0cac859a2c/2026-Primary-Official-Summary-Report.pdf",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "NEW MILFORD BORO",
+      "map_id": "421150330",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "JOYCE COBB",
+          "source_url": "https://susqco.com/getmedia/d5a1316c-a32e-496d-bd3c-9a0cac859a2c/2026-Primary-Official-Summary-Report.pdf",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "NEW MILFORD TWP",
+      "map_id": "421150320",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "OAKLAND BORO",
+      "map_id": "421150350",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "OAKLAND TWP",
+      "map_id": "421150340",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "RUSH",
+      "map_id": "421150360",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "SILVER LAKE",
+      "map_id": "421150370",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "MONICA L REDDING",
+          "source_url": "https://susqco.com/getmedia/d5a1316c-a32e-496d-bd3c-9a0cac859a2c/2026-Primary-Official-Summary-Report.pdf",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "MICHAEL L REDDING",
+          "source_url": "https://susqco.com/getmedia/d5a1316c-a32e-496d-bd3c-9a0cac859a2c/2026-Primary-Official-Summary-Report.pdf",
+          "source_checked_at": "2026-11-28"
+        }
+      ]
+    },
+    {
+      "name": "SPRINGVILLE",
+      "map_id": "421150380",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "SUSQUEHANNA BORO",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "THOMPSON BORO",
+      "map_id": "421150420",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "empty"
+        },
+        {
+          "seat": "Member",
+          "status": "empty"
+        }
+      ]
+    },
+    {
+      "name": "THOMPSON TWP",
+      "map_id": "421150410",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "UNIONDALE",
+      "map_id": "421150430",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    }
+  ],
+  "totals": {
+    "precincts": 41,
+    "seats": 82,
+    "filled": 20,
+    "empty": 3,
+    "empty_no_filer": 0,
+    "unknown": 59
+  },
+  "notes": "Each precinct's ballot carries one 'MBR REP COMMITTEE' contest with Vote For 2; seats are labeled 'Member' as the source does not split them by sex. Status rules: a filed (non write-in) candidate who placed within the top two with votes = filled; seats with no filed candidate are unknown if any write-in votes were cast (the report lists individual write-in names with 1-3 votes each, and acceptance of write-in winners was not verified) and empty if none were cast. Appointments after the primary are not reflected. Printed ballot winners are named from the SHA-pinned official results. Unresolved write-ins and later membership changes remain unknown."
+}

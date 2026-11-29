@@ -1,0 +1,2287 @@
+{
+  "county": "Northampton",
+  "checked_at": "2026-11-28",
+  "method": "election_results",
+  "election": "May 19, 2026 General Primary",
+  "as_of": "2026-06-09",
+  "seats_per_precinct": 2,
+  "sources": [
+    {
+      "url": "https://www.norcopa.gov/corecode/uploads/document6/uploaded_pdfs/corecode/PE26%20Precinct%20Level%20Summary%20Results_2715.pdf",
+      "title": "Northampton County Summary Results Report by precinct, General Primary Election May 19, 2026, OFFICIAL RESULTS (generated 06/09/2026)",
+      "type": "results",
+      "as_of": "2026-06-09"
+    },
+    {
+      "url": "https://www.norcopa.gov/election-result",
+      "title": "Northampton County Election Results page",
+      "type": "results",
+      "as_of": "2026-11-24"
+    },
+    {
+      "url": "https://www.norcopa.gov/corecode/uploads/document6/uploaded_pdfs/corecode/PE26%20Precinct%20Level%20Summary%20Results_2715.pdf",
+      "title": "Official results export, used for holder names (results.pdf)",
+      "type": "results",
+      "as_of": "2026-06-09",
+      "sha256": "94f8744ca1fecae36abfeaac9410a385737f59626b28d3894d78cda72bd6718d"
+    },
+    {
+      "url": "https://northamptoncountygop.com/about/",
+      "title": "Northampton County Republican Committee describes two committee people per precinct and their party governance role; no current precinct roster (reviewed 2026-11-28)",
+      "type": "party_rules",
+      "as_of": "2026-11-28"
+    },
+    {
+      "url": "https://www.norcopa.gov/index.php?prrid=272&section=press-releases",
+      "title": "Northampton County Elections Office June 15, 2026 press release: board certified May 19 primary results on June 8, 2026; checked November 28, 2026",
+      "type": "results",
+      "as_of": "2026-06-15"
+    }
+  ],
+  "precincts": [
+    {
+      "name": "010001-1 ALLEN TWSP NORTH",
+      "map_id": "420950008",
+      "seats": [
+        {
+          "seat": "Committee Person",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committee Person",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "010002-1 ALLEN TWSP SOUTH",
+      "map_id": "420950012",
+      "seats": [
+        {
+          "seat": "Committee Person",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committee Person",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "020100-1 BANGOR BORO NORTH",
+      "seats": [
+        {
+          "seat": "Committee Person",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committee Person",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "020200-1 BANGOR BORO SOUTH",
+      "seats": [
+        {
+          "seat": "Committee Person",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committee Person",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "030000-1 BATH BORO",
+      "map_id": "420950060",
+      "seats": [
+        {
+          "seat": "Committee Person",
+          "status": "filled",
+          "holder": "VINCENT QUARTARARO"
+        },
+        {
+          "seat": "Committee Person",
+          "status": "filled",
+          "holder": "JENNETTE QUARTARARO"
+        }
+      ]
+    },
+    {
+      "name": "040101-1 BETHLEHEM 1-NORTH",
+      "seats": [
+        {
+          "seat": "Committee Person",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committee Person",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "040102-1 BETHLEHEM 1-SOUTH",
+      "seats": [
+        {
+          "seat": "Committee Person",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committee Person",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "040200-1 BETHLEHEM 2ND WARD",
+      "map_id": "420950090",
+      "seats": [
+        {
+          "seat": "Committee Person",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committee Person",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "040300-1 BETHLEHEM 3RD WARD",
+      "seats": [
+        {
+          "seat": "Committee Person",
+          "status": "empty"
+        },
+        {
+          "seat": "Committee Person",
+          "status": "empty"
+        }
+      ]
+    },
+    {
+      "name": "040400-1 BETHLEHEM 4TH WARD",
+      "map_id": "420950115",
+      "seats": [
+        {
+          "seat": "Committee Person",
+          "status": "empty"
+        },
+        {
+          "seat": "Committee Person",
+          "status": "empty"
+        }
+      ]
+    },
+    {
+      "name": "040500-1 BETHLEHEM 5TH WARD",
+      "map_id": "420950130",
+      "seats": [
+        {
+          "seat": "Committee Person",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committee Person",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "040600-1 BETHLEHEM 6TH WARD",
+      "map_id": "420950140",
+      "seats": [
+        {
+          "seat": "Committee Person",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committee Person",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "040700-1 BETHLEHEM 7TH WARD",
+      "map_id": "420950150",
+      "seats": [
+        {
+          "seat": "Committee Person",
+          "status": "filled",
+          "holder": "LUCAS HELMS"
+        },
+        {
+          "seat": "Committee Person",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "040800-1 BETHLEHEM 8TH WARD",
+      "map_id": "420950160",
+      "seats": [
+        {
+          "seat": "Committee Person",
+          "status": "filled",
+          "holder": "KIMBERLEY STANLEY"
+        },
+        {
+          "seat": "Committee Person",
+          "status": "filled",
+          "holder": "RICHARD EUGENE LUTACK II"
+        }
+      ]
+    },
+    {
+      "name": "040901-1 BETHLEHEM 9 WEST",
+      "seats": [
+        {
+          "seat": "Committee Person",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committee Person",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "040902-1 BETHLEHEM 9 EAST",
+      "seats": [
+        {
+          "seat": "Committee Person",
+          "status": "filled",
+          "holder": "DEBRA O'TOOLE"
+        },
+        {
+          "seat": "Committee Person",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "041401-1 BETHLEHEM 14-1",
+      "map_id": "420950200",
+      "seats": [
+        {
+          "seat": "Committee Person",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committee Person",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "041402-1 BETHLEHEM 14-2",
+      "map_id": "420950210",
+      "seats": [
+        {
+          "seat": "Committee Person",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committee Person",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "041403-1 BETHLEHEM 14-3",
+      "map_id": "420950220",
+      "seats": [
+        {
+          "seat": "Committee Person",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committee Person",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "041404-1 BETHLEHEM 14-4",
+      "map_id": "420950230",
+      "seats": [
+        {
+          "seat": "Committee Person",
+          "status": "filled",
+          "holder": "EMILY MARI"
+        },
+        {
+          "seat": "Committee Person",
+          "status": "filled",
+          "holder": "GLADYS MARI"
+        }
+      ]
+    },
+    {
+      "name": "041405-1 BETHLEHEM 14-5",
+      "map_id": "420950240",
+      "seats": [
+        {
+          "seat": "Committee Person",
+          "status": "filled",
+          "holder": "JOSEPH POPLAWSKI"
+        },
+        {
+          "seat": "Committee Person",
+          "status": "filled",
+          "holder": "JOSEPH P RIVA"
+        }
+      ]
+    },
+    {
+      "name": "041406-1 BETHLEHEM 14-6",
+      "map_id": "420950250",
+      "seats": [
+        {
+          "seat": "Committee Person",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committee Person",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "041407-1 BETHLEHEM 14-7",
+      "map_id": "420950255",
+      "seats": [
+        {
+          "seat": "Committee Person",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committee Person",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "041408-1 BETHLEHEM 14-8",
+      "map_id": "420950270",
+      "seats": [
+        {
+          "seat": "Committee Person",
+          "status": "empty"
+        },
+        {
+          "seat": "Committee Person",
+          "status": "empty"
+        }
+      ]
+    },
+    {
+      "name": "041501-1 BETHLEHEM 15-1",
+      "map_id": "420950280",
+      "seats": [
+        {
+          "seat": "Committee Person",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committee Person",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "041502-1 BETHLEHEM 15-2",
+      "map_id": "420950290",
+      "seats": [
+        {
+          "seat": "Committee Person",
+          "status": "filled",
+          "holder": "HEATHER L CHRISTEIN"
+        },
+        {
+          "seat": "Committee Person",
+          "status": "filled",
+          "holder": "JEFFREY OPP"
+        }
+      ]
+    },
+    {
+      "name": "041503-1 BETHLEHEM 15-3",
+      "map_id": "420950300",
+      "seats": [
+        {
+          "seat": "Committee Person",
+          "status": "filled",
+          "holder": "DANIEL CAMPO"
+        },
+        {
+          "seat": "Committee Person",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "041600-1 BETHLEHEM 16TH WARD",
+      "map_id": "420950310",
+      "seats": [
+        {
+          "seat": "Committee Person",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committee Person",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "041700-1 BETHLEHEM 17TH WARD",
+      "map_id": "420950320",
+      "seats": [
+        {
+          "seat": "Committee Person",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committee Person",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "050101-1 BETHLEHEM TWSP 1-1",
+      "map_id": "420950331",
+      "seats": [
+        {
+          "seat": "Committee Person",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committee Person",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "050102-1 BETHLEHEM TWSP 1-2",
+      "map_id": "420950332",
+      "seats": [
+        {
+          "seat": "Committee Person",
+          "status": "filled",
+          "holder": "CATHERINE EDGAR"
+        },
+        {
+          "seat": "Committee Person",
+          "status": "filled",
+          "holder": "JOHN EDGAR"
+        }
+      ]
+    },
+    {
+      "name": "050103-1 BETHLEHEM TWSP 1-3",
+      "seats": [
+        {
+          "seat": "Committee Person",
+          "status": "filled",
+          "holder": "ANTHONY CAPOBIANCO"
+        },
+        {
+          "seat": "Committee Person",
+          "status": "filled",
+          "holder": "ANDREW AZAN III"
+        }
+      ]
+    },
+    {
+      "name": "050104-1 BETHLEHEM TWSP 1-4",
+      "seats": [
+        {
+          "seat": "Committee Person",
+          "status": "empty"
+        },
+        {
+          "seat": "Committee Person",
+          "status": "empty"
+        }
+      ]
+    },
+    {
+      "name": "050201-1 BETHLEHEM TWSP 2-1",
+      "map_id": "420950339",
+      "seats": [
+        {
+          "seat": "Committee Person",
+          "status": "filled",
+          "holder": "SANDRA LIBBY"
+        },
+        {
+          "seat": "Committee Person",
+          "status": "filled",
+          "holder": "FRANKLIN COPE"
+        }
+      ]
+    },
+    {
+      "name": "050202-1 BETHLEHEM TWSP 2-2",
+      "seats": [
+        {
+          "seat": "Committee Person",
+          "status": "filled",
+          "holder": "STEVEN GRECO"
+        },
+        {
+          "seat": "Committee Person",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "050203-1 BETHLEHEM TWSP 2-3",
+      "seats": [
+        {
+          "seat": "Committee Person",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committee Person",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "050204-1 BETHLEHEM TWSP 2-4",
+      "seats": [
+        {
+          "seat": "Committee Person",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committee Person",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "050301-1 BETHLEHEM TWSP 3-1",
+      "map_id": "420950347",
+      "seats": [
+        {
+          "seat": "Committee Person",
+          "status": "empty"
+        },
+        {
+          "seat": "Committee Person",
+          "status": "empty"
+        }
+      ]
+    },
+    {
+      "name": "050302-1 BETHLEHEM TWSP 3-2",
+      "map_id": "420950349",
+      "seats": [
+        {
+          "seat": "Committee Person",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committee Person",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "050303-1 BETHLEHEM TWSP 3-3",
+      "seats": [
+        {
+          "seat": "Committee Person",
+          "status": "filled",
+          "holder": "CINDY A O'BRIEN"
+        },
+        {
+          "seat": "Committee Person",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "050304-1 BETHLEHEM TWSP 3-4",
+      "seats": [
+        {
+          "seat": "Committee Person",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committee Person",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "050305-1 BETHLEHEM TWSP 3-5",
+      "seats": [
+        {
+          "seat": "Committee Person",
+          "status": "filled",
+          "holder": "MARK NAPIERKOWSKI"
+        },
+        {
+          "seat": "Committee Person",
+          "status": "filled",
+          "holder": "DANIEL ROSSI"
+        }
+      ]
+    },
+    {
+      "name": "050401-1 BETHLEHEM TWSP 4-1",
+      "map_id": "420950358",
+      "seats": [
+        {
+          "seat": "Committee Person",
+          "status": "filled",
+          "holder": "VALORIE SPANOGLE"
+        },
+        {
+          "seat": "Committee Person",
+          "status": "filled",
+          "holder": "WILLIAM SPANOGLE III"
+        }
+      ]
+    },
+    {
+      "name": "050402-1 BETHLEHEM TWSP 4-2",
+      "map_id": "420950364",
+      "seats": [
+        {
+          "seat": "Committee Person",
+          "status": "filled",
+          "holder": "MICHELLE MERHOTTEIN"
+        },
+        {
+          "seat": "Committee Person",
+          "status": "filled",
+          "holder": "JOHN MERHOTTEIN"
+        }
+      ]
+    },
+    {
+      "name": "050403-1 BETHLEHEM TWSP 4-3",
+      "seats": [
+        {
+          "seat": "Committee Person",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committee Person",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "050404-1 BETHLEHEM TWSP 4-4",
+      "seats": [
+        {
+          "seat": "Committee Person",
+          "status": "filled",
+          "holder": "BARRY ROTH"
+        },
+        {
+          "seat": "Committee Person",
+          "status": "filled",
+          "holder": "ROY ROTH"
+        }
+      ]
+    },
+    {
+      "name": "060001-1 BUSHKILL TWSP BUSHKILL CENTER",
+      "map_id": "420950380",
+      "seats": [
+        {
+          "seat": "Committee Person",
+          "status": "filled",
+          "holder": "THOMAS RIGER"
+        },
+        {
+          "seat": "Committee Person",
+          "status": "filled",
+          "holder": "AMY RIGER"
+        }
+      ]
+    },
+    {
+      "name": "060002-1 BUSHKILL TWSP CHERRY HILL",
+      "map_id": "420950390",
+      "seats": [
+        {
+          "seat": "Committee Person",
+          "status": "filled",
+          "holder": "JOSEPH M SKUTCHES JR"
+        },
+        {
+          "seat": "Committee Person",
+          "status": "filled",
+          "holder": "JOAN M SKUTCHES"
+        }
+      ]
+    },
+    {
+      "name": "060003-1 BUSHKILL TWSP CLEARFIELD",
+      "map_id": "420950400",
+      "seats": [
+        {
+          "seat": "Committee Person",
+          "status": "filled",
+          "holder": "KORRY M FRANKE"
+        },
+        {
+          "seat": "Committee Person",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "070000-1 CHAPMAN BORO",
+      "map_id": "420950410",
+      "seats": [
+        {
+          "seat": "Committee Person",
+          "status": "filled",
+          "holder": "JOHN J DEFASSIO"
+        },
+        {
+          "seat": "Committee Person",
+          "status": "filled",
+          "holder": "STEVEN MOYER"
+        }
+      ]
+    },
+    {
+      "name": "080001-1 EAST ALLEN TWSP EAST",
+      "map_id": "420950420",
+      "seats": [
+        {
+          "seat": "Committee Person",
+          "status": "filled",
+          "holder": "ARTHUR HEMMING"
+        },
+        {
+          "seat": "Committee Person",
+          "status": "filled",
+          "holder": "JOY HEMMING"
+        }
+      ]
+    },
+    {
+      "name": "080002-1 EAST ALLEN TWSP WEST",
+      "map_id": "420950430",
+      "seats": [
+        {
+          "seat": "Committee Person",
+          "status": "filled",
+          "holder": "PAUL WOZNIAK"
+        },
+        {
+          "seat": "Committee Person",
+          "status": "filled",
+          "holder": "MARY E WOZNIAK"
+        }
+      ]
+    },
+    {
+      "name": "090000-1 EAST BANGOR BORO",
+      "map_id": "420950440",
+      "seats": [
+        {
+          "seat": "Committee Person",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committee Person",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "100200-1 EASTON 2ND WARD",
+      "map_id": "420950450",
+      "seats": [
+        {
+          "seat": "Committee Person",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committee Person",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "100302-1 EASTON 3-2",
+      "map_id": "420950460",
+      "seats": [
+        {
+          "seat": "Committee Person",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committee Person",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "100303-1 EASTON 3-3",
+      "map_id": "420950470",
+      "seats": [
+        {
+          "seat": "Committee Person",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committee Person",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "100304-1 EASTON 3-4",
+      "map_id": "420950480",
+      "seats": [
+        {
+          "seat": "Committee Person",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committee Person",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "100400-1 EASTON 4TH WARD",
+      "map_id": "420950490",
+      "seats": [
+        {
+          "seat": "Committee Person",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committee Person",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "100500-1 EASTON 5TH WARD",
+      "map_id": "420950500",
+      "seats": [
+        {
+          "seat": "Committee Person",
+          "status": "empty"
+        },
+        {
+          "seat": "Committee Person",
+          "status": "empty"
+        }
+      ]
+    },
+    {
+      "name": "100600-1 EASTON 6TH WARD",
+      "map_id": "420950510",
+      "seats": [
+        {
+          "seat": "Committee Person",
+          "status": "empty"
+        },
+        {
+          "seat": "Committee Person",
+          "status": "empty"
+        }
+      ]
+    },
+    {
+      "name": "100700-1 EASTON 7TH WARD",
+      "map_id": "420950520",
+      "seats": [
+        {
+          "seat": "Committee Person",
+          "status": "empty"
+        },
+        {
+          "seat": "Committee Person",
+          "status": "empty"
+        }
+      ]
+    },
+    {
+      "name": "100801-1 EASTON 8TH WARD",
+      "seats": [
+        {
+          "seat": "Committee Person",
+          "status": "filled",
+          "holder": "JOSEPH B OLLIFF III"
+        },
+        {
+          "seat": "Committee Person",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "100900-1 EASTON 9TH WARD",
+      "map_id": "420950550",
+      "seats": [
+        {
+          "seat": "Committee Person",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committee Person",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "101001-1 EASTON 10TH WARD",
+      "seats": [
+        {
+          "seat": "Committee Person",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committee Person",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "101100-1 EASTON 11TH WARD",
+      "map_id": "420950580",
+      "seats": [
+        {
+          "seat": "Committee Person",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committee Person",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "110101-1 FORKS TWSP EAST",
+      "seats": [
+        {
+          "seat": "Committee Person",
+          "status": "filled",
+          "holder": "DOUGLAS METZ"
+        },
+        {
+          "seat": "Committee Person",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "110102-1 FORKS TWSP NORTH",
+      "seats": [
+        {
+          "seat": "Committee Person",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committee Person",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "110103-1 FORKS TWSP NORTHWEST",
+      "seats": [
+        {
+          "seat": "Committee Person",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committee Person",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "110104-1 FORKS TWSP SOUTH",
+      "seats": [
+        {
+          "seat": "Committee Person",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committee Person",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "110105-1 FORKS TWSP SOUTHEAST",
+      "seats": [
+        {
+          "seat": "Committee Person",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committee Person",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "110106-1 FORKS TWSP SOUTHWEST",
+      "seats": [
+        {
+          "seat": "Committee Person",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committee Person",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "110107-1 FORKS TWSP WEST",
+      "seats": [
+        {
+          "seat": "Committee Person",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committee Person",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "120000-1 FREEMANSBURG BORO",
+      "map_id": "420950620",
+      "seats": [
+        {
+          "seat": "Committee Person",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committee Person",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "130000-1 GLENDON BORO",
+      "map_id": "420950630",
+      "seats": [
+        {
+          "seat": "Committee Person",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committee Person",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "140001-1 HANOVER TWSP #1",
+      "map_id": "420950640",
+      "seats": [
+        {
+          "seat": "Committee Person",
+          "status": "filled",
+          "holder": "ANNA MARIA STOERRLE"
+        },
+        {
+          "seat": "Committee Person",
+          "status": "filled",
+          "holder": "WILLIAM STOERRLE"
+        }
+      ]
+    },
+    {
+      "name": "140002-1 HANOVER TWSP #2",
+      "map_id": "420950650",
+      "seats": [
+        {
+          "seat": "Committee Person",
+          "status": "filled",
+          "holder": "ANNETTE KUYAN"
+        },
+        {
+          "seat": "Committee Person",
+          "status": "filled",
+          "holder": "FRANK KUYAN"
+        }
+      ]
+    },
+    {
+      "name": "140003-1 HANOVER TWSP #3",
+      "map_id": "420950660",
+      "seats": [
+        {
+          "seat": "Committee Person",
+          "status": "filled",
+          "holder": "ROBERT DANDI"
+        },
+        {
+          "seat": "Committee Person",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "140004-1 HANOVER TWSP #4",
+      "map_id": "420950665",
+      "seats": [
+        {
+          "seat": "Committee Person",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committee Person",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "140005-1 HANOVER TWSP #5",
+      "map_id": "420950667",
+      "seats": [
+        {
+          "seat": "Committee Person",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committee Person",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "140006-1 HANOVER TWSP #6",
+      "map_id": "420950668",
+      "seats": [
+        {
+          "seat": "Committee Person",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committee Person",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "150100-1 HELLERTOWN BORO 1ST WARD",
+      "map_id": "420950670",
+      "seats": [
+        {
+          "seat": "Committee Person",
+          "status": "filled",
+          "holder": "RONALD MULES"
+        },
+        {
+          "seat": "Committee Person",
+          "status": "filled",
+          "holder": "JEFFREY FRANKENFIELD"
+        }
+      ]
+    },
+    {
+      "name": "150200-1 HELLERTOWN BORO 2ND WARD",
+      "map_id": "420950680",
+      "seats": [
+        {
+          "seat": "Committee Person",
+          "status": "filled",
+          "holder": "SHAWN WELCH"
+        },
+        {
+          "seat": "Committee Person",
+          "status": "filled",
+          "holder": "PAUL MONDSCHEIN"
+        }
+      ]
+    },
+    {
+      "name": "150300-1 HELLERTOWN BORO 3RD WARD",
+      "map_id": "420950690",
+      "seats": [
+        {
+          "seat": "Committee Person",
+          "status": "filled",
+          "holder": "BRYAN EICHFELD"
+        },
+        {
+          "seat": "Committee Person",
+          "status": "filled",
+          "holder": "ROCCO DANUBIO"
+        }
+      ]
+    },
+    {
+      "name": "160001-1 LEHIGH TWSP CENTRAL",
+      "map_id": "420950700",
+      "seats": [
+        {
+          "seat": "Committee Person",
+          "status": "filled",
+          "holder": "PATRICK J CUBBAGE"
+        },
+        {
+          "seat": "Committee Person",
+          "status": "filled",
+          "holder": "EVE M CUBBAGE"
+        }
+      ]
+    },
+    {
+      "name": "160002-1 LEHIGH TWSP DANIELSVILLE",
+      "map_id": "420950710",
+      "seats": [
+        {
+          "seat": "Committee Person",
+          "status": "filled",
+          "holder": "JANET SHEATS"
+        },
+        {
+          "seat": "Committee Person",
+          "status": "filled",
+          "holder": "LEWIS D GOGEL"
+        }
+      ]
+    },
+    {
+      "name": "160003-1 LEHIGH TWSP PENNSVILLE",
+      "seats": [
+        {
+          "seat": "Committee Person",
+          "status": "filled",
+          "holder": "MATTHEW L BIGELOW"
+        },
+        {
+          "seat": "Committee Person",
+          "status": "filled",
+          "holder": "ADAM C ASH"
+        }
+      ]
+    },
+    {
+      "name": "160004-1 LEHIGH TWSP TREICHLERS",
+      "map_id": "420950740",
+      "seats": [
+        {
+          "seat": "Committee Person",
+          "status": "filled",
+          "holder": "JEFFREY P ASTER"
+        },
+        {
+          "seat": "Committee Person",
+          "status": "filled",
+          "holder": "WENDY A ASTER"
+        }
+      ]
+    },
+    {
+      "name": "160005-1 LEHIGH TWSP NORTHWESTERN",
+      "map_id": "420950720",
+      "seats": [
+        {
+          "seat": "Committee Person",
+          "status": "filled",
+          "holder": "JONATHAN BATEMAN"
+        },
+        {
+          "seat": "Committee Person",
+          "status": "filled",
+          "holder": "JOANNE PANDICH"
+        }
+      ]
+    },
+    {
+      "name": "170001-1 LOWER MT. BETHEL TWSP LOWER",
+      "map_id": "420950750",
+      "seats": [
+        {
+          "seat": "Committee Person",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committee Person",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "170002-1 LOWER MT. BETHEL TWSP UPPER",
+      "map_id": "420950760",
+      "seats": [
+        {
+          "seat": "Committee Person",
+          "status": "filled",
+          "holder": "WILLIAM J RUSH"
+        },
+        {
+          "seat": "Committee Person",
+          "status": "filled",
+          "holder": "BARBARA G RUSH"
+        }
+      ]
+    },
+    {
+      "name": "180001-1 LOWER NAZARETH TWSP EAST",
+      "seats": [
+        {
+          "seat": "Committee Person",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committee Person",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "180002-1 LOWER NAZARETH TWSP NORTH",
+      "seats": [
+        {
+          "seat": "Committee Person",
+          "status": "filled",
+          "holder": "SHERYL GERKOVICH"
+        },
+        {
+          "seat": "Committee Person",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "180003-1 LOWER NAZARETH TWSP SOUTH",
+      "seats": [
+        {
+          "seat": "Committee Person",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committee Person",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "180004-1 LOWER NAZARETH TWSP WEST",
+      "seats": [
+        {
+          "seat": "Committee Person",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committee Person",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "190001-1 LOWER SAUCON TWSP 1",
+      "map_id": "420950790",
+      "seats": [
+        {
+          "seat": "Committee Person",
+          "status": "filled",
+          "holder": "SUSAN BAXTER"
+        },
+        {
+          "seat": "Committee Person",
+          "status": "filled",
+          "holder": "J BARRETT GEYER"
+        }
+      ]
+    },
+    {
+      "name": "190002-1 LOWER SAUCON TWSP 2",
+      "map_id": "420950800",
+      "seats": [
+        {
+          "seat": "Committee Person",
+          "status": "filled",
+          "holder": "WILLIAM M POTTENGER"
+        },
+        {
+          "seat": "Committee Person",
+          "status": "filled",
+          "holder": "JOHN A CONTE"
+        }
+      ]
+    },
+    {
+      "name": "190003-1 LOWER SAUCON TWSP 3",
+      "map_id": "420950810",
+      "seats": [
+        {
+          "seat": "Committee Person",
+          "status": "filled",
+          "holder": "PAULA MILLER"
+        },
+        {
+          "seat": "Committee Person",
+          "status": "filled",
+          "holder": "LORI MERTUS"
+        }
+      ]
+    },
+    {
+      "name": "190004-1 LOWER SAUCON TWSP 4",
+      "map_id": "420950820",
+      "seats": [
+        {
+          "seat": "Committee Person",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committee Person",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "190006-1 LOWER SAUCON TWSP 6",
+      "map_id": "420950840",
+      "seats": [
+        {
+          "seat": "Committee Person",
+          "status": "filled",
+          "holder": "JOHN B CARBER JR"
+        },
+        {
+          "seat": "Committee Person",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "190007-1 LOWER SAUCON TWSP 7",
+      "map_id": "420950825",
+      "seats": [
+        {
+          "seat": "Committee Person",
+          "status": "filled",
+          "holder": "ANN MARIE SLAVICK"
+        },
+        {
+          "seat": "Committee Person",
+          "status": "filled",
+          "holder": "DAVID M BOULIN"
+        }
+      ]
+    },
+    {
+      "name": "200001-1 MOORE TWSP BEERSVILLE",
+      "map_id": "420950850",
+      "seats": [
+        {
+          "seat": "Committee Person",
+          "status": "filled",
+          "holder": "JENNIFER L WEIDNER"
+        },
+        {
+          "seat": "Committee Person",
+          "status": "filled",
+          "holder": "DARIN R WEIDNER"
+        }
+      ]
+    },
+    {
+      "name": "200002-1 MOORE TWSP EASTERN",
+      "map_id": "420950860",
+      "seats": [
+        {
+          "seat": "Committee Person",
+          "status": "filled",
+          "holder": "DANIEL PIORKOWSKI"
+        },
+        {
+          "seat": "Committee Person",
+          "status": "filled",
+          "holder": "JAMES B MARTYN"
+        }
+      ]
+    },
+    {
+      "name": "200003-1 MOORE TWSP KLECKNERSVILLE",
+      "map_id": "420950870",
+      "seats": [
+        {
+          "seat": "Committee Person",
+          "status": "filled",
+          "holder": "ANTHONY J MANISCALCO"
+        },
+        {
+          "seat": "Committee Person",
+          "status": "filled",
+          "holder": "MELANIE J MANISCALCO"
+        }
+      ]
+    },
+    {
+      "name": "200004-1 MOORE TWSP POINT PHILLIPS",
+      "map_id": "420950880",
+      "seats": [
+        {
+          "seat": "Committee Person",
+          "status": "filled",
+          "holder": "MARGARET ANNE MANDELL"
+        },
+        {
+          "seat": "Committee Person",
+          "status": "filled",
+          "holder": "MATTHEW L FLOWER"
+        }
+      ]
+    },
+    {
+      "name": "210100-1 NAZARETH BORO 1ST WARD",
+      "map_id": "420950890",
+      "seats": [
+        {
+          "seat": "Committee Person",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committee Person",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "210200-1 NAZARETH BORO 2ND WARD",
+      "map_id": "420950900",
+      "seats": [
+        {
+          "seat": "Committee Person",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committee Person",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "210300-1 NAZARETH BORO 3RD WARD",
+      "map_id": "420950910",
+      "seats": [
+        {
+          "seat": "Committee Person",
+          "status": "filled",
+          "holder": "ROBERT F DELNERO"
+        },
+        {
+          "seat": "Committee Person",
+          "status": "filled",
+          "holder": "ALBERT SMITH"
+        }
+      ]
+    },
+    {
+      "name": "220100-1 NORTHAMPTON BORO 1ST WARD",
+      "map_id": "420950940",
+      "seats": [
+        {
+          "seat": "Committee Person",
+          "status": "filled",
+          "holder": "TINA HOFSCHILD"
+        },
+        {
+          "seat": "Committee Person",
+          "status": "filled",
+          "holder": "RALSTON COLEMAN"
+        }
+      ]
+    },
+    {
+      "name": "220200-1 NORTHAMPTON BORO 2ND WARD",
+      "map_id": "420950950",
+      "seats": [
+        {
+          "seat": "Committee Person",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committee Person",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "220300-1 NORTHAMPTON BORO 3RD WARD",
+      "map_id": "420950960",
+      "seats": [
+        {
+          "seat": "Committee Person",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committee Person",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "220400-1 NORTHAMPTON BORO 4TH WARD",
+      "map_id": "420950970",
+      "seats": [
+        {
+          "seat": "Committee Person",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committee Person",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "230100-1 NORTH CATASAUQUA BORO 1",
+      "map_id": "420950920",
+      "seats": [
+        {
+          "seat": "Committee Person",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committee Person",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "230200-1 NORTH CATASAUQUA BORO 2",
+      "map_id": "420950930",
+      "seats": [
+        {
+          "seat": "Committee Person",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committee Person",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "240001-1 PALMER TWSP CENTRAL",
+      "seats": [
+        {
+          "seat": "Committee Person",
+          "status": "filled",
+          "holder": "JUAN REYNOSO"
+        },
+        {
+          "seat": "Committee Person",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "240002-1 PALMER TWSP EAST",
+      "map_id": "420950980",
+      "seats": [
+        {
+          "seat": "Committee Person",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committee Person",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "240003-1 PALMER TWSP NORTH",
+      "seats": [
+        {
+          "seat": "Committee Person",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committee Person",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "240004-1 PALMER TWSP NORTHEAST",
+      "seats": [
+        {
+          "seat": "Committee Person",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committee Person",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "240005-1 PALMER TWSP NORTHWEST",
+      "seats": [
+        {
+          "seat": "Committee Person",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committee Person",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "240006-1 PALMER TWSP SOUTH",
+      "seats": [
+        {
+          "seat": "Committee Person",
+          "status": "filled",
+          "holder": "MADELIN REYNOSO"
+        },
+        {
+          "seat": "Committee Person",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "240007-1 PALMER TWSP SOUTHEAST",
+      "seats": [
+        {
+          "seat": "Committee Person",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committee Person",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "240008-1 PALMER TWSP SOUTHWEST",
+      "seats": [
+        {
+          "seat": "Committee Person",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committee Person",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "240009-1 PALMER TWSP WEST",
+      "seats": [
+        {
+          "seat": "Committee Person",
+          "status": "filled",
+          "holder": "TARA DELEON"
+        },
+        {
+          "seat": "Committee Person",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "250100-1 PEN ARGYL BORO 1ST WARD",
+      "map_id": "420951050",
+      "seats": [
+        {
+          "seat": "Committee Person",
+          "status": "empty"
+        },
+        {
+          "seat": "Committee Person",
+          "status": "empty"
+        }
+      ]
+    },
+    {
+      "name": "250200-1 PEN ARGYL BORO 2ND WARD",
+      "map_id": "420951060",
+      "seats": [
+        {
+          "seat": "Committee Person",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committee Person",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "250300-1 PEN ARGYL BORO 3RD WARD",
+      "map_id": "420951070",
+      "seats": [
+        {
+          "seat": "Committee Person",
+          "status": "filled",
+          "holder": "ETHAN HABRIAL"
+        },
+        {
+          "seat": "Committee Person",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "250400-1 PEN ARGYL BORO 4TH WARD",
+      "map_id": "420951080",
+      "seats": [
+        {
+          "seat": "Committee Person",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committee Person",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "260001-1 PLAINFIELD TWSP BELFAST",
+      "map_id": "420951090",
+      "seats": [
+        {
+          "seat": "Committee Person",
+          "status": "filled",
+          "holder": "DAVID B JOHNSON"
+        },
+        {
+          "seat": "Committee Person",
+          "status": "filled",
+          "holder": "RICHARD A JOHNSON"
+        }
+      ]
+    },
+    {
+      "name": "260002-1 PLAINFIELD TWSP DELABOLE",
+      "map_id": "420951100",
+      "seats": [
+        {
+          "seat": "Committee Person",
+          "status": "filled",
+          "holder": "GLENN GEISSINGER"
+        },
+        {
+          "seat": "Committee Person",
+          "status": "filled",
+          "holder": "JULIA GEISSINGER"
+        }
+      ]
+    },
+    {
+      "name": "260003-1 PLAINFIELD TWSP KESSLERSVILLE",
+      "map_id": "420951110",
+      "seats": [
+        {
+          "seat": "Committee Person",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committee Person",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "260004-1 PLAINFIELD TWSP PLAINFIELD CHURCH",
+      "map_id": "420951120",
+      "seats": [
+        {
+          "seat": "Committee Person",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committee Person",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "270000-1 PORTLAND BORO",
+      "map_id": "420951130",
+      "seats": [
+        {
+          "seat": "Committee Person",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committee Person",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "280000-1 ROSETO BORO",
+      "map_id": "420951140",
+      "seats": [
+        {
+          "seat": "Committee Person",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committee Person",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "290000-1 STOCKERTOWN BORO",
+      "map_id": "420951150",
+      "seats": [
+        {
+          "seat": "Committee Person",
+          "status": "empty"
+        },
+        {
+          "seat": "Committee Person",
+          "status": "empty"
+        }
+      ]
+    },
+    {
+      "name": "300000-1 TATAMY BORO",
+      "map_id": "420951160",
+      "seats": [
+        {
+          "seat": "Committee Person",
+          "status": "filled",
+          "holder": "JOHN UHLER"
+        },
+        {
+          "seat": "Committee Person",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "310001-1 UPPER MT. BETHEL TWSP CENTERVILLE",
+      "map_id": "420951170",
+      "seats": [
+        {
+          "seat": "Committee Person",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committee Person",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "310002-1 UPPER MT. BETHEL TWSP JOHNSONVILLE",
+      "map_id": "420951180",
+      "seats": [
+        {
+          "seat": "Committee Person",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committee Person",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "310003-1 UPPER MT. BETHEL TWSP NORTH BANGOR",
+      "map_id": "420951190",
+      "seats": [
+        {
+          "seat": "Committee Person",
+          "status": "filled",
+          "holder": "JOSEPH R DOTTA"
+        },
+        {
+          "seat": "Committee Person",
+          "status": "filled",
+          "holder": "KIRSTEN ESPOSITO"
+        }
+      ]
+    },
+    {
+      "name": "310004-1 UPPER MT. BETHEL TWSP SLATEFORD",
+      "map_id": "420951200",
+      "seats": [
+        {
+          "seat": "Committee Person",
+          "status": "filled",
+          "holder": "CHARLES VAUGHN BALTIC"
+        },
+        {
+          "seat": "Committee Person",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "310005-1 UPPER MT. BETHEL TWSP WILLIAMSBURG",
+      "map_id": "420951210",
+      "seats": [
+        {
+          "seat": "Committee Person",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committee Person",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "320001-1 UPPER NAZARETH EAST 1",
+      "seats": [
+        {
+          "seat": "Committee Person",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committee Person",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "320002-1 UPPER NAZARETH EAST 2",
+      "seats": [
+        {
+          "seat": "Committee Person",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committee Person",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "320003-1 UPPER NAZARETH WEST 1",
+      "seats": [
+        {
+          "seat": "Committee Person",
+          "status": "filled",
+          "holder": "MICHAEL BJELOBRK"
+        },
+        {
+          "seat": "Committee Person",
+          "status": "filled",
+          "holder": "DARLENE BJELOBRK"
+        }
+      ]
+    },
+    {
+      "name": "320004-1 UPPER NAZARETH WEST 2",
+      "seats": [
+        {
+          "seat": "Committee Person",
+          "status": "filled",
+          "holder": "ALYSON WARNER"
+        },
+        {
+          "seat": "Committee Person",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "330000-1 WALNUTPORT BORO",
+      "map_id": "420951240",
+      "seats": [
+        {
+          "seat": "Committee Person",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committee Person",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "340001-1 WASHINGTON TWSP LOWER",
+      "map_id": "420951250",
+      "seats": [
+        {
+          "seat": "Committee Person",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committee Person",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "340002-1 WASHINGTON TWSP UPPER",
+      "map_id": "420951260",
+      "seats": [
+        {
+          "seat": "Committee Person",
+          "status": "filled",
+          "holder": "ANNAMARIE T ROBERTONE"
+        },
+        {
+          "seat": "Committee Person",
+          "status": "filled",
+          "holder": "RANDY FINELLI"
+        }
+      ]
+    },
+    {
+      "name": "350000-1 WEST EASTON BORO",
+      "map_id": "420951270",
+      "seats": [
+        {
+          "seat": "Committee Person",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committee Person",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "360001-1 WILLIAMS TWSP EAST",
+      "map_id": "420951280",
+      "seats": [
+        {
+          "seat": "Committee Person",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committee Person",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "360002-1 WILLIAMS TWSP MIDDLE",
+      "map_id": "420951290",
+      "seats": [
+        {
+          "seat": "Committee Person",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committee Person",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "360003-1 WILLIAMS TWSP UPPER",
+      "map_id": "420951300",
+      "seats": [
+        {
+          "seat": "Committee Person",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committee Person",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "360004-1 WILLIAMS TWSP WEST",
+      "map_id": "420951310",
+      "seats": [
+        {
+          "seat": "Committee Person",
+          "status": "filled",
+          "holder": "REBECCA PRICE JANNEY"
+        },
+        {
+          "seat": "Committee Person",
+          "status": "filled",
+          "holder": "SCOTT JANNEY"
+        }
+      ]
+    },
+    {
+      "name": "370100-1 WILSON BORO 1ST WARD",
+      "map_id": "420951320",
+      "seats": [
+        {
+          "seat": "Committee Person",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committee Person",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "370200-1 WILSON BORO 2ND WARD",
+      "map_id": "420951330",
+      "seats": [
+        {
+          "seat": "Committee Person",
+          "status": "empty"
+        },
+        {
+          "seat": "Committee Person",
+          "status": "empty"
+        }
+      ]
+    },
+    {
+      "name": "370300-1 WILSON BORO 3RD WARD",
+      "map_id": "420951340",
+      "seats": [
+        {
+          "seat": "Committee Person",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committee Person",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "380000-1 WIND GAP BORO",
+      "map_id": "420951350",
+      "seats": [
+        {
+          "seat": "Committee Person",
+          "status": "filled",
+          "holder": "IRENE MATLOCK"
+        },
+        {
+          "seat": "Committee Person",
+          "status": "filled",
+          "holder": "GREGORY RISSMILLER"
+        }
+      ]
+    }
+  ],
+  "totals": {
+    "precincts": 155,
+    "seats": 310,
+    "filled": 108,
+    "empty": 22,
+    "empty_no_filer": 0,
+    "unknown": 180
+  },
+  "notes": "Each precinct has one 'REPUBLICAN COMMITTEE PERSONS' contest with Vote For 2; precinct names keep the county's numeric codes. The official report lists 155 precincts (counties.geojson lists 154). Status rules: filed candidate inside the top two with votes = filled (unknown on a boundary tie or if write-ins exceeded a lone candidate); open seats are unknown when any write-in votes were cast and empty when none were. The report names write-in recipients in many contests (68 contests with no filed candidate have named write-ins); these remain unknown because acceptance of write-in winners was not verified. Appointments after the primary are not reflected. Holder names come from the official results export: on each seat already counted as filled, the winning ballot candidate as printed (named write-ins are never used). Northampton County Elections Office confirms the May 19 primary results were certified June 8, 2026; the published report does not establish acceptance of write-in committee winners, so unresolved write-in seats remain unknown."
+}

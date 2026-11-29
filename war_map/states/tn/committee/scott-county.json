@@ -1,0 +1,66 @@
+{
+ "county": "Scott County",
+ "checked_at": "2026-11-28",
+ "method": "roster",
+ "as_of": "2026-11-28",
+ "sources": [
+  {
+   "url": "https://tngop.org/find-your-county-gop",
+   "title": "Tennessee Republican Party county GOP directory, Scott County entry (checked 2026-11-28)",
+   "type": "source_directory",
+   "as_of": "2026-11-28",
+   "sha256": "b58b5a980f9915214b87d4ec5473f40fa0e238ee74a9abb4af350d5459e401b1"
+  },
+  {
+   "url": "https://tngop.org/tngop-bylaws-",
+   "title": "Tennessee Republican Party bylaws, Article VIII: county executive committee structure",
+   "type": "rules",
+   "as_of": "2026-11-28"
+  },
+  {
+   "url": "https://tngop.org/state-executive-committee",
+   "title": "Tennessee Republican Party current State Executive Committee roster: Ronald Berry and Ann Ayers-Colvin, District 12; checked November 28, 2026",
+   "type": "roster",
+   "as_of": "2026-11-28"
+  },
+  {
+   "url": "https://wapp.capitol.tn.gov/apps/LegislatorInfo/Member?district=S12",
+   "title": "Tennessee General Assembly current Senate District 12 county list includes all of Scott County; checked November 28, 2026",
+   "type": "district_allocation",
+   "as_of": "2026-11-28"
+  }
+ ],
+ "precincts": [
+  {
+   "name": "State Executive Committee representatives for District 12",
+   "seats": [
+    {
+     "seat": "State Executive Committee member 1",
+     "status": "filled",
+     "holder": "Ronald Berry",
+     "source_url": "https://tngop.org/state-executive-committee",
+     "source_checked_at": "2026-11-28"
+    },
+    {
+     "seat": "State Executive Committee member 2",
+     "status": "filled",
+     "holder": "Ann Ayers-Colvin",
+     "source_url": "https://tngop.org/state-executive-committee",
+     "source_checked_at": "2026-11-28"
+    }
+   ]
+  }
+ ],
+ "totals": {
+  "precincts": 1,
+  "seats": 2,
+  "filled": 2,
+  "empty": 0,
+  "empty_no_filer": 0,
+  "unknown": 0
+ },
+ "coverage": "partial",
+ "coverage_note": "The state GOP roster names two District 12 SEC representatives, and the General Assembly lists Scott County only in that district. The complete county CEC allocation, other occupants, and vacancies remain unverified; these two roles are not the county committee capacity.",
+ "notes": "The state GOP directory says no Scott County party is established. This does not establish a statutory zero-seat allocation; county CEC capacity and membership remain unverified. Tennessee GOP bylaws Article VIII Section 3 include SEC members representing a county in its CEC. The General Assembly lists Scott County only in Senate District 12; the state GOP roster, checked November 28, 2026, names Ronald Berry and Ann Ayers-Colvin for that district. These are not assigned to local officer or precinct seats. No additional occupant or vacancy is inferred. The 33-district county mapping is checked by war_map/tools/verify-tennessee-sec-county-mapping.py.",
+ "election": "Current District 12 State Executive Committee roster; complete county CEC unverified"
+}

@@ -1,0 +1,16 @@
+{
+  "state": "AK",
+  "name": "Alaska",
+  "fips": "02",
+  "unit": "precinct",
+  "election": "November 5, 2024 presidential election",
+  "checked_at": "2026-11-28",
+  "source": "https://www.elections.alaska.gov/results/24GENR/map/",
+  "precinct_results_source": "https://www.elections.alaska.gov/results/24GENR/ENRbyPrecinct.csv",
+  "district_report_example": "https://www.elections.alaska.gov/results/24GENR/HD24.pdf",
+  "credit": "Alaska Division of Elections, 2024 General Election results. Its House district reports place absentee, early-voting and questioned ballots in district-wide rows separate from election-day precinct rows.",
+  "unavailable": "Alaska's official 2024 results include election-day precinct votes, but report absentee, early and questioned votes by House district. A complete presidential result cannot be assigned to each precinct from those records, so the precinct War Map remains unverified. Checked November 28, 2026.",
+  "bbox": [-170, 51, -130, 72],
+  "totals": {"rep": 0, "dem": 0, "total": 0, "units": 0},
+  "counties": []
+}

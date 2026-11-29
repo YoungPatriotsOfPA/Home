@@ -1,0 +1,27 @@
+{
+ "county": "Anderson County",
+ "checked_at": "2026-11-28",
+ "method": "roster",
+ "election": "2025-2027 county party leadership term",
+ "as_of": "2026-11-28",
+ "sources": [
+  {"url": "https://www.actngop.com/acgopleadership", "title": "Anderson County Republican Party leadership page", "type": "roster", "as_of": "2026-11-28", "sha256": "1755ca44c1956fb2599c0d377024d9391265290e7cd9c4658c437a7f3310e728"},
+  {"url": "https://drive.google.com/file/d/146eyebJwmfYngXlhBJtnLSyJIvVpoQfn/view?usp=sharing", "title": "Anderson County Republican Party CEC minutes, September 25, 2025", "type": "minutes", "as_of": "2026-11-28", "sha256": "0738f79de57b22418e4fc2ca9b4e72c5d5c6c81e085f3fd01f12451168534af1"},
+  {"url": "https://tngop.org/state-executive-committee", "title": "Tennessee Republican Party current State Executive Committee roster", "type": "roster", "as_of": "2026-11-28", "sha256": "0840f0cb11de024063127bd502670cd2ea5d2b871ef0f159629bf10d1283ad4d"},
+  {"url": "https://wapp.capitol.tn.gov/apps/LegislatorInfo/Member?district=s5", "title": "Tennessee General Assembly Senate District 5 county list", "type": "district", "as_of": "2026-11-28"},
+  {"url": "https://tngop.org/tngop-bylaws-", "title": "Tennessee Republican Party bylaws, amended August 8, 2026, Article VIII", "type": "rules", "as_of": "2026-11-28"}
+ ],
+ "precincts": [
+  {"name": "Named 2025-2027 local officers", "seats": [
+   {"seat": "Chair", "status": "filled", "holder": "Zach Farrar", "source_url": "https://www.actngop.com/acgopleadership", "source_checked_at": "2026-11-28"},
+   {"seat": "Vice Chair", "status": "filled", "holder": "Wendy Maness", "source_url": "https://www.actngop.com/acgopleadership", "source_checked_at": "2026-11-28"},
+   {"seat": "Secretary", "status": "filled", "holder": "Joey Smith", "source_url": "https://www.actngop.com/acgopleadership", "source_checked_at": "2026-11-28"},
+   {"seat": "Treasurer", "status": "filled", "holder": "Shannon Gray", "source_url": "https://www.actngop.com/acgopleadership", "source_checked_at": "2026-11-28"},
+   {"seat": "Vice Treasurer", "status": "filled", "holder": "Michael Foster", "source_url": "https://www.actngop.com/acgopleadership", "source_checked_at": "2026-11-28"}
+  ]}
+ ],
+ "totals": {"precincts": 1, "seats": 5, "filled": 5, "empty": 0, "empty_no_filer": 0, "unknown": 0},
+ "coverage": "partial",
+ "coverage_note": "The county party page names five local officers for its 2025-2027 term. Its SEC names conflict with the state party's current District 5 roster, and county CEC minutes from September 2025 say the state party rejected proposed county bylaws. Approved current county bylaws, auxiliary representation, immediate past chair, other county seats, full capacity, and vacancies remain unverified.",
+ "notes": "The five local officer names are shown as published by the county party at the November 28, 2026 source check. The county page also names a federated women's chair and chair emeritus, but their voting CEC status is not established. Senate District 5 includes Anderson County, yet districtwide SEC membership does not establish which members represent the county under Article VIII."
+}

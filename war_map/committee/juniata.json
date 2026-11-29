@@ -1,0 +1,341 @@
+{
+  "county": "Juniata",
+  "checked_at": "2026-11-24",
+  "method": "election_results",
+  "election": "May 19, 2026 General Primary",
+  "as_of": "2026-06-05",
+  "seats_per_precinct": null,
+  "sources": [
+    {
+      "url": "https://www.juniatacountypa.gov/DocumentCenter/View/417/2026-Primary-Precinct-Report-PDF",
+      "title": "Juniata County 2026 Primary Precinct Report (OFFICIAL RESULTS, created 2026-06-05)",
+      "type": "results",
+      "as_of": "2026-06-05"
+    },
+    {
+      "url": "https://www.juniatacountypa.gov/238/Latest-Election-Results",
+      "title": "Juniata County Latest Election Results page",
+      "type": "results",
+      "as_of": "2026-11-24"
+    },
+    {
+      "url": "https://www.juniatacountypa.gov/DocumentCenter/View/417/2026-Primary-Precinct-Report-PDF",
+      "title": "Official results export, used for holder names (results.pdf)",
+      "type": "results",
+      "as_of": "2026-06-05",
+      "sha256": "5dbd6ab82183f38bdcf1f138683692e3594070a8243e93fcdc5acbb7d7855840"
+    }
+  ],
+  "precincts": [
+    {
+      "name": "BEALE TOWNSHIP",
+      "map_id": "420670010",
+      "seats": [
+        {
+          "seat": "Committeeperson 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committeeperson 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "DELAWARE TOWNSHIP",
+      "map_id": "420670020",
+      "seats": [
+        {
+          "seat": "Committeeperson 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committeeperson 2",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committeeperson 3",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "FAYETTE TOWNSHIP",
+      "map_id": "420670030",
+      "seats": [
+        {
+          "seat": "Committeeperson 1",
+          "status": "filled",
+          "holder": "GLENN S. KERSTETTER"
+        },
+        {
+          "seat": "Committeeperson 2",
+          "status": "filled",
+          "holder": "JASON L. SNYDER"
+        },
+        {
+          "seat": "Committeeperson 3",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committeeperson 4",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committeeperson 5",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committeeperson 6",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "FERMANAGH TOWNSHIP",
+      "map_id": "420670040",
+      "seats": [
+        {
+          "seat": "Committeeperson 1",
+          "status": "filled",
+          "holder": "BRADLEY D. HERSHEY"
+        },
+        {
+          "seat": "Committeeperson 2",
+          "status": "filled",
+          "holder": "JOSHUA J. FULTZ"
+        },
+        {
+          "seat": "Committeeperson 3",
+          "status": "filled",
+          "holder": "NANCI AUMILLER"
+        },
+        {
+          "seat": "Committeeperson 4",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committeeperson 5",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "GREENWOOD TOWNSHIP",
+      "map_id": "420670050",
+      "seats": [
+        {
+          "seat": "Committeeperson",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "LACK TOWNSHIP",
+      "map_id": "420670071",
+      "seats": [
+        {
+          "seat": "Committeeperson",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "MIFFLIN BOROUGH",
+      "map_id": "420670090",
+      "seats": [
+        {
+          "seat": "Committeeperson",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "MIFFLINTOWN BOROUGH",
+      "map_id": "420670100",
+      "seats": [
+        {
+          "seat": "Committeeperson",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "MILFORD TOWNSHIP",
+      "map_id": "420670110",
+      "seats": [
+        {
+          "seat": "Committeeperson 1",
+          "status": "filled",
+          "holder": "JOHN HERSHEY"
+        },
+        {
+          "seat": "Committeeperson 2",
+          "status": "filled",
+          "holder": "KIMBERLY E. CLARK"
+        },
+        {
+          "seat": "Committeeperson 3",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committeeperson 4",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "MONROE TOWNSHIP",
+      "map_id": "420670120",
+      "seats": [
+        {
+          "seat": "Committeeperson 1",
+          "status": "filled",
+          "holder": "JUSTIN L. SNYDER"
+        },
+        {
+          "seat": "Committeeperson 2",
+          "status": "filled",
+          "holder": "ROBERT L. COMPTON, JR."
+        },
+        {
+          "seat": "Committeeperson 3",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committeeperson 4",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "PORT ROYAL BOROUGH",
+      "map_id": "420670130",
+      "seats": [
+        {
+          "seat": "Committeeperson 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committeeperson 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "SPRUCE HILL TOWNSHIP",
+      "map_id": "420670140",
+      "seats": [
+        {
+          "seat": "Committeeperson 1",
+          "status": "filled",
+          "holder": "EMILEY BROWN"
+        },
+        {
+          "seat": "Committeeperson 2",
+          "status": "filled",
+          "holder": "RONNIE BROWN"
+        }
+      ]
+    },
+    {
+      "name": "SUSQUEHANNA TOWNSHIP",
+      "map_id": "420670150",
+      "seats": [
+        {
+          "seat": "Committeeperson 1",
+          "status": "filled",
+          "holder": "KIMBERLY S. RICE"
+        },
+        {
+          "seat": "Committeeperson 2",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committeeperson 3",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "THOMPSONTOWN BOROUGH",
+      "map_id": "420670160",
+      "seats": [
+        {
+          "seat": "Committeeperson",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "TURBETT TOWNSHIP",
+      "map_id": "420670170",
+      "seats": [
+        {
+          "seat": "Committeeperson 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committeeperson 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "TUSCARORA TOWNSHIP/E. WATERFORD DISTRICT",
+      "map_id": "420670190",
+      "seats": [
+        {
+          "seat": "Committeeperson",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "TUSCARORA TOWNSHIP/TUSC DISTRICT",
+      "map_id": "420670180",
+      "seats": [
+        {
+          "seat": "Committeeperson 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committeeperson 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "WALKER TOWNSHIP",
+      "map_id": "420670200",
+      "seats": [
+        {
+          "seat": "Committeeperson 1",
+          "status": "filled",
+          "holder": "MONICA K. WERT"
+        },
+        {
+          "seat": "Committeeperson 2",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committeeperson 3",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committeeperson 4",
+          "status": "unknown"
+        }
+      ]
+    }
+  ],
+  "totals": {
+    "precincts": 18,
+    "seats": 45,
+    "filled": 13,
+    "empty": 0,
+    "empty_no_filer": 0,
+    "unknown": 32
+  },
+  "notes": "Juniata County Republicans elected '<precinct> REPUBLICAN COMMITTEEPERSON' in all 18 precincts at the 2026 primary, with 1 to 6 seats per precinct (45 total), so seats_per_precinct is null and seats are labelled Committeeperson 1..N. Republican committee contests were not on the 2024 or 2025 primary ballots. The official report names individual write-in recipients. Seats are filled in order of votes: a ballot candidate with votes = filled; a place held by a named write-in = unknown (named write-in winners stay unknown because acceptance isn't public); a tie across the cutoff = unknown (common, since many write-ins got 1 vote); leftover seats = unknown if write-in votes were cast, empty if none. Appointments since the primary are not captured. Holder names come from the official results export: on each seat already counted as filled, the winning ballot candidate as printed (named write-ins are never used)."
+}

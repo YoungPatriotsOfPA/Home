@@ -1,0 +1,349 @@
+{
+  "county": "Lincoln County",
+  "checked_at": "2026-11-28",
+  "method": "seat_allocation",
+  "election": "2026 Wisconsin county party committee cycle; membership unverified",
+  "as_of": "2026-07-01",
+  "sources": [
+    {
+      "url": "https://docs.legis.wisconsin.gov/statutes/statutes/8/17",
+      "title": "Wisconsin Statutes § 8.17(1)(b), (5): one party representative per statutory election district",
+      "type": "rules",
+      "as_of": "2026-11-28"
+    },
+    {
+      "url": "https://docs.legis.wisconsin.gov/statutes/statutes/990/01/29",
+      "title": "Wisconsin Statutes § 990.01(29): population means the latest federal regular or special census",
+      "type": "rules",
+      "as_of": "2026-11-28"
+    },
+    {
+      "url": "https://doa.wi.gov/DIR/Final_Ests_MCD_2026.xlsx",
+      "title": "Wisconsin Department of Administration official 2026 minor civil divisions, with 2020 Census populations",
+      "type": "district_allocation",
+      "as_of": "2026-11-28",
+      "sha256": "9ca8d6282e927708f5018412422729f465fb3d7d69ea9da45cc88ae725b5cbac"
+    },
+    {
+      "url": "https://services1.arcgis.com/FDsAtKBk8Hy4cAH0/ArcGIS/rest/services/WI_Municipal_Wards_January/FeatureServer/0",
+      "title": "Wisconsin Legislative Technology Services Bureau January 2026 municipal wards, county-clerk submissions",
+      "type": "district_allocation",
+      "as_of": "2026-11-28",
+      "sha256": "0945f71f4c23839c18064a72bb370f8115fe9f51f5707f76fea6ce5010ab6395"
+    },
+    {
+      "url": "https://services1.arcgis.com/FDsAtKBk8Hy4cAH0/ArcGIS/rest/services/WI_Municipal_Wards_July/FeatureServer/0",
+      "title": "Wisconsin Legislative Technology Services Bureau July 2026 municipal wards, county-clerk submissions",
+      "type": "district_allocation",
+      "as_of": "2026-11-28",
+      "sha256": "b5d7826cf5bb8e83545c6d3d4c90d2b135dc0441f9d2ebcfaff06048caae3128"
+    },
+    {
+      "url": "https://rplcwi.com/executive-committee-",
+      "title": "Lincoln County GOP executive leaders; separate from statutory district committeepersons",
+      "type": "roster",
+      "as_of": "2026-11-28",
+      "sha256": "f34e3bca1470911b2987c5c48c791c97ff52f6dd73a33cd29d4a8f75a0ea9850"
+    }
+  ],
+  "precincts": [
+    {
+      "name": "Town of Birch",
+      "seats": [
+        {
+          "seat": "Election-district committeeman or committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Town of Bradley",
+      "seats": [
+        {
+          "seat": "Election-district committeeman or committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Town of Corning",
+      "seats": [
+        {
+          "seat": "Election-district committeeman or committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Town of Harding",
+      "seats": [
+        {
+          "seat": "Election-district committeeman or committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Town of Harrison",
+      "seats": [
+        {
+          "seat": "Election-district committeeman or committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Town of King",
+      "seats": [
+        {
+          "seat": "Election-district committeeman or committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Town of Merrill",
+      "seats": [
+        {
+          "seat": "Election-district committeeman or committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Town of Pine River",
+      "seats": [
+        {
+          "seat": "Election-district committeeman or committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Town of Rock Falls",
+      "seats": [
+        {
+          "seat": "Election-district committeeman or committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Town of Russell",
+      "seats": [
+        {
+          "seat": "Election-district committeeman or committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Town of Schley",
+      "seats": [
+        {
+          "seat": "Election-district committeeman or committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Town of Scott",
+      "seats": [
+        {
+          "seat": "Election-district committeeman or committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Town of Skanawan",
+      "seats": [
+        {
+          "seat": "Election-district committeeman or committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Town of Somo",
+      "seats": [
+        {
+          "seat": "Election-district committeeman or committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Town of Tomahawk",
+      "seats": [
+        {
+          "seat": "Election-district committeeman or committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Town of Wilson",
+      "seats": [
+        {
+          "seat": "Election-district committeeman or committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "City of Merrill Aldermanic District 01",
+      "seats": [
+        {
+          "seat": "Election-district committeeman or committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "City of Merrill Aldermanic District 02",
+      "seats": [
+        {
+          "seat": "Election-district committeeman or committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "City of Merrill Aldermanic District 03",
+      "seats": [
+        {
+          "seat": "Election-district committeeman or committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "City of Merrill Aldermanic District 04",
+      "seats": [
+        {
+          "seat": "Election-district committeeman or committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "City of Merrill Aldermanic District 05",
+      "seats": [
+        {
+          "seat": "Election-district committeeman or committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "City of Merrill Aldermanic District 06",
+      "seats": [
+        {
+          "seat": "Election-district committeeman or committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "City of Merrill Aldermanic District 07",
+      "seats": [
+        {
+          "seat": "Election-district committeeman or committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "City of Merrill Aldermanic District 08",
+      "seats": [
+        {
+          "seat": "Election-district committeeman or committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "City of Tomahawk",
+      "seats": [
+        {
+          "seat": "Election-district committeeman or committeewoman",
+          "status": "unknown"
+        }
+      ]
+    }
+  ],
+  "totals": {
+    "precincts": 25,
+    "seats": 25,
+    "filled": 0,
+    "empty": 0,
+    "empty_no_filer": 0,
+    "unknown": 25
+  },
+  "coverage": "full",
+  "coverage_note": "All 25 statutory election districts are listed from the official municipality table and matching January and July 2026 clerk-submitted ward snapshots. Cities above 7,500 people use their aldermanic districts: Merrill (8). Current members and vacancies are unverified. Ten named county party executive leaders are shown separately; their district-seat occupancy is unverified.",
+  "notes": "Wis. Stat. § 8.17(1)(b) assigns one party committee representative per town, village, or city, except that a city over 7,500 people divided into aldermanic districts uses those districts. The 2020 Census count is used under Wis. Stat. § 990.01(29). Both 2026 LTSB ward snapshots list the same municipalities and aldermanic district numbers as the 2026 Department of Administration table, with no multi-county municipality in this county. The snapshots bracket the April 15 district reference date. This inventory uses no county committee election return or appointment roster. Officer roles are separate and are not double-counted. Occupancy and vacancy are not inferred from the district inventory. The Lincoln GOP executive page lists five officers, four members at large, and a Young Republican representative. Wis. Stat. § 8.17(5)(a)-(b) distinguishes the county committee district members from officer roles, which may be held by the same people. The undated party page checked November 28, 2026 does not identify which, if any, statutory district positions its leaders hold.",
+  "verified_leadership": [
+    {
+      "role": "Chair",
+      "name": "Jay Downey",
+      "source_url": "https://rplcwi.com/executive-committee-",
+      "checked_at": "2026-11-28"
+    },
+    {
+      "role": "Vice Chair",
+      "name": "Greg Hartwig",
+      "source_url": "https://rplcwi.com/executive-committee-",
+      "checked_at": "2026-11-28"
+    },
+    {
+      "role": "Second Vice Chair",
+      "name": "Jon Weiler",
+      "source_url": "https://rplcwi.com/executive-committee-",
+      "checked_at": "2026-11-28"
+    },
+    {
+      "role": "Secretary",
+      "name": "Ursula Sterns",
+      "source_url": "https://rplcwi.com/executive-committee-",
+      "checked_at": "2026-11-28"
+    },
+    {
+      "role": "Treasurer",
+      "name": "Lori Downey",
+      "source_url": "https://rplcwi.com/executive-committee-",
+      "checked_at": "2026-11-28"
+    },
+    {
+      "role": "Member at Large 1",
+      "name": "Landis Holdorf",
+      "source_url": "https://rplcwi.com/executive-committee-",
+      "checked_at": "2026-11-28"
+    },
+    {
+      "role": "Member at Large 2",
+      "name": "Dylan Anderson",
+      "source_url": "https://rplcwi.com/executive-committee-",
+      "checked_at": "2026-11-28"
+    },
+    {
+      "role": "Member at Large 3",
+      "name": "Randy Detert",
+      "source_url": "https://rplcwi.com/executive-committee-",
+      "checked_at": "2026-11-28"
+    },
+    {
+      "role": "Young Republican Representative",
+      "name": "Riley Anderson",
+      "source_url": "https://rplcwi.com/executive-committee-",
+      "checked_at": "2026-11-28"
+    },
+    {
+      "role": "Member at Large 4",
+      "name": "Calvin Callahan",
+      "source_url": "https://rplcwi.com/executive-committee-",
+      "checked_at": "2026-11-28"
+    }
+  ]
+}

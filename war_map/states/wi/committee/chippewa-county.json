@@ -1,0 +1,34 @@
+{
+  "county": "Chippewa County",
+  "checked_at": "2026-11-28",
+  "method": "roster",
+  "election": null,
+  "as_of": "2026-11-28",
+  "seats_per_precinct": null,
+  "sources": [
+    {
+      "url": "https://www.rpocc.com/",
+      "title": "Republican Party of Chippewa County, undated live homepage listing elected officers and executive committee members; checked November 28, 2026",
+      "type": "roster",
+      "as_of": "2026-11-28"
+    }
+  ],
+  "precincts": [
+    {
+      "name": "County party leadership",
+      "seats": [
+        {"seat": "Chair", "status": "filled", "holder": "Bob Billen", "source_url": "https://www.rpocc.com/", "source_checked_at": "2026-11-28"},
+        {"seat": "Vice Chair", "status": "filled", "holder": "Kathy Bernier", "source_url": "https://www.rpocc.com/", "source_checked_at": "2026-11-28"},
+        {"seat": "Secretary", "status": "filled", "holder": "Gail Bensen", "source_url": "https://www.rpocc.com/", "source_checked_at": "2026-11-28"},
+        {"seat": "Treasurer", "status": "filled", "holder": "Sue Hakes", "source_url": "https://www.rpocc.com/", "source_checked_at": "2026-11-28"},
+        {"seat": "Executive Committee Member 1", "status": "filled", "holder": "Joy Echavaria", "source_url": "https://www.rpocc.com/", "source_checked_at": "2026-11-28"},
+        {"seat": "Executive Committee Member 2", "status": "filled", "holder": "Karen Lotts", "source_url": "https://www.rpocc.com/", "source_checked_at": "2026-11-28"},
+        {"seat": "Executive Committee Member 3", "status": "filled", "holder": "Al Vorhees", "source_url": "https://www.rpocc.com/", "source_checked_at": "2026-11-28"}
+      ]
+    }
+  ],
+  "totals": {"precincts": 1, "seats": 7, "filled": 7, "empty": 0, "empty_no_filer": 0, "unknown": 0},
+  "coverage": "partial",
+  "coverage_note": "The party homepage lists four elected officers and three other executive committee members. Statutory election-district committee seats, all other county party positions, and vacancies are not enumerated.",
+  "notes": "These seven named leadership positions are a documented lower bound from the undated party homepage checked November 28, 2026. The page does not establish a complete statutory election-district committee inventory or any vacancy count; later changes are unverified."
+}

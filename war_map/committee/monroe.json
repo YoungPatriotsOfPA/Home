@@ -1,0 +1,916 @@
+{
+  "county": "Monroe",
+  "checked_at": "2026-11-28",
+  "method": "roster",
+  "election": "May 19, 2026 General Primary",
+  "as_of": "2026-11-28",
+  "sources": [
+    {
+      "url": "https://agencies2.monroecountypa.gov/ElectionResults/Committee?party=Republican&id=9",
+      "title": "Monroe County PA Election Results: 2026 General Primary, Republican County Committee (page states 'Results are OFFICIAL')",
+      "type": "results",
+      "as_of": "2026-11-24"
+    },
+    {
+      "url": "https://agencies2.monroecountypa.gov/ElectionResults/Primary?id=9",
+      "title": "Monroe County PA Election Results: 2026 General Primary overview",
+      "type": "results",
+      "as_of": "2026-11-24"
+    },
+    {
+      "url": "https://agencies2.monroecountypa.gov/ElectionResults/Committee?party=Republican&id=9",
+      "title": "Official results export, used for holder names (committee.html)",
+      "type": "results",
+      "as_of": "2026-11-24",
+      "sha256": "13b859725c20e6a8551fa3f9419c37053e803958037fe11353ac839a2c6845a8"
+    },
+    {
+      "url": "https://www.monroecountygop.com/members",
+      "title": "Monroe County Republican Committee, current precinct member roster (term expires May 2030; page undated)",
+      "type": "roster",
+      "as_of": "2026-11-28"
+    }
+  ],
+  "precincts": [
+    {
+      "name": "01-1 Barrett One",
+      "map_id": "420890005",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "Krista Paolucci"
+        },
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "Pat McGrath"
+        }
+      ]
+    },
+    {
+      "name": "01-2 Barrett Two",
+      "map_id": "420890015",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "Gary Pope"
+        },
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "Nicole Prussman"
+        }
+      ]
+    },
+    {
+      "name": "02-1 Chestnuthill One",
+      "map_id": "420890023",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "Hector Ramirez"
+        },
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "Rebecca Ramirez"
+        },
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "Ray Hahn"
+        },
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "Leia Hahn"
+        }
+      ]
+    },
+    {
+      "name": "02-2 Chestnuthill Two",
+      "map_id": "420890026",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "Jake Sarwar"
+        },
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "Denise Hopely"
+        },
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "Maureen Tatu"
+        }
+      ]
+    },
+    {
+      "name": "02-3 Chestnuthill Three",
+      "map_id": "420890033",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "Bridget Shanley"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "02-4 Chestnuthill Four",
+      "map_id": "420890036",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "Wendy Heller"
+        },
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "Deborah Modica"
+        },
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "Daniel Willis"
+        }
+      ]
+    },
+    {
+      "name": "03-1 Coolbaugh One",
+      "map_id": "420890043",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "Briton Ramsey"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "03-2 Coolbaugh Two",
+      "map_id": "420890046",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "Adrian Krzysztofowicz"
+        },
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "Colin Kane"
+        }
+      ]
+    },
+    {
+      "name": "03-3 Coolbaugh Three",
+      "map_id": "420890053",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "Joan Gerbich"
+        },
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "Frank Panico"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "03-4 Coolbaugh Four",
+      "map_id": "420890056",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "04 Delaware Water Gap",
+      "map_id": "420890060",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "Desiree Siena"
+        }
+      ]
+    },
+    {
+      "name": "05-1 East Stroudsburg First Ward",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "Sam Brown"
+        }
+      ]
+    },
+    {
+      "name": "05-2 East Stroudsburg Second Ward",
+      "map_id": "420890080",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "James Pitcher"
+        }
+      ]
+    },
+    {
+      "name": "05-3 East Stroudsburg Third Ward",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "05-4 East Stroudsburg Fourth Ward",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "05-5 East Stroudsburg Fifth Ward",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "Maury Molin"
+        }
+      ]
+    },
+    {
+      "name": "05-6 East Stroudsburg Sixth Ward",
+      "map_id": "420890120",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "06 Eldred",
+      "map_id": "420890130",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "Jessica Keller"
+        },
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "Sharon Solt"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "07N Hamilton Northern",
+      "map_id": "420890140",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "Pamela Krieger"
+        },
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "John Cronin"
+        },
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "Terry Cronin"
+        },
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "Kelly Kresge"
+        }
+      ]
+    },
+    {
+      "name": "07S Hamilton Southern",
+      "map_id": "420890150",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "Alex Marek"
+        },
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "Catherine Ferro"
+        },
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "Robert Heil"
+        }
+      ]
+    },
+    {
+      "name": "08N Jackson North",
+      "map_id": "420890162",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "Ron Serafin"
+        },
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "Richard Patti"
+        },
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "Dara Baker"
+        }
+      ]
+    },
+    {
+      "name": "08S Jackson South",
+      "map_id": "420890164",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "William Hamilton"
+        },
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "Janet Smith"
+        },
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "David Godfrey"
+        }
+      ]
+    },
+    {
+      "name": "09-1 Middle Smithfield One",
+      "map_id": "420890176",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "Toby Stillmayer"
+        },
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "Josephine Ferro"
+        }
+      ]
+    },
+    {
+      "name": "09-2 Middle Smithfield Two",
+      "map_id": "420890177",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "Richard Porvaznik"
+        },
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "Jessica Eng"
+        }
+      ]
+    },
+    {
+      "name": "09-3 Middle Smithfield Three",
+      "map_id": "420890173",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "Gene Driscoll"
+        },
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "Ellen Ace"
+        }
+      ]
+    },
+    {
+      "name": "09-4 Middle Smithfield Four",
+      "map_id": "420890174",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "Joe Brown"
+        },
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "Jennifer Stillmayer"
+        }
+      ]
+    },
+    {
+      "name": "10 Mount Pocono",
+      "map_id": "420890180",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "Joe Simeone"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "11 Paradise",
+      "map_id": "420890190",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "Brian Gallagher"
+        },
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "Bob Poles"
+        }
+      ]
+    },
+    {
+      "name": "12-1 Pocono One",
+      "map_id": "420890197",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "Christopher Barrett"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "12-2 Pocono Two",
+      "map_id": "420890204",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "Nicholas Chapogas"
+        },
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "Diane Chapogas"
+        }
+      ]
+    },
+    {
+      "name": "12-3 Pocono Three",
+      "map_id": "420890211",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "David Marra"
+        },
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "Beata Jazwiec"
+        }
+      ]
+    },
+    {
+      "name": "12-4 Pocono Four",
+      "map_id": "420890218",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "Matt Long"
+        },
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "Ellen Gnandt"
+        }
+      ]
+    },
+    {
+      "name": "13 Polk",
+      "map_id": "420890220",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "Michael Davidowsky"
+        },
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "Robert Butler"
+        },
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "Ann Marie Miller"
+        },
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "Ralph Schultz"
+        },
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "Janet Dooner"
+        },
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "Antoinette Gravell"
+        }
+      ]
+    },
+    {
+      "name": "14 Price",
+      "map_id": "420890230",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "15-1 Ross One",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "15-2 Ross Two",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "Shelli Bird"
+        },
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "Edward Buczynski"
+        },
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "Emilee Roberti"
+        }
+      ]
+    },
+    {
+      "name": "16-1 Smithfield One",
+      "map_id": "420890251",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "Christopher Brooks"
+        },
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "Liane Scofield"
+        }
+      ]
+    },
+    {
+      "name": "16-2 Smithfield Two",
+      "map_id": "420890254",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "Pete Begley"
+        },
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "Patrick Pawlik"
+        }
+      ]
+    },
+    {
+      "name": "16-3 Smithfield Three",
+      "map_id": "420890256",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "Joseph Strasser"
+        }
+      ]
+    },
+    {
+      "name": "17-1 Stroud One",
+      "map_id": "420890261",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "James Martin"
+        },
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "Christine Wilkins"
+        }
+      ]
+    },
+    {
+      "name": "17-2 Stroud Two",
+      "map_id": "420890267",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "Michelle Fernandez"
+        },
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "Michael Sak"
+        }
+      ]
+    },
+    {
+      "name": "17-3 Stroud Three",
+      "map_id": "420890273",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "Thomas Wilkins"
+        },
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "Constance Harris"
+        }
+      ]
+    },
+    {
+      "name": "17-4 Stroud Four",
+      "map_id": "420890279",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "Heidi Sweetser Cohen"
+        },
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "Constance Campanella"
+        }
+      ]
+    },
+    {
+      "name": "17-5 Stroud Five",
+      "map_id": "420890285",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "Kevin Casey"
+        }
+      ]
+    },
+    {
+      "name": "17-6 Stroud Six",
+      "map_id": "420890291",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "Bruce Stewart"
+        },
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "Phil Weber"
+        }
+      ]
+    },
+    {
+      "name": "17-7 Stroud Seven",
+      "map_id": "420890297",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "Jack Muehlhan"
+        }
+      ]
+    },
+    {
+      "name": "18-1 Stroudsburg First Ward",
+      "map_id": "420890300",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "18-2 Stroudsburg Second Ward",
+      "map_id": "420890310",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "Michael Schroder"
+        }
+      ]
+    },
+    {
+      "name": "18-3 Stroudsburg Third Ward",
+      "map_id": "420890320",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "18-4 Stroudsburg Fourth Ward",
+      "map_id": "420890330",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "18-5 Stroudsburg Fifth Ward",
+      "map_id": "420890340",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "Ann Nikorak"
+        }
+      ]
+    },
+    {
+      "name": "19E Tobyhanna Eastern",
+      "map_id": "420890350",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "Louise Vignola Panico"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "19W Tobyhanna Western",
+      "map_id": "420890360",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "Patricia Rinehimer"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "20E Tunkhannock East",
+      "map_id": "420890370",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "Sal Piccolo"
+        },
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "James Vanderyajt"
+        }
+      ]
+    },
+    {
+      "name": "20W Tunkhannock West",
+      "map_id": "420890371",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "Thomas A Whitehead"
+        },
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "Thomas C Whitehead"
+        }
+      ]
+    }
+  ],
+  "totals": {
+    "precincts": 55,
+    "seats": 114,
+    "filled": 91,
+    "empty": 0,
+    "empty_no_filer": 0,
+    "unknown": 23
+  },
+  "notes": "Each precinct has one 'Member of Republican County Committee' contest; the number of seats (vote for not more than N) varies by precinct from 1 to 6, so the seat inventory follows each contest\u2019s printed Vote For value. The county site lists 55 precincts (counties.geojson lists 54). as_of is the date the official results page was read; the page carries no publication date. Status rules: filed candidate with votes inside the top N = filled (unknown on a boundary tie or if write-ins exceeded a lone candidate); open seats beyond the filed candidates are unknown when write-in votes were cast (write-ins are not itemized) and empty when none were. Holder names come from the official results export: on each seat already counted as filled, the winning ballot candidate as printed (named write-ins are never used). Current party roster checked 2026-11-28 lists 91 precinct members across the same 55 precincts and 114 positions. The page is undated, so its 23 \"Vacant\" labels remain unknown rather than current verified vacancies. Party roster names supersede election-result names where a member name or position order differs; the roster may reflect appointments after the primary."
+}

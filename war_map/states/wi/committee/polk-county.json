@@ -1,0 +1,469 @@
+{
+  "county": "Polk County",
+  "checked_at": "2026-11-28",
+  "method": "seat_allocation",
+  "election": "2026 Wisconsin county party committee cycle; membership unverified",
+  "as_of": "2026-07-01",
+  "sources": [
+    {
+      "url": "https://docs.legis.wisconsin.gov/statutes/statutes/8/17",
+      "title": "Wisconsin Statutes § 8.17(1)(b), (5): one party representative per statutory election district",
+      "type": "rules",
+      "as_of": "2026-11-28"
+    },
+    {
+      "url": "https://docs.legis.wisconsin.gov/statutes/statutes/990/01/29",
+      "title": "Wisconsin Statutes § 990.01(29): population means the latest federal regular or special census",
+      "type": "rules",
+      "as_of": "2026-11-28"
+    },
+    {
+      "url": "https://doa.wi.gov/DIR/Final_Ests_MCD_2026.xlsx",
+      "title": "Wisconsin Department of Administration official 2026 minor civil divisions, with 2020 Census populations",
+      "type": "district_allocation",
+      "as_of": "2026-11-28",
+      "sha256": "9ca8d6282e927708f5018412422729f465fb3d7d69ea9da45cc88ae725b5cbac"
+    },
+    {
+      "url": "https://services1.arcgis.com/FDsAtKBk8Hy4cAH0/ArcGIS/rest/services/WI_Municipal_Wards_January/FeatureServer/0",
+      "title": "Wisconsin Legislative Technology Services Bureau January 2026 municipal wards, county-clerk submissions",
+      "type": "district_allocation",
+      "as_of": "2026-11-28",
+      "sha256": "0945f71f4c23839c18064a72bb370f8115fe9f51f5707f76fea6ce5010ab6395"
+    },
+    {
+      "url": "https://services1.arcgis.com/FDsAtKBk8Hy4cAH0/ArcGIS/rest/services/WI_Municipal_Wards_July/FeatureServer/0",
+      "title": "Wisconsin Legislative Technology Services Bureau July 2026 municipal wards, county-clerk submissions",
+      "type": "district_allocation",
+      "as_of": "2026-11-28",
+      "sha256": "b5d7826cf5bb8e83545c6d3d4c90d2b135dc0441f9d2ebcfaff06048caae3128"
+    },
+    {
+      "url": "https://polkcountyrepublicans.com/committee/",
+      "title": "Republican Party of Polk County 2025–2027 Executive Committee roster; fourteen named people, no election-district assignment",
+      "type": "roster",
+      "as_of": "2025-2027",
+      "checked_at": "2026-11-28"
+    }
+  ],
+  "precincts": [
+    {
+      "name": "Town of Alden",
+      "seats": [
+        {
+          "seat": "Election-district committeeman or committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Town of Apple River",
+      "seats": [
+        {
+          "seat": "Election-district committeeman or committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Town of Balsam Lake",
+      "seats": [
+        {
+          "seat": "Election-district committeeman or committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Town of Beaver",
+      "seats": [
+        {
+          "seat": "Election-district committeeman or committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Town of Black Brook",
+      "seats": [
+        {
+          "seat": "Election-district committeeman or committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Town of Bone Lake",
+      "seats": [
+        {
+          "seat": "Election-district committeeman or committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Town of Clam Falls",
+      "seats": [
+        {
+          "seat": "Election-district committeeman or committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Town of Clayton",
+      "seats": [
+        {
+          "seat": "Election-district committeeman or committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Town of Clear Lake",
+      "seats": [
+        {
+          "seat": "Election-district committeeman or committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Town of Eureka",
+      "seats": [
+        {
+          "seat": "Election-district committeeman or committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Town of Farmington",
+      "seats": [
+        {
+          "seat": "Election-district committeeman or committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Town of Garfield",
+      "seats": [
+        {
+          "seat": "Election-district committeeman or committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Town of Georgetown",
+      "seats": [
+        {
+          "seat": "Election-district committeeman or committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Town of Johnstown",
+      "seats": [
+        {
+          "seat": "Election-district committeeman or committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Town of Laketown",
+      "seats": [
+        {
+          "seat": "Election-district committeeman or committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Town of Lincoln",
+      "seats": [
+        {
+          "seat": "Election-district committeeman or committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Town of Lorain",
+      "seats": [
+        {
+          "seat": "Election-district committeeman or committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Town of Luck",
+      "seats": [
+        {
+          "seat": "Election-district committeeman or committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Town of McKinley",
+      "seats": [
+        {
+          "seat": "Election-district committeeman or committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Town of Milltown",
+      "seats": [
+        {
+          "seat": "Election-district committeeman or committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Town of Osceola",
+      "seats": [
+        {
+          "seat": "Election-district committeeman or committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Town of St. Croix Falls",
+      "seats": [
+        {
+          "seat": "Election-district committeeman or committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Town of Sterling",
+      "seats": [
+        {
+          "seat": "Election-district committeeman or committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Town of West Sweden",
+      "seats": [
+        {
+          "seat": "Election-district committeeman or committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Village of Balsam Lake",
+      "seats": [
+        {
+          "seat": "Election-district committeeman or committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Village of Centuria",
+      "seats": [
+        {
+          "seat": "Election-district committeeman or committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Village of Clayton",
+      "seats": [
+        {
+          "seat": "Election-district committeeman or committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Village of Clear Lake",
+      "seats": [
+        {
+          "seat": "Election-district committeeman or committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Village of Dresser",
+      "seats": [
+        {
+          "seat": "Election-district committeeman or committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Village of Frederic",
+      "seats": [
+        {
+          "seat": "Election-district committeeman or committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Village of Luck",
+      "seats": [
+        {
+          "seat": "Election-district committeeman or committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Village of Milltown",
+      "seats": [
+        {
+          "seat": "Election-district committeeman or committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Village of Osceola",
+      "seats": [
+        {
+          "seat": "Election-district committeeman or committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "City of Amery",
+      "seats": [
+        {
+          "seat": "Election-district committeeman or committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "City of St. Croix Falls",
+      "seats": [
+        {
+          "seat": "Election-district committeeman or committeewoman",
+          "status": "unknown"
+        }
+      ]
+    }
+  ],
+  "totals": {
+    "precincts": 35,
+    "seats": 35,
+    "filled": 0,
+    "empty": 0,
+    "empty_no_filer": 0,
+    "unknown": 35
+  },
+  "coverage": "partial",
+  "coverage_note": "This is a lower bound: 35 statutory districts are verified in 35 municipalities wholly within Polk County and stable in both 2026 ward snapshots. One other municipality entry is omitted because county-line, ward, or large town/village rules need reconciliation. The county party 2025–2027 executive committee roster names 14 people separately, without assigning them to statutory district seats. All district-seat occupancy and vacancies are unverified.",
+  "notes": "Wis. Stat. § 8.17(1)(b) assigns one party committeeperson per statutory election district. The 2026 DOA municipality table and January/July LTSB ward snapshots were checked together. This partial record excludes every municipality marked as crossing a county line, any municipality unmatched in either ward snapshot, and towns/villages over 7,500 people whose combined-ward districts were not independently established. Cities over 7,500 are included only when their aldermanic district sets agree in both snapshots. The listed positions are a lower bound, not a countywide capacity or vacancy count. The county party roster labels its executive committee term 2025–2027 and names 14 people. Only the first three officer titles are unambiguous from the public page text; the other names are recorded as committee members without interpreting layout-dependent titles. No name is assigned to a district seat, and the executive roster is not evidence of vacant district seats.",
+  "omitted_municipalities": [
+    {
+      "municipality": "V Turtle Lake",
+      "reason": "crosses a county line"
+    }
+  ],
+  "verified_leadership": [
+    {
+      "role": "Chairman",
+      "name": "John Kraft",
+      "source_url": "https://polkcountyrepublicans.com/committee/",
+      "checked_at": "2026-11-28"
+    },
+    {
+      "role": "Vice Chairman",
+      "name": "Pat Cahill",
+      "source_url": "https://polkcountyrepublicans.com/committee/",
+      "checked_at": "2026-11-28"
+    },
+    {
+      "role": "Second Vice Chairman",
+      "name": "Terry Guanella",
+      "source_url": "https://polkcountyrepublicans.com/committee/",
+      "checked_at": "2026-11-28"
+    },
+    {
+      "role": "Executive Committee member",
+      "name": "Pat Peterson",
+      "source_url": "https://polkcountyrepublicans.com/committee/",
+      "checked_at": "2026-11-28"
+    },
+    {
+      "role": "Executive Committee member",
+      "name": "Pat Seabloom",
+      "source_url": "https://polkcountyrepublicans.com/committee/",
+      "checked_at": "2026-11-28"
+    },
+    {
+      "role": "Executive Committee member",
+      "name": "Carol Otto",
+      "source_url": "https://polkcountyrepublicans.com/committee/",
+      "checked_at": "2026-11-28"
+    },
+    {
+      "role": "Executive Committee member",
+      "name": "Dana Egler",
+      "source_url": "https://polkcountyrepublicans.com/committee/",
+      "checked_at": "2026-11-28"
+    },
+    {
+      "role": "Executive Committee member",
+      "name": "Dianne Joachim",
+      "source_url": "https://polkcountyrepublicans.com/committee/",
+      "checked_at": "2026-11-28"
+    },
+    {
+      "role": "Executive Committee member",
+      "name": "Bryan King",
+      "source_url": "https://polkcountyrepublicans.com/committee/",
+      "checked_at": "2026-11-28"
+    },
+    {
+      "role": "Executive Committee member",
+      "name": "Joanne Glasspoole",
+      "source_url": "https://polkcountyrepublicans.com/committee/",
+      "checked_at": "2026-11-28"
+    },
+    {
+      "role": "Executive Committee member",
+      "name": "Larry Kugler",
+      "source_url": "https://polkcountyrepublicans.com/committee/",
+      "checked_at": "2026-11-28"
+    },
+    {
+      "role": "Executive Committee member",
+      "name": "Gae Magnafici",
+      "source_url": "https://polkcountyrepublicans.com/committee/",
+      "checked_at": "2026-11-28"
+    },
+    {
+      "role": "Executive Committee member",
+      "name": "Kari Liljeblad",
+      "source_url": "https://polkcountyrepublicans.com/committee/",
+      "checked_at": "2026-11-28"
+    },
+    {
+      "role": "Executive Committee member",
+      "name": "Kimberlee Simones",
+      "source_url": "https://polkcountyrepublicans.com/committee/",
+      "checked_at": "2026-11-28"
+    }
+  ]
+}

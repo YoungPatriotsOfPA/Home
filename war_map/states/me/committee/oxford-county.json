@@ -1,0 +1,95 @@
+{
+  "county": "Oxford County",
+  "checked_at": "2026-11-28",
+  "method": "roster",
+  "election": "County party leadership; full municipal-delegate cycle unverified",
+  "as_of": "2026-11-28",
+  "sources": [
+    {
+      "url": "https://mainegop.com/party-resources-oxford-county/",
+      "title": "Maine GOP Oxford County leadership page; publication date not stated",
+      "type": "roster",
+      "as_of": "2026-11-28",
+      "sha256": "538c27a5bca65f59154adf2b1ba083464dfee93775da79d0b9ffe7ca5f38f8a9"
+    },
+    {
+      "url": "https://oxfordcountygop.me/our-leadership",
+      "title": "Oxford County GOP leadership page names Chris Summers as Treasurer; publication date not stated, checked November 28, 2026",
+      "type": "roster",
+      "as_of": "2026-11-28"
+    },
+    {
+      "url": "https://www.mainecampaignfinancedisclosure.com/public/registrations/r_01m3033vqvfvr96vj46d7afz0q",
+      "title": "Maine Ethics Commission approved Oxford County Republican Committee registration, certified September 20, 2026, names Chris Summers as Treasurer",
+      "type": "registration",
+      "as_of": "2026-09-20"
+    }
+  ],
+  "precincts": [
+    {
+      "name": "County party leadership roles with public rosters",
+      "seats": [
+        {
+          "seat": "Chair",
+          "status": "filled",
+          "source_url": "https://mainegop.com/party-resources-oxford-county/",
+          "source_checked_at": "2026-11-28",
+          "holder": "Benjamin Dolloff"
+        },
+        {
+          "seat": "Vice Chair Central Region",
+          "status": "filled",
+          "source_url": "https://mainegop.com/party-resources-oxford-county/",
+          "source_checked_at": "2026-11-28",
+          "holder": "Gino Valeriani"
+        },
+        {
+          "seat": "Vice Chair Southern Region",
+          "status": "filled",
+          "source_url": "https://mainegop.com/party-resources-oxford-county/",
+          "source_checked_at": "2026-11-28",
+          "holder": "Caleb Ness"
+        },
+        {
+          "seat": "Vice Chair Northern Region",
+          "status": "filled",
+          "source_url": "https://mainegop.com/party-resources-oxford-county/",
+          "source_checked_at": "2026-11-28",
+          "holder": "Joe Martin"
+        },
+        {
+          "seat": "Communications Director",
+          "status": "filled",
+          "source_url": "https://mainegop.com/party-resources-oxford-county/",
+          "source_checked_at": "2026-11-28",
+          "holder": "Donald Mosher"
+        },
+        {
+          "seat": "Secretary",
+          "status": "filled",
+          "source_url": "https://mainegop.com/party-resources-oxford-county/",
+          "source_checked_at": "2026-11-28",
+          "holder": "Wendy Turner"
+        },
+        {
+          "seat": "Treasurer",
+          "status": "filled",
+          "source_url": "https://www.mainecampaignfinancedisclosure.com/public/registrations/r_01m3033vqvfvr96vj46d7afz0q",
+          "source_checked_at": "2026-11-28",
+          "holder": "Chris Summers"
+        }
+      ]
+    }
+  ],
+  "totals": {
+    "precincts": 1,
+    "seats": 7,
+    "filled": 7,
+    "empty": 0,
+    "empty_no_filer": 0,
+    "unknown": 0
+  },
+  "coverage": "partial",
+  "coverage_note": "Seven named county leadership roles are shown across state and county party pages. The state GOP page lists Wendy Coffin as Treasurer, but the county GOP page and September 20, 2026 Ethics Commission registration identify Chris Summers; the latter dated filing supports the Treasurer shown here. Municipal delegate seats, full capacity, and vacancies are unverified.",
+  "notes": "Roles are current page display at the check date, not an election certification. An unnamed Events Coordinator listing is excluded as an ancillary role. The county committee may contain additional voting delegates from municipalities; no countywide capacity or vacancy inference is made. The county GOP leadership page and a county party registration certified September 20, 2026 identify Chris Summers as Treasurer, superseding the older state GOP page entry for this role. This is a dated roster fact, not proof that the entire county committee is represented."
+}

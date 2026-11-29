@@ -1,0 +1,507 @@
+{
+  "county": "Wyoming",
+  "checked_at": "2026-11-28",
+  "method": "election_results",
+  "election": "April 23, 2024 General Primary",
+  "as_of": "2024-06-10",
+  "seats_per_precinct": 2,
+  "sources": [
+    {
+      "url": "https://wyomingcountypa.gov/wp-content/uploads/2024-OFFICIAL-Presidential-primary.pdf",
+      "title": "Wyoming County PA official results, April 23, 2024 primary, 'REPUBLICAN COMMITTEE' section (file uploaded 2024-06-10)",
+      "type": "results",
+      "as_of": "2024-06-10",
+      "sha256": "6fca1e03be19ec7111cfa3074a8bca53832b5b20800462674284763eff7c0b5d"
+    },
+    {
+      "url": "https://wyomingcountypa.gov/wp-content/uploads/2026-WYCOPA-Primary-Election-Results-5-19-26-OFFICIAL.pdf",
+      "title": "Wyoming County official 2026 primary results (lists Democratic committee contests only; no Republican county committee contests)",
+      "type": "results",
+      "as_of": "2026-05-22"
+    },
+    {
+      "url": "https://wyomingcountypa.gov/wp-content/uploads/2020-OFFICIAL-Presidential-primary-1.pdf",
+      "title": "Wyoming County official 2020 primary results, 'REPUBLICAN COMMITTEE' section (shows two members per precinct)",
+      "type": "results",
+      "as_of": "2020-11-23"
+    },
+    {
+      "url": "https://www.wyomingcountyparepublicancommittee.org/meet",
+      "title": "Wyoming County PA Republican Committee About page: two representatives from each of 28 electing precincts",
+      "type": "rules",
+      "as_of": "2026-11-28"
+    }
+  ],
+  "precincts": [
+    {
+      "name": "BRAINTRIM TOWNSHIP",
+      "map_id": "421310010",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "FRANK HOLDRIN",
+          "source_url": "https://wyomingcountypa.gov/wp-content/uploads/2024-OFFICIAL-Presidential-primary.pdf",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "CLINTON TOWNSHIP",
+      "map_id": "421310020",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "DEBORAH FLYNN",
+          "source_url": "https://wyomingcountypa.gov/wp-content/uploads/2024-OFFICIAL-Presidential-primary.pdf",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "BERYL JO CLARK",
+          "source_url": "https://wyomingcountypa.gov/wp-content/uploads/2024-OFFICIAL-Presidential-primary.pdf",
+          "source_checked_at": "2026-11-28"
+        }
+      ]
+    },
+    {
+      "name": "EATON TOWNSHIP",
+      "map_id": "421310030",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "JAMES PAUL GREENLEY",
+          "source_url": "https://wyomingcountypa.gov/wp-content/uploads/2024-OFFICIAL-Presidential-primary.pdf",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "JUDY MURACH",
+          "source_url": "https://wyomingcountypa.gov/wp-content/uploads/2024-OFFICIAL-Presidential-primary.pdf",
+          "source_checked_at": "2026-11-28"
+        }
+      ]
+    },
+    {
+      "name": "EXETER TOWNSHIP",
+      "map_id": "421310040",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "NINA M SORDONI",
+          "source_url": "https://wyomingcountypa.gov/wp-content/uploads/2024-OFFICIAL-Presidential-primary.pdf",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "RICK WILBUR",
+          "source_url": "https://wyomingcountypa.gov/wp-content/uploads/2024-OFFICIAL-Presidential-primary.pdf",
+          "source_checked_at": "2026-11-28"
+        }
+      ]
+    },
+    {
+      "name": "FACTORYVILLE BOROUGH WARD 1",
+      "map_id": "421310050",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "GREGORY YUNKO",
+          "source_url": "https://wyomingcountypa.gov/wp-content/uploads/2024-OFFICIAL-Presidential-primary.pdf",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "JOY ANN YUNKO",
+          "source_url": "https://wyomingcountypa.gov/wp-content/uploads/2024-OFFICIAL-Presidential-primary.pdf",
+          "source_checked_at": "2026-11-28"
+        }
+      ]
+    },
+    {
+      "name": "FACTORYVILLE BOROUGH WARD 2",
+      "map_id": "421310060",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "FALLS TWP",
+      "map_id": "421310075",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "FORKSTON TOWNSHIP",
+      "map_id": "421310090",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "LACEYVILLE BOROUGH",
+      "map_id": "421310100",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "PHILIP BREWER",
+          "source_url": "https://wyomingcountypa.gov/wp-content/uploads/2024-OFFICIAL-Presidential-primary.pdf",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "LEMON TOWNSHIP",
+      "map_id": "421310110",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "BETSY GREEN",
+          "source_url": "https://wyomingcountypa.gov/wp-content/uploads/2024-OFFICIAL-Presidential-primary.pdf",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "MEHOOPANY TOWNSHIP",
+      "map_id": "421310120",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "MESHOPPEN BOROUGH",
+      "map_id": "421310140",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "MESHOPPEN TOWNSHIP",
+      "map_id": "421310130",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "REBECCA MCCLAIN",
+          "source_url": "https://wyomingcountypa.gov/wp-content/uploads/2024-OFFICIAL-Presidential-primary.pdf",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "MONROE TOWNSHIP",
+      "map_id": "421310150",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "NICHOLSON BOROUGH",
+      "map_id": "421310175",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "ALBERT WILLIAM OLIVE",
+          "source_url": "https://wyomingcountypa.gov/wp-content/uploads/2024-OFFICIAL-Presidential-primary.pdf",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "JOAN IRION JENKINS",
+          "source_url": "https://wyomingcountypa.gov/wp-content/uploads/2024-OFFICIAL-Presidential-primary.pdf",
+          "source_checked_at": "2026-11-28"
+        }
+      ]
+    },
+    {
+      "name": "NICHOLSON TOWNSHIP",
+      "map_id": "421310160",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "NORTH BRANCH TOWNSHIP",
+      "map_id": "421310190",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "NORTHMORELAND TOWNSHIP",
+      "map_id": "421310200",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "DONNA SPUDIS",
+          "source_url": "https://wyomingcountypa.gov/wp-content/uploads/2024-OFFICIAL-Presidential-primary.pdf",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "WILLIAM WEIDNER",
+          "source_url": "https://wyomingcountypa.gov/wp-content/uploads/2024-OFFICIAL-Presidential-primary.pdf",
+          "source_checked_at": "2026-11-28"
+        }
+      ]
+    },
+    {
+      "name": "NOXEN TOWNSHIP",
+      "map_id": "421310210",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "DALE C. BUTLER",
+          "source_url": "https://wyomingcountypa.gov/wp-content/uploads/2024-OFFICIAL-Presidential-primary.pdf",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "OVERFIELD TOWNSHIP",
+      "map_id": "421310220",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "LAURA GOBLE",
+          "source_url": "https://wyomingcountypa.gov/wp-content/uploads/2024-OFFICIAL-Presidential-primary.pdf",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "SUANNE E GILPIN",
+          "source_url": "https://wyomingcountypa.gov/wp-content/uploads/2024-OFFICIAL-Presidential-primary.pdf",
+          "source_checked_at": "2026-11-28"
+        }
+      ]
+    },
+    {
+      "name": "TUNKHANNOCK BOROUGH WARD 1",
+      "map_id": "421310250",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "TUNKHANNOCK BOROUGH WARD 2",
+      "map_id": "421310260",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "TUNKHANNOCK BOROUGH WARD 3",
+      "map_id": "421310270",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "TUNKHANNOCK BOROUGH WARD 4",
+      "map_id": "421310280",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "TUNKHANNOCKJ TOWNSHIP 1",
+      "map_id": "421310230",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "DENNIS L MONTROSS",
+          "source_url": "https://wyomingcountypa.gov/wp-content/uploads/2024-OFFICIAL-Presidential-primary.pdf",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "VALERIE VALVANO",
+          "source_url": "https://wyomingcountypa.gov/wp-content/uploads/2024-OFFICIAL-Presidential-primary.pdf",
+          "source_checked_at": "2026-11-28"
+        }
+      ]
+    },
+    {
+      "name": "TUNKHANNOCK TOWNSHIP 2",
+      "map_id": "421310240",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "DONNA DEPUE",
+          "source_url": "https://wyomingcountypa.gov/wp-content/uploads/2024-OFFICIAL-Presidential-primary.pdf",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "CINDY ZIKA ADAMS",
+          "source_url": "https://wyomingcountypa.gov/wp-content/uploads/2024-OFFICIAL-Presidential-primary.pdf",
+          "source_checked_at": "2026-11-28"
+        }
+      ]
+    },
+    {
+      "name": "WASHINGTON TOWNSHIP",
+      "map_id": "421310290",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "WINDHAM TOWNSHIP",
+      "map_id": "421310300",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    }
+  ],
+  "totals": {
+    "precincts": 28,
+    "seats": 56,
+    "filled": 23,
+    "empty": 0,
+    "empty_no_filer": 0,
+    "unknown": 33
+  },
+  "notes": "Wyoming County Republicans elect county committee in presidential-year primaries: the official 2020 and 2024 primary results include a 'REPUBLICAN COMMITTEE' section and the 2022 and 2026 results do not, so the latest evidence is the April 23, 2024 primary, more than two years old. The 2024 report does not print a vote-for number; the county Republican committee states it has two representatives from each of 28 electing precincts, confirming the 56-position allocation. The 2020 report and 2024 candidate counts are consistent with that rule. Write-ins are reported only as a per-precinct total. Status rules: listed candidate with votes = filled; open seats are unknown when write-in votes were cast and empty when none were. Vacancies filled or opened since 2024 are not reflected. The 23 filled ballot-candidate seats are named from the SHA-pinned 2024 official report. The election result does not verify present-day occupancy."
+}

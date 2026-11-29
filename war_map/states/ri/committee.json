@@ -1,0 +1,222 @@
+{
+ "state": "RI",
+ "checked_at": "2026-11-28",
+ "structure": {
+  "summary": "Ward committees in cities and town committees in towns, plus senatorial and representative district committees (5 or 7 and 3 or 5 members), elected on the primary ballot in even years. Ward and town committee size is unverified. The next regular committee election is expected in 2028; its primary date is unverified.",
+  "source": "https://webserver.rilegislature.gov/Statutes/TITLE17/17-12/17-12-6.htm",
+  "source_title": "R.I. Gen. Laws \u00a7\u00a717-12-6 to 17-12-8",
+  "seat_data_source": "Rhode Island Board of Elections results and local boards of canvassers. The 2026 statewide primary results CSV contains no Republican committee contest columns; omission does not prove a vacancy.",
+  "state_database": "https://elections.ri.gov/elections/previous-election-results",
+  "candidate_search": "https://vote.sos.ri.gov/Candidates/CandidateSearchSummary",
+  "district_filing_directory": "https://vote.sos.ri.gov/DataInformation/Publications",
+  "membership_filing_law": "https://webserver.rilegislature.gov/Statutes/TITLE17/17-12/17-12-9.htm",
+  "membership_filing_form": "https://vote.sos.ri.gov/Forms/elections/Forms/2025_City-Town-Ward_Com.pdf",
+  "membership_filing_note": "City, town, and district committees organize in January of each odd-numbered year, with the Providence city committee on a four-year cycle. Each organized committee must file its officers and members with the Secretary of State and local board within ten days. The next regular filing window after the September 2026 election is January 2027; the filed member lists will be a dated roster source, but the form alone establishes no authorized county seat count. Checked November 28, 2026.",
+  "district_filing_archive_audit": {
+   "checked_at": "2026-11-28",
+   "house_zip": "https://vote.sos.ri.gov/Forms/elections/districts/RepHouseDistrictCommittees.zip",
+   "senate_zip": "https://vote.sos.ri.gov/Forms/elections/districts/RepSenateDistrictCommittees.zip",
+   "house_scanned_documents": 9,
+   "house_no_filing_notices": 66,
+   "senate_scanned_documents": 3,
+   "senate_no_filing_notices": 35,
+   "note": "This is an audit of the Secretary of State archive editions checked on this date. Most notices refer to the January 2025 organization cycle; some scanned filings were updated later. A no-filing notice is not proof of a vacant seat in November 2026. Scanned forms require individual date, name, and district review before publication. Reproduce with war_map/tools/audit-ri-district-filings.py."
+  }
+ },
+ "totals": null,
+ "notes": "No complete county committee seat inventory has been verified in this state (0 of 5 counties). A county file with zero seats or partial coverage is not a vacancy count.",
+ "counties": [
+  {
+   "slug": "bristol-county",
+   "name": "Bristol County",
+   "method": "election_results",
+   "election": "September 9, 2026 Rhode Island statewide primary",
+   "as_of": "2026-09-09",
+   "checked_at": "2026-11-28",
+   "totals": {
+    "precincts": 2,
+    "seats": 46,
+    "filled": 46,
+    "empty": 0,
+    "empty_no_filer": 0,
+    "unknown": 0
+   },
+   "coverage": "partial",
+   "coverage_note": "Forty-six automatically elected September 2026 town-committee members are identified (Barrington 21; Bristol 25). Authorized committee size, additional appointments or departures after the primary, and Warren membership remain unverified. Zero unlisted vacancies are inferred."
+  },
+  {
+   "slug": "kent-county",
+   "name": "Kent County",
+   "method": "roster",
+   "election": "2026 Rhode Island town committee cycle",
+   "as_of": "2026-11-05",
+   "checked_at": "2026-11-28",
+   "totals": {
+    "precincts": 12,
+    "seats": 77,
+    "filled": 76,
+    "empty": 0,
+    "empty_no_filer": 0,
+    "unknown": 1
+   },
+   "coverage": "partial",
+   "coverage_note": "The November 5, 2026 East Greenwich town clerk roster lists 26 current members; it does not establish the authorized seat count or vacancies. Other Kent County committees are represented where the official workbook identifies qualified candidates; their full capacities remain unverified. 43 additional September 2026 automatically elected members are identified in 9 town/ward lists. Authorized capacities, unlisted municipalities, and subsequent membership changes are unverified; no vacancy is inferred. Added county-contained 2026 Republican House district committees 21 (Warwick), 27 (Coventry/West Warwick): 7 named winners and 1 occupancy-unknown authorized seats. District committees are separate from town and ward committees; later appointments are unverified."
+  },
+  {
+   "slug": "newport-county",
+   "name": "Newport County",
+   "method": "election_results",
+   "election": "September 9, 2026 Rhode Island statewide primary",
+   "as_of": "2026-09-09",
+   "checked_at": "2026-11-28",
+   "totals": {
+    "precincts": 8,
+    "seats": 99,
+    "filled": 99,
+    "empty": 0,
+    "empty_no_filer": 0,
+    "unknown": 0
+   },
+   "coverage": "partial",
+   "coverage_note": "The SOS workbook identifies 37 qualified Little Compton Republican Town Committee candidates marked as primary winners; \u00a7 17-15-11 declares uncontested committee candidates elected without a primary ballot. This is election-winner coverage, not a verified current roster or authorized seat/vacancy count. Other Newport County committees are represented where the official workbook identifies qualified candidates; their full capacities remain unverified. 62 additional September 2026 automatically elected members are identified in 7 town/ward lists. Authorized capacities, unlisted municipalities, and subsequent membership changes are unverified; no vacancy is inferred."
+  },
+  {
+   "slug": "providence-county",
+   "name": "Providence County",
+   "method": "seat_allocation",
+   "election": "2026 Rhode Island town and city committee cycle",
+   "as_of": "2026-11-28",
+   "checked_at": "2026-11-28",
+   "totals": {
+    "precincts": 38,
+    "seats": 229,
+    "filled": 208,
+    "empty": 0,
+    "empty_no_filer": 0,
+    "unknown": 21
+   },
+   "coverage": "partial",
+   "coverage_note": "The official 2026 SOS candidate report explicitly marks 9 Johnston, 24 Burrillville, and 23 Cranston Republican town or ward committee candidates as primary winners. Johnston has 25 statutory positions; its other 16 occupants remain unverified. The Woonsocket chair is separately documented. Other Providence County committee positions and vacancies remain unverified. 143 additional September 2026 automatically elected members are identified in 23 town/ward lists. Authorized capacities, unlisted municipalities, and subsequent membership changes are unverified; no vacancy is inferred. Added county-contained 2026 Republican House district committees 15 (Cranston): 3 named winners and 0 occupancy-unknown authorized seats. District committees are separate from town and ward committees; later appointments are unverified. The January 2025 Secretary of State House District 41 filing names all 5 members for that dated snapshot; November 2026 occupancy is unverified. Added county-contained 2026 Republican House district committees 6 (Providence/North Providence), 15 (Cranston): 0 named winners and 5 occupancy-unknown authorized seats. District committees are separate from town and ward committees; later appointments are unverified."
+  },
+  {
+   "slug": "washington-county",
+   "name": "Washington County",
+   "method": "election_results",
+   "election": "September 9, 2026 Primary",
+   "as_of": "2026-11-05",
+   "checked_at": "2026-11-28",
+   "totals": {
+    "precincts": 12,
+    "seats": 117,
+    "filled": 111,
+    "empty": 0,
+    "empty_no_filer": 0,
+    "unknown": 6
+   },
+   "coverage": "partial",
+   "coverage_note": "The SOS candidate summary and downloadable workbook document 13 Richmond and 32 Westerly Republican town committee primary winners. These 45 election winners are a lower bound, not a complete current Washington County roster or vacancy count. Richmond bylaws cap membership at 50 and allow later appointments; the cap is not an allocation of vacant seats. 49 additional September 2026 automatically elected members are identified in 5 town/ward lists. Authorized capacities, unlisted municipalities, and subsequent membership changes are unverified; no vacancy is inferred. Added county-contained 2026 Republican House district committees 33 (Narragansett/South Kingstown), 35 (South Kingstown): 7 named winners and 1 occupancy-unknown authorized seats. District committees are separate from town and ward committees; later appointments are unverified. The January 2025 Secretary of State House District 38 organizational filing names all five members for that dated snapshot. It does not verify November 2026 occupancy. The January 2025 Secretary of State House District 39 filing names all 5 members for that dated snapshot; November 2026 occupancy is unverified. Added county-contained 2026 Republican House district committees 33 (Narragansett/South Kingstown), 34 (Narragansett/South Kingstown), 35 (South Kingstown): 0 named winners and 5 occupancy-unknown authorized seats. District committees are separate from town and ward committees; later appointments are unverified."
+  }
+ ],
+ "counties_total": 5,
+ "counties_counted": 0,
+ "cross_county": {
+  "checked_at": "2026-11-28",
+  "coverage": "partial",
+  "election": "September 9, 2026 Rhode Island statewide primary",
+  "as_of": "2026-09-09",
+  "sources": [
+   {
+    "url": "https://vote.sos.ri.gov/Forms/elections/Reports/Candidates.xlsx",
+    "title": "Rhode Island Secretary of State 2026 Candidates workbook; QBP=Yes, ON P.B=No, W.P=Yes rows; pinned SHA-256",
+    "type": "candidate_results_export",
+    "as_of": "2026-11-28",
+    "sha256": "a843550e1d5130bb8298ec6d226f57d63008f3b77d1500750397456a0e445b80"
+   },
+   {
+    "url": "https://webserver.rilegislature.gov/Statutes/TITLE17/17-12/17-12-7.htm",
+    "title": "R.I. Gen. Laws \u00a7 17-12-7: seven Senate district committee seats across multiple municipalities",
+    "type": "rules",
+    "as_of": "2026-11-28"
+   },
+   {
+    "url": "https://webserver.rilegislature.gov/Statutes/TITLE22/22-1/22-1-2.htm",
+    "title": "R.I. Gen. Laws \u00a7 22-1-2: enacted Senate District 34 municipalities",
+    "type": "district_geography",
+    "as_of": "2026-11-28"
+   },
+   {
+    "url": "https://planning.ri.gov/sites/g/files/xkgbur826/files/2025-09/_Main%20LRTP%20Document.pdf",
+    "title": "Rhode Island Statewide Planning: Kent and Washington County municipality list",
+    "type": "county_geography",
+    "as_of": "2026-11-28"
+   }
+  ],
+  "districts": [
+   {
+    "name": "Senate District 34 Republican District Committee",
+    "counties": [
+     "Kent County",
+     "Washington County"
+    ],
+    "municipalities": [
+     "Charlestown (part)",
+     "Exeter",
+     "Hopkinton",
+     "Richmond",
+     "West Greenwich (part)"
+    ],
+    "seats": [
+     {
+      "seat": "Member",
+      "status": "filled",
+      "holder": "DIANE BAMPTON ALLEN",
+      "source_url": "https://vote.sos.ri.gov/Forms/elections/Reports/Candidates.xlsx",
+      "source_checked_at": "2026-11-28"
+     },
+     {
+      "seat": "Member",
+      "status": "filled",
+      "holder": "JASMIN ROY",
+      "source_url": "https://vote.sos.ri.gov/Forms/elections/Reports/Candidates.xlsx",
+      "source_checked_at": "2026-11-28"
+     },
+     {
+      "seat": "Member",
+      "status": "filled",
+      "holder": "KIM M COULTER",
+      "source_url": "https://vote.sos.ri.gov/Forms/elections/Reports/Candidates.xlsx",
+      "source_checked_at": "2026-11-28"
+     },
+     {
+      "seat": "Member",
+      "status": "filled",
+      "holder": "PAUL H MICHAUD",
+      "source_url": "https://vote.sos.ri.gov/Forms/elections/Reports/Candidates.xlsx",
+      "source_checked_at": "2026-11-28"
+     },
+     {
+      "seat": "Member",
+      "status": "unknown"
+     },
+     {
+      "seat": "Member",
+      "status": "unknown"
+     },
+     {
+      "seat": "Member",
+      "status": "unknown"
+     }
+    ]
+   }
+  ],
+  "totals": {
+   "districts": 1,
+   "seats": 7,
+   "filled": 4,
+   "empty": 0,
+   "empty_no_filer": 0,
+   "unknown": 3
+  },
+  "notes": "This state-level district committee crosses county lines and is excluded from all county and statewide complete-county totals. Four qualified 2026 primary winners are named. Three authorized seats have unknown current occupants; later appointments are unverified. Workbook internal modification metadata is not treated as the winner certification date."
+ }
+}

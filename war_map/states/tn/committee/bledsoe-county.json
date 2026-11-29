@@ -1,0 +1,67 @@
+{
+ "county": "Bledsoe County",
+ "checked_at": "2026-11-28",
+ "method": "roster",
+ "as_of": "2026-11-28",
+ "sources": [
+  {
+   "url": "https://tngop.org/find-your-county-gop",
+   "title": "Tennessee Republican Party county GOP directory, Bledsoe County entry (checked 2026-11-28)",
+   "type": "source_directory",
+   "as_of": "2026-11-28",
+   "sha256": "b58b5a980f9915214b87d4ec5473f40fa0e238ee74a9abb4af350d5459e401b1"
+  },
+  {
+   "url": "https://tngop.org/tngop-bylaws-",
+   "title": "Tennessee Republican Party bylaws, Article VIII: county executive committee structure",
+   "type": "rules",
+   "as_of": "2026-11-28"
+  },
+  {
+   "url": "https://tngop.org/state-executive-committee",
+   "title": "Tennessee Republican Party State Executive Committee roster, District 10 Ken Meyer and Emily Goldberg",
+   "type": "roster",
+   "as_of": "2026-11-28",
+   "checked_at": "2026-11-28"
+  },
+  {
+   "url": "https://comptroller.tn.gov/content/dam/cot/pa/documents/district-maps/tn-senate-districts/StateSenate10.pdf",
+   "title": "Tennessee Comptroller official Senate District 10 map includes Bledsoe County",
+   "type": "district_allocation",
+   "as_of": "2022-09-29",
+   "checked_at": "2026-11-28"
+  }
+ ],
+ "precincts": [
+  {
+   "name": "State Executive Committee District 10 representatives",
+   "seats": [
+    {
+     "seat": "District 10 State Executive Committeeman",
+     "status": "filled",
+     "holder": "Ken Meyer",
+     "source_url": "https://tngop.org/state-executive-committee",
+     "source_checked_at": "2026-11-28"
+    },
+    {
+     "seat": "District 10 State Executive Committeewoman",
+     "status": "filled",
+     "holder": "Emily Goldberg",
+     "source_url": "https://tngop.org/state-executive-committee",
+     "source_checked_at": "2026-11-28"
+    }
+   ]
+  }
+ ],
+ "totals": {
+  "precincts": 1,
+  "seats": 2,
+  "filled": 2,
+  "empty": 0,
+  "empty_no_filer": 0,
+  "unknown": 0
+ },
+ "coverage": "partial",
+ "coverage_note": "The state GOP roster names two District 10 SEC representatives, the official district map includes Bledsoe County, and state bylaws place SEC members representing the county on its CEC. County-specific CEC bylaws, other seats, a complete roster, and vacancies remain unverified.",
+ "notes": "The two listed SEC representatives are a lower bound from the live state party roster checked November 28, 2026; its page does not provide an election certification or tenure date. The state GOP county directory identifies a Bledsoe contact, but a contact is not a verified CEC seat or chair. No county officer or vacancy is inferred from that entry."
+}

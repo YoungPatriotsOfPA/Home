@@ -1,0 +1,1356 @@
+{
+  "county": "Mercer",
+  "checked_at": "2026-11-24",
+  "method": "election_results",
+  "election": "May 19, 2026 General Primary",
+  "as_of": "2026-06-05",
+  "seats_per_precinct": 2,
+  "sources": [
+    {
+      "url": "https://www.mercercountypa.gov/election/Election.Results/2026/PRIMARY/PRECINCT.pdf",
+      "title": "Mercer County 2026 Primary Election Precinct Summary (marked OFFICIAL RESULTS, generated 06/05/2026)",
+      "type": "results",
+      "as_of": "2026-06-05"
+    },
+    {
+      "url": "https://www.mercercountypa.gov/election/Election.Results/2026/PRIMARY/PRECINCT.pdf",
+      "title": "Official results export, used for holder names (results.pdf)",
+      "type": "results",
+      "as_of": "2026-06-05",
+      "sha256": "65393c46ab689d7c8d3f30467ccffe582971e5e9aea92e9517f771699ca28314"
+    }
+  ],
+  "precincts": [
+    {
+      "name": "Clark Borough",
+      "map_id": "420850010",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Coolspring Township",
+      "map_id": "420850020",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Deer Creek Township",
+      "map_id": "420850030",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Delaware Township",
+      "map_id": "420850040",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "filled",
+          "holder": "JOHN A LIBONATI"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "East Lackawannock Township",
+      "map_id": "420850050",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "filled",
+          "holder": "MARIAN I BRATNIK"
+        }
+      ]
+    },
+    {
+      "name": "Fairview Township",
+      "map_id": "420850060",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "filled",
+          "holder": "CLINT GLOVER"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "filled",
+          "holder": "MINDY GLOVER"
+        }
+      ]
+    },
+    {
+      "name": "Farrell 1-1",
+      "map_id": "420850072",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "empty"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "empty"
+        }
+      ]
+    },
+    {
+      "name": "Farrell 1-3",
+      "map_id": "420850110",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Farrell 2-3",
+      "map_id": "420850140",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Farrell 2-4",
+      "map_id": "420850150",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Findley Township",
+      "map_id": "420850160",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "filled",
+          "holder": "JOHN B COURTNEY"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "filled",
+          "holder": "LAURA PAXTON"
+        }
+      ]
+    },
+    {
+      "name": "Fredonia Borough",
+      "map_id": "420850170",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "empty"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "empty"
+        }
+      ]
+    },
+    {
+      "name": "French Creek Township",
+      "map_id": "420850180",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Greene Township",
+      "map_id": "420850190",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "filled",
+          "holder": "ROBERT HUTCHINSON"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Greenville 1",
+      "map_id": "420850215",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Greenville 2",
+      "map_id": "420850225",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "filled",
+          "holder": "JOHN HAUSER"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "filled",
+          "holder": "BECKY LEARY"
+        }
+      ]
+    },
+    {
+      "name": "Greenville 3",
+      "map_id": "420850235",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "filled",
+          "holder": "TREY WILT"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Greenville 4",
+      "map_id": "420850245",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "filled",
+          "holder": "LOGAN LESKOVAC"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "filled",
+          "holder": "LAURA LESKOVAC"
+        }
+      ]
+    },
+    {
+      "name": "Grove City 1",
+      "map_id": "420850270",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "filled",
+          "holder": "DON JENNINGS"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Grove City 2",
+      "map_id": "420850280",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Grove City 3",
+      "map_id": "420850290",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Grove City 4",
+      "map_id": "420850300",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "filled",
+          "holder": "JOSEPH B PISANO"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "filled",
+          "holder": "JULIE SWARTFAGER"
+        }
+      ]
+    },
+    {
+      "name": "Grove City 5",
+      "map_id": "420850310",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Hempfield Township 1",
+      "map_id": "420850320",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Hempfield Township 2",
+      "map_id": "420850330",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Hempfield Township 3",
+      "map_id": "420850340",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "filled",
+          "holder": "PARKE WENTLING"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "filled",
+          "holder": "JENNIFER WENTLING"
+        }
+      ]
+    },
+    {
+      "name": "Hermitage NW-1",
+      "map_id": "420850375",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Hermitage NW-2",
+      "map_id": "420850385",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "filled",
+          "holder": "CAMERON S LINTON"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Hermitage NW-3",
+      "map_id": "420850395",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Hermitage NW-4",
+      "map_id": "420850405",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "filled",
+          "holder": "GREG MURPHY"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "filled",
+          "holder": "SARAH JENE CAROL ROTH"
+        }
+      ]
+    },
+    {
+      "name": "Hermitage NE-1",
+      "map_id": "420850355",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "filled",
+          "holder": "GORDON F HARBISON"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "filled",
+          "holder": "KATHERINE MONDAK"
+        }
+      ]
+    },
+    {
+      "name": "Hermitage NE-2",
+      "map_id": "420850365",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "filled",
+          "holder": "RANDAL J COLEMAN"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "filled",
+          "holder": "ANN COLEMAN"
+        }
+      ]
+    },
+    {
+      "name": "Hermitage SW-1",
+      "map_id": "420850455",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Hermitage SW-2",
+      "map_id": "420850465",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "empty"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "empty"
+        }
+      ]
+    },
+    {
+      "name": "Hermitage SW-3",
+      "map_id": "420850475",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "filled",
+          "holder": "DONNA ELDER-SUTLEY"
+        }
+      ]
+    },
+    {
+      "name": "Hermitage SE-1",
+      "map_id": "420850415",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "empty"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "empty"
+        }
+      ]
+    },
+    {
+      "name": "Hermitage SE-2",
+      "map_id": "420850425",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Hermitage SE-3",
+      "map_id": "420850435",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "filled",
+          "holder": "JAMES BOMBECK"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "filled",
+          "holder": "JANICE BOMBECK"
+        }
+      ]
+    },
+    {
+      "name": "Hermitage SE-4",
+      "map_id": "420850445",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Jackson Center Borough",
+      "map_id": "420850490",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "empty"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "empty"
+        }
+      ]
+    },
+    {
+      "name": "Jackson Township",
+      "map_id": "420850480",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "filled",
+          "holder": "JERRY HECKMAN"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Jamestown Borough",
+      "map_id": "420850500",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "filled",
+          "holder": "GUY BROOKS"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "filled",
+          "holder": "MICHELE BROOKS"
+        }
+      ]
+    },
+    {
+      "name": "Jefferson Township",
+      "map_id": "420850515",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "filled",
+          "holder": "TONY SETTLE"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "filled",
+          "holder": "MARYJO BASILONE DEPRETA"
+        }
+      ]
+    },
+    {
+      "name": "Lackawannock Township",
+      "map_id": "420850530",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Lake Township",
+      "map_id": "420850540",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Liberty Township",
+      "map_id": "420850550",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "filled",
+          "holder": "GEORGE R GREGG"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "filled",
+          "holder": "CAROL ANN GREGG"
+        }
+      ]
+    },
+    {
+      "name": "Mercer Borough North",
+      "map_id": "420850565",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "filled",
+          "holder": "CHARLES SCHWARTZ"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "filled",
+          "holder": "CARY SCHWARTZ"
+        }
+      ]
+    },
+    {
+      "name": "Mercer Borough South",
+      "map_id": "420850575",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Mill Creek Township",
+      "map_id": "420850590",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "empty"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "empty"
+        }
+      ]
+    },
+    {
+      "name": "New Lebanon Borough",
+      "map_id": "420850600",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "New Vernon Township",
+      "map_id": "420850610",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "empty"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Otter Creek Township",
+      "map_id": "420850620",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "empty"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "empty"
+        }
+      ]
+    },
+    {
+      "name": "Perry Township",
+      "map_id": "420850630",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "filled",
+          "holder": "DONNA LAVER"
+        }
+      ]
+    },
+    {
+      "name": "Pine Township 1",
+      "map_id": "420850640",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "filled",
+          "holder": "JOHN INMAN"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "filled",
+          "holder": "EVELYN J FIELDS"
+        }
+      ]
+    },
+    {
+      "name": "Pine Township 2",
+      "map_id": "420850650",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "filled",
+          "holder": "JIM RICHARDSON"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "filled",
+          "holder": "GINNY STEESE RICHARDSON"
+        }
+      ]
+    },
+    {
+      "name": "Pine Township 3",
+      "map_id": "420850651",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "filled",
+          "holder": "PAUL JOHNSON"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "filled",
+          "holder": "DEBORAH L MCEWEN"
+        }
+      ]
+    },
+    {
+      "name": "Pymatuning Township 1",
+      "map_id": "420850660",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "filled",
+          "holder": "JAMES P SCOTT"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Pymatuning Township 2",
+      "map_id": "420850670",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "filled",
+          "holder": "MATTHEW WILLIAMS"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "filled",
+          "holder": "TANYA WILLIAMS"
+        }
+      ]
+    },
+    {
+      "name": "Salem Township",
+      "map_id": "420850680",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Sandy Creek Township",
+      "map_id": "420850690",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "empty"
+        }
+      ]
+    },
+    {
+      "name": "Sandy Lake Borough",
+      "map_id": "420850710",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "empty"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Sandy Lake Township",
+      "map_id": "420850700",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "filled",
+          "holder": "JOHN R POWELL"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "filled",
+          "holder": "KAREN L POWELL"
+        }
+      ]
+    },
+    {
+      "name": "Sharon 1-1",
+      "map_id": "420850735",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Sharon 2-1",
+      "map_id": "420850732",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "empty"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "empty"
+        }
+      ]
+    },
+    {
+      "name": "Sharon 2-2",
+      "map_id": "420850755",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "filled",
+          "holder": "JOSEPH WALTON"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "filled",
+          "holder": "WENDY K WALTON"
+        }
+      ]
+    },
+    {
+      "name": "Sharon 2-3",
+      "map_id": "420850765",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Sharon 2-4",
+      "map_id": "420850775",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "filled",
+          "holder": "ARTHUR T BALCERZAK"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "filled",
+          "holder": "JEAN M BALCERZAK"
+        }
+      ]
+    },
+    {
+      "name": "Sharon 3-1",
+      "map_id": "420850792",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Sharon 4-1",
+      "map_id": "420850822",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "empty"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "empty"
+        }
+      ]
+    },
+    {
+      "name": "Sharon 4-2",
+      "map_id": "420850825",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "empty"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "empty"
+        }
+      ]
+    },
+    {
+      "name": "Sharon 4-3",
+      "map_id": "420850835",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Sharon 4-5",
+      "map_id": "420850862",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "empty"
+        }
+      ]
+    },
+    {
+      "name": "Sharpsville Borough 1",
+      "map_id": "420850885",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "filled",
+          "holder": "MARGARET HURL"
+        }
+      ]
+    },
+    {
+      "name": "Sharpsville Borough 2",
+      "map_id": "420850895",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Sharpsville Borough 3",
+      "map_id": "420850912",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "filled",
+          "holder": "CAROL L KAROL"
+        }
+      ]
+    },
+    {
+      "name": "Sheakleyville Borough",
+      "map_id": "420850940",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "empty"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "empty"
+        }
+      ]
+    },
+    {
+      "name": "Shenango Township East",
+      "map_id": "420850950",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "filled",
+          "holder": "PATRICK S WHEELER"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "filled",
+          "holder": "ALLISON C WHEELER"
+        }
+      ]
+    },
+    {
+      "name": "Shenango Township West",
+      "map_id": "420850960",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "South Pymatuning Township 1",
+      "map_id": "420850972",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "South Pymatuning Township 2",
+      "map_id": "420850974",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "filled",
+          "holder": "MARLA SEPIK"
+        }
+      ]
+    },
+    {
+      "name": "Springfield Township",
+      "map_id": "420851005",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Stoneboro Borough",
+      "map_id": "420851020",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Sugar Grove Township",
+      "map_id": "420851030",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "West Middlesex Borough",
+      "map_id": "420851040",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "West Salem Township East",
+      "map_id": "420851055",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "filled",
+          "holder": "BOB ROBBINS"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "filled",
+          "holder": "CINDY ROBBINS"
+        }
+      ]
+    },
+    {
+      "name": "West Salem Township West",
+      "map_id": "420851070",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Wheatland Borough",
+      "map_id": "420851080",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Wilmington Township",
+      "map_id": "420851090",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "filled",
+          "holder": "JEAN A GILLILAND"
+        }
+      ]
+    },
+    {
+      "name": "Wolf Creek Township",
+      "map_id": "420851100",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "filled",
+          "holder": "RALPH OAKES, JR"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "filled",
+          "holder": "MARGARET OAKES"
+        }
+      ]
+    },
+    {
+      "name": "Worth Township",
+      "map_id": "420851115",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "unknown"
+        }
+      ]
+    }
+  ],
+  "totals": {
+    "precincts": 90,
+    "seats": 180,
+    "filled": 62,
+    "empty": 26,
+    "empty_no_filer": 0,
+    "unknown": 92
+  },
+  "notes": "Each Mercer precinct elected one 'REP Precinct Committeeman' and one 'REP Precinct Committeewoman' (vote for 1 each). A seat is 'filled' when a printed ballot candidate received votes, 'empty' when the contest recorded no candidate and zero write-in votes, and 'unknown' when only write-in votes were cast, because the report does not show whether a write-in winner qualified or accepted. The report lists 90 precincts; the map's county file lists 91, so one precinct may be named or split differently. Appointments after the primary are not reflected. Holder names come from the official results export: on each seat already counted as filled, the winning ballot candidate as printed (named write-ins are never used)."
+}

@@ -1,0 +1,2617 @@
+{
+  "county": "Dauphin",
+  "checked_at": "2026-11-28",
+  "method": "election_results",
+  "election": "May 19, 2026 General Primary",
+  "as_of": "2026-05-29",
+  "seats_per_precinct": 2,
+  "sources": [
+    {
+      "url": "https://elections.dauphincounty.gov/?key=41",
+      "title": "Dauphin County Elections, 2026 Primary Election Results (marked OFFICIAL RESULTS, last update 5/29/2026); Local Party Committee races by municipality, e.g. ?key=41&race=HARRISBURG",
+      "type": "results",
+      "as_of": "2026-05-29"
+    },
+    {
+      "url": "https://dauphingop.org/wp-content/uploads/2025/03/DCRC_bylaws.pdf",
+      "title": "Dauphin County Republican Committee bylaws, Article II(A)-(B): one committeeman and one committeewoman per election district, elected at gubernatorial primaries for four-year terms; Article II(D) permits later vacancy appointments",
+      "type": "rules",
+      "as_of": "2025-03"
+    },
+    {
+      "url": "https://www.dauphincounty.gov/docs/default-source/registration-elections/may-19-2026-party-officers-to-elect.pdf",
+      "title": "Dauphin County 2026 Party Offices to Elect at Primary, district-level Republican committeeman and committeewoman, Vote For 1 each, term 4 years",
+      "type": "rules",
+      "as_of": "2026-05-19"
+    },
+    {
+      "url": "https://www.dauphincounty.gov/docs/default-source/registration-elections/tiebreakernotice.pdf",
+      "title": "Dauphin County Board of Elections June 5, 2026 casting-of-lots notice for tied primary candidates; the notice does not identify races or winners",
+      "type": "notice",
+      "as_of": "2026-06-05"
+    },
+    {
+      "url": "https://elections.dauphincounty.gov/?key=41&race=DAUPHIN",
+      "title": "Dauphin County 2026 official Republican local committee results, DAUPHIN race filter; named ballot winners",
+      "type": "results",
+      "as_of": "2026-05-29"
+    },
+    {
+      "url": "https://elections.dauphincounty.gov/?key=41&race=HUMMELSTOWN",
+      "title": "Dauphin County 2026 official Republican local committee results, HUMMELSTOWN race filter; named ballot winners",
+      "type": "results",
+      "as_of": "2026-05-29"
+    },
+    {
+      "url": "https://elections.dauphincounty.gov/Precinct?key=41",
+      "title": "Dauphin County official 2026 primary precinct result list, with named Republican committee ballot candidates and vote totals",
+      "type": "results",
+      "as_of": "2026-05-29"
+    }
+  ],
+  "precincts": [
+    {
+      "name": "BERRYSBURG",
+      "map_id": "420430010",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "empty"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "CONEWAGO 1",
+      "map_id": "420430021",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "CONEWAGO 2",
+      "map_id": "420430023",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "DAUPHIN",
+      "map_id": "420430030",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "filled",
+          "holder": "MICHAEL KURTZ",
+          "source_url": "https://elections.dauphincounty.gov/Precinct?key=41",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "filled",
+          "holder": "JENNIFER KURTZ",
+          "source_url": "https://elections.dauphincounty.gov/Precinct?key=41",
+          "source_checked_at": "2026-11-28"
+        }
+      ]
+    },
+    {
+      "name": "DERRY 1",
+      "map_id": "420430039",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "empty"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "DERRY 2",
+      "map_id": "420430047",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "empty"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "empty"
+        }
+      ]
+    },
+    {
+      "name": "DERRY 3",
+      "map_id": "420430055",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "filled",
+          "holder": "MIKE PRIES",
+          "source_url": "https://elections.dauphincounty.gov/Precinct?key=41",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "filled",
+          "holder": "ANGELA PRIES",
+          "source_url": "https://elections.dauphincounty.gov/Precinct?key=41",
+          "source_checked_at": "2026-11-28"
+        }
+      ]
+    },
+    {
+      "name": "DERRY 4",
+      "map_id": "420430063",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "filled",
+          "holder": "MARK ICKES",
+          "source_url": "https://elections.dauphincounty.gov/Precinct?key=41",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "DERRY 5",
+      "map_id": "420430071",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "filled",
+          "holder": "ROBERT BENNETT",
+          "source_url": "https://elections.dauphincounty.gov/Precinct?key=41",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "filled",
+          "holder": "CARYN BENNETT",
+          "source_url": "https://elections.dauphincounty.gov/Precinct?key=41",
+          "source_checked_at": "2026-11-28"
+        }
+      ]
+    },
+    {
+      "name": "DERRY 6",
+      "map_id": "420430079",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "DERRY 7",
+      "map_id": "420430087",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "DERRY 8",
+      "map_id": "420430095",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "filled",
+          "holder": "LOUIS VERDELLI",
+          "source_url": "https://elections.dauphincounty.gov/Precinct?key=41",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "filled",
+          "holder": "CONNIE VERDELLI",
+          "source_url": "https://elections.dauphincounty.gov/Precinct?key=41",
+          "source_checked_at": "2026-11-28"
+        }
+      ]
+    },
+    {
+      "name": "DERRY 9",
+      "map_id": "420430103",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "DERRY 10",
+      "map_id": "420430112",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "filled",
+          "holder": "BRIAN NUTT",
+          "source_url": "https://elections.dauphincounty.gov/Precinct?key=41",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "filled",
+          "holder": "NATALIE NUTT",
+          "source_url": "https://elections.dauphincounty.gov/Precinct?key=41",
+          "source_checked_at": "2026-11-28"
+        }
+      ]
+    },
+    {
+      "name": "DERRY 11",
+      "map_id": "420430119",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "DERRY 12",
+      "map_id": "420430127",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "filled",
+          "holder": "DAVID FEIDT",
+          "source_url": "https://elections.dauphincounty.gov/Precinct?key=41",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "filled",
+          "holder": "JO ELLEN DOYLE",
+          "source_url": "https://elections.dauphincounty.gov/Precinct?key=41",
+          "source_checked_at": "2026-11-28"
+        }
+      ]
+    },
+    {
+      "name": "DERRY 13",
+      "map_id": "420430135",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "DERRY 14",
+      "map_id": "420430144",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "DERRY 15",
+      "map_id": "420430147",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "EAST HANOVER 1",
+      "map_id": "420430150",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "filled",
+          "holder": "CHARLES ERDMAN JR",
+          "source_url": "https://elections.dauphincounty.gov/Precinct?key=41",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "filled",
+          "holder": "AMY P BENNETT",
+          "source_url": "https://elections.dauphincounty.gov/Precinct?key=41",
+          "source_checked_at": "2026-11-28"
+        }
+      ]
+    },
+    {
+      "name": "EAST HANOVER 2",
+      "map_id": "420430160",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "filled",
+          "holder": "WAYNE G ISETT",
+          "source_url": "https://elections.dauphincounty.gov/Precinct?key=41",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "ELIZABETHVILLE",
+      "map_id": "420430170",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "filled",
+          "holder": "ERIC STIELY",
+          "source_url": "https://elections.dauphincounty.gov/Precinct?key=41",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "filled",
+          "holder": "KARA STIELY",
+          "source_url": "https://elections.dauphincounty.gov/Precinct?key=41",
+          "source_checked_at": "2026-11-28"
+        }
+      ]
+    },
+    {
+      "name": "GRATZ",
+      "map_id": "420430180",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "HALIFAX BORO",
+      "map_id": "420430200",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "filled",
+          "holder": "JEFFREY ENDERS",
+          "source_url": "https://elections.dauphincounty.gov/Precinct?key=41",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "filled",
+          "holder": "CONNIE ENDERS",
+          "source_url": "https://elections.dauphincounty.gov/Precinct?key=41",
+          "source_checked_at": "2026-11-28"
+        }
+      ]
+    },
+    {
+      "name": "HALIFAX 1",
+      "map_id": "420430191",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "HALIFAX 2",
+      "map_id": "420430194",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "filled",
+          "holder": "RON RAKER",
+          "source_url": "https://elections.dauphincounty.gov/Precinct?key=41",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "HARRISBURG 1-1",
+      "map_id": "420430210",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "empty"
+        }
+      ]
+    },
+    {
+      "name": "HARRISBURG 1-2",
+      "map_id": "420430220",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "filled",
+          "holder": "JOE LAHR",
+          "source_url": "https://elections.dauphincounty.gov/Precinct?key=41",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "filled",
+          "holder": "JACKIE LAHR",
+          "source_url": "https://elections.dauphincounty.gov/Precinct?key=41",
+          "source_checked_at": "2026-11-28"
+        }
+      ]
+    },
+    {
+      "name": "HARRISBURG 1-3",
+      "map_id": "420430230",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "empty"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "empty"
+        }
+      ]
+    },
+    {
+      "name": "HARRISBURG 2-1",
+      "map_id": "420430240",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "empty"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "empty"
+        }
+      ]
+    },
+    {
+      "name": "HARRISBURG 2-2",
+      "map_id": "420430250",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "empty"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "HARRISBURG 3",
+      "map_id": "420430260",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "HARRISBURG 4",
+      "map_id": "420430270",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "HARRISBURG 5",
+      "map_id": "420430280",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "HARRISBURG 6",
+      "map_id": "420430290",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "empty"
+        }
+      ]
+    },
+    {
+      "name": "HARRISBURG 7-1",
+      "map_id": "420430300",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "HARRISBURG 7-2",
+      "map_id": "420430310",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "HARRISBURG 8",
+      "map_id": "420430320",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "empty"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "empty"
+        }
+      ]
+    },
+    {
+      "name": "HARRISBURG 9-1",
+      "map_id": "420430330",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "empty"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "empty"
+        }
+      ]
+    },
+    {
+      "name": "HARRISBURG 9-2",
+      "map_id": "420430340",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "HARRISBURG 9-3",
+      "map_id": "420430350",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "HARRISBURG 9-4",
+      "map_id": "420430360",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "HARRISBURG 9-5",
+      "map_id": "420430370",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "HARRISBURG 10-1",
+      "map_id": "420430380",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "HARRISBURG 10-2",
+      "map_id": "420430390",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "HARRISBURG 10-3",
+      "map_id": "420430400",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "HARRISBURG 10-4",
+      "map_id": "420430410",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "empty"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "empty"
+        }
+      ]
+    },
+    {
+      "name": "HARRISBURG 11",
+      "map_id": "420430420",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "HARRISBURG 12",
+      "map_id": "420430430",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "HARRISBURG 13-1",
+      "map_id": "420430440",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "HARRISBURG 13-2",
+      "map_id": "420430450",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "HARRISBURG 13-3",
+      "map_id": "420430460",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "HARRISBURG 14",
+      "map_id": "420430470",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "filled",
+          "holder": "RYAN P SHOVLIN",
+          "source_url": "https://elections.dauphincounty.gov/Precinct?key=41",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "filled",
+          "holder": "JENA SHOVLIN",
+          "source_url": "https://elections.dauphincounty.gov/Precinct?key=41",
+          "source_checked_at": "2026-11-28"
+        }
+      ]
+    },
+    {
+      "name": "HARRISBURG 15",
+      "map_id": "420430480",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "HIGHSPIRE",
+      "map_id": "420430502",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "filled",
+          "holder": "ROBERT J SUTCH",
+          "source_url": "https://elections.dauphincounty.gov/Precinct?key=41",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "HUMMELSTOWN 1",
+      "map_id": "420430510",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "filled",
+          "holder": "BRIAN FOSTER",
+          "source_url": "https://elections.dauphincounty.gov/Precinct?key=41",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "filled",
+          "holder": "STEPHANIE SHULL BRUBAKER",
+          "source_url": "https://elections.dauphincounty.gov/Precinct?key=41",
+          "source_checked_at": "2026-11-28"
+        }
+      ]
+    },
+    {
+      "name": "HUMMELSTOWN 2",
+      "map_id": "420430520",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "filled",
+          "holder": "DAVID S ROETING",
+          "source_url": "https://elections.dauphincounty.gov/Precinct?key=41",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "filled",
+          "holder": "DEE VANGAVREE",
+          "source_url": "https://elections.dauphincounty.gov/Precinct?key=41",
+          "source_checked_at": "2026-11-28"
+        }
+      ]
+    },
+    {
+      "name": "JACKSON",
+      "map_id": "420430530",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "JEFFERSON",
+      "map_id": "420430540",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "LONDONDERRY 1",
+      "map_id": "420430551",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "filled",
+          "holder": "BART SHELLENHAMER",
+          "source_url": "https://elections.dauphincounty.gov/Precinct?key=41",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "LONDONDERRY 2",
+      "map_id": "420430560",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "LONDONDERRY 3",
+      "map_id": "420430565",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "LOWER PAXTON 1",
+      "map_id": "420430570",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "LOWER PAXTON 2",
+      "map_id": "420430580",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "filled",
+          "holder": "DOUGLAS GROVE",
+          "source_url": "https://elections.dauphincounty.gov/Precinct?key=41",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "filled",
+          "holder": "SUSAN GROVE",
+          "source_url": "https://elections.dauphincounty.gov/Precinct?key=41",
+          "source_checked_at": "2026-11-28"
+        }
+      ]
+    },
+    {
+      "name": "LOWER PAXTON 3",
+      "map_id": "420430590",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "filled",
+          "holder": "JOHN L PACKER",
+          "source_url": "https://elections.dauphincounty.gov/Precinct?key=41",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "filled",
+          "holder": "CAROL L HENRY",
+          "source_url": "https://elections.dauphincounty.gov/Precinct?key=41",
+          "source_checked_at": "2026-11-28"
+        }
+      ]
+    },
+    {
+      "name": "LOWER PAXTON 4",
+      "map_id": "420430600",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "filled",
+          "holder": "LAWRENCE P FURLONG",
+          "source_url": "https://elections.dauphincounty.gov/Precinct?key=41",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "filled",
+          "holder": "MARY ANN MATESIC",
+          "source_url": "https://elections.dauphincounty.gov/Precinct?key=41",
+          "source_checked_at": "2026-11-28"
+        }
+      ]
+    },
+    {
+      "name": "LOWER PAXTON 5",
+      "map_id": "420430610",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "LOWER PAXTON 6",
+      "map_id": "420430620",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "LOWER PAXTON 7",
+      "map_id": "420430630",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "filled",
+          "holder": "DAN MOSEL",
+          "source_url": "https://elections.dauphincounty.gov/Precinct?key=41",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "filled",
+          "holder": "NANCY BETTINGER",
+          "source_url": "https://elections.dauphincounty.gov/Precinct?key=41",
+          "source_checked_at": "2026-11-28"
+        }
+      ]
+    },
+    {
+      "name": "LOWER PAXTON 8",
+      "map_id": "420430640",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "LOWER PAXTON 9",
+      "map_id": "420430651",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "filled",
+          "holder": "MIKE KELLY",
+          "source_url": "https://elections.dauphincounty.gov/Precinct?key=41",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "filled",
+          "holder": "ANGIE KELLY",
+          "source_url": "https://elections.dauphincounty.gov/Precinct?key=41",
+          "source_checked_at": "2026-11-28"
+        }
+      ]
+    },
+    {
+      "name": "LOWER PAXTON 10",
+      "map_id": "420430660",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "LOWER PAXTON 11",
+      "map_id": "420430670",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "LOWER PAXTON 12",
+      "map_id": "420430681",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "filled",
+          "holder": "EVERETTE F HAMILTON",
+          "source_url": "https://elections.dauphincounty.gov/Precinct?key=41",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "filled",
+          "holder": "MARILYN DOWLING",
+          "source_url": "https://elections.dauphincounty.gov/Precinct?key=41",
+          "source_checked_at": "2026-11-28"
+        }
+      ]
+    },
+    {
+      "name": "LOWER PAXTON 13",
+      "map_id": "420430690",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "LOWER PAXTON 14",
+      "map_id": "420430700",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "LOWER PAXTON 15",
+      "map_id": "420430711",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "filled",
+          "holder": "CHRIS WILSON",
+          "source_url": "https://elections.dauphincounty.gov/Precinct?key=41",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "filled",
+          "holder": "JODI MARSICO",
+          "source_url": "https://elections.dauphincounty.gov/Precinct?key=41",
+          "source_checked_at": "2026-11-28"
+        }
+      ]
+    },
+    {
+      "name": "LOWER PAXTON 16",
+      "map_id": "420430720",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "LOWER PAXTON 17",
+      "map_id": "420430731",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "filled",
+          "holder": "FREDRICK W LIGHTY",
+          "source_url": "https://elections.dauphincounty.gov/Precinct?key=41",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "filled",
+          "holder": "BRENDA SZELES-BRATINA",
+          "source_url": "https://elections.dauphincounty.gov/Precinct?key=41",
+          "source_checked_at": "2026-11-28"
+        }
+      ]
+    },
+    {
+      "name": "LOWER PAXTON 18",
+      "map_id": "420430740",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "filled",
+          "holder": "CHAD SAYLOR",
+          "source_url": "https://elections.dauphincounty.gov/Precinct?key=41",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "filled",
+          "holder": "KRISTINE SAYLOR",
+          "source_url": "https://elections.dauphincounty.gov/Precinct?key=41",
+          "source_checked_at": "2026-11-28"
+        }
+      ]
+    },
+    {
+      "name": "LOWER PAXTON 19",
+      "map_id": "420430751",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "filled",
+          "holder": "TONY ALIANO",
+          "source_url": "https://elections.dauphincounty.gov/Precinct?key=41",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "filled",
+          "holder": "LAURA KURTZ",
+          "source_url": "https://elections.dauphincounty.gov/Precinct?key=41",
+          "source_checked_at": "2026-11-28"
+        }
+      ]
+    },
+    {
+      "name": "LOWER PAXTON 20",
+      "map_id": "420430760",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "LOWER PAXTON 21",
+      "map_id": "420430761",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "filled",
+          "holder": "MARSHA ORD",
+          "source_url": "https://elections.dauphincounty.gov/Precinct?key=41",
+          "source_checked_at": "2026-11-28"
+        }
+      ]
+    },
+    {
+      "name": "LOWER PAXTON 22",
+      "map_id": "420430762",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "LOWER PAXTON 23",
+      "map_id": "420430763",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "filled",
+          "holder": "CLINT CULLISON",
+          "source_url": "https://elections.dauphincounty.gov/Precinct?key=41",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "filled",
+          "holder": "JILL S VECCHIO",
+          "source_url": "https://elections.dauphincounty.gov/Precinct?key=41",
+          "source_checked_at": "2026-11-28"
+        }
+      ]
+    },
+    {
+      "name": "LOWER PAXTON 24",
+      "map_id": "420430764",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "filled",
+          "holder": "KELLY DAVIS",
+          "source_url": "https://elections.dauphincounty.gov/Precinct?key=41",
+          "source_checked_at": "2026-11-28"
+        }
+      ]
+    },
+    {
+      "name": "LOWER PAXTON 25",
+      "map_id": "420430766",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "LOWER PAXTON 26",
+      "map_id": "420430767",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "filled",
+          "holder": "SANDRA BLOOM",
+          "source_url": "https://elections.dauphincounty.gov/Precinct?key=41",
+          "source_checked_at": "2026-11-28"
+        }
+      ]
+    },
+    {
+      "name": "LOWER PAXTON 27",
+      "map_id": "420430768",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "filled",
+          "holder": "NORM ZOUMAS",
+          "source_url": "https://elections.dauphincounty.gov/Precinct?key=41",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "LOWER SWATARA 1",
+      "map_id": "420430765",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "filled",
+          "holder": "TOM MEHAFFIE",
+          "source_url": "https://elections.dauphincounty.gov/Precinct?key=41",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "filled",
+          "holder": "LINDA MEHAFFIE",
+          "source_url": "https://elections.dauphincounty.gov/Precinct?key=41",
+          "source_checked_at": "2026-11-28"
+        }
+      ]
+    },
+    {
+      "name": "LOWER SWATARA 2",
+      "map_id": "420430775",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "filled",
+          "holder": "MICHAEL DAVIES",
+          "source_url": "https://elections.dauphincounty.gov/Precinct?key=41",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "filled",
+          "holder": "PATRICIA DAVIES",
+          "source_url": "https://elections.dauphincounty.gov/Precinct?key=41",
+          "source_checked_at": "2026-11-28"
+        }
+      ]
+    },
+    {
+      "name": "LOWER SWATARA 3",
+      "map_id": "420430785",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "LOWER SWATARA 4",
+      "map_id": "420430795",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "filled",
+          "holder": "JON G WILT",
+          "source_url": "https://elections.dauphincounty.gov/Precinct?key=41",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "filled",
+          "holder": "JULIE ANN WILT",
+          "source_url": "https://elections.dauphincounty.gov/Precinct?key=41",
+          "source_checked_at": "2026-11-28"
+        }
+      ]
+    },
+    {
+      "name": "LYKENS TWP",
+      "map_id": "420430800",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "filled",
+          "holder": "JESSICA SITLINGER",
+          "source_url": "https://elections.dauphincounty.gov/Precinct?key=41",
+          "source_checked_at": "2026-11-28"
+        }
+      ]
+    },
+    {
+      "name": "LYKENS 1",
+      "map_id": "420430810",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "filled",
+          "holder": "JOSEPH D KERWIN",
+          "source_url": "https://elections.dauphincounty.gov/Precinct?key=41",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "filled",
+          "holder": "LORA KERWIN",
+          "source_url": "https://elections.dauphincounty.gov/Precinct?key=41",
+          "source_checked_at": "2026-11-28"
+        }
+      ]
+    },
+    {
+      "name": "LYKENS 2",
+      "map_id": "420430820",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "MIDDLE PAXTON 1",
+      "map_id": "420430835",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "filled",
+          "holder": "RYAN KURTZ",
+          "source_url": "https://elections.dauphincounty.gov/Precinct?key=41",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "filled",
+          "holder": "LINDA KLUTAS",
+          "source_url": "https://elections.dauphincounty.gov/Precinct?key=41",
+          "source_checked_at": "2026-11-28"
+        }
+      ]
+    },
+    {
+      "name": "MIDDLE PAXTON 2",
+      "map_id": "420430840",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "MIDDLE PAXTON 3",
+      "map_id": "420430845",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "filled",
+          "holder": "JACE T HILTON",
+          "source_url": "https://elections.dauphincounty.gov/Precinct?key=41",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "filled",
+          "holder": "MARY M QUIGLEY",
+          "source_url": "https://elections.dauphincounty.gov/Precinct?key=41",
+          "source_checked_at": "2026-11-28"
+        }
+      ]
+    },
+    {
+      "name": "MIDDLETOWN 1-1",
+      "map_id": "420430850",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "filled",
+          "holder": "KENTON L WHITEBREAD SR",
+          "source_url": "https://elections.dauphincounty.gov/Precinct?key=41",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "filled",
+          "holder": "RACHELLE REID",
+          "source_url": "https://elections.dauphincounty.gov/Precinct?key=41",
+          "source_checked_at": "2026-11-28"
+        }
+      ]
+    },
+    {
+      "name": "MIDDLETOWN 1-2",
+      "map_id": "420430860",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "filled",
+          "holder": "JACOB MILLER",
+          "source_url": "https://elections.dauphincounty.gov/Precinct?key=41",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "filled",
+          "holder": "JENNY MILLER",
+          "source_url": "https://elections.dauphincounty.gov/Precinct?key=41",
+          "source_checked_at": "2026-11-28"
+        }
+      ]
+    },
+    {
+      "name": "MIDDLETOWN 2",
+      "map_id": "420430870",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "MIDDLETOWN 3-1",
+      "map_id": "420430890",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "MIDDLETOWN 3-2",
+      "map_id": "420430900",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "MIFFLIN",
+      "map_id": "420430910",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "MILLERSBURG",
+      "map_id": "420430932",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "filled",
+          "holder": "BRETT W MAUSER",
+          "source_url": "https://elections.dauphincounty.gov/Precinct?key=41",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "filled",
+          "holder": "KAITLAN KERWIN",
+          "source_url": "https://elections.dauphincounty.gov/Precinct?key=41",
+          "source_checked_at": "2026-11-28"
+        }
+      ]
+    },
+    {
+      "name": "PAXTANG",
+      "map_id": "420430940",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "PENBROOK 1",
+      "map_id": "420430950",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "PENBROOK 2",
+      "map_id": "420430960",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "PENBROOK 3",
+      "map_id": "420430970",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "PENBROOK 4",
+      "map_id": "420430980",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "filled",
+          "holder": "JOHN HANKS JR",
+          "source_url": "https://elections.dauphincounty.gov/Precinct?key=41",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "filled",
+          "holder": "SAMONIA WHISONANT",
+          "source_url": "https://elections.dauphincounty.gov/Precinct?key=41",
+          "source_checked_at": "2026-11-28"
+        }
+      ]
+    },
+    {
+      "name": "PILLOW",
+      "map_id": "420430990",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "REED",
+      "map_id": "420431000",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "empty"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "ROYALTON 1",
+      "map_id": "420431010",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "empty"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "empty"
+        }
+      ]
+    },
+    {
+      "name": "ROYALTON 2",
+      "map_id": "420431020",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "filled",
+          "holder": "CHRISTOPHER LONG",
+          "source_url": "https://elections.dauphincounty.gov/Precinct?key=41",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "filled",
+          "holder": "ANGELA LONG",
+          "source_url": "https://elections.dauphincounty.gov/Precinct?key=41",
+          "source_checked_at": "2026-11-28"
+        }
+      ]
+    },
+    {
+      "name": "RUSH",
+      "map_id": "420431030",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "empty"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "filled",
+          "holder": "DEBRA RIEGEL",
+          "source_url": "https://elections.dauphincounty.gov/Precinct?key=41",
+          "source_checked_at": "2026-11-28"
+        }
+      ]
+    },
+    {
+      "name": "SOUTH HANOVER 1",
+      "map_id": "420431040",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "filled",
+          "holder": "TOM SCOTT",
+          "source_url": "https://elections.dauphincounty.gov/Precinct?key=41",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "SOUTH HANOVER 2",
+      "map_id": "420431050",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "SOUTH HANOVER 3",
+      "map_id": "420431060",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "filled",
+          "holder": "KEVIN J BUSHER",
+          "source_url": "https://elections.dauphincounty.gov/Precinct?key=41",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "filled",
+          "holder": "LARISSA BAILEY",
+          "source_url": "https://elections.dauphincounty.gov/Precinct?key=41",
+          "source_checked_at": "2026-11-28"
+        }
+      ]
+    },
+    {
+      "name": "STEELTON 1",
+      "map_id": "420431070",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "STEELTON 2",
+      "map_id": "420431082",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "STEELTON 3",
+      "map_id": "420431092",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "STEELTON 4",
+      "map_id": "420431120",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "SUSQUEHANNA 1",
+      "map_id": "420431135",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "filled",
+          "holder": "MARY LYNN KLATT",
+          "source_url": "https://elections.dauphincounty.gov/Precinct?key=41",
+          "source_checked_at": "2026-11-28"
+        }
+      ]
+    },
+    {
+      "name": "SUSQUEHANNA 2",
+      "map_id": "420431145",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "filled",
+          "holder": "ADRIENNE MITFORD",
+          "source_url": "https://elections.dauphincounty.gov/Precinct?key=41",
+          "source_checked_at": "2026-11-28"
+        }
+      ]
+    },
+    {
+      "name": "SUSQUEHANNA 3",
+      "map_id": "420431155",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "SUSQUEHANNA 4",
+      "map_id": "420431165",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "filled",
+          "holder": "BRIAN E MCDONOUGH",
+          "source_url": "https://elections.dauphincounty.gov/Precinct?key=41",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "SUSQUEHANNA 5",
+      "map_id": "420431175",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "SUSQUEHANNA 6",
+      "map_id": "420431185",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "SUSQUEHANNA 7",
+      "map_id": "420431195",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "SUSQUEHANNA 8",
+      "map_id": "420431205",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "SUSQUEHANNA 9",
+      "map_id": "420431215",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "filled",
+          "holder": "MIKE SPROW",
+          "source_url": "https://elections.dauphincounty.gov/Precinct?key=41",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "filled",
+          "holder": "SHANNON SPROW",
+          "source_url": "https://elections.dauphincounty.gov/Precinct?key=41",
+          "source_checked_at": "2026-11-28"
+        }
+      ]
+    },
+    {
+      "name": "SWATARA 1",
+      "map_id": "420431220",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "filled",
+          "holder": "JEFF VARNER",
+          "source_url": "https://elections.dauphincounty.gov/Precinct?key=41",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "filled",
+          "holder": "KRISTIN VARNER",
+          "source_url": "https://elections.dauphincounty.gov/Precinct?key=41",
+          "source_checked_at": "2026-11-28"
+        }
+      ]
+    },
+    {
+      "name": "SWATARA 2",
+      "map_id": "420431230",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "SWATARA 3",
+      "map_id": "420431240",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "filled",
+          "holder": "ROBERT SPANDLER",
+          "source_url": "https://elections.dauphincounty.gov/Precinct?key=41",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "filled",
+          "holder": "DONNA SPANDLER",
+          "source_url": "https://elections.dauphincounty.gov/Precinct?key=41",
+          "source_checked_at": "2026-11-28"
+        }
+      ]
+    },
+    {
+      "name": "SWATARA 4",
+      "map_id": "420431250",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "SWATARA 5",
+      "map_id": "420431262",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "SWATARA 6",
+      "map_id": "420431272",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "filled",
+          "holder": "GEORGE MILAKOVIC",
+          "source_url": "https://elections.dauphincounty.gov/Precinct?key=41",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "filled",
+          "holder": "DEBORAH MILAKOVIC",
+          "source_url": "https://elections.dauphincounty.gov/Precinct?key=41",
+          "source_checked_at": "2026-11-28"
+        }
+      ]
+    },
+    {
+      "name": "SWATARA 7",
+      "map_id": "420431280",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "SWATARA 8",
+      "map_id": "420431292",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "filled",
+          "holder": "DOUGLAS ZUBECK JR",
+          "source_url": "https://elections.dauphincounty.gov/Precinct?key=41",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "filled",
+          "holder": "CHRISTINE L ZUBECK",
+          "source_url": "https://elections.dauphincounty.gov/Precinct?key=41",
+          "source_checked_at": "2026-11-28"
+        }
+      ]
+    },
+    {
+      "name": "SWATARA 9",
+      "map_id": "420431302",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "filled",
+          "holder": "MICHAEL A TUCKEY",
+          "source_url": "https://elections.dauphincounty.gov/Precinct?key=41",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "SWATARA 10",
+      "map_id": "420431304",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "filled",
+          "holder": "STEVEN BARRY",
+          "source_url": "https://elections.dauphincounty.gov/Precinct?key=41",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "filled",
+          "holder": "DORI LYNN BARRY",
+          "source_url": "https://elections.dauphincounty.gov/Precinct?key=41",
+          "source_checked_at": "2026-11-28"
+        }
+      ]
+    },
+    {
+      "name": "UPPER PAXTON 1",
+      "map_id": "420431311",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "filled",
+          "holder": "DONALD P HARRIS",
+          "source_url": "https://elections.dauphincounty.gov/Precinct?key=41",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "filled",
+          "holder": "MARY BATEMAN",
+          "source_url": "https://elections.dauphincounty.gov/Precinct?key=41",
+          "source_checked_at": "2026-11-28"
+        }
+      ]
+    },
+    {
+      "name": "UPPER PAXTON 2",
+      "map_id": "420431313",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "WASHINGTON",
+      "map_id": "420431320",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "filled",
+          "holder": "LAVERNE R BROWN",
+          "source_url": "https://elections.dauphincounty.gov/Precinct?key=41",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "filled",
+          "holder": "CINDY K BROWN",
+          "source_url": "https://elections.dauphincounty.gov/Precinct?key=41",
+          "source_checked_at": "2026-11-28"
+        }
+      ]
+    },
+    {
+      "name": "WAYNE",
+      "map_id": "420431330",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "filled",
+          "holder": "MATTHEW OSENBACH",
+          "source_url": "https://elections.dauphincounty.gov/Precinct?key=41",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "WEST HANOVER 1",
+      "map_id": "420431340",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "filled",
+          "holder": "JAMES SHANDERSKY",
+          "source_url": "https://elections.dauphincounty.gov/Precinct?key=41",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "WEST HANOVER 2",
+      "map_id": "420431352",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "WEST HANOVER 3",
+      "map_id": "420431362",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "WEST HANOVER 4",
+      "map_id": "420431368",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "filled",
+          "holder": "JAMES E ABILDNESS",
+          "source_url": "https://elections.dauphincounty.gov/Precinct?key=41",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "filled",
+          "holder": "ABBY H ABILDNESS",
+          "source_url": "https://elections.dauphincounty.gov/Precinct?key=41",
+          "source_checked_at": "2026-11-28"
+        }
+      ]
+    },
+    {
+      "name": "WEST HANOVER 5",
+      "map_id": "420431372",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "filled",
+          "holder": "ADAM G KLEIN",
+          "source_url": "https://elections.dauphincounty.gov/Precinct?key=41",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "WEST HANOVER 6",
+      "map_id": "420431374",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "filled",
+          "holder": "RICHARD JOHNSTON",
+          "source_url": "https://elections.dauphincounty.gov/Precinct?key=41",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "filled",
+          "holder": "JAN JOHNSTON",
+          "source_url": "https://elections.dauphincounty.gov/Precinct?key=41",
+          "source_checked_at": "2026-11-28"
+        }
+      ]
+    },
+    {
+      "name": "WEST HANOVER 7",
+      "map_id": "420431376",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "filled",
+          "holder": "AARON HOKE",
+          "source_url": "https://elections.dauphincounty.gov/Precinct?key=41",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "filled",
+          "holder": "MEGAN STAUB",
+          "source_url": "https://elections.dauphincounty.gov/Precinct?key=41",
+          "source_checked_at": "2026-11-28"
+        }
+      ]
+    },
+    {
+      "name": "WICONISCO 1",
+      "map_id": "420431380",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "WICONISCO 2",
+      "map_id": "420431390",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "WILLIAMS",
+      "map_id": "420431400",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "WILLIAMSTOWN 1",
+      "map_id": "420431410",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "WILLIAMSTOWN 2",
+      "map_id": "420431420",
+      "seats": [
+        {
+          "seat": "Committeeman",
+          "status": "filled",
+          "holder": "CURTIS ALLEMAN",
+          "source_url": "https://elections.dauphincounty.gov/Precinct?key=41",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Committeewoman",
+          "status": "unknown"
+        }
+      ]
+    }
+  ],
+  "totals": {
+    "precincts": 158,
+    "seats": 316,
+    "filled": 114,
+    "empty": 21,
+    "empty_no_filer": 0,
+    "unknown": 181
+  },
+  "notes": "Dauphin County Republicans elect a Committeeman and a Committeewoman (vote for 1 each) in each of 158 precincts at the gubernatorial-year primary. Seat status is from the county's official 2026 primary results pages, one page per municipality (40 pages, saved 2026-11-24; rechecked 2026-11-28). filled = a ballot candidate won; empty = no ballot candidate and no write-in votes; unknown = no ballot candidate but write-in votes were cast. The site reports write-ins only as a single WRITE-IN total, so named write-in winners can't be identified; those seats stay unknown. The Board of Elections published a June 5 tie-drawing notice but no race-by-race resolution in that notice. Precinct names are as printed in the contest titles (e.g. 'HARRISBURG 1-1'). The county party bylaws confirm the four-year gubernatorial-primary cycle and allow appointments after the election; the county offices-to-elect PDF confirms the 2026 ballot allocation. Later appointments are not captured by the election report. All 114 seats marked filled now carry their named ballot winners from the county official results, checked November 28, 2026; unknown write-in-only races remain unnamed."
+}

@@ -1,0 +1,82 @@
+{
+  "county": "Sevier County",
+  "checked_at": "2026-11-28",
+  "method": "roster",
+  "as_of": "2026-11-28",
+  "sources": [
+    {
+      "url": "https://tngop.org/find-your-county-gop",
+      "title": "Tennessee Republican Party county GOP directory, Sevier County entry (checked 2026-11-28)",
+      "type": "source_directory",
+      "as_of": "2026-11-28",
+      "sha256": "b58b5a980f9915214b87d4ec5473f40fa0e238ee74a9abb4af350d5459e401b1"
+    },
+    {
+      "url": "https://tngop.org/tngop-bylaws-",
+      "title": "Tennessee Republican Party bylaws, Article VIII: county executive committee structure",
+      "type": "rules",
+      "as_of": "2026-11-28"
+    },
+    {
+      "url": "https://seviercountyrepublican.com/party-information/",
+      "title": "Sevier County Republican Party live Party Information page, five named county party officers; undated page checked 2026-11-28",
+      "type": "roster",
+      "as_of": "2026-11-28",
+      "checked_at": "2026-11-28"
+    }
+  ],
+  "precincts": [
+    {
+      "name": "Listed county party officers",
+      "seats": [
+        {
+          "seat": "Chair",
+          "status": "filled",
+          "holder": "Michael Hodges Jr.",
+          "source_url": "https://seviercountyrepublican.com/party-information/",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Vice Chair",
+          "status": "filled",
+          "holder": "Muriel Simpson",
+          "source_url": "https://seviercountyrepublican.com/party-information/",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Secretary",
+          "status": "filled",
+          "holder": "Amber Adams",
+          "source_url": "https://seviercountyrepublican.com/party-information/",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Treasurer",
+          "status": "filled",
+          "holder": "Andrew Temple",
+          "source_url": "https://seviercountyrepublican.com/party-information/",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Vice Treasurer",
+          "status": "filled",
+          "holder": "Cyndi Barnes Pickel",
+          "source_url": "https://seviercountyrepublican.com/party-information/",
+          "source_checked_at": "2026-11-28"
+        }
+      ]
+    }
+  ],
+  "totals": {
+    "precincts": 1,
+    "seats": 5,
+    "filled": 5,
+    "empty": 0,
+    "empty_no_filer": 0,
+    "unknown": 0
+  },
+  "coverage": "partial",
+  "coverage_note": "5 named county party officers are listed on the live party page. Complete CEC voting membership and capacity remain unverified.",
+  "notes": "The undated live county GOP page was checked November 28, 2026 and names the listed officers. This is a partial leadership snapshot, not a certified full CEC roster. Other executive, state committee, auxiliary and ex officio positions may exist; no vacancies are inferred.",
+  "election": "County party leadership; full CEC roster and seat allocation unverified"
+}

@@ -1,0 +1,135 @@
+{
+  "county": "Sumner County",
+  "checked_at": "2026-11-28",
+  "method": "seat_allocation",
+  "election": "2025-2027 county party term; 2026 SEC election",
+  "as_of": "2026-11-28",
+  "sources": [
+    {
+      "url": "https://www.sumnergop.org/Bylaws",
+      "title": "Republican Party of Sumner County bylaws page stating it adopted Tennessee Republican Party bylaws",
+      "type": "rules",
+      "as_of": "2026-11-28"
+    },
+    {
+      "url": "https://tngop.org/tngop-bylaws-",
+      "title": "Tennessee Republican Party bylaws, amended August 8, 2026, Article VIII Sections 3 and 6",
+      "type": "rules",
+      "as_of": "2026-11-28"
+    },
+    {
+      "url": "https://www.votesumnertn.org/uploads/files/d0cf5c7652c1615ff53cbeb200463ed0c0f19907.pdf",
+      "title": "Sumner County Election Commission 2026 notice listing Republican SEC man and woman, District 18",
+      "type": "district_allocation",
+      "as_of": "2026-11-28",
+      "sha256": "414c4cdcb5b28d399262070e9262aa69c927de9c3e488b25c69055f9c784bb33"
+    },
+    {
+      "url": "https://tngop.org/state-executive-committee",
+      "title": "Tennessee Republican Party current State Executive Committee roster, District 18",
+      "type": "roster",
+      "as_of": "2026-11-28",
+      "sha256": "0840f0cb11de024063127bd502670cd2ea5d2b871ef0f159629bf10d1283ad4d"
+    },
+    {
+      "url": "https://www.sumnergop.org/EC-Members",
+      "title": "Sumner County party leadership page listing five elected officers, past chair, and YR chair; SEC entries conflict with current state roster",
+      "type": "source_directory",
+      "as_of": "2026-11-28"
+    },
+    {
+      "url": "https://tngop.org/find-your-county-gop",
+      "title": "Tennessee Republican Party current county GOP directory, Sumner County entry naming Baron Lowe as county contact",
+      "type": "source_directory",
+      "as_of": "2026-11-28"
+    },
+    {
+      "url": "https://www.votesumnertn.org/uploads/files/4cd27cb10d66334a75dae5a02e9692f8dec7674b.pdf",
+      "title": "Sumner County Election Commission published Republican Party officer contact list naming five county officers, checked November 28, 2026",
+      "type": "roster",
+      "as_of": "2026-11-28",
+      "sha256": "cc855fb0e3e1d9b73f774283ca82848e10907ff1420f547ef337cef6c7ca84e8"
+    },
+    {"url": "https://www.nfrw.org/directory", "title": "National Federation of Republican Women directory lists RW of Sumner Co. and Sumner Co. RW, Hendersonville, Tennessee", "type": "source_directory", "as_of": "2026-11-28", "checked_at": "2026-11-28"},
+    {"url": "https://tnyrf.org/chap/", "title": "Tennessee Young Republicans chapter directory lists Sumner County chapter; directory warns it is being updated", "type": "source_directory", "as_of": "2026-11-28", "checked_at": "2026-11-28"}
+  ],
+  "precincts": [
+    {
+      "name": "County Executive Committee voting positions",
+      "seats": [
+        {
+          "seat": "Chair",
+          "status": "filled",
+          "holder": "Baron Lowe",
+          "source_url": "https://www.votesumnertn.org/uploads/files/4cd27cb10d66334a75dae5a02e9692f8dec7674b.pdf",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Vice Chair",
+          "status": "filled",
+          "holder": "Sharon Kennedy",
+          "source_url": "https://www.votesumnertn.org/uploads/files/4cd27cb10d66334a75dae5a02e9692f8dec7674b.pdf",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Secretary",
+          "status": "filled",
+          "holder": "Judi Bell",
+          "source_url": "https://www.votesumnertn.org/uploads/files/4cd27cb10d66334a75dae5a02e9692f8dec7674b.pdf",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Treasurer",
+          "status": "filled",
+          "holder": "Jimmy Overton",
+          "source_url": "https://www.votesumnertn.org/uploads/files/4cd27cb10d66334a75dae5a02e9692f8dec7674b.pdf",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Vice Treasurer",
+          "status": "filled",
+          "holder": "Meghan Breinig",
+          "source_url": "https://www.votesumnertn.org/uploads/files/4cd27cb10d66334a75dae5a02e9692f8dec7674b.pdf",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Immediate past chair",
+          "status": "unknown"
+        },
+        {
+          "seat": "State Executive Committeeman, District 18",
+          "status": "filled",
+          "holder": "Mark Evans",
+          "source_url": "https://tngop.org/state-executive-committee",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "State Executive Committeewoman, District 18",
+          "status": "filled",
+          "holder": "Shannon Burgdorf",
+          "source_url": "https://tngop.org/state-executive-committee",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Federated Republican Women president or state-chair-appointed representative",
+          "status": "unknown"
+        },
+        {
+          "seat": "Young Republicans chair or state-chair-appointed representative",
+          "status": "unknown"
+        }
+      ]
+    }
+  ],
+  "totals": {
+    "precincts": 1,
+    "seats": 10,
+    "filled": 7,
+    "empty": 0,
+    "empty_no_filer": 0,
+    "unknown": 3
+  },
+  "coverage": "partial",
+  "coverage_note": "The county election commission publishes five named officers, and the current state party roster names both District 18 SEC members. The national women’s federation and Tennessee Young Republicans list local clubs, supporting two more CEC role categories; their selected occupants and the immediate past chair remain unknown. The county party’s undated statement that it adopted state bylaws does not certify that no approved county-specific amendments add voting roles, so full capacity and vacancies remain unverified.",
+  "notes": "Five county officer names are on the Sumner County Election Commission public contact list, checked November 28, 2026 and hash-pinned. The current state party SEC roster names Mark Evans and Shannon Burgdorf for District 18. The county party leadership page still shows older SEC names Maria C. Stewart and Chris Hughes, so those older SEC entries are not used. The county contact list has no publication date; its check date is not an election certification. The local page also names a past chair and Young Republicans chair, but those entries are uncorroborated after the SEC conflict and remain unknown. No absence or vacancy is inferred. The National Federation of Republican Women directory checked November 28, 2026 lists RW of Sumner Co. and Sumner Co. RW, Hendersonville; the Tennessee Young Republicans directory lists its Sumner County chapter and warns that the directory is being updated. These directory entries establish local organizations for the conditional CEC role categories, but do not identify the selected women’s club president, YR chair, CEC eligibility, an appointment, or any vacancy."
+}

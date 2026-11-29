@@ -1,0 +1,106 @@
+{
+ "county": "Roane County",
+ "checked_at": "2026-11-28",
+ "method": "roster",
+ "election": "Current District 12 State Executive Committee roster; complete county CEC unverified",
+ "as_of": "2026-11-28",
+ "sources": [
+  {
+   "url": "https://www.roanegop.com/",
+   "title": "Roane County Republican Party Executive Board listing five named officers",
+   "type": "roster",
+   "as_of": "2026-11-28",
+   "sha256": "e1271a1284ea8b0c4d09c0c6ef5f754200247df48e8d219227d710a8bf2a4751"
+  },
+  {
+   "url": "https://tngop.org/tngop-bylaws-",
+   "title": "Tennessee Republican Party bylaws, amended August 8, 2026, Article VIII",
+   "type": "rules",
+   "as_of": "2026-11-28"
+  },
+  {
+   "url": "https://tngop.org/state-executive-committee",
+   "title": "Tennessee Republican Party current State Executive Committee roster: Ronald Berry and Ann Ayers-Colvin, District 12; checked November 28, 2026",
+   "type": "roster",
+   "as_of": "2026-11-28"
+  },
+  {
+   "url": "https://wapp.capitol.tn.gov/apps/LegislatorInfo/Member?district=S12",
+   "title": "Tennessee General Assembly current Senate District 12 county list includes all of Roane County; checked November 28, 2026",
+   "type": "district_allocation",
+   "as_of": "2026-11-28"
+  }
+ ],
+ "precincts": [
+  {
+   "name": "County Executive Committee officers on current party page",
+   "seats": [
+    {
+     "seat": "Chairwoman",
+     "status": "filled",
+     "holder": "Lisa Joseph",
+     "source_url": "https://www.roanegop.com/",
+     "source_checked_at": "2026-11-28"
+    },
+    {
+     "seat": "Vice Chair",
+     "status": "filled",
+     "holder": "Kirk Gaertner",
+     "source_url": "https://www.roanegop.com/",
+     "source_checked_at": "2026-11-28"
+    },
+    {
+     "seat": "Treasurer",
+     "status": "filled",
+     "holder": "Tara Carter",
+     "source_url": "https://www.roanegop.com/",
+     "source_checked_at": "2026-11-28"
+    },
+    {
+     "seat": "Vice Treasurer",
+     "status": "filled",
+     "holder": "Winston Leslie",
+     "source_url": "https://www.roanegop.com/",
+     "source_checked_at": "2026-11-28"
+    },
+    {
+     "seat": "Secretary",
+     "status": "filled",
+     "holder": "Lucinda Sheth",
+     "source_url": "https://www.roanegop.com/",
+     "source_checked_at": "2026-11-28"
+    }
+   ]
+  },
+  {
+   "name": "State Executive Committee representatives for District 12",
+   "seats": [
+    {
+     "seat": "State Executive Committee member 1",
+     "status": "filled",
+     "holder": "Ronald Berry",
+     "source_url": "https://tngop.org/state-executive-committee",
+     "source_checked_at": "2026-11-28"
+    },
+    {
+     "seat": "State Executive Committee member 2",
+     "status": "filled",
+     "holder": "Ann Ayers-Colvin",
+     "source_url": "https://tngop.org/state-executive-committee",
+     "source_checked_at": "2026-11-28"
+    }
+   ]
+  }
+ ],
+ "totals": {
+  "precincts": 2,
+  "seats": 7,
+  "filled": 7,
+  "empty": 0,
+  "empty_no_filer": 0,
+  "unknown": 0
+ },
+ "coverage": "partial",
+ "coverage_note": "The county party's current home page names five Executive Board officers. Its separate officers page is labelled 2024 and cannot certify the current term. Auxiliary representatives, immediate past chair, any additional approved county-bylaw seats, full capacity, and vacancies remain unverified. The state GOP roster also names two District 12 SEC representatives, and the General Assembly lists Roane County only in that district; the complete CEC capacity remains unverified.",
+ "notes": "The party home page was checked November 28, 2026. Its Executive Board roster is undated, so these five roles are filled as currently displayed, not as a 2025 election result. Holder names are intentionally omitted from the map. Tennessee GOP bylaws Article VIII Section 3 include SEC members representing a county in its CEC. The General Assembly lists Roane County only in Senate District 12; the state GOP roster, checked November 28, 2026, names Ronald Berry and Ann Ayers-Colvin for that district. These are not assigned to local officer or precinct seats. No additional occupant or vacancy is inferred. The 33-district county mapping is checked by war_map/tools/verify-tennessee-sec-county-mapping.py."
+}

@@ -1,0 +1,791 @@
+{
+  "county": "Washington County",
+  "checked_at": "2026-11-28",
+  "method": "seat_allocation",
+  "election": "2025 biennial party reorganization; county outcome unverified",
+  "as_of": "2026-11-28",
+  "sources": [
+    {
+      "url": "https://www.washingtoncountyvtgop.org/about",
+      "title": "Washington County Republican party page; no current committee seat inventory or winner list",
+      "type": "source_directory",
+      "as_of": "2026-11-28"
+    },
+    {
+      "url": "https://sos.vermont.gov/elections/election-info-resources/parties",
+      "title": "Vermont Secretary of State party-organization directory; statewide guidance, not a county roster",
+      "type": "source_directory",
+      "as_of": "2026-11-28"
+    },
+    {
+      "url": "https://legislature.vermont.gov/statutes/fullchapter/17/045",
+      "title": "Vermont Title 17 chapter 45: town and county committee organization; no county-specific allocation",
+      "type": "rules",
+      "as_of": "2026-11-28"
+    },
+    {
+      "url": "https://legislature.vermont.gov/statutes/section/17/045/02308",
+      "title": "17 V.S.A. § 2308(a): at least two county committee delegates per town caucus; actual apportionment set by state committee",
+      "type": "rules",
+      "as_of": "2026-11-28"
+    },
+    {
+      "url": "https://legislature.vermont.gov/statutes/section/24/001/00013",
+      "title": "24 V.S.A. § 13: Washington County lists 18 towns and separately the cities of Barre and Montpelier",
+      "type": "district_allocation",
+      "as_of": "2026-11-28"
+    },
+    {
+      "url": "https://legislature.vermont.gov/statutes/section/17/041/02103",
+      "title": "17 V.S.A. § 2103(34): for Vermont election law, town includes city",
+      "type": "rules",
+      "as_of": "2026-11-28"
+    },
+    {
+      "url": "https://sos.vermont.gov/vsara/learn/municipalities/vermont-cities",
+      "title": "Vermont Secretary of State: ten incorporated cities and their counties",
+      "type": "district_allocation",
+      "as_of": "2026-11-28"
+    },
+    {
+      "url": "https://airtable.com/app6qGaoCvvrdli4i/shrJ8hgfxqLHNlMjG",
+      "title": "VTGOP public 2025 caucus-results table: max county delegation including town chair for 10 completed Washington municipalities; CSV edition SHA-256 31790424935ff09b7a08fb32b3a12c95b72a1503b6828c7dc081b60b7cdc589c",
+      "type": "district_allocation",
+      "as_of": "2025-10-14"
+    },
+    {
+      "url": "https://vtgop.org/party-rules/",
+      "title": "VTGOP rules updated August 16, 2025, Rule 13: town chair joins county committee, plus two delegates and additional delegates based on Republican governor votes",
+      "type": "rules",
+      "as_of": "2025-08-16"
+    },
+    {
+      "url": "https://electionarchive.vermont.gov/contest/160972",
+      "title": "Vermont Secretary of State official 2024 governor Results CSV: Phil Scott votes by all 247 towns; Rule 13(b) capacity calculation",
+      "type": "district_allocation",
+      "as_of": "2024-11-05",
+      "sha256": "a83325cca5c41633c1d6c4aff4dd4bda93e176ce13d6caafd34fef9192e0a102"
+    }
+  ],
+  "precincts": [
+    {
+      "name": "Barre town caucus",
+      "seats": [
+        {
+          "seat": "Town chair serving on county committee",
+          "status": "unknown"
+        },
+        {
+          "seat": "County committee delegate 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "County committee delegate 2",
+          "status": "unknown"
+        },
+        {
+          "seat": "County committee delegate 3",
+          "status": "unknown"
+        },
+        {
+          "seat": "County committee delegate 4",
+          "status": "unknown"
+        },
+        {
+          "seat": "County committee delegate 5",
+          "status": "unknown"
+        },
+        {
+          "seat": "County committee delegate 6",
+          "status": "unknown"
+        },
+        {
+          "seat": "County committee delegate 7",
+          "status": "unknown"
+        },
+        {
+          "seat": "County committee delegate 8",
+          "status": "unknown"
+        },
+        {
+          "seat": "County committee delegate 9",
+          "status": "unknown"
+        },
+        {
+          "seat": "County committee delegate 10",
+          "status": "unknown"
+        },
+        {
+          "seat": "County committee delegate 11",
+          "status": "unknown"
+        },
+        {
+          "seat": "County committee delegate 12",
+          "status": "unknown"
+        },
+        {
+          "seat": "County committee delegate 13",
+          "status": "unknown"
+        },
+        {
+          "seat": "County committee delegate 14",
+          "status": "unknown"
+        },
+        {
+          "seat": "County committee delegate 15",
+          "status": "unknown"
+        },
+        {
+          "seat": "County committee delegate 16",
+          "status": "unknown"
+        }
+      ],
+      "allocation_source_url": "https://airtable.com/app6qGaoCvvrdli4i/shrJ8hgfxqLHNlMjG",
+      "allocation_as_of": "2025-09-16"
+    },
+    {
+      "name": "Berlin town caucus",
+      "seats": [
+        {
+          "seat": "Town chair serving on county committee",
+          "status": "unknown"
+        },
+        {
+          "seat": "County committee delegate 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "County committee delegate 2",
+          "status": "unknown"
+        },
+        {
+          "seat": "County committee delegate 3",
+          "status": "unknown"
+        },
+        {
+          "seat": "County committee delegate 4",
+          "status": "unknown"
+        },
+        {
+          "seat": "County committee delegate 5",
+          "status": "unknown"
+        },
+        {
+          "seat": "County committee delegate 6",
+          "status": "unknown"
+        }
+      ],
+      "allocation_source_url": "https://airtable.com/app6qGaoCvvrdli4i/shrJ8hgfxqLHNlMjG",
+      "allocation_as_of": "2025-09-17"
+    },
+    {
+      "name": "Cabot town caucus",
+      "seats": [
+        {
+          "seat": "Town chair serving on county committee",
+          "status": "unknown"
+        },
+        {
+          "seat": "County committee delegate 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "County committee delegate 2",
+          "status": "unknown"
+        },
+        {
+          "seat": "County committee delegate 3",
+          "status": "unknown"
+        },
+        {
+          "seat": "County committee delegate 4",
+          "status": "unknown"
+        }
+      ],
+      "allocation_source_url": "https://airtable.com/app6qGaoCvvrdli4i/shrJ8hgfxqLHNlMjG",
+      "allocation_as_of": "2025-09-27"
+    },
+    {
+      "name": "Calais town caucus",
+      "seats": [
+        {
+          "seat": "Town chair serving on county committee",
+          "status": "unknown"
+        },
+        {
+          "seat": "County committee delegate 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "County committee delegate 2",
+          "status": "unknown"
+        },
+        {
+          "seat": "County committee delegate 3",
+          "status": "unknown"
+        },
+        {
+          "seat": "County committee delegate 4",
+          "status": "unknown"
+        }
+      ],
+      "allocation_source_url": "https://electionarchive.vermont.gov/contest/160972",
+      "allocation_as_of": "2024-11-05"
+    },
+    {
+      "name": "Duxbury town caucus",
+      "seats": [
+        {
+          "seat": "Town chair serving on county committee",
+          "status": "unknown"
+        },
+        {
+          "seat": "County committee delegate 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "County committee delegate 2",
+          "status": "unknown"
+        },
+        {
+          "seat": "County committee delegate 3",
+          "status": "unknown"
+        },
+        {
+          "seat": "County committee delegate 4",
+          "status": "unknown"
+        }
+      ],
+      "allocation_source_url": "https://electionarchive.vermont.gov/contest/160972",
+      "allocation_as_of": "2024-11-05"
+    },
+    {
+      "name": "East Montpelier town caucus",
+      "seats": [
+        {
+          "seat": "Town chair serving on county committee",
+          "status": "unknown"
+        },
+        {
+          "seat": "County committee delegate 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "County committee delegate 2",
+          "status": "unknown"
+        },
+        {
+          "seat": "County committee delegate 3",
+          "status": "unknown"
+        },
+        {
+          "seat": "County committee delegate 4",
+          "status": "unknown"
+        },
+        {
+          "seat": "County committee delegate 5",
+          "status": "unknown"
+        },
+        {
+          "seat": "County committee delegate 6",
+          "status": "unknown"
+        }
+      ],
+      "allocation_source_url": "https://electionarchive.vermont.gov/contest/160972",
+      "allocation_as_of": "2024-11-05"
+    },
+    {
+      "name": "Fayston town caucus",
+      "seats": [
+        {
+          "seat": "Town chair serving on county committee",
+          "status": "unknown"
+        },
+        {
+          "seat": "County committee delegate 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "County committee delegate 2",
+          "status": "unknown"
+        },
+        {
+          "seat": "County committee delegate 3",
+          "status": "unknown"
+        },
+        {
+          "seat": "County committee delegate 4",
+          "status": "unknown"
+        }
+      ],
+      "allocation_source_url": "https://electionarchive.vermont.gov/contest/160972",
+      "allocation_as_of": "2024-11-05"
+    },
+    {
+      "name": "Marshfield town caucus",
+      "seats": [
+        {
+          "seat": "Town chair serving on county committee",
+          "status": "unknown"
+        },
+        {
+          "seat": "County committee delegate 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "County committee delegate 2",
+          "status": "unknown"
+        },
+        {
+          "seat": "County committee delegate 3",
+          "status": "unknown"
+        },
+        {
+          "seat": "County committee delegate 4",
+          "status": "unknown"
+        }
+      ],
+      "allocation_source_url": "https://airtable.com/app6qGaoCvvrdli4i/shrJ8hgfxqLHNlMjG",
+      "allocation_as_of": "2025-09-17"
+    },
+    {
+      "name": "Middlesex town caucus",
+      "seats": [
+        {
+          "seat": "Town chair serving on county committee",
+          "status": "unknown"
+        },
+        {
+          "seat": "County committee delegate 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "County committee delegate 2",
+          "status": "unknown"
+        },
+        {
+          "seat": "County committee delegate 3",
+          "status": "unknown"
+        },
+        {
+          "seat": "County committee delegate 4",
+          "status": "unknown"
+        },
+        {
+          "seat": "County committee delegate 5",
+          "status": "unknown"
+        }
+      ],
+      "allocation_source_url": "https://airtable.com/app6qGaoCvvrdli4i/shrJ8hgfxqLHNlMjG",
+      "allocation_as_of": "2025-09-30"
+    },
+    {
+      "name": "Moretown town caucus",
+      "seats": [
+        {
+          "seat": "Town chair serving on county committee",
+          "status": "unknown"
+        },
+        {
+          "seat": "County committee delegate 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "County committee delegate 2",
+          "status": "unknown"
+        },
+        {
+          "seat": "County committee delegate 3",
+          "status": "unknown"
+        },
+        {
+          "seat": "County committee delegate 4",
+          "status": "unknown"
+        },
+        {
+          "seat": "County committee delegate 5",
+          "status": "unknown"
+        }
+      ],
+      "allocation_source_url": "https://electionarchive.vermont.gov/contest/160972",
+      "allocation_as_of": "2024-11-05"
+    },
+    {
+      "name": "Northfield town caucus",
+      "seats": [
+        {
+          "seat": "Town chair serving on county committee",
+          "status": "unknown"
+        },
+        {
+          "seat": "County committee delegate 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "County committee delegate 2",
+          "status": "unknown"
+        },
+        {
+          "seat": "County committee delegate 3",
+          "status": "unknown"
+        },
+        {
+          "seat": "County committee delegate 4",
+          "status": "unknown"
+        },
+        {
+          "seat": "County committee delegate 5",
+          "status": "unknown"
+        },
+        {
+          "seat": "County committee delegate 6",
+          "status": "unknown"
+        },
+        {
+          "seat": "County committee delegate 7",
+          "status": "unknown"
+        },
+        {
+          "seat": "County committee delegate 8",
+          "status": "unknown"
+        },
+        {
+          "seat": "County committee delegate 9",
+          "status": "unknown"
+        }
+      ],
+      "allocation_source_url": "https://airtable.com/app6qGaoCvvrdli4i/shrJ8hgfxqLHNlMjG",
+      "allocation_as_of": "2025-09-18"
+    },
+    {
+      "name": "Plainfield town caucus",
+      "seats": [
+        {
+          "seat": "Town chair serving on county committee",
+          "status": "unknown"
+        },
+        {
+          "seat": "County committee delegate 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "County committee delegate 2",
+          "status": "unknown"
+        },
+        {
+          "seat": "County committee delegate 3",
+          "status": "unknown"
+        },
+        {
+          "seat": "County committee delegate 4",
+          "status": "unknown"
+        }
+      ],
+      "allocation_source_url": "https://electionarchive.vermont.gov/contest/160972",
+      "allocation_as_of": "2024-11-05"
+    },
+    {
+      "name": "Roxbury town caucus",
+      "seats": [
+        {
+          "seat": "Town chair serving on county committee",
+          "status": "unknown"
+        },
+        {
+          "seat": "County committee delegate 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "County committee delegate 2",
+          "status": "unknown"
+        },
+        {
+          "seat": "County committee delegate 3",
+          "status": "unknown"
+        }
+      ],
+      "allocation_source_url": "https://airtable.com/app6qGaoCvvrdli4i/shrJ8hgfxqLHNlMjG",
+      "allocation_as_of": "2025-10-14"
+    },
+    {
+      "name": "Waitsfield town caucus",
+      "seats": [
+        {
+          "seat": "Town chair serving on county committee",
+          "status": "unknown"
+        },
+        {
+          "seat": "County committee delegate 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "County committee delegate 2",
+          "status": "unknown"
+        },
+        {
+          "seat": "County committee delegate 3",
+          "status": "unknown"
+        },
+        {
+          "seat": "County committee delegate 4",
+          "status": "unknown"
+        },
+        {
+          "seat": "County committee delegate 5",
+          "status": "unknown"
+        }
+      ],
+      "allocation_source_url": "https://electionarchive.vermont.gov/contest/160972",
+      "allocation_as_of": "2024-11-05"
+    },
+    {
+      "name": "Warren town caucus",
+      "seats": [
+        {
+          "seat": "Town chair serving on county committee",
+          "status": "unknown"
+        },
+        {
+          "seat": "County committee delegate 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "County committee delegate 2",
+          "status": "unknown"
+        },
+        {
+          "seat": "County committee delegate 3",
+          "status": "unknown"
+        },
+        {
+          "seat": "County committee delegate 4",
+          "status": "unknown"
+        },
+        {
+          "seat": "County committee delegate 5",
+          "status": "unknown"
+        }
+      ],
+      "allocation_source_url": "https://electionarchive.vermont.gov/contest/160972",
+      "allocation_as_of": "2024-11-05"
+    },
+    {
+      "name": "Waterbury town caucus",
+      "seats": [
+        {
+          "seat": "Town chair serving on county committee",
+          "status": "unknown"
+        },
+        {
+          "seat": "County committee delegate 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "County committee delegate 2",
+          "status": "unknown"
+        },
+        {
+          "seat": "County committee delegate 3",
+          "status": "unknown"
+        },
+        {
+          "seat": "County committee delegate 4",
+          "status": "unknown"
+        },
+        {
+          "seat": "County committee delegate 5",
+          "status": "unknown"
+        },
+        {
+          "seat": "County committee delegate 6",
+          "status": "unknown"
+        },
+        {
+          "seat": "County committee delegate 7",
+          "status": "unknown"
+        },
+        {
+          "seat": "County committee delegate 8",
+          "status": "unknown"
+        },
+        {
+          "seat": "County committee delegate 9",
+          "status": "unknown"
+        },
+        {
+          "seat": "County committee delegate 10",
+          "status": "unknown"
+        }
+      ],
+      "allocation_source_url": "https://electionarchive.vermont.gov/contest/160972",
+      "allocation_as_of": "2024-11-05"
+    },
+    {
+      "name": "Woodbury town caucus",
+      "seats": [
+        {
+          "seat": "Town chair serving on county committee",
+          "status": "unknown"
+        },
+        {
+          "seat": "County committee delegate 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "County committee delegate 2",
+          "status": "unknown"
+        },
+        {
+          "seat": "County committee delegate 3",
+          "status": "unknown"
+        }
+      ],
+      "allocation_source_url": "https://airtable.com/app6qGaoCvvrdli4i/shrJ8hgfxqLHNlMjG",
+      "allocation_as_of": "2025-09-17"
+    },
+    {
+      "name": "Worcester town caucus",
+      "seats": [
+        {
+          "seat": "Town chair serving on county committee",
+          "status": "unknown"
+        },
+        {
+          "seat": "County committee delegate 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "County committee delegate 2",
+          "status": "unknown"
+        },
+        {
+          "seat": "County committee delegate 3",
+          "status": "unknown"
+        }
+      ],
+      "allocation_source_url": "https://electionarchive.vermont.gov/contest/160972",
+      "allocation_as_of": "2024-11-05"
+    },
+    {
+      "name": "Barre city caucus",
+      "seats": [
+        {
+          "seat": "Town chair serving on county committee",
+          "status": "unknown"
+        },
+        {
+          "seat": "County committee delegate 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "County committee delegate 2",
+          "status": "unknown"
+        },
+        {
+          "seat": "County committee delegate 3",
+          "status": "unknown"
+        },
+        {
+          "seat": "County committee delegate 4",
+          "status": "unknown"
+        },
+        {
+          "seat": "County committee delegate 5",
+          "status": "unknown"
+        },
+        {
+          "seat": "County committee delegate 6",
+          "status": "unknown"
+        },
+        {
+          "seat": "County committee delegate 7",
+          "status": "unknown"
+        },
+        {
+          "seat": "County committee delegate 8",
+          "status": "unknown"
+        },
+        {
+          "seat": "County committee delegate 9",
+          "status": "unknown"
+        },
+        {
+          "seat": "County committee delegate 10",
+          "status": "unknown"
+        },
+        {
+          "seat": "County committee delegate 11",
+          "status": "unknown"
+        }
+      ],
+      "allocation_source_url": "https://airtable.com/app6qGaoCvvrdli4i/shrJ8hgfxqLHNlMjG",
+      "allocation_as_of": "2025-09-18"
+    },
+    {
+      "name": "Montpelier city caucus",
+      "seats": [
+        {
+          "seat": "Town chair serving on county committee",
+          "status": "unknown"
+        },
+        {
+          "seat": "County committee delegate 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "County committee delegate 2",
+          "status": "unknown"
+        },
+        {
+          "seat": "County committee delegate 3",
+          "status": "unknown"
+        },
+        {
+          "seat": "County committee delegate 4",
+          "status": "unknown"
+        },
+        {
+          "seat": "County committee delegate 5",
+          "status": "unknown"
+        },
+        {
+          "seat": "County committee delegate 6",
+          "status": "unknown"
+        },
+        {
+          "seat": "County committee delegate 7",
+          "status": "unknown"
+        },
+        {
+          "seat": "County committee delegate 8",
+          "status": "unknown"
+        },
+        {
+          "seat": "County committee delegate 9",
+          "status": "unknown"
+        },
+        {
+          "seat": "County committee delegate 10",
+          "status": "unknown"
+        },
+        {
+          "seat": "County committee delegate 11",
+          "status": "unknown"
+        }
+      ],
+      "allocation_source_url": "https://airtable.com/app6qGaoCvvrdli4i/shrJ8hgfxqLHNlMjG",
+      "allocation_as_of": "2025-10-02"
+    }
+  ],
+  "totals": {
+    "precincts": 20,
+    "seats": 142,
+    "filled": 0,
+    "empty": 0,
+    "empty_no_filer": 0,
+    "unknown": 142
+  },
+  "coverage": "partial",
+  "coverage_note": "40 statutory minimum county-delegate positions are listed across 18 towns and 2 incorporated cities. Vermont election law includes cities in “town”; each city therefore has the same two-delegate minimum. Actual GOP state committee apportionment may be larger. Caucus outcomes, current occupants, and vacancies remain unverified. VTGOP public 2025 caucus results verify a maximum county-committee delegation including the town chair for 10 completed municipalities in this county; the table does not list member names or certify current occupancy. All 2025-cycle town delegation capacities now follow Rule 13(b) and official 2024 governor votes; elected members and any Rule 13(c) additions are unverified. Town chairs already listed in separate local committee units are not double-counted.",
+  "notes": "17 V.S.A. § 2103(34) includes cities in “town” for election law. Under § 2308(a), each town or city caucus is entitled to elect at least two county committee delegates, producing a 40-position statutory lower bound across these 20 municipalities. This does not prove the caucuses met or establish the actual state-party allocation. All delegate occupancy remains unknown. Gores, unorganized territory, and Lake Champlain areas are not counted as separate town or city caucuses. Sources checked November 28, 2026."
+}

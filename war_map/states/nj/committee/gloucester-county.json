@@ -1,0 +1,3255 @@
+{
+ "county": "Gloucester County",
+ "checked_at": "2026-11-28",
+ "method": "election_results",
+ "election": "June 10, 2025 Primary Election",
+ "as_of": "2025-06-10",
+ "seats_per_precinct": 2,
+ "sources": [
+  {
+   "url": "https://gloucestercountynj.gov/DocumentCenter/View/15218/OFFICIAL-2025-Primary-Election-Candidate-List?bidId=",
+   "title": "Gloucester County Clerk official 2025 primary candidate list, Republican County Committee Vote for Two in each of 229 districts (462 entries including four extra candidates in contested districts)",
+   "type": "candidate_listing",
+   "as_of": "2025-06-10"
+  },
+  {
+   "url": "https://www.nj.gov/state/elections/assets/pdf/election-results/2025/2025-official-general-voter-turnout.pdf",
+   "title": "New Jersey Division of Elections official 2025 general turnout report, Gloucester County total 229 election districts",
+   "type": "rules",
+   "as_of": "2025-12-03"
+  },
+  {
+   "url": "https://gloucestercountynj.gov/DocumentCenter/View/17713/OFFICIAL-Candidate-List---2026-Primary-Election?bidId=",
+   "title": "Gloucester County Clerk 2026 primary candidate list contains Democratic county committee contests but no Republican county committee election",
+   "type": "candidate_listing",
+   "as_of": "2026-06-02"
+  },
+  {
+   "url": "https://electionhistory.gloucestercountynj.gov/search?gf=e&e[0]=19&bq=false&coff[0].i=586",
+   "title": "Gloucester County-hosted Elections Database, all 229 Republican county committee contests from June 10, 2025 primary; each contest table exported to CSV",
+   "type": "results",
+   "as_of": "2025-06-10",
+   "search_csv_sha256": "4014de3138128fe4973fd96beef519c4eaa32bf7c9159b6a45de446681cc43b2",
+   "contest_csv_sha256": "cfe8c9f537f28f77bb9223c5d1b35c0f639f2fc7dd79e536af33d706257a1fb0"
+  }
+ ],
+ "precincts": [
+  {
+   "name": "Clayton Borough - 1",
+   "source_url": "https://electionhistory.gloucestercountynj.gov/contest/1575",
+   "seats": [
+    {
+     "seat": "Member 1",
+     "status": "unknown"
+    },
+    {
+     "seat": "Member 2",
+     "status": "unknown"
+    }
+   ]
+  },
+  {
+   "name": "Clayton Borough - 2",
+   "source_url": "https://electionhistory.gloucestercountynj.gov/contest/1583",
+   "seats": [
+    {
+     "seat": "Member 1",
+     "status": "filled"
+    },
+    {
+     "seat": "Member 2",
+     "status": "unknown"
+    }
+   ]
+  },
+  {
+   "name": "Clayton Borough - 3",
+   "source_url": "https://electionhistory.gloucestercountynj.gov/contest/1584",
+   "seats": [
+    {
+     "seat": "Member 1",
+     "status": "filled"
+    },
+    {
+     "seat": "Member 2",
+     "status": "unknown"
+    }
+   ]
+  },
+  {
+   "name": "Clayton Borough - 4",
+   "source_url": "https://electionhistory.gloucestercountynj.gov/contest/1585",
+   "seats": [
+    {
+     "seat": "Member 1",
+     "status": "filled"
+    },
+    {
+     "seat": "Member 2",
+     "status": "unknown"
+    }
+   ]
+  },
+  {
+   "name": "Clayton Borough - 5",
+   "source_url": "https://electionhistory.gloucestercountynj.gov/contest/1586",
+   "seats": [
+    {
+     "seat": "Member 1",
+     "status": "filled"
+    },
+    {
+     "seat": "Member 2",
+     "status": "unknown"
+    }
+   ]
+  },
+  {
+   "name": "Clayton Borough - 6",
+   "source_url": "https://electionhistory.gloucestercountynj.gov/contest/1587",
+   "seats": [
+    {
+     "seat": "Member 1",
+     "status": "filled"
+    },
+    {
+     "seat": "Member 2",
+     "status": "unknown"
+    }
+   ]
+  },
+  {
+   "name": "Deptford Township - 1",
+   "source_url": "https://electionhistory.gloucestercountynj.gov/contest/1588",
+   "seats": [
+    {
+     "seat": "Member 1",
+     "status": "filled"
+    },
+    {
+     "seat": "Member 2",
+     "status": "unknown"
+    }
+   ]
+  },
+  {
+   "name": "Deptford Township - 10",
+   "source_url": "https://electionhistory.gloucestercountynj.gov/contest/1595",
+   "seats": [
+    {
+     "seat": "Member 1",
+     "status": "filled"
+    },
+    {
+     "seat": "Member 2",
+     "status": "unknown"
+    }
+   ]
+  },
+  {
+   "name": "Deptford Township - 11",
+   "source_url": "https://electionhistory.gloucestercountynj.gov/contest/1596",
+   "seats": [
+    {
+     "seat": "Member 1",
+     "status": "filled"
+    },
+    {
+     "seat": "Member 2",
+     "status": "empty_no_filer"
+    }
+   ]
+  },
+  {
+   "name": "Deptford Township - 12",
+   "source_url": "https://electionhistory.gloucestercountynj.gov/contest/1597",
+   "seats": [
+    {
+     "seat": "Member 1",
+     "status": "empty_no_filer"
+    },
+    {
+     "seat": "Member 2",
+     "status": "empty_no_filer"
+    }
+   ]
+  },
+  {
+   "name": "Deptford Township - 13",
+   "source_url": "https://electionhistory.gloucestercountynj.gov/contest/1598",
+   "seats": [
+    {
+     "seat": "Member 1",
+     "status": "filled"
+    },
+    {
+     "seat": "Member 2",
+     "status": "unknown"
+    }
+   ]
+  },
+  {
+   "name": "Deptford Township - 14",
+   "source_url": "https://electionhistory.gloucestercountynj.gov/contest/1599",
+   "seats": [
+    {
+     "seat": "Member 1",
+     "status": "empty_no_filer"
+    },
+    {
+     "seat": "Member 2",
+     "status": "empty_no_filer"
+    }
+   ]
+  },
+  {
+   "name": "Deptford Township - 15",
+   "source_url": "https://electionhistory.gloucestercountynj.gov/contest/1600",
+   "seats": [
+    {
+     "seat": "Member 1",
+     "status": "filled"
+    },
+    {
+     "seat": "Member 2",
+     "status": "empty_no_filer"
+    }
+   ]
+  },
+  {
+   "name": "Deptford Township - 16",
+   "source_url": "https://electionhistory.gloucestercountynj.gov/contest/1601",
+   "seats": [
+    {
+     "seat": "Member 1",
+     "status": "empty_no_filer"
+    },
+    {
+     "seat": "Member 2",
+     "status": "empty_no_filer"
+    }
+   ]
+  },
+  {
+   "name": "Deptford Township - 17",
+   "source_url": "https://electionhistory.gloucestercountynj.gov/contest/1602",
+   "seats": [
+    {
+     "seat": "Member 1",
+     "status": "empty_no_filer"
+    },
+    {
+     "seat": "Member 2",
+     "status": "empty_no_filer"
+    }
+   ]
+  },
+  {
+   "name": "Deptford Township - 18",
+   "source_url": "https://electionhistory.gloucestercountynj.gov/contest/1603",
+   "seats": [
+    {
+     "seat": "Member 1",
+     "status": "empty_no_filer"
+    },
+    {
+     "seat": "Member 2",
+     "status": "empty_no_filer"
+    }
+   ]
+  },
+  {
+   "name": "Deptford Township - 19",
+   "source_url": "https://electionhistory.gloucestercountynj.gov/contest/1604",
+   "seats": [
+    {
+     "seat": "Member 1",
+     "status": "empty_no_filer"
+    },
+    {
+     "seat": "Member 2",
+     "status": "empty_no_filer"
+    }
+   ]
+  },
+  {
+   "name": "Deptford Township - 2",
+   "source_url": "https://electionhistory.gloucestercountynj.gov/contest/1605",
+   "seats": [
+    {
+     "seat": "Member 1",
+     "status": "empty_no_filer"
+    },
+    {
+     "seat": "Member 2",
+     "status": "empty_no_filer"
+    }
+   ]
+  },
+  {
+   "name": "Deptford Township - 20",
+   "source_url": "https://electionhistory.gloucestercountynj.gov/contest/1606",
+   "seats": [
+    {
+     "seat": "Member 1",
+     "status": "empty_no_filer"
+    },
+    {
+     "seat": "Member 2",
+     "status": "empty_no_filer"
+    }
+   ]
+  },
+  {
+   "name": "Deptford Township - 21",
+   "source_url": "https://electionhistory.gloucestercountynj.gov/contest/1607",
+   "seats": [
+    {
+     "seat": "Member 1",
+     "status": "empty_no_filer"
+    },
+    {
+     "seat": "Member 2",
+     "status": "empty_no_filer"
+    }
+   ]
+  },
+  {
+   "name": "Deptford Township - 22",
+   "source_url": "https://electionhistory.gloucestercountynj.gov/contest/1608",
+   "seats": [
+    {
+     "seat": "Member 1",
+     "status": "filled"
+    },
+    {
+     "seat": "Member 2",
+     "status": "empty_no_filer"
+    }
+   ]
+  },
+  {
+   "name": "Deptford Township - 3",
+   "source_url": "https://electionhistory.gloucestercountynj.gov/contest/1609",
+   "seats": [
+    {
+     "seat": "Member 1",
+     "status": "empty_no_filer"
+    },
+    {
+     "seat": "Member 2",
+     "status": "empty_no_filer"
+    }
+   ]
+  },
+  {
+   "name": "Deptford Township - 4",
+   "source_url": "https://electionhistory.gloucestercountynj.gov/contest/1610",
+   "seats": [
+    {
+     "seat": "Member 1",
+     "status": "empty_no_filer"
+    },
+    {
+     "seat": "Member 2",
+     "status": "empty_no_filer"
+    }
+   ]
+  },
+  {
+   "name": "Deptford Township - 5",
+   "source_url": "https://electionhistory.gloucestercountynj.gov/contest/1611",
+   "seats": [
+    {
+     "seat": "Member 1",
+     "status": "filled"
+    },
+    {
+     "seat": "Member 2",
+     "status": "empty_no_filer"
+    }
+   ]
+  },
+  {
+   "name": "Deptford Township - 6",
+   "source_url": "https://electionhistory.gloucestercountynj.gov/contest/1612",
+   "seats": [
+    {
+     "seat": "Member 1",
+     "status": "empty_no_filer"
+    },
+    {
+     "seat": "Member 2",
+     "status": "empty_no_filer"
+    }
+   ]
+  },
+  {
+   "name": "Deptford Township - 7",
+   "source_url": "https://electionhistory.gloucestercountynj.gov/contest/1613",
+   "seats": [
+    {
+     "seat": "Member 1",
+     "status": "empty_no_filer"
+    },
+    {
+     "seat": "Member 2",
+     "status": "empty_no_filer"
+    }
+   ]
+  },
+  {
+   "name": "Deptford Township - 8",
+   "source_url": "https://electionhistory.gloucestercountynj.gov/contest/1614",
+   "seats": [
+    {
+     "seat": "Member 1",
+     "status": "filled"
+    },
+    {
+     "seat": "Member 2",
+     "status": "empty_no_filer"
+    }
+   ]
+  },
+  {
+   "name": "Deptford Township - 9",
+   "source_url": "https://electionhistory.gloucestercountynj.gov/contest/1615",
+   "seats": [
+    {
+     "seat": "Member 1",
+     "status": "empty_no_filer"
+    },
+    {
+     "seat": "Member 2",
+     "status": "empty_no_filer"
+    }
+   ]
+  },
+  {
+   "name": "East Greenwich Township - 1",
+   "source_url": "https://electionhistory.gloucestercountynj.gov/contest/1616",
+   "seats": [
+    {
+     "seat": "Member 1",
+     "status": "filled"
+    },
+    {
+     "seat": "Member 2",
+     "status": "unknown"
+    }
+   ]
+  },
+  {
+   "name": "East Greenwich Township - 2",
+   "source_url": "https://electionhistory.gloucestercountynj.gov/contest/1619",
+   "seats": [
+    {
+     "seat": "Member 1",
+     "status": "filled"
+    },
+    {
+     "seat": "Member 2",
+     "status": "unknown"
+    }
+   ]
+  },
+  {
+   "name": "East Greenwich Township - 3",
+   "source_url": "https://electionhistory.gloucestercountynj.gov/contest/1620",
+   "seats": [
+    {
+     "seat": "Member 1",
+     "status": "filled"
+    },
+    {
+     "seat": "Member 2",
+     "status": "unknown"
+    }
+   ]
+  },
+  {
+   "name": "East Greenwich Township - 4",
+   "source_url": "https://electionhistory.gloucestercountynj.gov/contest/1621",
+   "seats": [
+    {
+     "seat": "Member 1",
+     "status": "filled"
+    },
+    {
+     "seat": "Member 2",
+     "status": "unknown"
+    }
+   ]
+  },
+  {
+   "name": "East Greenwich Township - 5",
+   "source_url": "https://electionhistory.gloucestercountynj.gov/contest/1622",
+   "seats": [
+    {
+     "seat": "Member 1",
+     "status": "filled"
+    },
+    {
+     "seat": "Member 2",
+     "status": "unknown"
+    }
+   ]
+  },
+  {
+   "name": "East Greenwich Township - 6",
+   "source_url": "https://electionhistory.gloucestercountynj.gov/contest/1623",
+   "seats": [
+    {
+     "seat": "Member 1",
+     "status": "unknown"
+    },
+    {
+     "seat": "Member 2",
+     "status": "unknown"
+    }
+   ]
+  },
+  {
+   "name": "East Greenwich Township - 7",
+   "source_url": "https://electionhistory.gloucestercountynj.gov/contest/1624",
+   "seats": [
+    {
+     "seat": "Member 1",
+     "status": "filled"
+    },
+    {
+     "seat": "Member 2",
+     "status": "unknown"
+    }
+   ]
+  },
+  {
+   "name": "East Greenwich Township - 8",
+   "source_url": "https://electionhistory.gloucestercountynj.gov/contest/1625",
+   "seats": [
+    {
+     "seat": "Member 1",
+     "status": "filled"
+    },
+    {
+     "seat": "Member 2",
+     "status": "unknown"
+    }
+   ]
+  },
+  {
+   "name": "Elk Township - 1",
+   "source_url": "https://electionhistory.gloucestercountynj.gov/contest/1626",
+   "seats": [
+    {
+     "seat": "Member 1",
+     "status": "filled"
+    },
+    {
+     "seat": "Member 2",
+     "status": "unknown"
+    }
+   ]
+  },
+  {
+   "name": "Elk Township - 2",
+   "source_url": "https://electionhistory.gloucestercountynj.gov/contest/1629",
+   "seats": [
+    {
+     "seat": "Member 1",
+     "status": "unknown"
+    },
+    {
+     "seat": "Member 2",
+     "status": "unknown"
+    }
+   ]
+  },
+  {
+   "name": "Elk Township - 3",
+   "source_url": "https://electionhistory.gloucestercountynj.gov/contest/1630",
+   "seats": [
+    {
+     "seat": "Member 1",
+     "status": "filled"
+    },
+    {
+     "seat": "Member 2",
+     "status": "unknown"
+    }
+   ]
+  },
+  {
+   "name": "Elk Township - 4",
+   "source_url": "https://electionhistory.gloucestercountynj.gov/contest/1631",
+   "seats": [
+    {
+     "seat": "Member 1",
+     "status": "filled"
+    },
+    {
+     "seat": "Member 2",
+     "status": "unknown"
+    }
+   ]
+  },
+  {
+   "name": "Franklin Township - 1",
+   "source_url": "https://electionhistory.gloucestercountynj.gov/contest/1632",
+   "seats": [
+    {
+     "seat": "Member 1",
+     "status": "filled"
+    },
+    {
+     "seat": "Member 2",
+     "status": "unknown"
+    }
+   ]
+  },
+  {
+   "name": "Franklin Township - 10",
+   "source_url": "https://electionhistory.gloucestercountynj.gov/contest/1633",
+   "seats": [
+    {
+     "seat": "Member 1",
+     "status": "unknown"
+    },
+    {
+     "seat": "Member 2",
+     "status": "unknown"
+    }
+   ]
+  },
+  {
+   "name": "Franklin Township - 11",
+   "source_url": "https://electionhistory.gloucestercountynj.gov/contest/1634",
+   "seats": [
+    {
+     "seat": "Member 1",
+     "status": "filled"
+    },
+    {
+     "seat": "Member 2",
+     "status": "unknown"
+    }
+   ]
+  },
+  {
+   "name": "Franklin Township - 2",
+   "source_url": "https://electionhistory.gloucestercountynj.gov/contest/1639",
+   "seats": [
+    {
+     "seat": "Member 1",
+     "status": "filled"
+    },
+    {
+     "seat": "Member 2",
+     "status": "unknown"
+    }
+   ]
+  },
+  {
+   "name": "Franklin Township - 3",
+   "source_url": "https://electionhistory.gloucestercountynj.gov/contest/1640",
+   "seats": [
+    {
+     "seat": "Member 1",
+     "status": "filled"
+    },
+    {
+     "seat": "Member 2",
+     "status": "unknown"
+    }
+   ]
+  },
+  {
+   "name": "Franklin Township - 4",
+   "source_url": "https://electionhistory.gloucestercountynj.gov/contest/1641",
+   "seats": [
+    {
+     "seat": "Member 1",
+     "status": "filled"
+    },
+    {
+     "seat": "Member 2",
+     "status": "unknown"
+    }
+   ]
+  },
+  {
+   "name": "Franklin Township - 5",
+   "source_url": "https://electionhistory.gloucestercountynj.gov/contest/1642",
+   "seats": [
+    {
+     "seat": "Member 1",
+     "status": "unknown"
+    },
+    {
+     "seat": "Member 2",
+     "status": "unknown"
+    }
+   ]
+  },
+  {
+   "name": "Franklin Township - 6",
+   "source_url": "https://electionhistory.gloucestercountynj.gov/contest/1643",
+   "seats": [
+    {
+     "seat": "Member 1",
+     "status": "empty_no_filer"
+    },
+    {
+     "seat": "Member 2",
+     "status": "empty_no_filer"
+    }
+   ]
+  },
+  {
+   "name": "Franklin Township - 7",
+   "source_url": "https://electionhistory.gloucestercountynj.gov/contest/1644",
+   "seats": [
+    {
+     "seat": "Member 1",
+     "status": "filled"
+    },
+    {
+     "seat": "Member 2",
+     "status": "empty_no_filer"
+    }
+   ]
+  },
+  {
+   "name": "Franklin Township - 8",
+   "source_url": "https://electionhistory.gloucestercountynj.gov/contest/1645",
+   "seats": [
+    {
+     "seat": "Member 1",
+     "status": "filled"
+    },
+    {
+     "seat": "Member 2",
+     "status": "unknown"
+    }
+   ]
+  },
+  {
+   "name": "Franklin Township - 9",
+   "source_url": "https://electionhistory.gloucestercountynj.gov/contest/1646",
+   "seats": [
+    {
+     "seat": "Member 1",
+     "status": "filled"
+    },
+    {
+     "seat": "Member 2",
+     "status": "unknown"
+    }
+   ]
+  },
+  {
+   "name": "Glassboro Borough - 1",
+   "source_url": "https://electionhistory.gloucestercountynj.gov/contest/1649",
+   "seats": [
+    {
+     "seat": "Member 1",
+     "status": "filled"
+    },
+    {
+     "seat": "Member 2",
+     "status": "unknown"
+    }
+   ]
+  },
+  {
+   "name": "Glassboro Borough - 10",
+   "source_url": "https://electionhistory.gloucestercountynj.gov/contest/1650",
+   "seats": [
+    {
+     "seat": "Member 1",
+     "status": "empty_no_filer"
+    },
+    {
+     "seat": "Member 2",
+     "status": "empty_no_filer"
+    }
+   ]
+  },
+  {
+   "name": "Glassboro Borough - 11",
+   "source_url": "https://electionhistory.gloucestercountynj.gov/contest/1651",
+   "seats": [
+    {
+     "seat": "Member 1",
+     "status": "empty_no_filer"
+    },
+    {
+     "seat": "Member 2",
+     "status": "empty_no_filer"
+    }
+   ]
+  },
+  {
+   "name": "Glassboro Borough - 12",
+   "source_url": "https://electionhistory.gloucestercountynj.gov/contest/1652",
+   "seats": [
+    {
+     "seat": "Member 1",
+     "status": "empty_no_filer"
+    },
+    {
+     "seat": "Member 2",
+     "status": "empty_no_filer"
+    }
+   ]
+  },
+  {
+   "name": "Glassboro Borough - 13",
+   "source_url": "https://electionhistory.gloucestercountynj.gov/contest/1653",
+   "seats": [
+    {
+     "seat": "Member 1",
+     "status": "empty_no_filer"
+    },
+    {
+     "seat": "Member 2",
+     "status": "empty_no_filer"
+    }
+   ]
+  },
+  {
+   "name": "Glassboro Borough - 2",
+   "source_url": "https://electionhistory.gloucestercountynj.gov/contest/1654",
+   "seats": [
+    {
+     "seat": "Member 1",
+     "status": "empty_no_filer"
+    },
+    {
+     "seat": "Member 2",
+     "status": "empty_no_filer"
+    }
+   ]
+  },
+  {
+   "name": "Glassboro Borough - 3",
+   "source_url": "https://electionhistory.gloucestercountynj.gov/contest/1655",
+   "seats": [
+    {
+     "seat": "Member 1",
+     "status": "filled"
+    },
+    {
+     "seat": "Member 2",
+     "status": "unknown"
+    }
+   ]
+  },
+  {
+   "name": "Glassboro Borough - 4",
+   "source_url": "https://electionhistory.gloucestercountynj.gov/contest/1656",
+   "seats": [
+    {
+     "seat": "Member 1",
+     "status": "unknown"
+    },
+    {
+     "seat": "Member 2",
+     "status": "unknown"
+    }
+   ]
+  },
+  {
+   "name": "Glassboro Borough - 5",
+   "source_url": "https://electionhistory.gloucestercountynj.gov/contest/1657",
+   "seats": [
+    {
+     "seat": "Member 1",
+     "status": "empty_no_filer"
+    },
+    {
+     "seat": "Member 2",
+     "status": "empty_no_filer"
+    }
+   ]
+  },
+  {
+   "name": "Glassboro Borough - 6",
+   "source_url": "https://electionhistory.gloucestercountynj.gov/contest/1658",
+   "seats": [
+    {
+     "seat": "Member 1",
+     "status": "filled"
+    },
+    {
+     "seat": "Member 2",
+     "status": "empty_no_filer"
+    }
+   ]
+  },
+  {
+   "name": "Glassboro Borough - 7",
+   "source_url": "https://electionhistory.gloucestercountynj.gov/contest/1659",
+   "seats": [
+    {
+     "seat": "Member 1",
+     "status": "empty_no_filer"
+    },
+    {
+     "seat": "Member 2",
+     "status": "empty_no_filer"
+    }
+   ]
+  },
+  {
+   "name": "Glassboro Borough - 8",
+   "source_url": "https://electionhistory.gloucestercountynj.gov/contest/1660",
+   "seats": [
+    {
+     "seat": "Member 1",
+     "status": "filled"
+    },
+    {
+     "seat": "Member 2",
+     "status": "empty_no_filer"
+    }
+   ]
+  },
+  {
+   "name": "Glassboro Borough - 9",
+   "source_url": "https://electionhistory.gloucestercountynj.gov/contest/1661",
+   "seats": [
+    {
+     "seat": "Member 1",
+     "status": "empty_no_filer"
+    },
+    {
+     "seat": "Member 2",
+     "status": "empty_no_filer"
+    }
+   ]
+  },
+  {
+   "name": "Greenwich Township - 1",
+   "source_url": "https://electionhistory.gloucestercountynj.gov/contest/1662",
+   "seats": [
+    {
+     "seat": "Member 1",
+     "status": "filled"
+    },
+    {
+     "seat": "Member 2",
+     "status": "unknown"
+    }
+   ]
+  },
+  {
+   "name": "Greenwich Township - 2",
+   "source_url": "https://electionhistory.gloucestercountynj.gov/contest/1665",
+   "seats": [
+    {
+     "seat": "Member 1",
+     "status": "filled"
+    },
+    {
+     "seat": "Member 2",
+     "status": "unknown"
+    }
+   ]
+  },
+  {
+   "name": "Greenwich Township - 3",
+   "source_url": "https://electionhistory.gloucestercountynj.gov/contest/1666",
+   "seats": [
+    {
+     "seat": "Member 1",
+     "status": "filled"
+    },
+    {
+     "seat": "Member 2",
+     "status": "unknown"
+    }
+   ]
+  },
+  {
+   "name": "Greenwich Township - 4",
+   "source_url": "https://electionhistory.gloucestercountynj.gov/contest/1667",
+   "seats": [
+    {
+     "seat": "Member 1",
+     "status": "filled"
+    },
+    {
+     "seat": "Member 2",
+     "status": "unknown"
+    }
+   ]
+  },
+  {
+   "name": "Greenwich Township - 5",
+   "source_url": "https://electionhistory.gloucestercountynj.gov/contest/1668",
+   "seats": [
+    {
+     "seat": "Member 1",
+     "status": "empty_no_filer"
+    },
+    {
+     "seat": "Member 2",
+     "status": "empty_no_filer"
+    }
+   ]
+  },
+  {
+   "name": "Greenwich Township - 6",
+   "source_url": "https://electionhistory.gloucestercountynj.gov/contest/1669",
+   "seats": [
+    {
+     "seat": "Member 1",
+     "status": "filled"
+    },
+    {
+     "seat": "Member 2",
+     "status": "unknown"
+    }
+   ]
+  },
+  {
+   "name": "Harrison Township - 1",
+   "source_url": "https://electionhistory.gloucestercountynj.gov/contest/1670",
+   "seats": [
+    {
+     "seat": "Member 1",
+     "status": "unknown"
+    },
+    {
+     "seat": "Member 2",
+     "status": "unknown"
+    }
+   ]
+  },
+  {
+   "name": "Harrison Township - 2",
+   "source_url": "https://electionhistory.gloucestercountynj.gov/contest/1673",
+   "seats": [
+    {
+     "seat": "Member 1",
+     "status": "filled"
+    },
+    {
+     "seat": "Member 2",
+     "status": "unknown"
+    }
+   ]
+  },
+  {
+   "name": "Harrison Township - 3",
+   "source_url": "https://electionhistory.gloucestercountynj.gov/contest/1674",
+   "seats": [
+    {
+     "seat": "Member 1",
+     "status": "filled"
+    },
+    {
+     "seat": "Member 2",
+     "status": "empty_no_filer"
+    }
+   ]
+  },
+  {
+   "name": "Harrison Township - 4",
+   "source_url": "https://electionhistory.gloucestercountynj.gov/contest/1675",
+   "seats": [
+    {
+     "seat": "Member 1",
+     "status": "filled"
+    },
+    {
+     "seat": "Member 2",
+     "status": "empty_no_filer"
+    }
+   ]
+  },
+  {
+   "name": "Harrison Township - 5",
+   "source_url": "https://electionhistory.gloucestercountynj.gov/contest/1676",
+   "seats": [
+    {
+     "seat": "Member 1",
+     "status": "filled"
+    },
+    {
+     "seat": "Member 2",
+     "status": "unknown"
+    }
+   ]
+  },
+  {
+   "name": "Harrison Township - 6",
+   "source_url": "https://electionhistory.gloucestercountynj.gov/contest/1677",
+   "seats": [
+    {
+     "seat": "Member 1",
+     "status": "filled"
+    },
+    {
+     "seat": "Member 2",
+     "status": "unknown"
+    }
+   ]
+  },
+  {
+   "name": "Harrison Township - 7",
+   "source_url": "https://electionhistory.gloucestercountynj.gov/contest/1678",
+   "seats": [
+    {
+     "seat": "Member 1",
+     "status": "filled"
+    },
+    {
+     "seat": "Member 2",
+     "status": "empty_no_filer"
+    }
+   ]
+  },
+  {
+   "name": "Harrison Township - 8",
+   "source_url": "https://electionhistory.gloucestercountynj.gov/contest/1679",
+   "seats": [
+    {
+     "seat": "Member 1",
+     "status": "filled"
+    },
+    {
+     "seat": "Member 2",
+     "status": "unknown"
+    }
+   ]
+  },
+  {
+   "name": "Harrison Township - 9",
+   "source_url": "https://electionhistory.gloucestercountynj.gov/contest/1680",
+   "seats": [
+    {
+     "seat": "Member 1",
+     "status": "filled"
+    },
+    {
+     "seat": "Member 2",
+     "status": "empty_no_filer"
+    }
+   ]
+  },
+  {
+   "name": "Logan Township - 1",
+   "source_url": "https://electionhistory.gloucestercountynj.gov/contest/1681",
+   "seats": [
+    {
+     "seat": "Member 1",
+     "status": "empty_no_filer"
+    },
+    {
+     "seat": "Member 2",
+     "status": "empty_no_filer"
+    }
+   ]
+  },
+  {
+   "name": "Logan Township - 2",
+   "source_url": "https://electionhistory.gloucestercountynj.gov/contest/1684",
+   "seats": [
+    {
+     "seat": "Member 1",
+     "status": "empty_no_filer"
+    },
+    {
+     "seat": "Member 2",
+     "status": "empty_no_filer"
+    }
+   ]
+  },
+  {
+   "name": "Logan Township - 3",
+   "source_url": "https://electionhistory.gloucestercountynj.gov/contest/1685",
+   "seats": [
+    {
+     "seat": "Member 1",
+     "status": "empty_no_filer"
+    },
+    {
+     "seat": "Member 2",
+     "status": "empty_no_filer"
+    }
+   ]
+  },
+  {
+   "name": "Logan Township - 4",
+   "source_url": "https://electionhistory.gloucestercountynj.gov/contest/1686",
+   "seats": [
+    {
+     "seat": "Member 1",
+     "status": "empty_no_filer"
+    },
+    {
+     "seat": "Member 2",
+     "status": "empty_no_filer"
+    }
+   ]
+  },
+  {
+   "name": "Mantua Township - 1",
+   "source_url": "https://electionhistory.gloucestercountynj.gov/contest/1687",
+   "seats": [
+    {
+     "seat": "Member 1",
+     "status": "filled"
+    },
+    {
+     "seat": "Member 2",
+     "status": "unknown"
+    }
+   ]
+  },
+  {
+   "name": "Mantua Township - 10",
+   "source_url": "https://electionhistory.gloucestercountynj.gov/contest/1690",
+   "seats": [
+    {
+     "seat": "Member 1",
+     "status": "empty_no_filer"
+    },
+    {
+     "seat": "Member 2",
+     "status": "empty_no_filer"
+    }
+   ]
+  },
+  {
+   "name": "Mantua Township - 11",
+   "source_url": "https://electionhistory.gloucestercountynj.gov/contest/1691",
+   "seats": [
+    {
+     "seat": "Member 1",
+     "status": "filled"
+    },
+    {
+     "seat": "Member 2",
+     "status": "unknown"
+    }
+   ]
+  },
+  {
+   "name": "Mantua Township - 12",
+   "source_url": "https://electionhistory.gloucestercountynj.gov/contest/1692",
+   "seats": [
+    {
+     "seat": "Member 1",
+     "status": "filled"
+    },
+    {
+     "seat": "Member 2",
+     "status": "empty_no_filer"
+    }
+   ]
+  },
+  {
+   "name": "Mantua Township - 2",
+   "source_url": "https://electionhistory.gloucestercountynj.gov/contest/1693",
+   "seats": [
+    {
+     "seat": "Member 1",
+     "status": "filled"
+    },
+    {
+     "seat": "Member 2",
+     "status": "unknown"
+    }
+   ]
+  },
+  {
+   "name": "Mantua Township - 3",
+   "source_url": "https://electionhistory.gloucestercountynj.gov/contest/1694",
+   "seats": [
+    {
+     "seat": "Member 1",
+     "status": "filled"
+    },
+    {
+     "seat": "Member 2",
+     "status": "unknown"
+    }
+   ]
+  },
+  {
+   "name": "Mantua Township - 4",
+   "source_url": "https://electionhistory.gloucestercountynj.gov/contest/1695",
+   "seats": [
+    {
+     "seat": "Member 1",
+     "status": "filled"
+    },
+    {
+     "seat": "Member 2",
+     "status": "unknown"
+    }
+   ]
+  },
+  {
+   "name": "Mantua Township - 5",
+   "source_url": "https://electionhistory.gloucestercountynj.gov/contest/1696",
+   "seats": [
+    {
+     "seat": "Member 1",
+     "status": "filled"
+    },
+    {
+     "seat": "Member 2",
+     "status": "unknown"
+    }
+   ]
+  },
+  {
+   "name": "Mantua Township - 6",
+   "source_url": "https://electionhistory.gloucestercountynj.gov/contest/1697",
+   "seats": [
+    {
+     "seat": "Member 1",
+     "status": "empty_no_filer"
+    },
+    {
+     "seat": "Member 2",
+     "status": "empty_no_filer"
+    }
+   ]
+  },
+  {
+   "name": "Mantua Township - 7",
+   "source_url": "https://electionhistory.gloucestercountynj.gov/contest/1698",
+   "seats": [
+    {
+     "seat": "Member 1",
+     "status": "empty_no_filer"
+    },
+    {
+     "seat": "Member 2",
+     "status": "empty_no_filer"
+    }
+   ]
+  },
+  {
+   "name": "Mantua Township - 8",
+   "source_url": "https://electionhistory.gloucestercountynj.gov/contest/1699",
+   "seats": [
+    {
+     "seat": "Member 1",
+     "status": "unknown"
+    },
+    {
+     "seat": "Member 2",
+     "status": "unknown"
+    }
+   ]
+  },
+  {
+   "name": "Mantua Township - 9",
+   "source_url": "https://electionhistory.gloucestercountynj.gov/contest/1700",
+   "seats": [
+    {
+     "seat": "Member 1",
+     "status": "filled"
+    },
+    {
+     "seat": "Member 2",
+     "status": "unknown"
+    }
+   ]
+  },
+  {
+   "name": "Monroe Township - Ward 1 - 1",
+   "source_url": "https://electionhistory.gloucestercountynj.gov/contest/1701",
+   "seats": [
+    {
+     "seat": "Member 1",
+     "status": "filled"
+    },
+    {
+     "seat": "Member 2",
+     "status": "unknown"
+    }
+   ]
+  },
+  {
+   "name": "Monroe Township - Ward 1 - 2",
+   "source_url": "https://electionhistory.gloucestercountynj.gov/contest/1702",
+   "seats": [
+    {
+     "seat": "Member 1",
+     "status": "unknown"
+    },
+    {
+     "seat": "Member 2",
+     "status": "unknown"
+    }
+   ]
+  },
+  {
+   "name": "Monroe Township - Ward 1 - 3",
+   "source_url": "https://electionhistory.gloucestercountynj.gov/contest/1703",
+   "seats": [
+    {
+     "seat": "Member 1",
+     "status": "empty_no_filer"
+    },
+    {
+     "seat": "Member 2",
+     "status": "empty_no_filer"
+    }
+   ]
+  },
+  {
+   "name": "Monroe Township - Ward 1 - 4",
+   "source_url": "https://electionhistory.gloucestercountynj.gov/contest/1704",
+   "seats": [
+    {
+     "seat": "Member 1",
+     "status": "filled"
+    },
+    {
+     "seat": "Member 2",
+     "status": "unknown"
+    }
+   ]
+  },
+  {
+   "name": "Monroe Township - Ward 1 - 5",
+   "source_url": "https://electionhistory.gloucestercountynj.gov/contest/1705",
+   "seats": [
+    {
+     "seat": "Member 1",
+     "status": "filled"
+    },
+    {
+     "seat": "Member 2",
+     "status": "empty_no_filer"
+    }
+   ]
+  },
+  {
+   "name": "Monroe Township - Ward 2 - 1",
+   "source_url": "https://electionhistory.gloucestercountynj.gov/contest/1706",
+   "seats": [
+    {
+     "seat": "Member 1",
+     "status": "filled"
+    },
+    {
+     "seat": "Member 2",
+     "status": "unknown"
+    }
+   ]
+  },
+  {
+   "name": "Monroe Township - Ward 2 - 2",
+   "source_url": "https://electionhistory.gloucestercountynj.gov/contest/1707",
+   "seats": [
+    {
+     "seat": "Member 1",
+     "status": "empty_no_filer"
+    },
+    {
+     "seat": "Member 2",
+     "status": "empty_no_filer"
+    }
+   ]
+  },
+  {
+   "name": "Monroe Township - Ward 2 - 3",
+   "source_url": "https://electionhistory.gloucestercountynj.gov/contest/1708",
+   "seats": [
+    {
+     "seat": "Member 1",
+     "status": "filled"
+    },
+    {
+     "seat": "Member 2",
+     "status": "unknown"
+    }
+   ]
+  },
+  {
+   "name": "Monroe Township - Ward 2 - 4",
+   "source_url": "https://electionhistory.gloucestercountynj.gov/contest/1709",
+   "seats": [
+    {
+     "seat": "Member 1",
+     "status": "empty_no_filer"
+    },
+    {
+     "seat": "Member 2",
+     "status": "empty_no_filer"
+    }
+   ]
+  },
+  {
+   "name": "Monroe Township - Ward 2 - 5",
+   "source_url": "https://electionhistory.gloucestercountynj.gov/contest/1710",
+   "seats": [
+    {
+     "seat": "Member 1",
+     "status": "empty_no_filer"
+    },
+    {
+     "seat": "Member 2",
+     "status": "empty_no_filer"
+    }
+   ]
+  },
+  {
+   "name": "Monroe Township - Ward 2 - 6",
+   "source_url": "https://electionhistory.gloucestercountynj.gov/contest/1711",
+   "seats": [
+    {
+     "seat": "Member 1",
+     "status": "empty_no_filer"
+    },
+    {
+     "seat": "Member 2",
+     "status": "empty_no_filer"
+    }
+   ]
+  },
+  {
+   "name": "Monroe Township - Ward 2 - 7",
+   "source_url": "https://electionhistory.gloucestercountynj.gov/contest/1712",
+   "seats": [
+    {
+     "seat": "Member 1",
+     "status": "empty_no_filer"
+    },
+    {
+     "seat": "Member 2",
+     "status": "empty_no_filer"
+    }
+   ]
+  },
+  {
+   "name": "Monroe Township - Ward 3 - 1",
+   "source_url": "https://electionhistory.gloucestercountynj.gov/contest/1713",
+   "seats": [
+    {
+     "seat": "Member 1",
+     "status": "filled"
+    },
+    {
+     "seat": "Member 2",
+     "status": "empty_no_filer"
+    }
+   ]
+  },
+  {
+   "name": "Monroe Township - Ward 3 - 2",
+   "source_url": "https://electionhistory.gloucestercountynj.gov/contest/1714",
+   "seats": [
+    {
+     "seat": "Member 1",
+     "status": "filled"
+    },
+    {
+     "seat": "Member 2",
+     "status": "unknown"
+    }
+   ]
+  },
+  {
+   "name": "Monroe Township - Ward 3 - 3",
+   "source_url": "https://electionhistory.gloucestercountynj.gov/contest/1715",
+   "seats": [
+    {
+     "seat": "Member 1",
+     "status": "filled"
+    },
+    {
+     "seat": "Member 2",
+     "status": "unknown"
+    }
+   ]
+  },
+  {
+   "name": "Monroe Township - Ward 3 - 4",
+   "source_url": "https://electionhistory.gloucestercountynj.gov/contest/1716",
+   "seats": [
+    {
+     "seat": "Member 1",
+     "status": "filled"
+    },
+    {
+     "seat": "Member 2",
+     "status": "empty_no_filer"
+    }
+   ]
+  },
+  {
+   "name": "Monroe Township - Ward 3 - 5",
+   "source_url": "https://electionhistory.gloucestercountynj.gov/contest/1717",
+   "seats": [
+    {
+     "seat": "Member 1",
+     "status": "filled"
+    },
+    {
+     "seat": "Member 2",
+     "status": "unknown"
+    }
+   ]
+  },
+  {
+   "name": "Monroe Township - Ward 3 - 6",
+   "source_url": "https://electionhistory.gloucestercountynj.gov/contest/1718",
+   "seats": [
+    {
+     "seat": "Member 1",
+     "status": "filled"
+    },
+    {
+     "seat": "Member 2",
+     "status": "empty_no_filer"
+    }
+   ]
+  },
+  {
+   "name": "Monroe Township - Ward 4 - 1",
+   "source_url": "https://electionhistory.gloucestercountynj.gov/contest/1719",
+   "seats": [
+    {
+     "seat": "Member 1",
+     "status": "empty_no_filer"
+    },
+    {
+     "seat": "Member 2",
+     "status": "empty_no_filer"
+    }
+   ]
+  },
+  {
+   "name": "Monroe Township - Ward 4 - 2",
+   "source_url": "https://electionhistory.gloucestercountynj.gov/contest/1720",
+   "seats": [
+    {
+     "seat": "Member 1",
+     "status": "unknown"
+    },
+    {
+     "seat": "Member 2",
+     "status": "unknown"
+    }
+   ]
+  },
+  {
+   "name": "Monroe Township - Ward 4 - 3",
+   "source_url": "https://electionhistory.gloucestercountynj.gov/contest/1721",
+   "seats": [
+    {
+     "seat": "Member 1",
+     "status": "empty_no_filer"
+    },
+    {
+     "seat": "Member 2",
+     "status": "empty_no_filer"
+    }
+   ]
+  },
+  {
+   "name": "Monroe Township - Ward 4 - 4",
+   "source_url": "https://electionhistory.gloucestercountynj.gov/contest/1722",
+   "seats": [
+    {
+     "seat": "Member 1",
+     "status": "filled"
+    },
+    {
+     "seat": "Member 2",
+     "status": "unknown"
+    }
+   ]
+  },
+  {
+   "name": "Monroe Township - Ward 4 - 5",
+   "source_url": "https://electionhistory.gloucestercountynj.gov/contest/1723",
+   "seats": [
+    {
+     "seat": "Member 1",
+     "status": "filled"
+    },
+    {
+     "seat": "Member 2",
+     "status": "empty_no_filer"
+    }
+   ]
+  },
+  {
+   "name": "Monroe Township - Ward 4 - 6",
+   "source_url": "https://electionhistory.gloucestercountynj.gov/contest/1724",
+   "seats": [
+    {
+     "seat": "Member 1",
+     "status": "filled"
+    },
+    {
+     "seat": "Member 2",
+     "status": "empty_no_filer"
+    }
+   ]
+  },
+  {
+   "name": "Monroe Township - Ward 4 - 7",
+   "source_url": "https://electionhistory.gloucestercountynj.gov/contest/1725",
+   "seats": [
+    {
+     "seat": "Member 1",
+     "status": "filled"
+    },
+    {
+     "seat": "Member 2",
+     "status": "empty_no_filer"
+    }
+   ]
+  },
+  {
+   "name": "Monroe Township - Ward 4 - 8",
+   "source_url": "https://electionhistory.gloucestercountynj.gov/contest/1726",
+   "seats": [
+    {
+     "seat": "Member 1",
+     "status": "filled"
+    },
+    {
+     "seat": "Member 2",
+     "status": "unknown"
+    }
+   ]
+  },
+  {
+   "name": "National Park Borough - 1",
+   "source_url": "https://electionhistory.gloucestercountynj.gov/contest/1731",
+   "seats": [
+    {
+     "seat": "Member 1",
+     "status": "empty_no_filer"
+    },
+    {
+     "seat": "Member 2",
+     "status": "empty_no_filer"
+    }
+   ]
+  },
+  {
+   "name": "National Park Borough - 2",
+   "source_url": "https://electionhistory.gloucestercountynj.gov/contest/1732",
+   "seats": [
+    {
+     "seat": "Member 1",
+     "status": "empty_no_filer"
+    },
+    {
+     "seat": "Member 2",
+     "status": "empty_no_filer"
+    }
+   ]
+  },
+  {
+   "name": "National Park Borough - 3",
+   "source_url": "https://electionhistory.gloucestercountynj.gov/contest/1733",
+   "seats": [
+    {
+     "seat": "Member 1",
+     "status": "empty_no_filer"
+    },
+    {
+     "seat": "Member 2",
+     "status": "empty_no_filer"
+    }
+   ]
+  },
+  {
+   "name": "National Park Borough - 4",
+   "source_url": "https://electionhistory.gloucestercountynj.gov/contest/1734",
+   "seats": [
+    {
+     "seat": "Member 1",
+     "status": "empty_no_filer"
+    },
+    {
+     "seat": "Member 2",
+     "status": "empty_no_filer"
+    }
+   ]
+  },
+  {
+   "name": "Newfield Borough - 1",
+   "source_url": "https://electionhistory.gloucestercountynj.gov/contest/1737",
+   "seats": [
+    {
+     "seat": "Member 1",
+     "status": "filled"
+    },
+    {
+     "seat": "Member 2",
+     "status": "unknown"
+    }
+   ]
+  },
+  {
+   "name": "Paulsboro Borough - 1",
+   "source_url": "https://electionhistory.gloucestercountynj.gov/contest/1740",
+   "seats": [
+    {
+     "seat": "Member 1",
+     "status": "empty_no_filer"
+    },
+    {
+     "seat": "Member 2",
+     "status": "empty_no_filer"
+    }
+   ]
+  },
+  {
+   "name": "Paulsboro Borough - 2",
+   "source_url": "https://electionhistory.gloucestercountynj.gov/contest/1741",
+   "seats": [
+    {
+     "seat": "Member 1",
+     "status": "empty_no_filer"
+    },
+    {
+     "seat": "Member 2",
+     "status": "empty_no_filer"
+    }
+   ]
+  },
+  {
+   "name": "Paulsboro Borough - 3",
+   "source_url": "https://electionhistory.gloucestercountynj.gov/contest/1742",
+   "seats": [
+    {
+     "seat": "Member 1",
+     "status": "empty_no_filer"
+    },
+    {
+     "seat": "Member 2",
+     "status": "empty_no_filer"
+    }
+   ]
+  },
+  {
+   "name": "Paulsboro Borough - 4",
+   "source_url": "https://electionhistory.gloucestercountynj.gov/contest/1743",
+   "seats": [
+    {
+     "seat": "Member 1",
+     "status": "empty_no_filer"
+    },
+    {
+     "seat": "Member 2",
+     "status": "empty_no_filer"
+    }
+   ]
+  },
+  {
+   "name": "Paulsboro Borough - 5",
+   "source_url": "https://electionhistory.gloucestercountynj.gov/contest/1744",
+   "seats": [
+    {
+     "seat": "Member 1",
+     "status": "empty_no_filer"
+    },
+    {
+     "seat": "Member 2",
+     "status": "empty_no_filer"
+    }
+   ]
+  },
+  {
+   "name": "Pitman Borough - 1",
+   "source_url": "https://electionhistory.gloucestercountynj.gov/contest/1747",
+   "seats": [
+    {
+     "seat": "Member 1",
+     "status": "filled"
+    },
+    {
+     "seat": "Member 2",
+     "status": "unknown"
+    }
+   ]
+  },
+  {
+   "name": "Pitman Borough - 2",
+   "source_url": "https://electionhistory.gloucestercountynj.gov/contest/1748",
+   "seats": [
+    {
+     "seat": "Member 1",
+     "status": "filled"
+    },
+    {
+     "seat": "Member 2",
+     "status": "unknown"
+    }
+   ]
+  },
+  {
+   "name": "Pitman Borough - 3",
+   "source_url": "https://electionhistory.gloucestercountynj.gov/contest/1749",
+   "seats": [
+    {
+     "seat": "Member 1",
+     "status": "filled"
+    },
+    {
+     "seat": "Member 2",
+     "status": "unknown"
+    }
+   ]
+  },
+  {
+   "name": "Pitman Borough - 4",
+   "source_url": "https://electionhistory.gloucestercountynj.gov/contest/1750",
+   "seats": [
+    {
+     "seat": "Member 1",
+     "status": "filled"
+    },
+    {
+     "seat": "Member 2",
+     "status": "unknown"
+    }
+   ]
+  },
+  {
+   "name": "Pitman Borough - 5",
+   "source_url": "https://electionhistory.gloucestercountynj.gov/contest/1751",
+   "seats": [
+    {
+     "seat": "Member 1",
+     "status": "filled"
+    },
+    {
+     "seat": "Member 2",
+     "status": "unknown"
+    }
+   ]
+  },
+  {
+   "name": "Pitman Borough - 6",
+   "source_url": "https://electionhistory.gloucestercountynj.gov/contest/1752",
+   "seats": [
+    {
+     "seat": "Member 1",
+     "status": "filled"
+    },
+    {
+     "seat": "Member 2",
+     "status": "unknown"
+    }
+   ]
+  },
+  {
+   "name": "Pitman Borough - 7",
+   "source_url": "https://electionhistory.gloucestercountynj.gov/contest/1753",
+   "seats": [
+    {
+     "seat": "Member 1",
+     "status": "filled"
+    },
+    {
+     "seat": "Member 2",
+     "status": "unknown"
+    }
+   ]
+  },
+  {
+   "name": "South Harrison Township - 1",
+   "source_url": "https://electionhistory.gloucestercountynj.gov/contest/1754",
+   "seats": [
+    {
+     "seat": "Member 1",
+     "status": "empty_no_filer"
+    },
+    {
+     "seat": "Member 2",
+     "status": "empty_no_filer"
+    }
+   ]
+  },
+  {
+   "name": "South Harrison Township - 2",
+   "source_url": "https://electionhistory.gloucestercountynj.gov/contest/1757",
+   "seats": [
+    {
+     "seat": "Member 1",
+     "status": "empty_no_filer"
+    },
+    {
+     "seat": "Member 2",
+     "status": "empty_no_filer"
+    }
+   ]
+  },
+  {
+   "name": "South Harrison Township - 3",
+   "source_url": "https://electionhistory.gloucestercountynj.gov/contest/1758",
+   "seats": [
+    {
+     "seat": "Member 1",
+     "status": "filled"
+    },
+    {
+     "seat": "Member 2",
+     "status": "unknown"
+    }
+   ]
+  },
+  {
+   "name": "Swedesboro Borough - 1",
+   "source_url": "https://electionhistory.gloucestercountynj.gov/contest/1761",
+   "seats": [
+    {
+     "seat": "Member 1",
+     "status": "unknown"
+    },
+    {
+     "seat": "Member 2",
+     "status": "unknown"
+    }
+   ]
+  },
+  {
+   "name": "Swedesboro Borough - 2",
+   "source_url": "https://electionhistory.gloucestercountynj.gov/contest/1762",
+   "seats": [
+    {
+     "seat": "Member 1",
+     "status": "filled"
+    },
+    {
+     "seat": "Member 2",
+     "status": "empty_no_filer"
+    }
+   ]
+  },
+  {
+   "name": "Washington Township - 1",
+   "source_url": "https://electionhistory.gloucestercountynj.gov/contest/1763",
+   "seats": [
+    {
+     "seat": "Member 1",
+     "status": "filled"
+    },
+    {
+     "seat": "Member 2",
+     "status": "unknown"
+    }
+   ]
+  },
+  {
+   "name": "Washington Township - 10",
+   "source_url": "https://electionhistory.gloucestercountynj.gov/contest/1764",
+   "seats": [
+    {
+     "seat": "Member 1",
+     "status": "empty_no_filer"
+    },
+    {
+     "seat": "Member 2",
+     "status": "empty_no_filer"
+    }
+   ]
+  },
+  {
+   "name": "Washington Township - 11",
+   "source_url": "https://electionhistory.gloucestercountynj.gov/contest/1765",
+   "seats": [
+    {
+     "seat": "Member 1",
+     "status": "filled"
+    },
+    {
+     "seat": "Member 2",
+     "status": "unknown"
+    }
+   ]
+  },
+  {
+   "name": "Washington Township - 12",
+   "source_url": "https://electionhistory.gloucestercountynj.gov/contest/1766",
+   "seats": [
+    {
+     "seat": "Member 1",
+     "status": "filled"
+    },
+    {
+     "seat": "Member 2",
+     "status": "unknown"
+    }
+   ]
+  },
+  {
+   "name": "Washington Township - 13",
+   "source_url": "https://electionhistory.gloucestercountynj.gov/contest/1767",
+   "seats": [
+    {
+     "seat": "Member 1",
+     "status": "filled"
+    },
+    {
+     "seat": "Member 2",
+     "status": "empty_no_filer"
+    }
+   ]
+  },
+  {
+   "name": "Washington Township - 14",
+   "source_url": "https://electionhistory.gloucestercountynj.gov/contest/1768",
+   "seats": [
+    {
+     "seat": "Member 1",
+     "status": "filled"
+    },
+    {
+     "seat": "Member 2",
+     "status": "unknown"
+    }
+   ]
+  },
+  {
+   "name": "Washington Township - 15",
+   "source_url": "https://electionhistory.gloucestercountynj.gov/contest/1769",
+   "seats": [
+    {
+     "seat": "Member 1",
+     "status": "empty_no_filer"
+    },
+    {
+     "seat": "Member 2",
+     "status": "empty_no_filer"
+    }
+   ]
+  },
+  {
+   "name": "Washington Township - 16",
+   "source_url": "https://electionhistory.gloucestercountynj.gov/contest/1770",
+   "seats": [
+    {
+     "seat": "Member 1",
+     "status": "filled"
+    },
+    {
+     "seat": "Member 2",
+     "status": "unknown"
+    }
+   ]
+  },
+  {
+   "name": "Washington Township - 17",
+   "source_url": "https://electionhistory.gloucestercountynj.gov/contest/1771",
+   "seats": [
+    {
+     "seat": "Member 1",
+     "status": "filled"
+    },
+    {
+     "seat": "Member 2",
+     "status": "unknown"
+    }
+   ]
+  },
+  {
+   "name": "Washington Township - 18",
+   "source_url": "https://electionhistory.gloucestercountynj.gov/contest/1772",
+   "seats": [
+    {
+     "seat": "Member 1",
+     "status": "filled"
+    },
+    {
+     "seat": "Member 2",
+     "status": "unknown"
+    }
+   ]
+  },
+  {
+   "name": "Washington Township - 19",
+   "source_url": "https://electionhistory.gloucestercountynj.gov/contest/1773",
+   "seats": [
+    {
+     "seat": "Member 1",
+     "status": "filled"
+    },
+    {
+     "seat": "Member 2",
+     "status": "unknown"
+    }
+   ]
+  },
+  {
+   "name": "Washington Township - 2",
+   "source_url": "https://electionhistory.gloucestercountynj.gov/contest/1774",
+   "seats": [
+    {
+     "seat": "Member 1",
+     "status": "filled"
+    },
+    {
+     "seat": "Member 2",
+     "status": "unknown"
+    }
+   ]
+  },
+  {
+   "name": "Washington Township - 20",
+   "source_url": "https://electionhistory.gloucestercountynj.gov/contest/1775",
+   "seats": [
+    {
+     "seat": "Member 1",
+     "status": "filled"
+    },
+    {
+     "seat": "Member 2",
+     "status": "empty_no_filer"
+    }
+   ]
+  },
+  {
+   "name": "Washington Township - 21",
+   "source_url": "https://electionhistory.gloucestercountynj.gov/contest/1776",
+   "seats": [
+    {
+     "seat": "Member 1",
+     "status": "empty_no_filer"
+    },
+    {
+     "seat": "Member 2",
+     "status": "empty_no_filer"
+    }
+   ]
+  },
+  {
+   "name": "Washington Township - 22",
+   "source_url": "https://electionhistory.gloucestercountynj.gov/contest/1777",
+   "seats": [
+    {
+     "seat": "Member 1",
+     "status": "filled"
+    },
+    {
+     "seat": "Member 2",
+     "status": "unknown"
+    }
+   ]
+  },
+  {
+   "name": "Washington Township - 23",
+   "source_url": "https://electionhistory.gloucestercountynj.gov/contest/1778",
+   "seats": [
+    {
+     "seat": "Member 1",
+     "status": "filled"
+    },
+    {
+     "seat": "Member 2",
+     "status": "unknown"
+    }
+   ]
+  },
+  {
+   "name": "Washington Township - 24",
+   "source_url": "https://electionhistory.gloucestercountynj.gov/contest/1779",
+   "seats": [
+    {
+     "seat": "Member 1",
+     "status": "filled"
+    },
+    {
+     "seat": "Member 2",
+     "status": "unknown"
+    }
+   ]
+  },
+  {
+   "name": "Washington Township - 25",
+   "source_url": "https://electionhistory.gloucestercountynj.gov/contest/1780",
+   "seats": [
+    {
+     "seat": "Member 1",
+     "status": "filled"
+    },
+    {
+     "seat": "Member 2",
+     "status": "unknown"
+    }
+   ]
+  },
+  {
+   "name": "Washington Township - 26",
+   "source_url": "https://electionhistory.gloucestercountynj.gov/contest/1781",
+   "seats": [
+    {
+     "seat": "Member 1",
+     "status": "empty_no_filer"
+    },
+    {
+     "seat": "Member 2",
+     "status": "empty_no_filer"
+    }
+   ]
+  },
+  {
+   "name": "Washington Township - 27",
+   "source_url": "https://electionhistory.gloucestercountynj.gov/contest/1782",
+   "seats": [
+    {
+     "seat": "Member 1",
+     "status": "empty_no_filer"
+    },
+    {
+     "seat": "Member 2",
+     "status": "empty_no_filer"
+    }
+   ]
+  },
+  {
+   "name": "Washington Township - 28",
+   "source_url": "https://electionhistory.gloucestercountynj.gov/contest/1783",
+   "seats": [
+    {
+     "seat": "Member 1",
+     "status": "filled"
+    },
+    {
+     "seat": "Member 2",
+     "status": "unknown"
+    }
+   ]
+  },
+  {
+   "name": "Washington Township - 29",
+   "source_url": "https://electionhistory.gloucestercountynj.gov/contest/1784",
+   "seats": [
+    {
+     "seat": "Member 1",
+     "status": "filled"
+    },
+    {
+     "seat": "Member 2",
+     "status": "unknown"
+    }
+   ]
+  },
+  {
+   "name": "Washington Township - 3",
+   "source_url": "https://electionhistory.gloucestercountynj.gov/contest/1785",
+   "seats": [
+    {
+     "seat": "Member 1",
+     "status": "empty_no_filer"
+    },
+    {
+     "seat": "Member 2",
+     "status": "empty_no_filer"
+    }
+   ]
+  },
+  {
+   "name": "Washington Township - 30",
+   "source_url": "https://electionhistory.gloucestercountynj.gov/contest/1786",
+   "seats": [
+    {
+     "seat": "Member 1",
+     "status": "filled"
+    },
+    {
+     "seat": "Member 2",
+     "status": "unknown"
+    }
+   ]
+  },
+  {
+   "name": "Washington Township - 31",
+   "source_url": "https://electionhistory.gloucestercountynj.gov/contest/1787",
+   "seats": [
+    {
+     "seat": "Member 1",
+     "status": "filled"
+    },
+    {
+     "seat": "Member 2",
+     "status": "empty_no_filer"
+    }
+   ]
+  },
+  {
+   "name": "Washington Township - 32",
+   "source_url": "https://electionhistory.gloucestercountynj.gov/contest/1788",
+   "seats": [
+    {
+     "seat": "Member 1",
+     "status": "filled"
+    },
+    {
+     "seat": "Member 2",
+     "status": "unknown"
+    }
+   ]
+  },
+  {
+   "name": "Washington Township - 33",
+   "source_url": "https://electionhistory.gloucestercountynj.gov/contest/1789",
+   "seats": [
+    {
+     "seat": "Member 1",
+     "status": "unknown"
+    },
+    {
+     "seat": "Member 2",
+     "status": "unknown"
+    }
+   ]
+  },
+  {
+   "name": "Washington Township - 34",
+   "source_url": "https://electionhistory.gloucestercountynj.gov/contest/1790",
+   "seats": [
+    {
+     "seat": "Member 1",
+     "status": "filled"
+    },
+    {
+     "seat": "Member 2",
+     "status": "unknown"
+    }
+   ]
+  },
+  {
+   "name": "Washington Township - 35",
+   "source_url": "https://electionhistory.gloucestercountynj.gov/contest/1791",
+   "seats": [
+    {
+     "seat": "Member 1",
+     "status": "unknown"
+    },
+    {
+     "seat": "Member 2",
+     "status": "unknown"
+    }
+   ]
+  },
+  {
+   "name": "Washington Township - 36",
+   "source_url": "https://electionhistory.gloucestercountynj.gov/contest/1792",
+   "seats": [
+    {
+     "seat": "Member 1",
+     "status": "empty_no_filer"
+    },
+    {
+     "seat": "Member 2",
+     "status": "empty_no_filer"
+    }
+   ]
+  },
+  {
+   "name": "Washington Township - 37",
+   "source_url": "https://electionhistory.gloucestercountynj.gov/contest/1793",
+   "seats": [
+    {
+     "seat": "Member 1",
+     "status": "filled"
+    },
+    {
+     "seat": "Member 2",
+     "status": "unknown"
+    }
+   ]
+  },
+  {
+   "name": "Washington Township - 38",
+   "source_url": "https://electionhistory.gloucestercountynj.gov/contest/1794",
+   "seats": [
+    {
+     "seat": "Member 1",
+     "status": "filled"
+    },
+    {
+     "seat": "Member 2",
+     "status": "unknown"
+    }
+   ]
+  },
+  {
+   "name": "Washington Township - 39",
+   "source_url": "https://electionhistory.gloucestercountynj.gov/contest/1795",
+   "seats": [
+    {
+     "seat": "Member 1",
+     "status": "filled"
+    },
+    {
+     "seat": "Member 2",
+     "status": "unknown"
+    }
+   ]
+  },
+  {
+   "name": "Washington Township - 4",
+   "source_url": "https://electionhistory.gloucestercountynj.gov/contest/1796",
+   "seats": [
+    {
+     "seat": "Member 1",
+     "status": "filled"
+    },
+    {
+     "seat": "Member 2",
+     "status": "unknown"
+    }
+   ]
+  },
+  {
+   "name": "Washington Township - 5",
+   "source_url": "https://electionhistory.gloucestercountynj.gov/contest/1797",
+   "seats": [
+    {
+     "seat": "Member 1",
+     "status": "filled"
+    },
+    {
+     "seat": "Member 2",
+     "status": "unknown"
+    }
+   ]
+  },
+  {
+   "name": "Washington Township - 6",
+   "source_url": "https://electionhistory.gloucestercountynj.gov/contest/1798",
+   "seats": [
+    {
+     "seat": "Member 1",
+     "status": "filled"
+    },
+    {
+     "seat": "Member 2",
+     "status": "unknown"
+    }
+   ]
+  },
+  {
+   "name": "Washington Township - 7",
+   "source_url": "https://electionhistory.gloucestercountynj.gov/contest/1799",
+   "seats": [
+    {
+     "seat": "Member 1",
+     "status": "empty_no_filer"
+    },
+    {
+     "seat": "Member 2",
+     "status": "empty_no_filer"
+    }
+   ]
+  },
+  {
+   "name": "Washington Township - 8",
+   "source_url": "https://electionhistory.gloucestercountynj.gov/contest/1800",
+   "seats": [
+    {
+     "seat": "Member 1",
+     "status": "empty_no_filer"
+    },
+    {
+     "seat": "Member 2",
+     "status": "empty_no_filer"
+    }
+   ]
+  },
+  {
+   "name": "Washington Township - 9",
+   "source_url": "https://electionhistory.gloucestercountynj.gov/contest/1801",
+   "seats": [
+    {
+     "seat": "Member 1",
+     "status": "unknown"
+    },
+    {
+     "seat": "Member 2",
+     "status": "unknown"
+    }
+   ]
+  },
+  {
+   "name": "Wenonah Borough - 1",
+   "source_url": "https://electionhistory.gloucestercountynj.gov/contest/1804",
+   "seats": [
+    {
+     "seat": "Member 1",
+     "status": "empty_no_filer"
+    },
+    {
+     "seat": "Member 2",
+     "status": "empty_no_filer"
+    }
+   ]
+  },
+  {
+   "name": "Wenonah Borough - 2",
+   "source_url": "https://electionhistory.gloucestercountynj.gov/contest/1805",
+   "seats": [
+    {
+     "seat": "Member 1",
+     "status": "empty_no_filer"
+    },
+    {
+     "seat": "Member 2",
+     "status": "empty_no_filer"
+    }
+   ]
+  },
+  {
+   "name": "Wenonah Borough - 3",
+   "source_url": "https://electionhistory.gloucestercountynj.gov/contest/1806",
+   "seats": [
+    {
+     "seat": "Member 1",
+     "status": "empty_no_filer"
+    },
+    {
+     "seat": "Member 2",
+     "status": "empty_no_filer"
+    }
+   ]
+  },
+  {
+   "name": "West Deptford Township - 1",
+   "source_url": "https://electionhistory.gloucestercountynj.gov/contest/1807",
+   "seats": [
+    {
+     "seat": "Member 1",
+     "status": "empty_no_filer"
+    },
+    {
+     "seat": "Member 2",
+     "status": "empty_no_filer"
+    }
+   ]
+  },
+  {
+   "name": "West Deptford Township - 10",
+   "source_url": "https://electionhistory.gloucestercountynj.gov/contest/1810",
+   "seats": [
+    {
+     "seat": "Member 1",
+     "status": "empty_no_filer"
+    },
+    {
+     "seat": "Member 2",
+     "status": "empty_no_filer"
+    }
+   ]
+  },
+  {
+   "name": "West Deptford Township - 11",
+   "source_url": "https://electionhistory.gloucestercountynj.gov/contest/1811",
+   "seats": [
+    {
+     "seat": "Member 1",
+     "status": "empty_no_filer"
+    },
+    {
+     "seat": "Member 2",
+     "status": "empty_no_filer"
+    }
+   ]
+  },
+  {
+   "name": "West Deptford Township - 12",
+   "source_url": "https://electionhistory.gloucestercountynj.gov/contest/1812",
+   "seats": [
+    {
+     "seat": "Member 1",
+     "status": "empty_no_filer"
+    },
+    {
+     "seat": "Member 2",
+     "status": "empty_no_filer"
+    }
+   ]
+  },
+  {
+   "name": "West Deptford Township - 13",
+   "source_url": "https://electionhistory.gloucestercountynj.gov/contest/1813",
+   "seats": [
+    {
+     "seat": "Member 1",
+     "status": "filled"
+    },
+    {
+     "seat": "Member 2",
+     "status": "unknown"
+    }
+   ]
+  },
+  {
+   "name": "West Deptford Township - 14",
+   "source_url": "https://electionhistory.gloucestercountynj.gov/contest/1814",
+   "seats": [
+    {
+     "seat": "Member 1",
+     "status": "filled"
+    },
+    {
+     "seat": "Member 2",
+     "status": "unknown"
+    }
+   ]
+  },
+  {
+   "name": "West Deptford Township - 15",
+   "source_url": "https://electionhistory.gloucestercountynj.gov/contest/1815",
+   "seats": [
+    {
+     "seat": "Member 1",
+     "status": "empty_no_filer"
+    },
+    {
+     "seat": "Member 2",
+     "status": "empty_no_filer"
+    }
+   ]
+  },
+  {
+   "name": "West Deptford Township - 16",
+   "source_url": "https://electionhistory.gloucestercountynj.gov/contest/1816",
+   "seats": [
+    {
+     "seat": "Member 1",
+     "status": "empty_no_filer"
+    },
+    {
+     "seat": "Member 2",
+     "status": "empty_no_filer"
+    }
+   ]
+  },
+  {
+   "name": "West Deptford Township - 17",
+   "source_url": "https://electionhistory.gloucestercountynj.gov/contest/1817",
+   "seats": [
+    {
+     "seat": "Member 1",
+     "status": "filled"
+    },
+    {
+     "seat": "Member 2",
+     "status": "empty_no_filer"
+    }
+   ]
+  },
+  {
+   "name": "West Deptford Township - 18",
+   "source_url": "https://electionhistory.gloucestercountynj.gov/contest/1818",
+   "seats": [
+    {
+     "seat": "Member 1",
+     "status": "filled"
+    },
+    {
+     "seat": "Member 2",
+     "status": "empty_no_filer"
+    }
+   ]
+  },
+  {
+   "name": "West Deptford Township - 19",
+   "source_url": "https://electionhistory.gloucestercountynj.gov/contest/1819",
+   "seats": [
+    {
+     "seat": "Member 1",
+     "status": "filled"
+    },
+    {
+     "seat": "Member 2",
+     "status": "empty_no_filer"
+    }
+   ]
+  },
+  {
+   "name": "West Deptford Township - 2",
+   "source_url": "https://electionhistory.gloucestercountynj.gov/contest/1820",
+   "seats": [
+    {
+     "seat": "Member 1",
+     "status": "unknown"
+    },
+    {
+     "seat": "Member 2",
+     "status": "unknown"
+    }
+   ]
+  },
+  {
+   "name": "West Deptford Township - 3",
+   "source_url": "https://electionhistory.gloucestercountynj.gov/contest/1821",
+   "seats": [
+    {
+     "seat": "Member 1",
+     "status": "empty_no_filer"
+    },
+    {
+     "seat": "Member 2",
+     "status": "empty_no_filer"
+    }
+   ]
+  },
+  {
+   "name": "West Deptford Township - 4",
+   "source_url": "https://electionhistory.gloucestercountynj.gov/contest/1822",
+   "seats": [
+    {
+     "seat": "Member 1",
+     "status": "empty_no_filer"
+    },
+    {
+     "seat": "Member 2",
+     "status": "empty_no_filer"
+    }
+   ]
+  },
+  {
+   "name": "West Deptford Township - 5",
+   "source_url": "https://electionhistory.gloucestercountynj.gov/contest/1823",
+   "seats": [
+    {
+     "seat": "Member 1",
+     "status": "empty_no_filer"
+    },
+    {
+     "seat": "Member 2",
+     "status": "empty_no_filer"
+    }
+   ]
+  },
+  {
+   "name": "West Deptford Township - 6",
+   "source_url": "https://electionhistory.gloucestercountynj.gov/contest/1824",
+   "seats": [
+    {
+     "seat": "Member 1",
+     "status": "empty_no_filer"
+    },
+    {
+     "seat": "Member 2",
+     "status": "empty_no_filer"
+    }
+   ]
+  },
+  {
+   "name": "West Deptford Township - 7",
+   "source_url": "https://electionhistory.gloucestercountynj.gov/contest/1825",
+   "seats": [
+    {
+     "seat": "Member 1",
+     "status": "filled"
+    },
+    {
+     "seat": "Member 2",
+     "status": "empty_no_filer"
+    }
+   ]
+  },
+  {
+   "name": "West Deptford Township - 8",
+   "source_url": "https://electionhistory.gloucestercountynj.gov/contest/1826",
+   "seats": [
+    {
+     "seat": "Member 1",
+     "status": "filled"
+    },
+    {
+     "seat": "Member 2",
+     "status": "unknown"
+    }
+   ]
+  },
+  {
+   "name": "West Deptford Township - 9",
+   "source_url": "https://electionhistory.gloucestercountynj.gov/contest/1827",
+   "seats": [
+    {
+     "seat": "Member 1",
+     "status": "empty_no_filer"
+    },
+    {
+     "seat": "Member 2",
+     "status": "empty_no_filer"
+    }
+   ]
+  },
+  {
+   "name": "Westville Borough - 1",
+   "source_url": "https://electionhistory.gloucestercountynj.gov/contest/1832",
+   "seats": [
+    {
+     "seat": "Member 1",
+     "status": "empty_no_filer"
+    },
+    {
+     "seat": "Member 2",
+     "status": "empty_no_filer"
+    }
+   ]
+  },
+  {
+   "name": "Westville Borough - 2",
+   "source_url": "https://electionhistory.gloucestercountynj.gov/contest/1833",
+   "seats": [
+    {
+     "seat": "Member 1",
+     "status": "empty_no_filer"
+    },
+    {
+     "seat": "Member 2",
+     "status": "empty_no_filer"
+    }
+   ]
+  },
+  {
+   "name": "Westville Borough - 3",
+   "source_url": "https://electionhistory.gloucestercountynj.gov/contest/1834",
+   "seats": [
+    {
+     "seat": "Member 1",
+     "status": "empty_no_filer"
+    },
+    {
+     "seat": "Member 2",
+     "status": "empty_no_filer"
+    }
+   ]
+  },
+  {
+   "name": "Woodbury City - Ward 1 - 1",
+   "source_url": "https://electionhistory.gloucestercountynj.gov/contest/1837",
+   "seats": [
+    {
+     "seat": "Member 1",
+     "status": "empty_no_filer"
+    },
+    {
+     "seat": "Member 2",
+     "status": "empty_no_filer"
+    }
+   ]
+  },
+  {
+   "name": "Woodbury City - Ward 1 - 2",
+   "source_url": "https://electionhistory.gloucestercountynj.gov/contest/1838",
+   "seats": [
+    {
+     "seat": "Member 1",
+     "status": "filled"
+    },
+    {
+     "seat": "Member 2",
+     "status": "empty_no_filer"
+    }
+   ]
+  },
+  {
+   "name": "Woodbury City - Ward 1 - 3",
+   "source_url": "https://electionhistory.gloucestercountynj.gov/contest/1839",
+   "seats": [
+    {
+     "seat": "Member 1",
+     "status": "empty_no_filer"
+    },
+    {
+     "seat": "Member 2",
+     "status": "empty_no_filer"
+    }
+   ]
+  },
+  {
+   "name": "Woodbury City - Ward 2 - 1",
+   "source_url": "https://electionhistory.gloucestercountynj.gov/contest/1842",
+   "seats": [
+    {
+     "seat": "Member 1",
+     "status": "filled"
+    },
+    {
+     "seat": "Member 2",
+     "status": "unknown"
+    }
+   ]
+  },
+  {
+   "name": "Woodbury City - Ward 2 - 2",
+   "source_url": "https://electionhistory.gloucestercountynj.gov/contest/1843",
+   "seats": [
+    {
+     "seat": "Member 1",
+     "status": "empty_no_filer"
+    },
+    {
+     "seat": "Member 2",
+     "status": "empty_no_filer"
+    }
+   ]
+  },
+  {
+   "name": "Woodbury City - Ward 2 - 3",
+   "source_url": "https://electionhistory.gloucestercountynj.gov/contest/1844",
+   "seats": [
+    {
+     "seat": "Member 1",
+     "status": "empty_no_filer"
+    },
+    {
+     "seat": "Member 2",
+     "status": "empty_no_filer"
+    }
+   ]
+  },
+  {
+   "name": "Woodbury City - Ward 3 - 1",
+   "source_url": "https://electionhistory.gloucestercountynj.gov/contest/1847",
+   "seats": [
+    {
+     "seat": "Member 1",
+     "status": "empty_no_filer"
+    },
+    {
+     "seat": "Member 2",
+     "status": "empty_no_filer"
+    }
+   ]
+  },
+  {
+   "name": "Woodbury City - Ward 3 - 2",
+   "source_url": "https://electionhistory.gloucestercountynj.gov/contest/1848",
+   "seats": [
+    {
+     "seat": "Member 1",
+     "status": "empty_no_filer"
+    },
+    {
+     "seat": "Member 2",
+     "status": "empty_no_filer"
+    }
+   ]
+  },
+  {
+   "name": "Woodbury City - Ward 3 - 3",
+   "source_url": "https://electionhistory.gloucestercountynj.gov/contest/1849",
+   "seats": [
+    {
+     "seat": "Member 1",
+     "status": "empty_no_filer"
+    },
+    {
+     "seat": "Member 2",
+     "status": "empty_no_filer"
+    }
+   ]
+  },
+  {
+   "name": "Woodbury City - Ward 3 - 4",
+   "source_url": "https://electionhistory.gloucestercountynj.gov/contest/1850",
+   "seats": [
+    {
+     "seat": "Member 1",
+     "status": "empty_no_filer"
+    },
+    {
+     "seat": "Member 2",
+     "status": "empty_no_filer"
+    }
+   ]
+  },
+  {
+   "name": "Woodbury Heights Borough - 1",
+   "source_url": "https://electionhistory.gloucestercountynj.gov/contest/1853",
+   "seats": [
+    {
+     "seat": "Member 1",
+     "status": "filled"
+    },
+    {
+     "seat": "Member 2",
+     "status": "unknown"
+    }
+   ]
+  },
+  {
+   "name": "Woodbury Heights Borough - 2",
+   "source_url": "https://electionhistory.gloucestercountynj.gov/contest/1854",
+   "seats": [
+    {
+     "seat": "Member 1",
+     "status": "filled"
+    },
+    {
+     "seat": "Member 2",
+     "status": "unknown"
+    }
+   ]
+  },
+  {
+   "name": "Woodbury Heights Borough - 3",
+   "source_url": "https://electionhistory.gloucestercountynj.gov/contest/1855",
+   "seats": [
+    {
+     "seat": "Member 1",
+     "status": "unknown"
+    },
+    {
+     "seat": "Member 2",
+     "status": "unknown"
+    }
+   ]
+  },
+  {
+   "name": "Woodbury Heights Borough - 4",
+   "source_url": "https://electionhistory.gloucestercountynj.gov/contest/1856",
+   "seats": [
+    {
+     "seat": "Member 1",
+     "status": "filled"
+    },
+    {
+     "seat": "Member 2",
+     "status": "unknown"
+    }
+   ]
+  },
+  {
+   "name": "Woolwich Township - 1",
+   "source_url": "https://electionhistory.gloucestercountynj.gov/contest/1857",
+   "seats": [
+    {
+     "seat": "Member 1",
+     "status": "filled"
+    },
+    {
+     "seat": "Member 2",
+     "status": "empty_no_filer"
+    }
+   ]
+  },
+  {
+   "name": "Woolwich Township - 2",
+   "source_url": "https://electionhistory.gloucestercountynj.gov/contest/1860",
+   "seats": [
+    {
+     "seat": "Member 1",
+     "status": "filled"
+    },
+    {
+     "seat": "Member 2",
+     "status": "unknown"
+    }
+   ]
+  },
+  {
+   "name": "Woolwich Township - 3",
+   "source_url": "https://electionhistory.gloucestercountynj.gov/contest/1861",
+   "seats": [
+    {
+     "seat": "Member 1",
+     "status": "filled"
+    },
+    {
+     "seat": "Member 2",
+     "status": "empty_no_filer"
+    }
+   ]
+  },
+  {
+   "name": "Woolwich Township - 4",
+   "source_url": "https://electionhistory.gloucestercountynj.gov/contest/1862",
+   "seats": [
+    {
+     "seat": "Member 1",
+     "status": "filled"
+    },
+    {
+     "seat": "Member 2",
+     "status": "unknown"
+    }
+   ]
+  },
+  {
+   "name": "Woolwich Township - 5",
+   "source_url": "https://electionhistory.gloucestercountynj.gov/contest/1863",
+   "seats": [
+    {
+     "seat": "Member 1",
+     "status": "empty_no_filer"
+    },
+    {
+     "seat": "Member 2",
+     "status": "empty_no_filer"
+    }
+   ]
+  },
+  {
+   "name": "Woolwich Township - 6",
+   "source_url": "https://electionhistory.gloucestercountynj.gov/contest/1864",
+   "seats": [
+    {
+     "seat": "Member 1",
+     "status": "empty_no_filer"
+    },
+    {
+     "seat": "Member 2",
+     "status": "empty_no_filer"
+    }
+   ]
+  },
+  {
+   "name": "Woolwich Township - 7",
+   "source_url": "https://electionhistory.gloucestercountynj.gov/contest/1865",
+   "seats": [
+    {
+     "seat": "Member 1",
+     "status": "filled"
+    },
+    {
+     "seat": "Member 2",
+     "status": "unknown"
+    }
+   ]
+  },
+  {
+   "name": "Woolwich Township - 8",
+   "source_url": "https://electionhistory.gloucestercountynj.gov/contest/1866",
+   "seats": [
+    {
+     "seat": "Member 1",
+     "status": "empty_no_filer"
+    },
+    {
+     "seat": "Member 2",
+     "status": "empty_no_filer"
+    }
+   ]
+  }
+ ],
+ "totals": {
+  "precincts": 229,
+  "seats": 458,
+  "filled": 126,
+  "empty": 0,
+  "empty_no_filer": 205,
+  "unknown": 127
+ },
+ "coverage": "full",
+ "coverage_note": "The official 2025 candidate list covers all 229 Gloucester election districts (confirmed by the state district count), each with two Republican County Committee positions. It prints NO PETITION FILED in 205 ballot positions; the other 253 positions remain unknown pending certified winners/current party roster.",
+ "notes": "The county-hosted election database reports all 229 Republican county committee Vote for 2 contests. One highest-vote ballot candidate is counted filled only when strictly above every other ballot candidate and the combined write-in total. Without sex-specific certification, the second ballot candidate is unknown. No Petition Filed describes the 2025 ballot, not current vacancy; appointments after the primary are unverified. District names follow the results database, which labels Monroe wards differently from the earlier candidate list. The database labels East Greenwich Township 6 and Franklin Township 5 Vote for 1 while the county candidate list and state rule indicate two committee positions; both seats remain unknown pending the original ballot or certification. 16 contests with ballot candidates have no safely established winner."
+}

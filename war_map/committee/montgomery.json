@@ -1,0 +1,6359 @@
+{
+ "county": "Montgomery",
+ "checked_at": "2026-11-28",
+ "method": "election_results",
+ "election": "May 19, 2026 General Primary",
+ "as_of": "2026-06-08",
+ "seats_per_precinct": 2,
+ "sources": [
+  {
+   "url": "https://webapp07.montcopa.org/election/2026UnofficialPrimaryElectionSummaryReport.pdf",
+   "title": "Montgomery County Election Summary Report, Closed Primary May 19, 2026 (pages marked OFFICIAL RESULTS, 6/8/2026), with appended Notice Concerning Offices Eligible for Write-in Adjudication",
+   "type": "results",
+   "as_of": "2026-06-08"
+  },
+  {
+   "url": "https://webapp07.montcopa.org/election/2026UnofficialPrimaryElectionSummaryReport.pdf",
+   "title": "Official results export, used for holder names (results.pdf)",
+   "type": "results",
+   "as_of": "2026-06-08",
+   "sha256": "2894c88945aa1601c3b90b681905cd48b6d104130f80f2e7e814b09c93c6d30b"
+  },
+  {
+   "url": "https://atrogop.org/committee-members/",
+   "title": "Abington Township Rockledge Borough Republican Organization committee-member page; undated roll call conflicts with multiple county-certified 2026 precinct results, so not used for current seat status",
+   "type": "source_directory",
+   "as_of": "2026-11-28"
+  }
+ ],
+ "precincts": [
+  {
+   "name": "Abington 1-1",
+   "map_id": "42091-Abington 1-1",
+   "seats": [
+    {
+     "seat": "Committeeperson",
+     "status": "filled",
+     "holder": "CERI B STEIN"
+    },
+    {
+     "seat": "Committeeperson",
+     "status": "empty"
+    }
+   ]
+  },
+  {
+   "name": "Abington 1-2",
+   "map_id": "42091-Abington 1-2",
+   "seats": [
+    {
+     "seat": "Committeeperson",
+     "status": "empty"
+    },
+    {
+     "seat": "Committeeperson",
+     "status": "empty"
+    }
+   ]
+  },
+  {
+   "name": "Abington 1-3",
+   "map_id": "42091-Abington 1-3",
+   "seats": [
+    {
+     "seat": "Committeeperson",
+     "status": "filled",
+     "holder": "LISA MALLON"
+    },
+    {
+     "seat": "Committeeperson",
+     "status": "filled",
+     "holder": "GREGORY BECKOWSKI"
+    }
+   ]
+  },
+  {
+   "name": "Abington 2-1",
+   "map_id": "42091-Abington 2-1",
+   "seats": [
+    {
+     "seat": "Committeeperson",
+     "status": "unknown"
+    },
+    {
+     "seat": "Committeeperson",
+     "status": "empty"
+    }
+   ]
+  },
+  {
+   "name": "Abington 2-2",
+   "map_id": "42091-Abington 2-2",
+   "seats": [
+    {
+     "seat": "Committeeperson",
+     "status": "empty"
+    },
+    {
+     "seat": "Committeeperson",
+     "status": "empty"
+    }
+   ]
+  },
+  {
+   "name": "Abington 2-3",
+   "map_id": "42091-Abington 2-3",
+   "seats": [
+    {
+     "seat": "Committeeperson",
+     "status": "filled",
+     "holder": "DANIEL P DONNELLY"
+    },
+    {
+     "seat": "Committeeperson",
+     "status": "filled",
+     "holder": "MICHAEL D TORAN"
+    }
+   ]
+  },
+  {
+   "name": "Abington 3-1",
+   "map_id": "42091-Abington 3-1",
+   "seats": [
+    {
+     "seat": "Committeeperson",
+     "status": "filled",
+     "holder": "ROBERT MILLS"
+    },
+    {
+     "seat": "Committeeperson",
+     "status": "unknown"
+    }
+   ]
+  },
+  {
+   "name": "Abington 3-2",
+   "map_id": "42091-Abington 3-2",
+   "seats": [
+    {
+     "seat": "Committeeperson",
+     "status": "filled",
+     "holder": "JEANNE JASIONOWSKI"
+    },
+    {
+     "seat": "Committeeperson",
+     "status": "filled",
+     "holder": "ROBERT JASIONOWSKI"
+    }
+   ]
+  },
+  {
+   "name": "Abington 3-3",
+   "map_id": "42091-Abington 3-3",
+   "seats": [
+    {
+     "seat": "Committeeperson",
+     "status": "filled",
+     "holder": "KATHLEEN T WIDMAN"
+    },
+    {
+     "seat": "Committeeperson",
+     "status": "empty"
+    }
+   ]
+  },
+  {
+   "name": "Abington 4-1",
+   "map_id": "42091-Abington 4-1",
+   "seats": [
+    {
+     "seat": "Committeeperson",
+     "status": "filled",
+     "holder": "JOSEPH P DUNN"
+    },
+    {
+     "seat": "Committeeperson",
+     "status": "empty"
+    }
+   ]
+  },
+  {
+   "name": "Abington 4-2",
+   "map_id": "42091-Abington 4-2",
+   "seats": [
+    {
+     "seat": "Committeeperson",
+     "status": "filled",
+     "holder": "JAY O'CONNOR"
+    },
+    {
+     "seat": "Committeeperson",
+     "status": "empty"
+    }
+   ]
+  },
+  {
+   "name": "Abington 5-1",
+   "map_id": "42091-Abington 5-1",
+   "seats": [
+    {
+     "seat": "Committeeperson",
+     "status": "empty"
+    },
+    {
+     "seat": "Committeeperson",
+     "status": "empty"
+    }
+   ]
+  },
+  {
+   "name": "Abington 5-2",
+   "map_id": "42091-Abington 5-2",
+   "seats": [
+    {
+     "seat": "Committeeperson",
+     "status": "empty"
+    },
+    {
+     "seat": "Committeeperson",
+     "status": "empty"
+    }
+   ]
+  },
+  {
+   "name": "Abington 6-1",
+   "map_id": "42091-Abington 6-1",
+   "seats": [
+    {
+     "seat": "Committeeperson",
+     "status": "filled",
+     "holder": "JOHN L COCHRANE"
+    },
+    {
+     "seat": "Committeeperson",
+     "status": "unknown"
+    }
+   ]
+  },
+  {
+   "name": "Abington 6-2",
+   "map_id": "42091-Abington 6-2",
+   "seats": [
+    {
+     "seat": "Committeeperson",
+     "status": "unknown"
+    },
+    {
+     "seat": "Committeeperson",
+     "status": "unknown"
+    }
+   ]
+  },
+  {
+   "name": "Abington 7-1",
+   "map_id": "42091-Abington 7-1",
+   "seats": [
+    {
+     "seat": "Committeeperson",
+     "status": "filled",
+     "holder": "CARSON DEE ADCOCK"
+    },
+    {
+     "seat": "Committeeperson",
+     "status": "empty"
+    }
+   ]
+  },
+  {
+   "name": "Abington 7-2",
+   "map_id": "42091-Abington 7-2",
+   "seats": [
+    {
+     "seat": "Committeeperson",
+     "status": "filled",
+     "holder": "JOANNE AYER"
+    },
+    {
+     "seat": "Committeeperson",
+     "status": "filled",
+     "holder": "GREGORY E MCLAREN"
+    }
+   ]
+  },
+  {
+   "name": "Abington 7-3",
+   "map_id": "42091-Abington 7-3",
+   "seats": [
+    {
+     "seat": "Committeeperson",
+     "status": "empty"
+    },
+    {
+     "seat": "Committeeperson",
+     "status": "empty"
+    }
+   ]
+  },
+  {
+   "name": "Abington 8-1",
+   "map_id": "42091-Abington 8-1",
+   "seats": [
+    {
+     "seat": "Committeeperson",
+     "status": "unknown"
+    },
+    {
+     "seat": "Committeeperson",
+     "status": "empty"
+    }
+   ]
+  },
+  {
+   "name": "Abington 8-2",
+   "map_id": "42091-Abington 8-2",
+   "seats": [
+    {
+     "seat": "Committeeperson",
+     "status": "empty"
+    },
+    {
+     "seat": "Committeeperson",
+     "status": "empty"
+    }
+   ]
+  },
+  {
+   "name": "Abington 9-1",
+   "map_id": "42091-Abington 9-1",
+   "seats": [
+    {
+     "seat": "Committeeperson",
+     "status": "filled",
+     "holder": "JOSEPH J ROONEY"
+    },
+    {
+     "seat": "Committeeperson",
+     "status": "empty"
+    }
+   ]
+  },
+  {
+   "name": "Abington 9-2",
+   "map_id": "42091-Abington 9-2",
+   "seats": [
+    {
+     "seat": "Committeeperson",
+     "status": "filled",
+     "holder": "DENNIS C ZAPPONE"
+    },
+    {
+     "seat": "Committeeperson",
+     "status": "filled",
+     "holder": "CHRIS MUDGE"
+    }
+   ]
+  },
+  {
+   "name": "Abington 10-1",
+   "map_id": "42091-Abington 10-1",
+   "seats": [
+    {
+     "seat": "Committeeperson",
+     "status": "empty"
+    },
+    {
+     "seat": "Committeeperson",
+     "status": "empty"
+    }
+   ]
+  },
+  {
+   "name": "Abington 10-2",
+   "map_id": "42091-Abington 10-2",
+   "seats": [
+    {
+     "seat": "Committeeperson",
+     "status": "filled",
+     "holder": "AMY R HAVILAND"
+    },
+    {
+     "seat": "Committeeperson",
+     "status": "empty"
+    }
+   ]
+  },
+  {
+   "name": "Abington 10-3",
+   "map_id": "42091-Abington 10-3",
+   "seats": [
+    {
+     "seat": "Committeeperson",
+     "status": "filled",
+     "holder": "JAMIE L MAERZ"
+    },
+    {
+     "seat": "Committeeperson",
+     "status": "unknown"
+    }
+   ]
+  },
+  {
+   "name": "Abington 11-1",
+   "map_id": "42091-Abington 11-1",
+   "seats": [
+    {
+     "seat": "Committeeperson",
+     "status": "empty"
+    },
+    {
+     "seat": "Committeeperson",
+     "status": "empty"
+    }
+   ]
+  },
+  {
+   "name": "Abington 11-2",
+   "map_id": "42091-Abington 11-2",
+   "seats": [
+    {
+     "seat": "Committeeperson",
+     "status": "filled",
+     "holder": "DANIEL FOY"
+    },
+    {
+     "seat": "Committeeperson",
+     "status": "filled",
+     "holder": "JOHN MCGLUMPHY"
+    }
+   ]
+  },
+  {
+   "name": "Abington 11-3",
+   "map_id": "42091-Abington 11-3",
+   "seats": [
+    {
+     "seat": "Committeeperson",
+     "status": "empty"
+    },
+    {
+     "seat": "Committeeperson",
+     "status": "empty"
+    }
+   ]
+  },
+  {
+   "name": "Abington 12-1",
+   "map_id": "42091-Abington 12-1",
+   "seats": [
+    {
+     "seat": "Committeeperson",
+     "status": "filled",
+     "holder": "JOHN R JEPHSON"
+    },
+    {
+     "seat": "Committeeperson",
+     "status": "empty"
+    }
+   ]
+  },
+  {
+   "name": "Abington 12-2",
+   "map_id": "42091-Abington 12-2",
+   "seats": [
+    {
+     "seat": "Committeeperson",
+     "status": "filled",
+     "holder": "CATHERINE R GALLAGHER"
+    },
+    {
+     "seat": "Committeeperson",
+     "status": "empty"
+    }
+   ]
+  },
+  {
+   "name": "Abington 12-3",
+   "map_id": "42091-Abington 12-3",
+   "seats": [
+    {
+     "seat": "Committeeperson",
+     "status": "empty"
+    },
+    {
+     "seat": "Committeeperson",
+     "status": "empty"
+    }
+   ]
+  },
+  {
+   "name": "Abington 13-1",
+   "map_id": "42091-Abington 13-1",
+   "seats": [
+    {
+     "seat": "Committeeperson",
+     "status": "filled",
+     "holder": "SARAH O'BRIEN"
+    },
+    {
+     "seat": "Committeeperson",
+     "status": "filled",
+     "holder": "JOSEPH O'BRIEN"
+    }
+   ]
+  },
+  {
+   "name": "Abington 13-2",
+   "map_id": "42091-Abington 13-2",
+   "seats": [
+    {
+     "seat": "Committeeperson",
+     "status": "filled",
+     "holder": "ELLEN STAERK"
+    },
+    {
+     "seat": "Committeeperson",
+     "status": "filled",
+     "holder": "MARK ZEHNER"
+    }
+   ]
+  },
+  {
+   "name": "Abington 13-3",
+   "map_id": "42091-Abington 13-3",
+   "seats": [
+    {
+     "seat": "Committeeperson",
+     "status": "empty"
+    },
+    {
+     "seat": "Committeeperson",
+     "status": "empty"
+    }
+   ]
+  },
+  {
+   "name": "Abington 14-1",
+   "map_id": "42091-Abington 14-1",
+   "seats": [
+    {
+     "seat": "Committeeperson",
+     "status": "empty"
+    },
+    {
+     "seat": "Committeeperson",
+     "status": "empty"
+    }
+   ]
+  },
+  {
+   "name": "Abington 14-2",
+   "map_id": "42091-Abington 14-2",
+   "seats": [
+    {
+     "seat": "Committeeperson",
+     "status": "filled",
+     "holder": "EILEEN PLUNKETT"
+    },
+    {
+     "seat": "Committeeperson",
+     "status": "empty"
+    }
+   ]
+  },
+  {
+   "name": "Abington 15-1",
+   "map_id": "42091-Abington 15-1",
+   "seats": [
+    {
+     "seat": "Committeeperson",
+     "status": "filled",
+     "holder": "LINDA FREZZA"
+    },
+    {
+     "seat": "Committeeperson",
+     "status": "empty"
+    }
+   ]
+  },
+  {
+   "name": "Abington 15-2",
+   "map_id": "42091-Abington 15-2",
+   "seats": [
+    {
+     "seat": "Committeeperson",
+     "status": "empty"
+    },
+    {
+     "seat": "Committeeperson",
+     "status": "empty"
+    }
+   ]
+  },
+  {
+   "name": "Ambler 1",
+   "map_id": "42091-Ambler 1",
+   "seats": [
+    {
+     "seat": "Committeeperson",
+     "status": "filled",
+     "holder": "CAROL ANN DIPIETRO"
+    },
+    {
+     "seat": "Committeeperson",
+     "status": "empty"
+    }
+   ]
+  },
+  {
+   "name": "Ambler 2",
+   "map_id": "42091-Ambler 2",
+   "seats": [
+    {
+     "seat": "Committeeperson",
+     "status": "empty"
+    },
+    {
+     "seat": "Committeeperson",
+     "status": "empty"
+    }
+   ]
+  },
+  {
+   "name": "Ambler 3",
+   "map_id": "42091-Ambler 3",
+   "seats": [
+    {
+     "seat": "Committeeperson",
+     "status": "filled",
+     "holder": "JOANNE MASTRONI"
+    },
+    {
+     "seat": "Committeeperson",
+     "status": "empty"
+    }
+   ]
+  },
+  {
+   "name": "Bridgeport 1",
+   "map_id": "42091-Bridgeport 1",
+   "seats": [
+    {
+     "seat": "Committeeperson",
+     "status": "empty"
+    },
+    {
+     "seat": "Committeeperson",
+     "status": "empty"
+    }
+   ]
+  },
+  {
+   "name": "Bridgeport 2",
+   "map_id": "42091-Bridgeport 2",
+   "seats": [
+    {
+     "seat": "Committeeperson",
+     "status": "empty"
+    },
+    {
+     "seat": "Committeeperson",
+     "status": "empty"
+    }
+   ]
+  },
+  {
+   "name": "Bridgeport 3",
+   "map_id": "42091-Bridgeport 3",
+   "seats": [
+    {
+     "seat": "Committeeperson",
+     "status": "empty"
+    },
+    {
+     "seat": "Committeeperson",
+     "status": "empty"
+    }
+   ]
+  },
+  {
+   "name": "Bryn Athyn",
+   "map_id": "42091-Bryn Athyn",
+   "seats": [
+    {
+     "seat": "Committeeperson",
+     "status": "filled",
+     "holder": "CHERYL WILLE"
+    },
+    {
+     "seat": "Committeeperson",
+     "status": "empty"
+    }
+   ]
+  },
+  {
+   "name": "Cheltenham 1-1",
+   "map_id": "42091-Cheltenham 1-1",
+   "seats": [
+    {
+     "seat": "Committeeperson",
+     "status": "empty"
+    },
+    {
+     "seat": "Committeeperson",
+     "status": "empty"
+    }
+   ]
+  },
+  {
+   "name": "Cheltenham 1-2",
+   "map_id": "42091-Cheltenham 1-2",
+   "seats": [
+    {
+     "seat": "Committeeperson",
+     "status": "empty"
+    },
+    {
+     "seat": "Committeeperson",
+     "status": "empty"
+    }
+   ]
+  },
+  {
+   "name": "Cheltenham 1-3",
+   "map_id": "42091-Cheltenham 1-3",
+   "seats": [
+    {
+     "seat": "Committeeperson",
+     "status": "empty"
+    },
+    {
+     "seat": "Committeeperson",
+     "status": "empty"
+    }
+   ]
+  },
+  {
+   "name": "Cheltenham 1-4",
+   "map_id": "42091-Cheltenham 1-4",
+   "seats": [
+    {
+     "seat": "Committeeperson",
+     "status": "empty"
+    },
+    {
+     "seat": "Committeeperson",
+     "status": "empty"
+    }
+   ]
+  },
+  {
+   "name": "Cheltenham 2-1",
+   "map_id": "42091-Cheltenham 2-1",
+   "seats": [
+    {
+     "seat": "Committeeperson",
+     "status": "empty"
+    },
+    {
+     "seat": "Committeeperson",
+     "status": "empty"
+    }
+   ]
+  },
+  {
+   "name": "Cheltenham 2-2",
+   "map_id": "42091-Cheltenham 2-2",
+   "seats": [
+    {
+     "seat": "Committeeperson",
+     "status": "empty"
+    },
+    {
+     "seat": "Committeeperson",
+     "status": "empty"
+    }
+   ]
+  },
+  {
+   "name": "Cheltenham 2-3",
+   "map_id": "42091-Cheltenham 2-3",
+   "seats": [
+    {
+     "seat": "Committeeperson",
+     "status": "empty"
+    },
+    {
+     "seat": "Committeeperson",
+     "status": "empty"
+    }
+   ]
+  },
+  {
+   "name": "Cheltenham 2-4",
+   "map_id": "42091-Cheltenham 2-4",
+   "seats": [
+    {
+     "seat": "Committeeperson",
+     "status": "empty"
+    },
+    {
+     "seat": "Committeeperson",
+     "status": "empty"
+    }
+   ]
+  },
+  {
+   "name": "Cheltenham 3-1",
+   "map_id": "42091-Cheltenham 3-1",
+   "seats": [
+    {
+     "seat": "Committeeperson",
+     "status": "empty"
+    },
+    {
+     "seat": "Committeeperson",
+     "status": "empty"
+    }
+   ]
+  },
+  {
+   "name": "Cheltenham 3-2",
+   "map_id": "42091-Cheltenham 3-2",
+   "seats": [
+    {
+     "seat": "Committeeperson",
+     "status": "empty"
+    },
+    {
+     "seat": "Committeeperson",
+     "status": "empty"
+    }
+   ]
+  },
+  {
+   "name": "Cheltenham 3-3",
+   "map_id": "42091-Cheltenham 3-3",
+   "seats": [
+    {
+     "seat": "Committeeperson",
+     "status": "empty"
+    },
+    {
+     "seat": "Committeeperson",
+     "status": "empty"
+    }
+   ]
+  },
+  {
+   "name": "Cheltenham 3-4",
+   "map_id": "42091-Cheltenham 3-4",
+   "seats": [
+    {
+     "seat": "Committeeperson",
+     "status": "empty"
+    },
+    {
+     "seat": "Committeeperson",
+     "status": "empty"
+    }
+   ]
+  },
+  {
+   "name": "Cheltenham 4-1",
+   "map_id": "42091-Cheltenham 4-1",
+   "seats": [
+    {
+     "seat": "Committeeperson",
+     "status": "empty"
+    },
+    {
+     "seat": "Committeeperson",
+     "status": "empty"
+    }
+   ]
+  },
+  {
+   "name": "Cheltenham 4-2",
+   "map_id": "42091-Cheltenham 4-2",
+   "seats": [
+    {
+     "seat": "Committeeperson",
+     "status": "empty"
+    },
+    {
+     "seat": "Committeeperson",
+     "status": "empty"
+    }
+   ]
+  },
+  {
+   "name": "Cheltenham 4-3",
+   "map_id": "42091-Cheltenham 4-3",
+   "seats": [
+    {
+     "seat": "Committeeperson",
+     "status": "empty"
+    },
+    {
+     "seat": "Committeeperson",
+     "status": "empty"
+    }
+   ]
+  },
+  {
+   "name": "Cheltenham 4-4",
+   "map_id": "42091-Cheltenham 4-4",
+   "seats": [
+    {
+     "seat": "Committeeperson",
+     "status": "empty"
+    },
+    {
+     "seat": "Committeeperson",
+     "status": "empty"
+    }
+   ]
+  },
+  {
+   "name": "Cheltenham 5-1",
+   "map_id": "42091-Cheltenham 5-1",
+   "seats": [
+    {
+     "seat": "Committeeperson",
+     "status": "empty"
+    },
+    {
+     "seat": "Committeeperson",
+     "status": "empty"
+    }
+   ]
+  },
+  {
+   "name": "Cheltenham 5-2",
+   "map_id": "42091-Cheltenham 5-2",
+   "seats": [
+    {
+     "seat": "Committeeperson",
+     "status": "empty"
+    },
+    {
+     "seat": "Committeeperson",
+     "status": "empty"
+    }
+   ]
+  },
+  {
+   "name": "Cheltenham 5-3",
+   "map_id": "42091-Cheltenham 5-3",
+   "seats": [
+    {
+     "seat": "Committeeperson",
+     "status": "empty"
+    },
+    {
+     "seat": "Committeeperson",
+     "status": "empty"
+    }
+   ]
+  },
+  {
+   "name": "Cheltenham 5-4",
+   "map_id": "42091-Cheltenham 5-4",
+   "seats": [
+    {
+     "seat": "Committeeperson",
+     "status": "empty"
+    },
+    {
+     "seat": "Committeeperson",
+     "status": "empty"
+    }
+   ]
+  },
+  {
+   "name": "Cheltenham 6-1",
+   "map_id": "42091-Cheltenham 6-1",
+   "seats": [
+    {
+     "seat": "Committeeperson",
+     "status": "filled",
+     "holder": "MYRON GOLDMAN"
+    },
+    {
+     "seat": "Committeeperson",
+     "status": "filled",
+     "holder": "MARK SALVATORE"
+    }
+   ]
+  },
+  {
+   "name": "Cheltenham 6-2",
+   "map_id": "42091-Cheltenham 6-2",
+   "seats": [
+    {
+     "seat": "Committeeperson",
+     "status": "empty"
+    },
+    {
+     "seat": "Committeeperson",
+     "status": "empty"
+    }
+   ]
+  },
+  {
+   "name": "Cheltenham 6-3",
+   "map_id": "42091-Cheltenham 6-3",
+   "seats": [
+    {
+     "seat": "Committeeperson",
+     "status": "empty"
+    },
+    {
+     "seat": "Committeeperson",
+     "status": "empty"
+    }
+   ]
+  },
+  {
+   "name": "Cheltenham 7-1",
+   "map_id": "42091-Cheltenham 7-1",
+   "seats": [
+    {
+     "seat": "Committeeperson",
+     "status": "empty"
+    },
+    {
+     "seat": "Committeeperson",
+     "status": "empty"
+    }
+   ]
+  },
+  {
+   "name": "Cheltenham 7-2",
+   "map_id": "42091-Cheltenham 7-2",
+   "seats": [
+    {
+     "seat": "Committeeperson",
+     "status": "empty"
+    },
+    {
+     "seat": "Committeeperson",
+     "status": "empty"
+    }
+   ]
+  },
+  {
+   "name": "Cheltenham 7-3",
+   "map_id": "42091-Cheltenham 7-3",
+   "seats": [
+    {
+     "seat": "Committeeperson",
+     "status": "empty"
+    },
+    {
+     "seat": "Committeeperson",
+     "status": "empty"
+    }
+   ]
+  },
+  {
+   "name": "Collegeville 1",
+   "map_id": "42091-Collegeville 1",
+   "seats": [
+    {
+     "seat": "Committeeperson",
+     "status": "filled",
+     "holder": "JON DOMAN"
+    },
+    {
+     "seat": "Committeeperson",
+     "status": "filled",
+     "holder": "CHUCK DRAKSLER"
+    }
+   ]
+  },
+  {
+   "name": "Collegeville 2",
+   "map_id": "42091-Collegeville 2",
+   "seats": [
+    {
+     "seat": "Committeeperson",
+     "status": "empty"
+    },
+    {
+     "seat": "Committeeperson",
+     "status": "empty"
+    }
+   ]
+  },
+  {
+   "name": "Collegeville 3",
+   "map_id": "42091-Collegeville 3",
+   "seats": [
+    {
+     "seat": "Committeeperson",
+     "status": "filled",
+     "holder": "TIMOTHY MAHON"
+    },
+    {
+     "seat": "Committeeperson",
+     "status": "filled",
+     "holder": "GEORGE VLIORAS"
+    }
+   ]
+  },
+  {
+   "name": "Conshohocken 1",
+   "map_id": "42091-Conshohocken 1",
+   "seats": [
+    {
+     "seat": "Committeeperson",
+     "status": "empty"
+    },
+    {
+     "seat": "Committeeperson",
+     "status": "empty"
+    }
+   ]
+  },
+  {
+   "name": "Conshohocken 2",
+   "map_id": "42091-Conshohocken 2",
+   "seats": [
+    {
+     "seat": "Committeeperson",
+     "status": "filled",
+     "holder": "RICHARD KOSICH"
+    },
+    {
+     "seat": "Committeeperson",
+     "status": "filled",
+     "holder": "CAROL WORRELL"
+    }
+   ]
+  },
+  {
+   "name": "Conshohocken 3",
+   "map_id": "42091-Conshohocken 3",
+   "seats": [
+    {
+     "seat": "Committeeperson",
+     "status": "filled",
+     "holder": "CHRISTOPHER MUNDIATH"
+    },
+    {
+     "seat": "Committeeperson",
+     "status": "empty"
+    }
+   ]
+  },
+  {
+   "name": "Conshohocken 4",
+   "map_id": "42091-Conshohocken 4",
+   "seats": [
+    {
+     "seat": "Committeeperson",
+     "status": "filled",
+     "holder": "WILLIAM GATES"
+    },
+    {
+     "seat": "Committeeperson",
+     "status": "filled",
+     "holder": "CARMEN J MUSITANO"
+    }
+   ]
+  },
+  {
+   "name": "Conshohocken 5",
+   "map_id": "42091-Conshohocken 5",
+   "seats": [
+    {
+     "seat": "Committeeperson",
+     "status": "empty"
+    },
+    {
+     "seat": "Committeeperson",
+     "status": "empty"
+    }
+   ]
+  },
+  {
+   "name": "Conshohocken 6",
+   "map_id": "42091-Conshohocken 6",
+   "seats": [
+    {
+     "seat": "Committeeperson",
+     "status": "unknown"
+    },
+    {
+     "seat": "Committeeperson",
+     "status": "empty"
+    }
+   ]
+  },
+  {
+   "name": "Conshohocken 7",
+   "map_id": "42091-Conshohocken 7",
+   "seats": [
+    {
+     "seat": "Committeeperson",
+     "status": "empty"
+    },
+    {
+     "seat": "Committeeperson",
+     "status": "empty"
+    }
+   ]
+  },
+  {
+   "name": "Douglass 1",
+   "map_id": "42091-Douglass 1",
+   "seats": [
+    {
+     "seat": "Committeeperson",
+     "status": "unknown"
+    },
+    {
+     "seat": "Committeeperson",
+     "status": "empty"
+    }
+   ]
+  },
+  {
+   "name": "Douglass 2",
+   "map_id": "42091-Douglass 2",
+   "seats": [
+    {
+     "seat": "Committeeperson",
+     "status": "empty"
+    },
+    {
+     "seat": "Committeeperson",
+     "status": "empty"
+    }
+   ]
+  },
+  {
+   "name": "Douglass 3",
+   "map_id": "42091-Douglass 3",
+   "seats": [
+    {
+     "seat": "Committeeperson",
+     "status": "unknown"
+    },
+    {
+     "seat": "Committeeperson",
+     "status": "unknown"
+    }
+   ]
+  },
+  {
+   "name": "Douglass 4",
+   "map_id": "42091-Douglass 4",
+   "seats": [
+    {
+     "seat": "Committeeperson",
+     "status": "empty"
+    },
+    {
+     "seat": "Committeeperson",
+     "status": "empty"
+    }
+   ]
+  },
+  {
+   "name": "East Greenville",
+   "map_id": "42091-East Greenville",
+   "seats": [
+    {
+     "seat": "Committeeperson",
+     "status": "filled",
+     "holder": "DIANE CRIDDLE"
+    },
+    {
+     "seat": "Committeeperson",
+     "status": "filled",
+     "holder": "DOUGLAS CRIDDLE"
+    }
+   ]
+  },
+  {
+   "name": "East Norriton 1-1",
+   "map_id": "42091-East Norriton 1-1",
+   "seats": [
+    {
+     "seat": "Committeeperson",
+     "status": "filled",
+     "holder": "SUSAN MCLAUGHLIN"
+    },
+    {
+     "seat": "Committeeperson",
+     "status": "filled",
+     "holder": "HARRY J POULOS"
+    }
+   ]
+  },
+  {
+   "name": "East Norriton 1-2",
+   "map_id": "42091-East Norriton 1-2",
+   "seats": [
+    {
+     "seat": "Committeeperson",
+     "status": "filled",
+     "holder": "ELIZABETH MANCINI"
+    },
+    {
+     "seat": "Committeeperson",
+     "status": "empty"
+    }
+   ]
+  },
+  {
+   "name": "East Norriton 1-3",
+   "map_id": "42091-East Norriton 1-3",
+   "seats": [
+    {
+     "seat": "Committeeperson",
+     "status": "filled",
+     "holder": "LINDA BUCHA"
+    },
+    {
+     "seat": "Committeeperson",
+     "status": "filled",
+     "holder": "MICHAEL R MCTAMNEY"
+    }
+   ]
+  },
+  {
+   "name": "East Norriton 1-4",
+   "map_id": "42091-East Norriton 1-4",
+   "seats": [
+    {
+     "seat": "Committeeperson",
+     "status": "unknown"
+    },
+    {
+     "seat": "Committeeperson",
+     "status": "unknown"
+    }
+   ]
+  },
+  {
+   "name": "East Norriton 2-1",
+   "map_id": "42091-East Norriton 2-1",
+   "seats": [
+    {
+     "seat": "Committeeperson",
+     "status": "filled",
+     "holder": "ROBIN HALLMAN"
+    },
+    {
+     "seat": "Committeeperson",
+     "status": "empty"
+    }
+   ]
+  },
+  {
+   "name": "East Norriton 2-2",
+   "map_id": "42091-East Norriton 2-2",
+   "seats": [
+    {
+     "seat": "Committeeperson",
+     "status": "unknown"
+    },
+    {
+     "seat": "Committeeperson",
+     "status": "empty"
+    }
+   ]
+  },
+  {
+   "name": "East Norriton 2-3",
+   "map_id": "42091-East Norriton 2-3",
+   "seats": [
+    {
+     "seat": "Committeeperson",
+     "status": "empty"
+    },
+    {
+     "seat": "Committeeperson",
+     "status": "empty"
+    }
+   ]
+  },
+  {
+   "name": "East Norriton 2-4",
+   "map_id": "42091-East Norriton 2-4",
+   "seats": [
+    {
+     "seat": "Committeeperson",
+     "status": "filled",
+     "holder": "KIM HENDERSON"
+    },
+    {
+     "seat": "Committeeperson",
+     "status": "filled",
+     "holder": "ANTOINETTE LAGROSSA"
+    }
+   ]
+  },
+  {
+   "name": "Franconia 1",
+   "map_id": "42091-Franconia 1",
+   "seats": [
+    {
+     "seat": "Committeeperson",
+     "status": "filled",
+     "holder": "KEITH FREED"
+    },
+    {
+     "seat": "Committeeperson",
+     "status": "unknown"
+    }
+   ]
+  },
+  {
+   "name": "Franconia 2",
+   "map_id": "42091-Franconia 2",
+   "seats": [
+    {
+     "seat": "Committeeperson",
+     "status": "filled",
+     "holder": "ROGER GERHART"
+    },
+    {
+     "seat": "Committeeperson",
+     "status": "filled",
+     "holder": "H BRUCE HAGAN"
+    }
+   ]
+  },
+  {
+   "name": "Franconia 3",
+   "map_id": "42091-Franconia 3",
+   "seats": [
+    {
+     "seat": "Committeeperson",
+     "status": "filled",
+     "holder": "ROBIN WITTER"
+    },
+    {
+     "seat": "Committeeperson",
+     "status": "unknown"
+    }
+   ]
+  },
+  {
+   "name": "Franconia 4",
+   "map_id": "42091-Franconia 4",
+   "seats": [
+    {
+     "seat": "Committeeperson",
+     "status": "filled",
+     "holder": "RENITA CATHLEEN SHELLY"
+    },
+    {
+     "seat": "Committeeperson",
+     "status": "filled",
+     "holder": "CATHERINE ZHOU MATTHEWS"
+    }
+   ]
+  },
+  {
+   "name": "Franconia 5",
+   "map_id": "42091-Franconia 5",
+   "seats": [
+    {
+     "seat": "Committeeperson",
+     "status": "filled",
+     "holder": "BRUCE ELLIS"
+    },
+    {
+     "seat": "Committeeperson",
+     "status": "unknown"
+    }
+   ]
+  },
+  {
+   "name": "Franconia 6",
+   "map_id": "42091-Franconia 6",
+   "seats": [
+    {
+     "seat": "Committeeperson",
+     "status": "filled",
+     "holder": "RANDALL G MOYER"
+    },
+    {
+     "seat": "Committeeperson",
+     "status": "filled",
+     "holder": "DEBORAH TUCCILLO"
+    }
+   ]
+  },
+  {
+   "name": "Franconia 7",
+   "map_id": "42091-Franconia 7",
+   "seats": [
+    {
+     "seat": "Committeeperson",
+     "status": "filled",
+     "holder": "JAMES L GILMORE"
+    },
+    {
+     "seat": "Committeeperson",
+     "status": "filled",
+     "holder": "LAURA RIVERA"
+    }
+   ]
+  },
+  {
+   "name": "Franconia 8",
+   "map_id": "42091-Franconia 8",
+   "seats": [
+    {
+     "seat": "Committeeperson",
+     "status": "filled",
+     "holder": "RICHARD GONZALEZ"
+    },
+    {
+     "seat": "Committeeperson",
+     "status": "filled",
+     "holder": "CHERYL BONAVITA"
+    }
+   ]
+  },
+  {
+   "name": "Green Lane",
+   "map_id": "42091-Green Lane",
+   "seats": [
+    {
+     "seat": "Committeeperson",
+     "status": "empty"
+    },
+    {
+     "seat": "Committeeperson",
+     "status": "empty"
+    }
+   ]
+  },
+  {
+   "name": "Hatboro North 1",
+   "map_id": "42091-Hatboro North 1",
+   "seats": [
+    {
+     "seat": "Committeeperson",
+     "status": "unknown"
+    },
+    {
+     "seat": "Committeeperson",
+     "status": "unknown"
+    }
+   ]
+  },
+  {
+   "name": "Hatboro North 2",
+   "map_id": "42091-Hatboro North 2",
+   "seats": [
+    {
+     "seat": "Committeeperson",
+     "status": "unknown"
+    },
+    {
+     "seat": "Committeeperson",
+     "status": "empty"
+    }
+   ]
+  },
+  {
+   "name": "Hatboro South 1",
+   "map_id": "42091-Hatboro South 1",
+   "seats": [
+    {
+     "seat": "Committeeperson",
+     "status": "filled",
+     "holder": "BILL TOMPKINS"
+    },
+    {
+     "seat": "Committeeperson",
+     "status": "filled",
+     "holder": "LOUIS POLANECZKY"
+    }
+   ]
+  },
+  {
+   "name": "Hatboro South 2",
+   "map_id": "42091-Hatboro South 2",
+   "seats": [
+    {
+     "seat": "Committeeperson",
+     "status": "filled",
+     "holder": "ALEC SHAFFER"
+    },
+    {
+     "seat": "Committeeperson",
+     "status": "filled",
+     "holder": "JIMMY ZUNIGA"
+    }
+   ]
+  },
+  {
+   "name": "Hatfield 1-1",
+   "map_id": "42091-Hatfield 1-1",
+   "seats": [
+    {
+     "seat": "Committeeperson",
+     "status": "filled",
+     "holder": "BILL BROSKY"
+    },
+    {
+     "seat": "Committeeperson",
+     "status": "unknown"
+    }
+   ]
+  },
+  {
+   "name": "Hatfield 1-2",
+   "map_id": "42091-Hatfield 1-2",
+   "seats": [
+    {
+     "seat": "Committeeperson",
+     "status": "empty"
+    },
+    {
+     "seat": "Committeeperson",
+     "status": "empty"
+    }
+   ]
+  },
+  {
+   "name": "Hatfield 2-1",
+   "map_id": "42091-Hatfield 2-1",
+   "seats": [
+    {
+     "seat": "Committeeperson",
+     "status": "filled",
+     "holder": "ERIN BLANC"
+    },
+    {
+     "seat": "Committeeperson",
+     "status": "empty"
+    }
+   ]
+  },
+  {
+   "name": "Hatfield 2-2",
+   "map_id": "42091-Hatfield 2-2",
+   "seats": [
+    {
+     "seat": "Committeeperson",
+     "status": "empty"
+    },
+    {
+     "seat": "Committeeperson",
+     "status": "empty"
+    }
+   ]
+  },
+  {
+   "name": "Hatfield 3-1",
+   "map_id": "42091-Hatfield 3-1",
+   "seats": [
+    {
+     "seat": "Committeeperson",
+     "status": "filled",
+     "holder": "LORI PLUDA"
+    },
+    {
+     "seat": "Committeeperson",
+     "status": "filled",
+     "holder": "LAURENCE S KOFSKY"
+    }
+   ]
+  },
+  {
+   "name": "Hatfield 3-2",
+   "map_id": "42091-Hatfield 3-2",
+   "seats": [
+    {
+     "seat": "Committeeperson",
+     "status": "unknown"
+    },
+    {
+     "seat": "Committeeperson",
+     "status": "unknown"
+    }
+   ]
+  },
+  {
+   "name": "Hatfield 4-1",
+   "map_id": "42091-Hatfield 4-1",
+   "seats": [
+    {
+     "seat": "Committeeperson",
+     "status": "filled",
+     "holder": "SANDRA J LEVINE"
+    },
+    {
+     "seat": "Committeeperson",
+     "status": "filled",
+     "holder": "BETSY L SALE"
+    }
+   ]
+  },
+  {
+   "name": "Hatfield 4-2",
+   "map_id": "42091-Hatfield 4-2",
+   "seats": [
+    {
+     "seat": "Committeeperson",
+     "status": "filled",
+     "holder": "DAVID KRESGE"
+    },
+    {
+     "seat": "Committeeperson",
+     "status": "unknown"
+    }
+   ]
+  },
+  {
+   "name": "Hatfield 5-1",
+   "map_id": "42091-Hatfield 5-1",
+   "seats": [
+    {
+     "seat": "Committeeperson",
+     "status": "unknown"
+    },
+    {
+     "seat": "Committeeperson",
+     "status": "empty"
+    }
+   ]
+  },
+  {
+   "name": "Hatfield 5-2",
+   "map_id": "42091-Hatfield 5-2",
+   "seats": [
+    {
+     "seat": "Committeeperson",
+     "status": "empty"
+    },
+    {
+     "seat": "Committeeperson",
+     "status": "empty"
+    }
+   ]
+  },
+  {
+   "name": "Hatfield Borough",
+   "map_id": "42091-Hatfield Borough",
+   "seats": [
+    {
+     "seat": "Committeeperson",
+     "status": "filled",
+     "holder": "NED SMITH"
+    },
+    {
+     "seat": "Committeeperson",
+     "status": "filled",
+     "holder": "VINCENT URBANO"
+    }
+   ]
+  },
+  {
+   "name": "Horsham 1-1",
+   "map_id": "42091-Horsham 1-1",
+   "seats": [
+    {
+     "seat": "Committeeperson",
+     "status": "empty"
+    },
+    {
+     "seat": "Committeeperson",
+     "status": "empty"
+    }
+   ]
+  },
+  {
+   "name": "Horsham 1-2",
+   "map_id": "42091-Horsham 1-2",
+   "seats": [
+    {
+     "seat": "Committeeperson",
+     "status": "filled",
+     "holder": "MARC NEWELL"
+    },
+    {
+     "seat": "Committeeperson",
+     "status": "unknown"
+    }
+   ]
+  },
+  {
+   "name": "Horsham 1-3",
+   "map_id": "42091-Horsham 1-3",
+   "seats": [
+    {
+     "seat": "Committeeperson",
+     "status": "empty"
+    },
+    {
+     "seat": "Committeeperson",
+     "status": "empty"
+    }
+   ]
+  },
+  {
+   "name": "Horsham 1-4",
+   "map_id": "42091-Horsham 1-4",
+   "seats": [
+    {
+     "seat": "Committeeperson",
+     "status": "empty"
+    },
+    {
+     "seat": "Committeeperson",
+     "status": "empty"
+    }
+   ]
+  },
+  {
+   "name": "Horsham 1-5",
+   "map_id": "42091-Horsham 1-5",
+   "seats": [
+    {
+     "seat": "Committeeperson",
+     "status": "empty"
+    },
+    {
+     "seat": "Committeeperson",
+     "status": "empty"
+    }
+   ]
+  },
+  {
+   "name": "Horsham 2-1",
+   "map_id": "42091-Horsham 2-1",
+   "seats": [
+    {
+     "seat": "Committeeperson",
+     "status": "filled",
+     "holder": "ERIC GLEMSER"
+    },
+    {
+     "seat": "Committeeperson",
+     "status": "filled",
+     "holder": "ANDY JOHNSON"
+    }
+   ]
+  },
+  {
+   "name": "Horsham 2-2",
+   "map_id": "42091-Horsham 2-2",
+   "seats": [
+    {
+     "seat": "Committeeperson",
+     "status": "empty"
+    },
+    {
+     "seat": "Committeeperson",
+     "status": "empty"
+    }
+   ]
+  },
+  {
+   "name": "Horsham 2-3",
+   "map_id": "42091-Horsham 2-3",
+   "seats": [
+    {
+     "seat": "Committeeperson",
+     "status": "empty"
+    },
+    {
+     "seat": "Committeeperson",
+     "status": "empty"
+    }
+   ]
+  },
+  {
+   "name": "Horsham 2-4",
+   "map_id": "42091-Horsham 2-4",
+   "seats": [
+    {
+     "seat": "Committeeperson",
+     "status": "empty"
+    },
+    {
+     "seat": "Committeeperson",
+     "status": "empty"
+    }
+   ]
+  },
+  {
+   "name": "Horsham 3-1",
+   "map_id": "42091-Horsham 3-1",
+   "seats": [
+    {
+     "seat": "Committeeperson",
+     "status": "empty"
+    },
+    {
+     "seat": "Committeeperson",
+     "status": "empty"
+    }
+   ]
+  },
+  {
+   "name": "Horsham 3-2",
+   "map_id": "42091-Horsham 3-2",
+   "seats": [
+    {
+     "seat": "Committeeperson",
+     "status": "empty"
+    },
+    {
+     "seat": "Committeeperson",
+     "status": "empty"
+    }
+   ]
+  },
+  {
+   "name": "Horsham 3-3",
+   "map_id": "42091-Horsham 3-3",
+   "seats": [
+    {
+     "seat": "Committeeperson",
+     "status": "empty"
+    },
+    {
+     "seat": "Committeeperson",
+     "status": "empty"
+    }
+   ]
+  },
+  {
+   "name": "Horsham 3-4",
+   "map_id": "42091-Horsham 3-4",
+   "seats": [
+    {
+     "seat": "Committeeperson",
+     "status": "empty"
+    },
+    {
+     "seat": "Committeeperson",
+     "status": "empty"
+    }
+   ]
+  },
+  {
+   "name": "Horsham 3-5",
+   "map_id": "42091-Horsham 3-5",
+   "seats": [
+    {
+     "seat": "Committeeperson",
+     "status": "empty"
+    },
+    {
+     "seat": "Committeeperson",
+     "status": "empty"
+    }
+   ]
+  },
+  {
+   "name": "Horsham 4-1",
+   "map_id": "42091-Horsham 4-1",
+   "seats": [
+    {
+     "seat": "Committeeperson",
+     "status": "empty"
+    },
+    {
+     "seat": "Committeeperson",
+     "status": "empty"
+    }
+   ]
+  },
+  {
+   "name": "Horsham 4-2",
+   "map_id": "42091-Horsham 4-2",
+   "seats": [
+    {
+     "seat": "Committeeperson",
+     "status": "empty"
+    },
+    {
+     "seat": "Committeeperson",
+     "status": "empty"
+    }
+   ]
+  },
+  {
+   "name": "Horsham 4-3",
+   "map_id": "42091-Horsham 4-3",
+   "seats": [
+    {
+     "seat": "Committeeperson",
+     "status": "empty"
+    },
+    {
+     "seat": "Committeeperson",
+     "status": "empty"
+    }
+   ]
+  },
+  {
+   "name": "Horsham 4-4",
+   "map_id": "42091-Horsham 4-4",
+   "seats": [
+    {
+     "seat": "Committeeperson",
+     "status": "filled",
+     "holder": "SHARON DIASIO"
+    },
+    {
+     "seat": "Committeeperson",
+     "status": "empty"
+    }
+   ]
+  },
+  {
+   "name": "Jenkintown 1",
+   "map_id": "42091-Jenkintown 1",
+   "seats": [
+    {
+     "seat": "Committeeperson",
+     "status": "empty"
+    },
+    {
+     "seat": "Committeeperson",
+     "status": "empty"
+    }
+   ]
+  },
+  {
+   "name": "Jenkintown 2",
+   "map_id": "42091-Jenkintown 2",
+   "seats": [
+    {
+     "seat": "Committeeperson",
+     "status": "empty"
+    },
+    {
+     "seat": "Committeeperson",
+     "status": "empty"
+    }
+   ]
+  },
+  {
+   "name": "Jenkintown 3",
+   "map_id": "42091-Jenkintown 3",
+   "seats": [
+    {
+     "seat": "Committeeperson",
+     "status": "empty"
+    },
+    {
+     "seat": "Committeeperson",
+     "status": "empty"
+    }
+   ]
+  },
+  {
+   "name": "Jenkintown 4",
+   "map_id": "42091-Jenkintown 4",
+   "seats": [
+    {
+     "seat": "Committeeperson",
+     "status": "empty"
+    },
+    {
+     "seat": "Committeeperson",
+     "status": "empty"
+    }
+   ]
+  },
+  {
+   "name": "Lansdale 1-1",
+   "map_id": "42091-Lansdale 1-1",
+   "seats": [
+    {
+     "seat": "Committeeperson",
+     "status": "empty"
+    },
+    {
+     "seat": "Committeeperson",
+     "status": "empty"
+    }
+   ]
+  },
+  {
+   "name": "Lansdale 1-2",
+   "map_id": "42091-Lansdale 1-2",
+   "seats": [
+    {
+     "seat": "Committeeperson",
+     "status": "empty"
+    },
+    {
+     "seat": "Committeeperson",
+     "status": "empty"
+    }
+   ]
+  },
+  {
+   "name": "Lansdale 1-3",
+   "map_id": "42091-Lansdale 1-3",
+   "seats": [
+    {
+     "seat": "Committeeperson",
+     "status": "empty"
+    },
+    {
+     "seat": "Committeeperson",
+     "status": "empty"
+    }
+   ]
+  },
+  {
+   "name": "Lansdale 2-1",
+   "map_id": "42091-Lansdale 2-1",
+   "seats": [
+    {
+     "seat": "Committeeperson",
+     "status": "empty"
+    },
+    {
+     "seat": "Committeeperson",
+     "status": "empty"
+    }
+   ]
+  },
+  {
+   "name": "Lansdale 2-2",
+   "map_id": "42091-Lansdale 2-2",
+   "seats": [
+    {
+     "seat": "Committeeperson",
+     "status": "filled",
+     "holder": "BRUCE WILSON"
+    },
+    {
+     "seat": "Committeeperson",
+     "status": "empty"
+    }
+   ]
+  },
+  {
+   "name": "Lansdale 2-3",
+   "map_id": "42091-Lansdale 2-3",
+   "seats": [
+    {
+     "seat": "Committeeperson",
+     "status": "filled",
+     "holder": "CECILIA A MCMONAGLE"
+    },
+    {
+     "seat": "Committeeperson",
+     "status": "filled",
+     "holder": "MICHAEL J MCMONAGLE"
+    }
+   ]
+  },
+  {
+   "name": "Lansdale 3-1",
+   "map_id": "42091-Lansdale 3-1",
+   "seats": [
+    {
+     "seat": "Committeeperson",
+     "status": "empty"
+    },
+    {
+     "seat": "Committeeperson",
+     "status": "empty"
+    }
+   ]
+  },
+  {
+   "name": "Lansdale 3-2",
+   "map_id": "42091-Lansdale 3-2",
+   "seats": [
+    {
+     "seat": "Committeeperson",
+     "status": "filled",
+     "holder": "ROBERT MCDONALD"
+    },
+    {
+     "seat": "Committeeperson",
+     "status": "empty"
+    }
+   ]
+  },
+  {
+   "name": "Lansdale 3-3",
+   "map_id": "42091-Lansdale 3-3",
+   "seats": [
+    {
+     "seat": "Committeeperson",
+     "status": "filled",
+     "holder": "JASEN MEITZLER"
+    },
+    {
+     "seat": "Committeeperson",
+     "status": "empty"
+    }
+   ]
+  },
+  {
+   "name": "Limerick 1",
+   "map_id": "42091-Limerick 1",
+   "seats": [
+    {
+     "seat": "Committeeperson",
+     "status": "filled",
+     "holder": "MICHAEL LEBIEDZINSKI"
+    },
+    {
+     "seat": "Committeeperson",
+     "status": "empty"
+    }
+   ]
+  },
+  {
+   "name": "Limerick 2",
+   "map_id": "42091-Limerick 2",
+   "seats": [
+    {
+     "seat": "Committeeperson",
+     "status": "filled",
+     "holder": "KIMBERLY D'ESPOSITO"
+    },
+    {
+     "seat": "Committeeperson",
+     "status": "empty"
+    }
+   ]
+  },
+  {
+   "name": "Limerick 3",
+   "map_id": "42091-Limerick 3",
+   "seats": [
+    {
+     "seat": "Committeeperson",
+     "status": "filled",
+     "holder": "THOMAS DIBELLO"
+    },
+    {
+     "seat": "Committeeperson",
+     "status": "filled",
+     "holder": "WILLIAM H DEGIDEO"
+    }
+   ]
+  },
+  {
+   "name": "Limerick 4",
+   "map_id": "42091-Limerick 4",
+   "seats": [
+    {
+     "seat": "Committeeperson",
+     "status": "filled",
+     "holder": "LORI DOUGHERTY"
+    },
+    {
+     "seat": "Committeeperson",
+     "status": "empty"
+    }
+   ]
+  },
+  {
+   "name": "Limerick 5",
+   "map_id": "42091-Limerick 5",
+   "seats": [
+    {
+     "seat": "Committeeperson",
+     "status": "filled",
+     "holder": "KENNETH W SPERRING JR"
+    },
+    {
+     "seat": "Committeeperson",
+     "status": "filled",
+     "holder": "MICHAEL DIAZ"
+    }
+   ]
+  },
+  {
+   "name": "Limerick 6",
+   "map_id": "42091-Limerick 6",
+   "seats": [
+    {
+     "seat": "Committeeperson",
+     "status": "filled",
+     "holder": "ROXANE A DWYER"
+    },
+    {
+     "seat": "Committeeperson",
+     "status": "filled",
+     "holder": "HAROLD D LANZONI"
+    }
+   ]
+  },
+  {
+   "name": "Lower Frederick 1",
+   "map_id": "42091-Lower Frederick 1",
+   "seats": [
+    {
+     "seat": "Committeeperson",
+     "status": "filled",
+     "holder": "JOSH EMBREE"
+    },
+    {
+     "seat": "Committeeperson",
+     "status": "filled",
+     "holder": "BRYAN J HILL"
+    }
+   ]
+  },
+  {
+   "name": "Lower Frederick 2",
+   "map_id": "42091-Lower Frederick 2",
+   "seats": [
+    {
+     "seat": "Committeeperson",
+     "status": "filled",
+     "holder": "TERRANCE SACKS"
+    },
+    {
+     "seat": "Committeeperson",
+     "status": "empty"
+    }
+   ]
+  },
+  {
+   "name": "Lower Gwynedd 1-1",
+   "map_id": "42091-Lower Gwynedd 1-1",
+   "seats": [
+    {
+     "seat": "Committeeperson",
+     "status": "empty"
+    },
+    {
+     "seat": "Committeeperson",
+     "status": "empty"
+    }
+   ]
+  },
+  {
+   "name": "Lower Gwynedd 1-2",
+   "map_id": "42091-Lower Gwynedd 1-2",
+   "seats": [
+    {
+     "seat": "Committeeperson",
+     "status": "filled",
+     "holder": "CLINT EHLERS"
+    },
+    {
+     "seat": "Committeeperson",
+     "status": "empty"
+    }
+   ]
+  },
+  {
+   "name": "Lower Gwynedd 1-3",
+   "map_id": "42091-Lower Gwynedd 1-3",
+   "seats": [
+    {
+     "seat": "Committeeperson",
+     "status": "filled",
+     "holder": "ROBERT NAGLE"
+    },
+    {
+     "seat": "Committeeperson",
+     "status": "filled",
+     "holder": "ERIC HOLMQUIST"
+    }
+   ]
+  },
+  {
+   "name": "Lower Gwynedd 1-4",
+   "map_id": "42091-Lower Gwynedd 1-4",
+   "seats": [
+    {
+     "seat": "Committeeperson",
+     "status": "filled",
+     "holder": "JOSEPH CAMPBELL"
+    },
+    {
+     "seat": "Committeeperson",
+     "status": "filled",
+     "holder": "LYNN SMITH"
+    }
+   ]
+  },
+  {
+   "name": "Lower Gwynedd 2-1",
+   "map_id": "42091-Lower Gwynedd 2-1",
+   "seats": [
+    {
+     "seat": "Committeeperson",
+     "status": "filled",
+     "holder": "MARY ANNE NOON"
+    },
+    {
+     "seat": "Committeeperson",
+     "status": "unknown"
+    }
+   ]
+  },
+  {
+   "name": "Lower Gwynedd 2-2",
+   "map_id": "42091-Lower Gwynedd 2-2",
+   "seats": [
+    {
+     "seat": "Committeeperson",
+     "status": "empty"
+    },
+    {
+     "seat": "Committeeperson",
+     "status": "empty"
+    }
+   ]
+  },
+  {
+   "name": "Lower Merion 1-1",
+   "map_id": "42091-Lower Merion 1-1",
+   "seats": [
+    {
+     "seat": "Committeeperson",
+     "status": "empty"
+    },
+    {
+     "seat": "Committeeperson",
+     "status": "empty"
+    }
+   ]
+  },
+  {
+   "name": "Lower Merion 1-2",
+   "map_id": "42091-Lower Merion 1-2",
+   "seats": [
+    {
+     "seat": "Committeeperson",
+     "status": "empty"
+    },
+    {
+     "seat": "Committeeperson",
+     "status": "empty"
+    }
+   ]
+  },
+  {
+   "name": "Lower Merion 1-3",
+   "map_id": "42091-Lower Merion 1-3",
+   "seats": [
+    {
+     "seat": "Committeeperson",
+     "status": "filled",
+     "holder": "ALICE DAGIT"
+    },
+    {
+     "seat": "Committeeperson",
+     "status": "empty"
+    }
+   ]
+  },
+  {
+   "name": "Lower Merion 2-1",
+   "map_id": "42091-Lower Merion 2-1",
+   "seats": [
+    {
+     "seat": "Committeeperson",
+     "status": "filled",
+     "holder": "RUDY WIDMANN"
+    },
+    {
+     "seat": "Committeeperson",
+     "status": "empty"
+    }
+   ]
+  },
+  {
+   "name": "Lower Merion 2-2",
+   "map_id": "42091-Lower Merion 2-2",
+   "seats": [
+    {
+     "seat": "Committeeperson",
+     "status": "empty"
+    },
+    {
+     "seat": "Committeeperson",
+     "status": "empty"
+    }
+   ]
+  },
+  {
+   "name": "Lower Merion 2-3",
+   "map_id": "42091-Lower Merion 2-3",
+   "seats": [
+    {
+     "seat": "Committeeperson",
+     "status": "empty"
+    },
+    {
+     "seat": "Committeeperson",
+     "status": "empty"
+    }
+   ]
+  },
+  {
+   "name": "Lower Merion 3-1",
+   "map_id": "42091-Lower Merion 3-1",
+   "seats": [
+    {
+     "seat": "Committeeperson",
+     "status": "empty"
+    },
+    {
+     "seat": "Committeeperson",
+     "status": "empty"
+    }
+   ]
+  },
+  {
+   "name": "Lower Merion 3-2",
+   "map_id": "42091-Lower Merion 3-2",
+   "seats": [
+    {
+     "seat": "Committeeperson",
+     "status": "filled",
+     "holder": "TIMOTHY WICKS"
+    },
+    {
+     "seat": "Committeeperson",
+     "status": "empty"
+    }
+   ]
+  },
+  {
+   "name": "Lower Merion 3-3",
+   "map_id": "42091-Lower Merion 3-3",
+   "seats": [
+    {
+     "seat": "Committeeperson",
+     "status": "filled",
+     "holder": "BRADLEY VASOLI"
+    },
+    {
+     "seat": "Committeeperson",
+     "status": "empty"
+    }
+   ]
+  },
+  {
+   "name": "Lower Merion 4-1",
+   "map_id": "42091-Lower Merion 4-1",
+   "seats": [
+    {
+     "seat": "Committeeperson",
+     "status": "empty"
+    },
+    {
+     "seat": "Committeeperson",
+     "status": "empty"
+    }
+   ]
+  },
+  {
+   "name": "Lower Merion 4-2",
+   "map_id": "42091-Lower Merion 4-2",
+   "seats": [
+    {
+     "seat": "Committeeperson",
+     "status": "empty"
+    },
+    {
+     "seat": "Committeeperson",
+     "status": "empty"
+    }
+   ]
+  },
+  {
+   "name": "Lower Merion 4-3",
+   "map_id": "42091-Lower Merion 4-3",
+   "seats": [
+    {
+     "seat": "Committeeperson",
+     "status": "empty"
+    },
+    {
+     "seat": "Committeeperson",
+     "status": "empty"
+    }
+   ]
+  },
+  {
+   "name": "Lower Merion 5-1",
+   "map_id": "42091-Lower Merion 5-1",
+   "seats": [
+    {
+     "seat": "Committeeperson",
+     "status": "empty"
+    },
+    {
+     "seat": "Committeeperson",
+     "status": "empty"
+    }
+   ]
+  },
+  {
+   "name": "Lower Merion 5-2",
+   "map_id": "42091-Lower Merion 5-2",
+   "seats": [
+    {
+     "seat": "Committeeperson",
+     "status": "empty"
+    },
+    {
+     "seat": "Committeeperson",
+     "status": "empty"
+    }
+   ]
+  },
+  {
+   "name": "Lower Merion 5-3",
+   "map_id": "42091-Lower Merion 5-3",
+   "seats": [
+    {
+     "seat": "Committeeperson",
+     "status": "empty"
+    },
+    {
+     "seat": "Committeeperson",
+     "status": "empty"
+    }
+   ]
+  },
+  {
+   "name": "Lower Merion 6-1",
+   "map_id": "42091-Lower Merion 6-1",
+   "seats": [
+    {
+     "seat": "Committeeperson",
+     "status": "unknown"
+    },
+    {
+     "seat": "Committeeperson",
+     "status": "unknown"
+    }
+   ]
+  },
+  {
+   "name": "Lower Merion 6-2",
+   "map_id": "42091-Lower Merion 6-2",
+   "seats": [
+    {
+     "seat": "Committeeperson",
+     "status": "empty"
+    },
+    {
+     "seat": "Committeeperson",
+     "status": "empty"
+    }
+   ]
+  },
+  {
+   "name": "Lower Merion 6-3",
+   "map_id": "42091-Lower Merion 6-3",
+   "seats": [
+    {
+     "seat": "Committeeperson",
+     "status": "empty"
+    },
+    {
+     "seat": "Committeeperson",
+     "status": "empty"
+    }
+   ]
+  },
+  {
+   "name": "Lower Merion 7-1",
+   "map_id": "42091-Lower Merion 7-1",
+   "seats": [
+    {
+     "seat": "Committeeperson",
+     "status": "empty"
+    },
+    {
+     "seat": "Committeeperson",
+     "status": "empty"
+    }
+   ]
+  },
+  {
+   "name": "Lower Merion 7-2",
+   "map_id": "42091-Lower Merion 7-2",
+   "seats": [
+    {
+     "seat": "Committeeperson",
+     "status": "empty"
+    },
+    {
+     "seat": "Committeeperson",
+     "status": "empty"
+    }
+   ]
+  },
+  {
+   "name": "Lower Merion 7-3",
+   "map_id": "42091-Lower Merion 7-3",
+   "seats": [
+    {
+     "seat": "Committeeperson",
+     "status": "empty"
+    },
+    {
+     "seat": "Committeeperson",
+     "status": "empty"
+    }
+   ]
+  },
+  {
+   "name": "Lower Merion 8-1",
+   "map_id": "42091-Lower Merion 8-1",
+   "seats": [
+    {
+     "seat": "Committeeperson",
+     "status": "empty"
+    },
+    {
+     "seat": "Committeeperson",
+     "status": "empty"
+    }
+   ]
+  },
+  {
+   "name": "Lower Merion 8-2",
+   "map_id": "42091-Lower Merion 8-2",
+   "seats": [
+    {
+     "seat": "Committeeperson",
+     "status": "empty"
+    },
+    {
+     "seat": "Committeeperson",
+     "status": "empty"
+    }
+   ]
+  },
+  {
+   "name": "Lower Merion 8-3",
+   "map_id": "42091-Lower Merion 8-3",
+   "seats": [
+    {
+     "seat": "Committeeperson",
+     "status": "empty"
+    },
+    {
+     "seat": "Committeeperson",
+     "status": "empty"
+    }
+   ]
+  },
+  {
+   "name": "Lower Merion 8-4",
+   "map_id": "42091-Lower Merion 8-4",
+   "seats": [
+    {
+     "seat": "Committeeperson",
+     "status": "empty"
+    },
+    {
+     "seat": "Committeeperson",
+     "status": "empty"
+    }
+   ]
+  },
+  {
+   "name": "Lower Merion 9-1",
+   "map_id": "42091-Lower Merion 9-1",
+   "seats": [
+    {
+     "seat": "Committeeperson",
+     "status": "empty"
+    },
+    {
+     "seat": "Committeeperson",
+     "status": "empty"
+    }
+   ]
+  },
+  {
+   "name": "Lower Merion 9-2",
+   "map_id": "42091-Lower Merion 9-2",
+   "seats": [
+    {
+     "seat": "Committeeperson",
+     "status": "empty"
+    },
+    {
+     "seat": "Committeeperson",
+     "status": "empty"
+    }
+   ]
+  },
+  {
+   "name": "Lower Merion 9-3",
+   "map_id": "42091-Lower Merion 9-3",
+   "seats": [
+    {
+     "seat": "Committeeperson",
+     "status": "empty"
+    },
+    {
+     "seat": "Committeeperson",
+     "status": "empty"
+    }
+   ]
+  },
+  {
+   "name": "Lower Merion 10-1",
+   "map_id": "42091-Lower Merion 10-1",
+   "seats": [
+    {
+     "seat": "Committeeperson",
+     "status": "filled",
+     "holder": "MOIRA BAGLEY SMITH"
+    },
+    {
+     "seat": "Committeeperson",
+     "status": "filled",
+     "holder": "STEPHEN S LEE"
+    }
+   ]
+  },
+  {
+   "name": "Lower Merion 10-2",
+   "map_id": "42091-Lower Merion 10-2",
+   "seats": [
+    {
+     "seat": "Committeeperson",
+     "status": "filled",
+     "holder": "SCOTT ZELOV"
+    },
+    {
+     "seat": "Committeeperson",
+     "status": "filled",
+     "holder": "LAURA CAMP BAILEY"
+    }
+   ]
+  },
+  {
+   "name": "Lower Merion 10-3",
+   "map_id": "42091-Lower Merion 10-3",
+   "seats": [
+    {
+     "seat": "Committeeperson",
+     "status": "filled",
+     "holder": "TIFFANY O'NEILL"
+    },
+    {
+     "seat": "Committeeperson",
+     "status": "filled",
+     "holder": "CHARLES RICHARD CORL"
+    }
+   ]
+  },
+  {
+   "name": "Lower Merion 11-1",
+   "map_id": "42091-Lower Merion 11-1",
+   "seats": [
+    {
+     "seat": "Committeeperson",
+     "status": "empty"
+    },
+    {
+     "seat": "Committeeperson",
+     "status": "empty"
+    }
+   ]
+  },
+  {
+   "name": "Lower Merion 11-2",
+   "map_id": "42091-Lower Merion 11-2",
+   "seats": [
+    {
+     "seat": "Committeeperson",
+     "status": "empty"
+    },
+    {
+     "seat": "Committeeperson",
+     "status": "empty"
+    }
+   ]
+  },
+  {
+   "name": "Lower Merion 11-3",
+   "map_id": "42091-Lower Merion 11-3",
+   "seats": [
+    {
+     "seat": "Committeeperson",
+     "status": "filled",
+     "holder": "RUTH H CAINE"
+    },
+    {
+     "seat": "Committeeperson",
+     "status": "empty"
+    }
+   ]
+  },
+  {
+   "name": "Lower Merion 12-1",
+   "map_id": "42091-Lower Merion 12-1",
+   "seats": [
+    {
+     "seat": "Committeeperson",
+     "status": "empty"
+    },
+    {
+     "seat": "Committeeperson",
+     "status": "empty"
+    }
+   ]
+  },
+  {
+   "name": "Lower Merion 12-2",
+   "map_id": "42091-Lower Merion 12-2",
+   "seats": [
+    {
+     "seat": "Committeeperson",
+     "status": "empty"
+    },
+    {
+     "seat": "Committeeperson",
+     "status": "empty"
+    }
+   ]
+  },
+  {
+   "name": "Lower Merion 12-3",
+   "map_id": "42091-Lower Merion 12-3",
+   "seats": [
+    {
+     "seat": "Committeeperson",
+     "status": "empty"
+    },
+    {
+     "seat": "Committeeperson",
+     "status": "empty"
+    }
+   ]
+  },
+  {
+   "name": "Lower Merion 13-1",
+   "map_id": "42091-Lower Merion 13-1",
+   "seats": [
+    {
+     "seat": "Committeeperson",
+     "status": "empty"
+    },
+    {
+     "seat": "Committeeperson",
+     "status": "empty"
+    }
+   ]
+  },
+  {
+   "name": "Lower Merion 13-2",
+   "map_id": "42091-Lower Merion 13-2",
+   "seats": [
+    {
+     "seat": "Committeeperson",
+     "status": "empty"
+    },
+    {
+     "seat": "Committeeperson",
+     "status": "empty"
+    }
+   ]
+  },
+  {
+   "name": "Lower Merion 13-3",
+   "map_id": "42091-Lower Merion 13-3",
+   "seats": [
+    {
+     "seat": "Committeeperson",
+     "status": "empty"
+    },
+    {
+     "seat": "Committeeperson",
+     "status": "empty"
+    }
+   ]
+  },
+  {
+   "name": "Lower Merion 14-1",
+   "map_id": "42091-Lower Merion 14-1",
+   "seats": [
+    {
+     "seat": "Committeeperson",
+     "status": "filled",
+     "holder": "CHRISTIAN M PETRUCCI"
+    },
+    {
+     "seat": "Committeeperson",
+     "status": "empty"
+    }
+   ]
+  },
+  {
+   "name": "Lower Merion 14-2",
+   "map_id": "42091-Lower Merion 14-2",
+   "seats": [
+    {
+     "seat": "Committeeperson",
+     "status": "filled",
+     "holder": "ERICH PRINCE"
+    },
+    {
+     "seat": "Committeeperson",
+     "status": "empty"
+    }
+   ]
+  },
+  {
+   "name": "Lower Merion 14-3",
+   "map_id": "42091-Lower Merion 14-3",
+   "seats": [
+    {
+     "seat": "Committeeperson",
+     "status": "empty"
+    },
+    {
+     "seat": "Committeeperson",
+     "status": "empty"
+    }
+   ]
+  },
+  {
+   "name": "Lower Moreland 1",
+   "map_id": "42091-Lower Moreland 1",
+   "seats": [
+    {
+     "seat": "Committeeperson",
+     "status": "filled",
+     "holder": "JENNIFER M CANNON"
+    },
+    {
+     "seat": "Committeeperson",
+     "status": "filled",
+     "holder": "LAURA MICUCCI GRIFFIES"
+    }
+   ]
+  },
+  {
+   "name": "Lower Moreland 2",
+   "map_id": "42091-Lower Moreland 2",
+   "seats": [
+    {
+     "seat": "Committeeperson",
+     "status": "filled",
+     "holder": "JOSEPH FRANKINA"
+    },
+    {
+     "seat": "Committeeperson",
+     "status": "filled",
+     "holder": "MARIA FRANKINA"
+    }
+   ]
+  },
+  {
+   "name": "Lower Moreland 3",
+   "map_id": "42091-Lower Moreland 3",
+   "seats": [
+    {
+     "seat": "Committeeperson",
+     "status": "unknown"
+    },
+    {
+     "seat": "Committeeperson",
+     "status": "unknown"
+    }
+   ]
+  },
+  {
+   "name": "Lower Moreland 4-1",
+   "map_id": "42091-Lower Moreland 4-1",
+   "seats": [
+    {
+     "seat": "Committeeperson",
+     "status": "unknown"
+    },
+    {
+     "seat": "Committeeperson",
+     "status": "empty"
+    }
+   ]
+  },
+  {
+   "name": "Lower Moreland 4-2",
+   "map_id": "42091-Lower Moreland 4-2",
+   "seats": [
+    {
+     "seat": "Committeeperson",
+     "status": "unknown"
+    },
+    {
+     "seat": "Committeeperson",
+     "status": "unknown"
+    }
+   ]
+  },
+  {
+   "name": "Lower Moreland 5",
+   "map_id": "42091-Lower Moreland 5",
+   "seats": [
+    {
+     "seat": "Committeeperson",
+     "status": "filled",
+     "holder": "PAM LEVY"
+    },
+    {
+     "seat": "Committeeperson",
+     "status": "filled",
+     "holder": "RAHUL SINGH"
+    }
+   ]
+  },
+  {
+   "name": "Lower Moreland 6",
+   "map_id": "42091-Lower Moreland 6",
+   "seats": [
+    {
+     "seat": "Committeeperson",
+     "status": "filled",
+     "holder": "VLAD ETHAN VAISMAN"
+    },
+    {
+     "seat": "Committeeperson",
+     "status": "filled",
+     "holder": "ZHANNA PRYSLER"
+    }
+   ]
+  },
+  {
+   "name": "Lower Pottsgrove 1",
+   "map_id": "42091-Lower Pottsgrove 1",
+   "seats": [
+    {
+     "seat": "Committeeperson",
+     "status": "filled",
+     "holder": "KATHRYN HOFFMAN"
+    },
+    {
+     "seat": "Committeeperson",
+     "status": "filled",
+     "holder": "TARA N VASCO"
+    }
+   ]
+  },
+  {
+   "name": "Lower Pottsgrove 2",
+   "map_id": "42091-Lower Pottsgrove 2",
+   "seats": [
+    {
+     "seat": "Committeeperson",
+     "status": "empty"
+    },
+    {
+     "seat": "Committeeperson",
+     "status": "empty"
+    }
+   ]
+  },
+  {
+   "name": "Lower Pottsgrove 3",
+   "map_id": "42091-Lower Pottsgrove 3",
+   "seats": [
+    {
+     "seat": "Committeeperson",
+     "status": "empty"
+    },
+    {
+     "seat": "Committeeperson",
+     "status": "empty"
+    }
+   ]
+  },
+  {
+   "name": "Lower Pottsgrove 4",
+   "map_id": "42091-Lower Pottsgrove 4",
+   "seats": [
+    {
+     "seat": "Committeeperson",
+     "status": "filled",
+     "holder": "JOSEPH VECCHIO"
+    },
+    {
+     "seat": "Committeeperson",
+     "status": "filled",
+     "holder": "RENEE MARIE"
+    }
+   ]
+  },
+  {
+   "name": "Lower Providence 1-1",
+   "map_id": "42091-Lower Providence 1-1",
+   "seats": [
+    {
+     "seat": "Committeeperson",
+     "status": "filled",
+     "holder": "MICHAEL MCTAMNEY"
+    },
+    {
+     "seat": "Committeeperson",
+     "status": "empty"
+    }
+   ]
+  },
+  {
+   "name": "Lower Providence 1-2",
+   "map_id": "42091-Lower Providence 1-2",
+   "seats": [
+    {
+     "seat": "Committeeperson",
+     "status": "empty"
+    },
+    {
+     "seat": "Committeeperson",
+     "status": "empty"
+    }
+   ]
+  },
+  {
+   "name": "Lower Providence 2-1",
+   "map_id": "42091-Lower Providence 2-1",
+   "seats": [
+    {
+     "seat": "Committeeperson",
+     "status": "filled",
+     "holder": "MICHELE FERRANTE"
+    },
+    {
+     "seat": "Committeeperson",
+     "status": "filled",
+     "holder": "CHRISTOPHER DEGELE"
+    }
+   ]
+  },
+  {
+   "name": "Lower Providence 2-2",
+   "map_id": "42091-Lower Providence 2-2",
+   "seats": [
+    {
+     "seat": "Committeeperson",
+     "status": "empty"
+    },
+    {
+     "seat": "Committeeperson",
+     "status": "empty"
+    }
+   ]
+  },
+  {
+   "name": "Lower Providence 2-3",
+   "map_id": "42091-Lower Providence 2-3",
+   "seats": [
+    {
+     "seat": "Committeeperson",
+     "status": "filled",
+     "holder": "BRIAN LEGGIN"
+    },
+    {
+     "seat": "Committeeperson",
+     "status": "filled",
+     "holder": "VICTOR BARBOSA"
+    }
+   ]
+  },
+  {
+   "name": "Lower Providence 2-4",
+   "map_id": "42091-Lower Providence 2-4",
+   "seats": [
+    {
+     "seat": "Committeeperson",
+     "status": "empty"
+    },
+    {
+     "seat": "Committeeperson",
+     "status": "empty"
+    }
+   ]
+  },
+  {
+   "name": "Lower Providence 3-1",
+   "map_id": "42091-Lower Providence 3-1",
+   "seats": [
+    {
+     "seat": "Committeeperson",
+     "status": "empty"
+    },
+    {
+     "seat": "Committeeperson",
+     "status": "empty"
+    }
+   ]
+  },
+  {
+   "name": "Lower Providence 3-2",
+   "map_id": "42091-Lower Providence 3-2",
+   "seats": [
+    {
+     "seat": "Committeeperson",
+     "status": "filled",
+     "holder": "COLLEEN ECKMAN"
+    },
+    {
+     "seat": "Committeeperson",
+     "status": "filled",
+     "holder": "JAMES T VANHORN"
+    }
+   ]
+  },
+  {
+   "name": "Lower Providence 3-3",
+   "map_id": "42091-Lower Providence 3-3",
+   "seats": [
+    {
+     "seat": "Committeeperson",
+     "status": "filled",
+     "holder": "BETH ANN BITTNER MAZZA"
+    },
+    {
+     "seat": "Committeeperson",
+     "status": "filled",
+     "holder": "MARGARET BOYD"
+    }
+   ]
+  },
+  {
+   "name": "Lower Providence 3-4",
+   "map_id": "42091-Lower Providence 3-4",
+   "seats": [
+    {
+     "seat": "Committeeperson",
+     "status": "filled",
+     "holder": "BRENDA G HACKETT"
+    },
+    {
+     "seat": "Committeeperson",
+     "status": "filled",
+     "holder": "CAROL NICHOLS TURNER"
+    }
+   ]
+  },
+  {
+   "name": "Lower Salford 1",
+   "map_id": "42091-Lower Salford 1",
+   "seats": [
+    {
+     "seat": "Committeeperson",
+     "status": "unknown"
+    },
+    {
+     "seat": "Committeeperson",
+     "status": "unknown"
+    }
+   ]
+  },
+  {
+   "name": "Lower Salford 2",
+   "map_id": "42091-Lower Salford 2",
+   "seats": [
+    {
+     "seat": "Committeeperson",
+     "status": "filled",
+     "holder": "JENNIFER IVANOSKI"
+    },
+    {
+     "seat": "Committeeperson",
+     "status": "filled",
+     "holder": "MARC A THOMPSON"
+    }
+   ]
+  },
+  {
+   "name": "Lower Salford 3",
+   "map_id": "42091-Lower Salford 3",
+   "seats": [
+    {
+     "seat": "Committeeperson",
+     "status": "filled",
+     "holder": "MICHELLE A ENGARTO"
+    },
+    {
+     "seat": "Committeeperson",
+     "status": "empty"
+    }
+   ]
+  },
+  {
+   "name": "Lower Salford 4",
+   "map_id": "42091-Lower Salford 4",
+   "seats": [
+    {
+     "seat": "Committeeperson",
+     "status": "unknown"
+    },
+    {
+     "seat": "Committeeperson",
+     "status": "empty"
+    }
+   ]
+  },
+  {
+   "name": "Lower Salford 5",
+   "map_id": "42091-Lower Salford 5",
+   "seats": [
+    {
+     "seat": "Committeeperson",
+     "status": "filled",
+     "holder": "BARRY O BOHMUELLER"
+    },
+    {
+     "seat": "Committeeperson",
+     "status": "filled",
+     "holder": "RICHELLE M MONTI"
+    }
+   ]
+  },
+  {
+   "name": "Lower Salford 6",
+   "map_id": "42091-Lower Salford 6",
+   "seats": [
+    {
+     "seat": "Committeeperson",
+     "status": "filled",
+     "holder": "DAVID SCHEUREN"
+    },
+    {
+     "seat": "Committeeperson",
+     "status": "filled",
+     "holder": "JANET FLISAK"
+    }
+   ]
+  },
+  {
+   "name": "Marlborough",
+   "map_id": "42091-Marlborough",
+   "seats": [
+    {
+     "seat": "Committeeperson",
+     "status": "unknown"
+    },
+    {
+     "seat": "Committeeperson",
+     "status": "unknown"
+    }
+   ]
+  },
+  {
+   "name": "Montgomery 1",
+   "map_id": "42091-Montgomery 1",
+   "seats": [
+    {
+     "seat": "Committeeperson",
+     "status": "filled",
+     "holder": "PAUL BRADSHAW"
+    },
+    {
+     "seat": "Committeeperson",
+     "status": "filled",
+     "holder": "KAIL MCHUGH"
+    }
+   ]
+  },
+  {
+   "name": "Montgomery 2",
+   "map_id": "42091-Montgomery 2",
+   "seats": [
+    {
+     "seat": "Committeeperson",
+     "status": "filled",
+     "holder": "JOHN HOLSINGER"
+    },
+    {
+     "seat": "Committeeperson",
+     "status": "filled",
+     "holder": "JEFF ESHLEMAN"
+    }
+   ]
+  },
+  {
+   "name": "Montgomery 3",
+   "map_id": "42091-Montgomery 3",
+   "seats": [
+    {
+     "seat": "Committeeperson",
+     "status": "filled",
+     "holder": "JEANNE WHITE"
+    },
+    {
+     "seat": "Committeeperson",
+     "status": "filled",
+     "holder": "JATIN PATEL"
+    }
+   ]
+  },
+  {
+   "name": "Montgomery 4",
+   "map_id": "42091-Montgomery 4",
+   "seats": [
+    {
+     "seat": "Committeeperson",
+     "status": "filled",
+     "holder": "JOHN SANTIAGO"
+    },
+    {
+     "seat": "Committeeperson",
+     "status": "empty"
+    }
+   ]
+  },
+  {
+   "name": "Montgomery 5",
+   "map_id": "42091-Montgomery 5",
+   "seats": [
+    {
+     "seat": "Committeeperson",
+     "status": "filled",
+     "holder": "PETE DEANGELIS"
+    },
+    {
+     "seat": "Committeeperson",
+     "status": "filled",
+     "holder": "JOHN SCHOELL"
+    }
+   ]
+  },
+  {
+   "name": "Montgomery 6",
+   "map_id": "42091-Montgomery 6",
+   "seats": [
+    {
+     "seat": "Committeeperson",
+     "status": "filled",
+     "holder": "ED FARRELL"
+    },
+    {
+     "seat": "Committeeperson",
+     "status": "filled",
+     "holder": "ROBIN ROBINETT"
+    }
+   ]
+  },
+  {
+   "name": "Montgomery 7",
+   "map_id": "42091-Montgomery 7",
+   "seats": [
+    {
+     "seat": "Committeeperson",
+     "status": "filled",
+     "holder": "JOHN DALE"
+    },
+    {
+     "seat": "Committeeperson",
+     "status": "filled",
+     "holder": "MIKE WOZNYJ"
+    }
+   ]
+  },
+  {
+   "name": "Montgomery 8",
+   "map_id": "42091-Montgomery 8",
+   "seats": [
+    {
+     "seat": "Committeeperson",
+     "status": "filled",
+     "holder": "KATHEE SMITH"
+    },
+    {
+     "seat": "Committeeperson",
+     "status": "empty"
+    }
+   ]
+  },
+  {
+   "name": "Narberth 1",
+   "map_id": "42091-Narberth 1",
+   "seats": [
+    {
+     "seat": "Committeeperson",
+     "status": "empty"
+    },
+    {
+     "seat": "Committeeperson",
+     "status": "empty"
+    }
+   ]
+  },
+  {
+   "name": "Narberth 2",
+   "map_id": "42091-Narberth 2",
+   "seats": [
+    {
+     "seat": "Committeeperson",
+     "status": "empty"
+    },
+    {
+     "seat": "Committeeperson",
+     "status": "empty"
+    }
+   ]
+  },
+  {
+   "name": "Narberth 3",
+   "map_id": "42091-Narberth 3",
+   "seats": [
+    {
+     "seat": "Committeeperson",
+     "status": "empty"
+    },
+    {
+     "seat": "Committeeperson",
+     "status": "empty"
+    }
+   ]
+  },
+  {
+   "name": "New Hanover 1",
+   "map_id": "42091-New Hanover 1",
+   "seats": [
+    {
+     "seat": "Committeeperson",
+     "status": "filled",
+     "holder": "ED FURMAN"
+    },
+    {
+     "seat": "Committeeperson",
+     "status": "filled",
+     "holder": "JAMES R BUTLER SR"
+    }
+   ]
+  },
+  {
+   "name": "New Hanover 2",
+   "map_id": "42091-New Hanover 2",
+   "seats": [
+    {
+     "seat": "Committeeperson",
+     "status": "filled",
+     "holder": "KURT D ZEBROWSKI"
+    },
+    {
+     "seat": "Committeeperson",
+     "status": "filled",
+     "holder": "NICOLE J OREHOTSKY"
+    }
+   ]
+  },
+  {
+   "name": "New Hanover 3",
+   "map_id": "42091-New Hanover 3",
+   "seats": [
+    {
+     "seat": "Committeeperson",
+     "status": "filled",
+     "holder": "JIM BOZZINI"
+    },
+    {
+     "seat": "Committeeperson",
+     "status": "unknown"
+    }
+   ]
+  },
+  {
+   "name": "Norristown 1-1",
+   "map_id": "42091-Norristown 1-1",
+   "seats": [
+    {
+     "seat": "Committeeperson",
+     "status": "empty"
+    },
+    {
+     "seat": "Committeeperson",
+     "status": "empty"
+    }
+   ]
+  },
+  {
+   "name": "Norristown 1-2",
+   "map_id": "42091-Norristown 1-2",
+   "seats": [
+    {
+     "seat": "Committeeperson",
+     "status": "empty"
+    },
+    {
+     "seat": "Committeeperson",
+     "status": "empty"
+    }
+   ]
+  },
+  {
+   "name": "Norristown 1-3",
+   "map_id": "42091-Norristown 1-3",
+   "seats": [
+    {
+     "seat": "Committeeperson",
+     "status": "empty"
+    },
+    {
+     "seat": "Committeeperson",
+     "status": "empty"
+    }
+   ]
+  },
+  {
+   "name": "Norristown 2-1",
+   "map_id": "42091-Norristown 2-1",
+   "seats": [
+    {
+     "seat": "Committeeperson",
+     "status": "empty"
+    },
+    {
+     "seat": "Committeeperson",
+     "status": "empty"
+    }
+   ]
+  },
+  {
+   "name": "Norristown 2-2",
+   "map_id": "42091-Norristown 2-2",
+   "seats": [
+    {
+     "seat": "Committeeperson",
+     "status": "empty"
+    },
+    {
+     "seat": "Committeeperson",
+     "status": "empty"
+    }
+   ]
+  },
+  {
+   "name": "Norristown 2-3",
+   "map_id": "42091-Norristown 2-3",
+   "seats": [
+    {
+     "seat": "Committeeperson",
+     "status": "empty"
+    },
+    {
+     "seat": "Committeeperson",
+     "status": "empty"
+    }
+   ]
+  },
+  {
+   "name": "Norristown 3-1",
+   "map_id": "42091-Norristown 3-1",
+   "seats": [
+    {
+     "seat": "Committeeperson",
+     "status": "empty"
+    },
+    {
+     "seat": "Committeeperson",
+     "status": "empty"
+    }
+   ]
+  },
+  {
+   "name": "Norristown 3-2",
+   "map_id": "42091-Norristown 3-2",
+   "seats": [
+    {
+     "seat": "Committeeperson",
+     "status": "empty"
+    },
+    {
+     "seat": "Committeeperson",
+     "status": "empty"
+    }
+   ]
+  },
+  {
+   "name": "Norristown 3-3",
+   "map_id": "42091-Norristown 3-3",
+   "seats": [
+    {
+     "seat": "Committeeperson",
+     "status": "empty"
+    },
+    {
+     "seat": "Committeeperson",
+     "status": "empty"
+    }
+   ]
+  },
+  {
+   "name": "Norristown 4-1",
+   "map_id": "42091-Norristown 4-1",
+   "seats": [
+    {
+     "seat": "Committeeperson",
+     "status": "empty"
+    },
+    {
+     "seat": "Committeeperson",
+     "status": "empty"
+    }
+   ]
+  },
+  {
+   "name": "Norristown 4-2",
+   "map_id": "42091-Norristown 4-2",
+   "seats": [
+    {
+     "seat": "Committeeperson",
+     "status": "empty"
+    },
+    {
+     "seat": "Committeeperson",
+     "status": "empty"
+    }
+   ]
+  },
+  {
+   "name": "Norristown 4-3",
+   "map_id": "42091-Norristown 4-3",
+   "seats": [
+    {
+     "seat": "Committeeperson",
+     "status": "empty"
+    },
+    {
+     "seat": "Committeeperson",
+     "status": "empty"
+    }
+   ]
+  },
+  {
+   "name": "North Wales 1",
+   "map_id": "42091-North Wales 1",
+   "seats": [
+    {
+     "seat": "Committeeperson",
+     "status": "unknown"
+    },
+    {
+     "seat": "Committeeperson",
+     "status": "empty"
+    }
+   ]
+  },
+  {
+   "name": "North Wales 2",
+   "map_id": "42091-North Wales 2",
+   "seats": [
+    {
+     "seat": "Committeeperson",
+     "status": "empty"
+    },
+    {
+     "seat": "Committeeperson",
+     "status": "empty"
+    }
+   ]
+  },
+  {
+   "name": "North Wales 3",
+   "map_id": "42091-North Wales 3",
+   "seats": [
+    {
+     "seat": "Committeeperson",
+     "status": "empty"
+    },
+    {
+     "seat": "Committeeperson",
+     "status": "empty"
+    }
+   ]
+  },
+  {
+   "name": "Pennsburg",
+   "map_id": "42091-Pennsburg",
+   "seats": [
+    {
+     "seat": "Committeeperson",
+     "status": "filled",
+     "holder": "CHRIS DONATELLI"
+    },
+    {
+     "seat": "Committeeperson",
+     "status": "unknown"
+    }
+   ]
+  },
+  {
+   "name": "Perkiomen 1",
+   "map_id": "42091-Perkiomen 1",
+   "seats": [
+    {
+     "seat": "Committeeperson",
+     "status": "unknown"
+    },
+    {
+     "seat": "Committeeperson",
+     "status": "unknown"
+    }
+   ]
+  },
+  {
+   "name": "Perkiomen 2",
+   "map_id": "42091-Perkiomen 2",
+   "seats": [
+    {
+     "seat": "Committeeperson",
+     "status": "filled",
+     "holder": "CHERYL FITZPATRICK"
+    },
+    {
+     "seat": "Committeeperson",
+     "status": "unknown"
+    }
+   ]
+  },
+  {
+   "name": "Plymouth 1-1",
+   "map_id": "42091-Plymouth 1-1",
+   "seats": [
+    {
+     "seat": "Committeeperson",
+     "status": "filled",
+     "holder": "JIM SARING"
+    },
+    {
+     "seat": "Committeeperson",
+     "status": "filled",
+     "holder": "MARIE J MCCREA"
+    }
+   ]
+  },
+  {
+   "name": "Plymouth 1-2",
+   "map_id": "42091-Plymouth 1-2",
+   "seats": [
+    {
+     "seat": "Committeeperson",
+     "status": "filled",
+     "holder": "KELLY ISETT"
+    },
+    {
+     "seat": "Committeeperson",
+     "status": "filled",
+     "holder": "TIM POLCZYNSKI"
+    }
+   ]
+  },
+  {
+   "name": "Plymouth 2-1",
+   "map_id": "42091-Plymouth 2-1",
+   "seats": [
+    {
+     "seat": "Committeeperson",
+     "status": "filled",
+     "holder": "NICHOLAS SALAMONE"
+    },
+    {
+     "seat": "Committeeperson",
+     "status": "filled",
+     "holder": "SALVATORE GIANNONE"
+    }
+   ]
+  },
+  {
+   "name": "Plymouth 2-2",
+   "map_id": "42091-Plymouth 2-2",
+   "seats": [
+    {
+     "seat": "Committeeperson",
+     "status": "empty"
+    },
+    {
+     "seat": "Committeeperson",
+     "status": "empty"
+    }
+   ]
+  },
+  {
+   "name": "Plymouth 2-3",
+   "map_id": "42091-Plymouth 2-3",
+   "seats": [
+    {
+     "seat": "Committeeperson",
+     "status": "filled",
+     "holder": "JAYME FEIERTAG"
+    },
+    {
+     "seat": "Committeeperson",
+     "status": "empty"
+    }
+   ]
+  },
+  {
+   "name": "Plymouth 3-1",
+   "map_id": "42091-Plymouth 3-1",
+   "seats": [
+    {
+     "seat": "Committeeperson",
+     "status": "filled",
+     "holder": "GINA MARIE NEVE"
+    },
+    {
+     "seat": "Committeeperson",
+     "status": "unknown"
+    }
+   ]
+  },
+  {
+   "name": "Plymouth 3-2",
+   "map_id": "42091-Plymouth 3-2",
+   "seats": [
+    {
+     "seat": "Committeeperson",
+     "status": "filled",
+     "holder": "DAVID FALCIONE"
+    },
+    {
+     "seat": "Committeeperson",
+     "status": "filled",
+     "holder": "LAURA BRACALE-KUNECK"
+    }
+   ]
+  },
+  {
+   "name": "Plymouth 3-3",
+   "map_id": "42091-Plymouth 3-3",
+   "seats": [
+    {
+     "seat": "Committeeperson",
+     "status": "filled",
+     "holder": "DEBBIE RAE GOLDSTEIN"
+    },
+    {
+     "seat": "Committeeperson",
+     "status": "filled",
+     "holder": "KENNETH S MOSKOWITZ"
+    }
+   ]
+  },
+  {
+   "name": "Plymouth 4-1",
+   "map_id": "42091-Plymouth 4-1",
+   "seats": [
+    {
+     "seat": "Committeeperson",
+     "status": "filled",
+     "holder": "MARTHA RIZZIO"
+    },
+    {
+     "seat": "Committeeperson",
+     "status": "filled",
+     "holder": "RICHARD GLEBA"
+    }
+   ]
+  },
+  {
+   "name": "Plymouth 4-2",
+   "map_id": "42091-Plymouth 4-2",
+   "seats": [
+    {
+     "seat": "Committeeperson",
+     "status": "filled",
+     "holder": "MICHAEL MCGUIRE"
+    },
+    {
+     "seat": "Committeeperson",
+     "status": "filled",
+     "holder": "ALICE JOHNSON"
+    }
+   ]
+  },
+  {
+   "name": "Pottstown 1-1",
+   "map_id": "42091-Pottstown 1-1",
+   "seats": [
+    {
+     "seat": "Committeeperson",
+     "status": "empty"
+    },
+    {
+     "seat": "Committeeperson",
+     "status": "empty"
+    }
+   ]
+  },
+  {
+   "name": "Pottstown 1-2",
+   "map_id": "42091-Pottstown 1-2",
+   "seats": [
+    {
+     "seat": "Committeeperson",
+     "status": "filled",
+     "holder": "DONNA SHANLEY"
+    },
+    {
+     "seat": "Committeeperson",
+     "status": "filled",
+     "holder": "RANDALL SHANLEY"
+    }
+   ]
+  },
+  {
+   "name": "Pottstown 2-1",
+   "map_id": "42091-Pottstown 2-1",
+   "seats": [
+    {
+     "seat": "Committeeperson",
+     "status": "filled",
+     "holder": "LORI KNITTLE"
+    },
+    {
+     "seat": "Committeeperson",
+     "status": "filled",
+     "holder": "YOUSTINA HARING"
+    }
+   ]
+  },
+  {
+   "name": "Pottstown 2-2",
+   "map_id": "42091-Pottstown 2-2",
+   "seats": [
+    {
+     "seat": "Committeeperson",
+     "status": "empty"
+    },
+    {
+     "seat": "Committeeperson",
+     "status": "empty"
+    }
+   ]
+  },
+  {
+   "name": "Pottstown 3",
+   "map_id": "42091-Pottstown 3",
+   "seats": [
+    {
+     "seat": "Committeeperson",
+     "status": "empty"
+    },
+    {
+     "seat": "Committeeperson",
+     "status": "empty"
+    }
+   ]
+  },
+  {
+   "name": "Pottstown 4",
+   "map_id": "42091-Pottstown 4",
+   "seats": [
+    {
+     "seat": "Committeeperson",
+     "status": "filled",
+     "holder": "GAIL A YODER"
+    },
+    {
+     "seat": "Committeeperson",
+     "status": "filled",
+     "holder": "THOMAS KABATT"
+    }
+   ]
+  },
+  {
+   "name": "Pottstown 5",
+   "map_id": "42091-Pottstown 5",
+   "seats": [
+    {
+     "seat": "Committeeperson",
+     "status": "filled",
+     "holder": "JOHN PRUTZMAN"
+    },
+    {
+     "seat": "Committeeperson",
+     "status": "filled",
+     "holder": "LISA BENASH"
+    }
+   ]
+  },
+  {
+   "name": "Pottstown 6",
+   "map_id": "42091-Pottstown 6",
+   "seats": [
+    {
+     "seat": "Committeeperson",
+     "status": "empty"
+    },
+    {
+     "seat": "Committeeperson",
+     "status": "empty"
+    }
+   ]
+  },
+  {
+   "name": "Pottstown 7-1",
+   "map_id": "42091-Pottstown 7-1",
+   "seats": [
+    {
+     "seat": "Committeeperson",
+     "status": "empty"
+    },
+    {
+     "seat": "Committeeperson",
+     "status": "empty"
+    }
+   ]
+  },
+  {
+   "name": "Pottstown 7-2",
+   "map_id": "42091-Pottstown 7-2",
+   "seats": [
+    {
+     "seat": "Committeeperson",
+     "status": "filled",
+     "holder": "ARAM L ECKER"
+    },
+    {
+     "seat": "Committeeperson",
+     "status": "unknown"
+    }
+   ]
+  },
+  {
+   "name": "Red Hill",
+   "map_id": "42091-Red Hill",
+   "seats": [
+    {
+     "seat": "Committeeperson",
+     "status": "filled",
+     "holder": "SALLY WIRTH"
+    },
+    {
+     "seat": "Committeeperson",
+     "status": "empty"
+    }
+   ]
+  },
+  {
+   "name": "Rockledge",
+   "map_id": "42091-Rockledge",
+   "seats": [
+    {
+     "seat": "Committeeperson",
+     "status": "filled",
+     "holder": "CORY L TONER"
+    },
+    {
+     "seat": "Committeeperson",
+     "status": "filled",
+     "holder": "VINCENT MENNITI JR"
+    }
+   ]
+  },
+  {
+   "name": "Royersford 1",
+   "map_id": "42091-Royersford 1",
+   "seats": [
+    {
+     "seat": "Committeeperson",
+     "status": "filled",
+     "holder": "KATHY MORRIS"
+    },
+    {
+     "seat": "Committeeperson",
+     "status": "unknown"
+    }
+   ]
+  },
+  {
+   "name": "Royersford 2",
+   "map_id": "42091-Royersford 2",
+   "seats": [
+    {
+     "seat": "Committeeperson",
+     "status": "filled",
+     "holder": "SKYLAR NOVAK"
+    },
+    {
+     "seat": "Committeeperson",
+     "status": "empty"
+    }
+   ]
+  },
+  {
+   "name": "Salford",
+   "map_id": "42091-Salford",
+   "seats": [
+    {
+     "seat": "Committeeperson",
+     "status": "filled",
+     "holder": "BARBARA LYNCH"
+    },
+    {
+     "seat": "Committeeperson",
+     "status": "filled",
+     "holder": "STEPHEN M NELSON"
+    }
+   ]
+  },
+  {
+   "name": "Schwenksville",
+   "map_id": "42091-Schwenksville",
+   "seats": [
+    {
+     "seat": "Committeeperson",
+     "status": "empty"
+    },
+    {
+     "seat": "Committeeperson",
+     "status": "empty"
+    }
+   ]
+  },
+  {
+   "name": "Skippack 1",
+   "map_id": "42091-Skippack 1",
+   "seats": [
+    {
+     "seat": "Committeeperson",
+     "status": "filled",
+     "holder": "HARRY GRECO"
+    },
+    {
+     "seat": "Committeeperson",
+     "status": "filled",
+     "holder": "COLETTE PENLAND"
+    }
+   ]
+  },
+  {
+   "name": "Skippack 2",
+   "map_id": "42091-Skippack 2",
+   "seats": [
+    {
+     "seat": "Committeeperson",
+     "status": "filled",
+     "holder": "BARBARA MCGINNIS"
+    },
+    {
+     "seat": "Committeeperson",
+     "status": "filled",
+     "holder": "JANIS SHERIDAN"
+    }
+   ]
+  },
+  {
+   "name": "Skippack 3",
+   "map_id": "42091-Skippack 3",
+   "seats": [
+    {
+     "seat": "Committeeperson",
+     "status": "filled",
+     "holder": "CHRIS MALONE"
+    },
+    {
+     "seat": "Committeeperson",
+     "status": "filled",
+     "holder": "JOANNE SCHWEITZER"
+    }
+   ]
+  },
+  {
+   "name": "Souderton 1",
+   "map_id": "42091-Souderton 1",
+   "seats": [
+    {
+     "seat": "Committeeperson",
+     "status": "filled",
+     "holder": "FINI ALEGRE"
+    },
+    {
+     "seat": "Committeeperson",
+     "status": "empty"
+    }
+   ]
+  },
+  {
+   "name": "Souderton 2",
+   "map_id": "42091-Souderton 2",
+   "seats": [
+    {
+     "seat": "Committeeperson",
+     "status": "filled",
+     "holder": "GINGER M HOYT"
+    },
+    {
+     "seat": "Committeeperson",
+     "status": "empty"
+    }
+   ]
+  },
+  {
+   "name": "Souderton 3",
+   "map_id": "42091-Souderton 3",
+   "seats": [
+    {
+     "seat": "Committeeperson",
+     "status": "filled",
+     "holder": "EDWARD M HUBER"
+    },
+    {
+     "seat": "Committeeperson",
+     "status": "filled",
+     "holder": "NICOLE BAILEY"
+    }
+   ]
+  },
+  {
+   "name": "Springfield 1-1",
+   "map_id": "42091-Springfield 1-1",
+   "seats": [
+    {
+     "seat": "Committeeperson",
+     "status": "empty"
+    },
+    {
+     "seat": "Committeeperson",
+     "status": "empty"
+    }
+   ]
+  },
+  {
+   "name": "Springfield 1-2",
+   "map_id": "42091-Springfield 1-2",
+   "seats": [
+    {
+     "seat": "Committeeperson",
+     "status": "filled",
+     "holder": "GINA L DOYLE"
+    },
+    {
+     "seat": "Committeeperson",
+     "status": "filled",
+     "holder": "AIMEE L SAMTMANN"
+    }
+   ]
+  },
+  {
+   "name": "Springfield 2-1",
+   "map_id": "42091-Springfield 2-1",
+   "seats": [
+    {
+     "seat": "Committeeperson",
+     "status": "empty"
+    },
+    {
+     "seat": "Committeeperson",
+     "status": "empty"
+    }
+   ]
+  },
+  {
+   "name": "Springfield 2-2",
+   "map_id": "42091-Springfield 2-2",
+   "seats": [
+    {
+     "seat": "Committeeperson",
+     "status": "filled",
+     "holder": "RONALD G MILLER"
+    },
+    {
+     "seat": "Committeeperson",
+     "status": "empty"
+    }
+   ]
+  },
+  {
+   "name": "Springfield 2-3",
+   "map_id": "42091-Springfield 2-3",
+   "seats": [
+    {
+     "seat": "Committeeperson",
+     "status": "empty"
+    },
+    {
+     "seat": "Committeeperson",
+     "status": "empty"
+    }
+   ]
+  },
+  {
+   "name": "Springfield 3-1",
+   "map_id": "42091-Springfield 3-1",
+   "seats": [
+    {
+     "seat": "Committeeperson",
+     "status": "empty"
+    },
+    {
+     "seat": "Committeeperson",
+     "status": "empty"
+    }
+   ]
+  },
+  {
+   "name": "Springfield 3-2",
+   "map_id": "42091-Springfield 3-2",
+   "seats": [
+    {
+     "seat": "Committeeperson",
+     "status": "filled",
+     "holder": "WILLIAM P MAHONEY"
+    },
+    {
+     "seat": "Committeeperson",
+     "status": "filled",
+     "holder": "RYAN HABEL"
+    }
+   ]
+  },
+  {
+   "name": "Springfield 4-1",
+   "map_id": "42091-Springfield 4-1",
+   "seats": [
+    {
+     "seat": "Committeeperson",
+     "status": "filled",
+     "holder": "NANCY DUFFY-LEIS"
+    },
+    {
+     "seat": "Committeeperson",
+     "status": "filled",
+     "holder": "JOHN P ENGLISH"
+    }
+   ]
+  },
+  {
+   "name": "Springfield 4-2",
+   "map_id": "42091-Springfield 4-2",
+   "seats": [
+    {
+     "seat": "Committeeperson",
+     "status": "filled",
+     "holder": "ELEANOR SOKOLIS NALLY"
+    },
+    {
+     "seat": "Committeeperson",
+     "status": "empty"
+    }
+   ]
+  },
+  {
+   "name": "Springfield 5-1",
+   "map_id": "42091-Springfield 5-1",
+   "seats": [
+    {
+     "seat": "Committeeperson",
+     "status": "filled",
+     "holder": "ANGELINA BANKS"
+    },
+    {
+     "seat": "Committeeperson",
+     "status": "filled",
+     "holder": "DENISE QUIGG"
+    }
+   ]
+  },
+  {
+   "name": "Springfield 5-2",
+   "map_id": "42091-Springfield 5-2",
+   "seats": [
+    {
+     "seat": "Committeeperson",
+     "status": "filled",
+     "holder": "JOSEPH W DOWLING"
+    },
+    {
+     "seat": "Committeeperson",
+     "status": "filled",
+     "holder": "CYNTHIA DOWLING"
+    }
+   ]
+  },
+  {
+   "name": "Springfield 6-1",
+   "map_id": "42091-Springfield 6-1",
+   "seats": [
+    {
+     "seat": "Committeeperson",
+     "status": "filled",
+     "holder": "STEPHANIE DONOFRY"
+    },
+    {
+     "seat": "Committeeperson",
+     "status": "filled",
+     "holder": "KATHERINE TRINKLE"
+    }
+   ]
+  },
+  {
+   "name": "Springfield 6-2",
+   "map_id": "42091-Springfield 6-2",
+   "seats": [
+    {
+     "seat": "Committeeperson",
+     "status": "filled",
+     "holder": "MICHELE CHESAITIS"
+    },
+    {
+     "seat": "Committeeperson",
+     "status": "filled",
+     "holder": "JOHN MARLIN"
+    }
+   ]
+  },
+  {
+   "name": "Springfield 7-1",
+   "map_id": "42091-Springfield 7-1",
+   "seats": [
+    {
+     "seat": "Committeeperson",
+     "status": "filled",
+     "holder": "ELIZABETH HYDE"
+    },
+    {
+     "seat": "Committeeperson",
+     "status": "empty"
+    }
+   ]
+  },
+  {
+   "name": "Springfield 7-2",
+   "map_id": "42091-Springfield 7-2",
+   "seats": [
+    {
+     "seat": "Committeeperson",
+     "status": "filled",
+     "holder": "JOSEPH MAIONE"
+    },
+    {
+     "seat": "Committeeperson",
+     "status": "filled",
+     "holder": "BERNARD KLING"
+    }
+   ]
+  },
+  {
+   "name": "Telford",
+   "map_id": "42091-Telford",
+   "seats": [
+    {
+     "seat": "Committeeperson",
+     "status": "filled",
+     "holder": "ROBERT JACOBUS"
+    },
+    {
+     "seat": "Committeeperson",
+     "status": "filled",
+     "holder": "TERESA RIXON"
+    }
+   ]
+  },
+  {
+   "name": "Towamencin 1-1",
+   "map_id": "42091-Towamencin 1-1",
+   "seats": [
+    {
+     "seat": "Committeeperson",
+     "status": "filled",
+     "holder": "RICHARD M MARINO"
+    },
+    {
+     "seat": "Committeeperson",
+     "status": "filled",
+     "holder": "LYNN S FOX"
+    }
+   ]
+  },
+  {
+   "name": "Towamencin 1-2",
+   "map_id": "42091-Towamencin 1-2",
+   "seats": [
+    {
+     "seat": "Committeeperson",
+     "status": "filled",
+     "holder": "NANCY J BECKER"
+    },
+    {
+     "seat": "Committeeperson",
+     "status": "filled",
+     "holder": "STEPHANIE GERMAN"
+    }
+   ]
+  },
+  {
+   "name": "Towamencin 1-3",
+   "map_id": "42091-Towamencin 1-3",
+   "seats": [
+    {
+     "seat": "Committeeperson",
+     "status": "empty"
+    },
+    {
+     "seat": "Committeeperson",
+     "status": "empty"
+    }
+   ]
+  },
+  {
+   "name": "Towamencin 2-1",
+   "map_id": "42091-Towamencin 2-1",
+   "seats": [
+    {
+     "seat": "Committeeperson",
+     "status": "empty"
+    },
+    {
+     "seat": "Committeeperson",
+     "status": "empty"
+    }
+   ]
+  },
+  {
+   "name": "Towamencin 2-2",
+   "map_id": "42091-Towamencin 2-2",
+   "seats": [
+    {
+     "seat": "Committeeperson",
+     "status": "filled",
+     "holder": "BILL DAUPHINEE"
+    },
+    {
+     "seat": "Committeeperson",
+     "status": "filled",
+     "holder": "KATHLEEN HANGEY"
+    }
+   ]
+  },
+  {
+   "name": "Towamencin 2-3",
+   "map_id": "42091-Towamencin 2-3",
+   "seats": [
+    {
+     "seat": "Committeeperson",
+     "status": "filled",
+     "holder": "ELLA BECHTEL"
+    },
+    {
+     "seat": "Committeeperson",
+     "status": "filled",
+     "holder": "SHANNON MAIN"
+    }
+   ]
+  },
+  {
+   "name": "Towamencin 3-1",
+   "map_id": "42091-Towamencin 3-1",
+   "seats": [
+    {
+     "seat": "Committeeperson",
+     "status": "unknown"
+    },
+    {
+     "seat": "Committeeperson",
+     "status": "unknown"
+    }
+   ]
+  },
+  {
+   "name": "Towamencin 3-2",
+   "map_id": "42091-Towamencin 3-2",
+   "seats": [
+    {
+     "seat": "Committeeperson",
+     "status": "filled",
+     "holder": "DENISE GILLILAND"
+    },
+    {
+     "seat": "Committeeperson",
+     "status": "filled",
+     "holder": "JEREMY BOND"
+    }
+   ]
+  },
+  {
+   "name": "Towamencin 3-3",
+   "map_id": "42091-Towamencin 3-3",
+   "seats": [
+    {
+     "seat": "Committeeperson",
+     "status": "filled",
+     "holder": "ALICIA MILLER"
+    },
+    {
+     "seat": "Committeeperson",
+     "status": "unknown"
+    }
+   ]
+  },
+  {
+   "name": "Trappe",
+   "map_id": "42091-Trappe Boro",
+   "seats": [
+    {
+     "seat": "Committeeperson",
+     "status": "filled",
+     "holder": "THERESA PAMMER"
+    },
+    {
+     "seat": "Committeeperson",
+     "status": "filled",
+     "holder": "DAVID DAVIS"
+    }
+   ]
+  },
+  {
+   "name": "Upper Dublin 1-1",
+   "map_id": "42091-Upper Dublin 1-1",
+   "seats": [
+    {
+     "seat": "Committeeperson",
+     "status": "empty"
+    },
+    {
+     "seat": "Committeeperson",
+     "status": "empty"
+    }
+   ]
+  },
+  {
+   "name": "Upper Dublin 1-2",
+   "map_id": "42091-Upper Dublin 1-2",
+   "seats": [
+    {
+     "seat": "Committeeperson",
+     "status": "filled",
+     "holder": "GINNY CAIRO-VITELLA"
+    },
+    {
+     "seat": "Committeeperson",
+     "status": "filled",
+     "holder": "JOAN P FRIZZELL"
+    }
+   ]
+  },
+  {
+   "name": "Upper Dublin 1-3",
+   "map_id": "42091-Upper Dublin 1-3",
+   "seats": [
+    {
+     "seat": "Committeeperson",
+     "status": "filled",
+     "holder": "TED KAPP"
+    },
+    {
+     "seat": "Committeeperson",
+     "status": "filled",
+     "holder": "NANCY MARSDEN"
+    }
+   ]
+  },
+  {
+   "name": "Upper Dublin 2-1",
+   "map_id": "42091-Upper Dublin 2-1",
+   "seats": [
+    {
+     "seat": "Committeeperson",
+     "status": "empty"
+    },
+    {
+     "seat": "Committeeperson",
+     "status": "empty"
+    }
+   ]
+  },
+  {
+   "name": "Upper Dublin 2-2",
+   "map_id": "42091-Upper Dublin 2-2",
+   "seats": [
+    {
+     "seat": "Committeeperson",
+     "status": "empty"
+    },
+    {
+     "seat": "Committeeperson",
+     "status": "empty"
+    }
+   ]
+  },
+  {
+   "name": "Upper Dublin 2-3",
+   "map_id": "42091-Upper Dublin 2-3",
+   "seats": [
+    {
+     "seat": "Committeeperson",
+     "status": "empty"
+    },
+    {
+     "seat": "Committeeperson",
+     "status": "empty"
+    }
+   ]
+  },
+  {
+   "name": "Upper Dublin 3-1",
+   "map_id": "42091-Upper Dublin 3-1",
+   "seats": [
+    {
+     "seat": "Committeeperson",
+     "status": "empty"
+    },
+    {
+     "seat": "Committeeperson",
+     "status": "empty"
+    }
+   ]
+  },
+  {
+   "name": "Upper Dublin 3-2",
+   "map_id": "42091-Upper Dublin 3-2",
+   "seats": [
+    {
+     "seat": "Committeeperson",
+     "status": "empty"
+    },
+    {
+     "seat": "Committeeperson",
+     "status": "empty"
+    }
+   ]
+  },
+  {
+   "name": "Upper Dublin 3-3",
+   "seats": [
+    {
+     "seat": "Committeeperson",
+     "status": "empty"
+    },
+    {
+     "seat": "Committeeperson",
+     "status": "empty"
+    }
+   ]
+  },
+  {
+   "name": "Upper Dublin 4-1",
+   "map_id": "42091-Upper Dublin 4-1",
+   "seats": [
+    {
+     "seat": "Committeeperson",
+     "status": "empty"
+    },
+    {
+     "seat": "Committeeperson",
+     "status": "empty"
+    }
+   ]
+  },
+  {
+   "name": "Upper Dublin 4-2",
+   "map_id": "42091-Upper Dublin 4-2",
+   "seats": [
+    {
+     "seat": "Committeeperson",
+     "status": "empty"
+    },
+    {
+     "seat": "Committeeperson",
+     "status": "empty"
+    }
+   ]
+  },
+  {
+   "name": "Upper Dublin 4-3",
+   "map_id": "42091-Upper Dublin 4-3",
+   "seats": [
+    {
+     "seat": "Committeeperson",
+     "status": "empty"
+    },
+    {
+     "seat": "Committeeperson",
+     "status": "empty"
+    }
+   ]
+  },
+  {
+   "name": "Upper Dublin 5-1",
+   "map_id": "42091-Upper Dublin 5-1",
+   "seats": [
+    {
+     "seat": "Committeeperson",
+     "status": "empty"
+    },
+    {
+     "seat": "Committeeperson",
+     "status": "empty"
+    }
+   ]
+  },
+  {
+   "name": "Upper Dublin 5-2",
+   "map_id": "42091-Upper Dublin 5-2",
+   "seats": [
+    {
+     "seat": "Committeeperson",
+     "status": "filled",
+     "holder": "WILLIAM J REID"
+    },
+    {
+     "seat": "Committeeperson",
+     "status": "filled",
+     "holder": "CHRISTINE Y BAIK"
+    }
+   ]
+  },
+  {
+   "name": "Upper Dublin 5-3",
+   "map_id": "42091-Upper Dublin 5-3",
+   "seats": [
+    {
+     "seat": "Committeeperson",
+     "status": "empty"
+    },
+    {
+     "seat": "Committeeperson",
+     "status": "empty"
+    }
+   ]
+  },
+  {
+   "name": "Upper Dublin 6-1",
+   "map_id": "42091-Upper Dublin 6-1",
+   "seats": [
+    {
+     "seat": "Committeeperson",
+     "status": "empty"
+    },
+    {
+     "seat": "Committeeperson",
+     "status": "empty"
+    }
+   ]
+  },
+  {
+   "name": "Upper Dublin 6-2",
+   "map_id": "42091-Upper Dublin 6-2",
+   "seats": [
+    {
+     "seat": "Committeeperson",
+     "status": "empty"
+    },
+    {
+     "seat": "Committeeperson",
+     "status": "empty"
+    }
+   ]
+  },
+  {
+   "name": "Upper Dublin 6-3",
+   "seats": [
+    {
+     "seat": "Committeeperson",
+     "status": "empty"
+    },
+    {
+     "seat": "Committeeperson",
+     "status": "empty"
+    }
+   ]
+  },
+  {
+   "name": "Upper Dublin 7-1",
+   "map_id": "42091-Upper Dublin 7-1",
+   "seats": [
+    {
+     "seat": "Committeeperson",
+     "status": "unknown"
+    },
+    {
+     "seat": "Committeeperson",
+     "status": "empty"
+    }
+   ]
+  },
+  {
+   "name": "Upper Dublin 7-2",
+   "map_id": "42091-Upper Dublin 7-2",
+   "seats": [
+    {
+     "seat": "Committeeperson",
+     "status": "empty"
+    },
+    {
+     "seat": "Committeeperson",
+     "status": "empty"
+    }
+   ]
+  },
+  {
+   "name": "Upper Dublin 7-3",
+   "map_id": "42091-Upper Dublin 7-3",
+   "seats": [
+    {
+     "seat": "Committeeperson",
+     "status": "filled",
+     "holder": "LIZ FERRY"
+    },
+    {
+     "seat": "Committeeperson",
+     "status": "filled",
+     "holder": "JANET MCLEMORE"
+    }
+   ]
+  },
+  {
+   "name": "Upper Frederick",
+   "map_id": "42091-Upper Frederick",
+   "seats": [
+    {
+     "seat": "Committeeperson",
+     "status": "filled",
+     "holder": "JEFFREY ZAWADA"
+    },
+    {
+     "seat": "Committeeperson",
+     "status": "filled",
+     "holder": "WILLIAM LANDMAN"
+    }
+   ]
+  },
+  {
+   "name": "Upper Gwynedd 1",
+   "map_id": "42091-Upper Gwynedd 1",
+   "seats": [
+    {
+     "seat": "Committeeperson",
+     "status": "filled",
+     "holder": "GEORGE CRESSMAN"
+    },
+    {
+     "seat": "Committeeperson",
+     "status": "empty"
+    }
+   ]
+  },
+  {
+   "name": "Upper Gwynedd 2",
+   "map_id": "42091-Upper Gwynedd 2",
+   "seats": [
+    {
+     "seat": "Committeeperson",
+     "status": "filled",
+     "holder": "VICKI HATFIELD"
+    },
+    {
+     "seat": "Committeeperson",
+     "status": "filled",
+     "holder": "DONALD HAMME"
+    }
+   ]
+  },
+  {
+   "name": "Upper Gwynedd 3",
+   "map_id": "42091-Upper Gwynedd 3",
+   "seats": [
+    {
+     "seat": "Committeeperson",
+     "status": "filled",
+     "holder": "PATRICIA PINO"
+    },
+    {
+     "seat": "Committeeperson",
+     "status": "filled",
+     "holder": "ALBERT DROBNES"
+    }
+   ]
+  },
+  {
+   "name": "Upper Gwynedd 4",
+   "map_id": "42091-Upper Gwynedd 4",
+   "seats": [
+    {
+     "seat": "Committeeperson",
+     "status": "filled",
+     "holder": "ERIN WOOLEY"
+    },
+    {
+     "seat": "Committeeperson",
+     "status": "filled",
+     "holder": "SAMUEL WAMPOLE"
+    }
+   ]
+  },
+  {
+   "name": "Upper Gwynedd 5",
+   "map_id": "42091-Upper Gwynedd 5",
+   "seats": [
+    {
+     "seat": "Committeeperson",
+     "status": "filled",
+     "holder": "PATRICK MCGEE"
+    },
+    {
+     "seat": "Committeeperson",
+     "status": "filled",
+     "holder": "TIM JONES"
+    }
+   ]
+  },
+  {
+   "name": "Upper Gwynedd 6",
+   "map_id": "42091-Upper Gwynedd 6",
+   "seats": [
+    {
+     "seat": "Committeeperson",
+     "status": "filled",
+     "holder": "MAUREEN KARCHNER"
+    },
+    {
+     "seat": "Committeeperson",
+     "status": "filled",
+     "holder": "JUSTIN GRIFFITH"
+    }
+   ]
+  },
+  {
+   "name": "Upper Gwynedd 7",
+   "map_id": "42091-Upper Gwynedd 7",
+   "seats": [
+    {
+     "seat": "Committeeperson",
+     "status": "filled",
+     "holder": "FRED HENCKEN"
+    },
+    {
+     "seat": "Committeeperson",
+     "status": "filled",
+     "holder": "CARL F VORWERK"
+    }
+   ]
+  },
+  {
+   "name": "Upper Hanover 1",
+   "map_id": "42091-Upper Hanover 1",
+   "seats": [
+    {
+     "seat": "Committeeperson",
+     "status": "unknown"
+    },
+    {
+     "seat": "Committeeperson",
+     "status": "empty"
+    }
+   ]
+  },
+  {
+   "name": "Upper Hanover 2",
+   "map_id": "42091-Upper Hanover 2",
+   "seats": [
+    {
+     "seat": "Committeeperson",
+     "status": "empty"
+    },
+    {
+     "seat": "Committeeperson",
+     "status": "empty"
+    }
+   ]
+  },
+  {
+   "name": "Upper Hanover 3",
+   "map_id": "42091-Upper Hanover 3",
+   "seats": [
+    {
+     "seat": "Committeeperson",
+     "status": "empty"
+    },
+    {
+     "seat": "Committeeperson",
+     "status": "empty"
+    }
+   ]
+  },
+  {
+   "name": "Upper Merion Belmont 1",
+   "map_id": "42091-Upper Merion Belmont 1",
+   "seats": [
+    {
+     "seat": "Committeeperson",
+     "status": "filled",
+     "holder": "PAMELA PROPSON"
+    },
+    {
+     "seat": "Committeeperson",
+     "status": "unknown"
+    }
+   ]
+  },
+  {
+   "name": "Upper Merion Belmont 2",
+   "map_id": "42091-Upper Merion Belmont 2",
+   "seats": [
+    {
+     "seat": "Committeeperson",
+     "status": "filled",
+     "holder": "JIMMY IACAVINO"
+    },
+    {
+     "seat": "Committeeperson",
+     "status": "unknown"
+    }
+   ]
+  },
+  {
+   "name": "Upper Merion Belmont 3",
+   "map_id": "42091-Upper Merion Belmont 3",
+   "seats": [
+    {
+     "seat": "Committeeperson",
+     "status": "empty"
+    },
+    {
+     "seat": "Committeeperson",
+     "status": "empty"
+    }
+   ]
+  },
+  {
+   "name": "Upper Merion Belmont 4",
+   "map_id": "42091-Upper Merion Belmont 4",
+   "seats": [
+    {
+     "seat": "Committeeperson",
+     "status": "filled",
+     "holder": "TED WALMSLEY"
+    },
+    {
+     "seat": "Committeeperson",
+     "status": "unknown"
+    }
+   ]
+  },
+  {
+   "name": "Upper Merion Belmont 5",
+   "map_id": "42091-Upper Merion Belmont 5",
+   "seats": [
+    {
+     "seat": "Committeeperson",
+     "status": "filled",
+     "holder": "CHARMAINE MCFARLANE"
+    },
+    {
+     "seat": "Committeeperson",
+     "status": "unknown"
+    }
+   ]
+  },
+  {
+   "name": "Upper Merion Candle 1",
+   "map_id": "42091-Upper Merion Candle 1",
+   "seats": [
+    {
+     "seat": "Committeeperson",
+     "status": "empty"
+    },
+    {
+     "seat": "Committeeperson",
+     "status": "empty"
+    }
+   ]
+  },
+  {
+   "name": "Upper Merion Candle 2",
+   "map_id": "42091-Upper Merion Candle 2",
+   "seats": [
+    {
+     "seat": "Committeeperson",
+     "status": "unknown"
+    },
+    {
+     "seat": "Committeeperson",
+     "status": "empty"
+    }
+   ]
+  },
+  {
+   "name": "Upper Merion Gulph 1",
+   "map_id": "42091-Upper Merion Gulph 1",
+   "seats": [
+    {
+     "seat": "Committeeperson",
+     "status": "empty"
+    },
+    {
+     "seat": "Committeeperson",
+     "status": "empty"
+    }
+   ]
+  },
+  {
+   "name": "Upper Merion Gulph 2",
+   "map_id": "42091-Upper Merion Gulph 2",
+   "seats": [
+    {
+     "seat": "Committeeperson",
+     "status": "empty"
+    },
+    {
+     "seat": "Committeeperson",
+     "status": "empty"
+    }
+   ]
+  },
+  {
+   "name": "Upper Merion King 1",
+   "map_id": "42091-Upper Merion King 1",
+   "seats": [
+    {
+     "seat": "Committeeperson",
+     "status": "filled",
+     "holder": "JAMES COOK"
+    },
+    {
+     "seat": "Committeeperson",
+     "status": "filled",
+     "holder": "HUNG VO"
+    }
+   ]
+  },
+  {
+   "name": "Upper Merion King 2",
+   "map_id": "42091-Upper Merion King 2",
+   "seats": [
+    {
+     "seat": "Committeeperson",
+     "status": "empty"
+    },
+    {
+     "seat": "Committeeperson",
+     "status": "empty"
+    }
+   ]
+  },
+  {
+   "name": "Upper Merion Roberts",
+   "map_id": "42091-Upper Merion Roberts",
+   "seats": [
+    {
+     "seat": "Committeeperson",
+     "status": "unknown"
+    },
+    {
+     "seat": "Committeeperson",
+     "status": "empty"
+    }
+   ]
+  },
+  {
+   "name": "Upper Merion Swedeland",
+   "map_id": "42091-Upper Merion Swedeland",
+   "seats": [
+    {
+     "seat": "Committeeperson",
+     "status": "empty"
+    },
+    {
+     "seat": "Committeeperson",
+     "status": "empty"
+    }
+   ]
+  },
+  {
+   "name": "Upper Merion Swedesburg",
+   "map_id": "42091-Upper Merion Swedesburg",
+   "seats": [
+    {
+     "seat": "Committeeperson",
+     "status": "empty"
+    },
+    {
+     "seat": "Committeeperson",
+     "status": "empty"
+    }
+   ]
+  },
+  {
+   "name": "Upper Merion Town Center",
+   "map_id": "42091-Upper Merion Town Center",
+   "seats": [
+    {
+     "seat": "Committeeperson",
+     "status": "empty"
+    },
+    {
+     "seat": "Committeeperson",
+     "status": "empty"
+    }
+   ]
+  },
+  {
+   "name": "Upper Moreland 1-1",
+   "map_id": "42091-Upper Moreland 1-1",
+   "seats": [
+    {
+     "seat": "Committeeperson",
+     "status": "unknown"
+    },
+    {
+     "seat": "Committeeperson",
+     "status": "unknown"
+    }
+   ]
+  },
+  {
+   "name": "Upper Moreland 1-2",
+   "map_id": "42091-Upper Moreland 1-2",
+   "seats": [
+    {
+     "seat": "Committeeperson",
+     "status": "unknown"
+    },
+    {
+     "seat": "Committeeperson",
+     "status": "unknown"
+    }
+   ]
+  },
+  {
+   "name": "Upper Moreland 2-1",
+   "map_id": "42091-Upper Moreland 2-1",
+   "seats": [
+    {
+     "seat": "Committeeperson",
+     "status": "empty"
+    },
+    {
+     "seat": "Committeeperson",
+     "status": "empty"
+    }
+   ]
+  },
+  {
+   "name": "Upper Moreland 2-2",
+   "map_id": "42091-Upper Moreland 2-2",
+   "seats": [
+    {
+     "seat": "Committeeperson",
+     "status": "empty"
+    },
+    {
+     "seat": "Committeeperson",
+     "status": "empty"
+    }
+   ]
+  },
+  {
+   "name": "Upper Moreland 3-1",
+   "map_id": "42091-Upper Moreland 3-1",
+   "seats": [
+    {
+     "seat": "Committeeperson",
+     "status": "empty"
+    },
+    {
+     "seat": "Committeeperson",
+     "status": "empty"
+    }
+   ]
+  },
+  {
+   "name": "Upper Moreland 3-2",
+   "map_id": "42091-Upper Moreland 3-2",
+   "seats": [
+    {
+     "seat": "Committeeperson",
+     "status": "empty"
+    },
+    {
+     "seat": "Committeeperson",
+     "status": "empty"
+    }
+   ]
+  },
+  {
+   "name": "Upper Moreland 4-1",
+   "map_id": "42091-Upper Moreland 4-1",
+   "seats": [
+    {
+     "seat": "Committeeperson",
+     "status": "empty"
+    },
+    {
+     "seat": "Committeeperson",
+     "status": "empty"
+    }
+   ]
+  },
+  {
+   "name": "Upper Moreland 4-2",
+   "map_id": "42091-Upper Moreland 4-2",
+   "seats": [
+    {
+     "seat": "Committeeperson",
+     "status": "empty"
+    },
+    {
+     "seat": "Committeeperson",
+     "status": "empty"
+    }
+   ]
+  },
+  {
+   "name": "Upper Moreland 5-1",
+   "map_id": "42091-Upper Moreland 5-1",
+   "seats": [
+    {
+     "seat": "Committeeperson",
+     "status": "empty"
+    },
+    {
+     "seat": "Committeeperson",
+     "status": "empty"
+    }
+   ]
+  },
+  {
+   "name": "Upper Moreland 5-2",
+   "map_id": "42091-Upper Moreland 5-2",
+   "seats": [
+    {
+     "seat": "Committeeperson",
+     "status": "empty"
+    },
+    {
+     "seat": "Committeeperson",
+     "status": "empty"
+    }
+   ]
+  },
+  {
+   "name": "Upper Moreland 6-1",
+   "map_id": "42091-Upper Moreland 6-1",
+   "seats": [
+    {
+     "seat": "Committeeperson",
+     "status": "empty"
+    },
+    {
+     "seat": "Committeeperson",
+     "status": "empty"
+    }
+   ]
+  },
+  {
+   "name": "Upper Moreland 6-2",
+   "map_id": "42091-Upper Moreland 6-2",
+   "seats": [
+    {
+     "seat": "Committeeperson",
+     "status": "unknown"
+    },
+    {
+     "seat": "Committeeperson",
+     "status": "unknown"
+    }
+   ]
+  },
+  {
+   "name": "Upper Moreland 7-1",
+   "map_id": "42091-Upper Moreland 7-1",
+   "seats": [
+    {
+     "seat": "Committeeperson",
+     "status": "unknown"
+    },
+    {
+     "seat": "Committeeperson",
+     "status": "unknown"
+    }
+   ]
+  },
+  {
+   "name": "Upper Moreland 7-2",
+   "map_id": "42091-Upper Moreland 7-2",
+   "seats": [
+    {
+     "seat": "Committeeperson",
+     "status": "unknown"
+    },
+    {
+     "seat": "Committeeperson",
+     "status": "empty"
+    }
+   ]
+  },
+  {
+   "name": "Upper Pottsgrove",
+   "map_id": "42091-Upper Pottsgrove",
+   "seats": [
+    {
+     "seat": "Committeeperson",
+     "status": "filled",
+     "holder": "TINAMARIE GERRARD"
+    },
+    {
+     "seat": "Committeeperson",
+     "status": "filled",
+     "holder": "DAVID A WALDT"
+    }
+   ]
+  },
+  {
+   "name": "Upper Providence Mingo 1",
+   "map_id": "42091-Upper Providence Mingo 1",
+   "seats": [
+    {
+     "seat": "Committeeperson",
+     "status": "unknown"
+    },
+    {
+     "seat": "Committeeperson",
+     "status": "empty"
+    }
+   ]
+  },
+  {
+   "name": "Upper Providence Mingo 2",
+   "map_id": "42091-Upper Providence Mingo 2",
+   "seats": [
+    {
+     "seat": "Committeeperson",
+     "status": "filled",
+     "holder": "ROLAND OLSEN"
+    },
+    {
+     "seat": "Committeeperson",
+     "status": "filled",
+     "holder": "ROBERT SMITH"
+    }
+   ]
+  },
+  {
+   "name": "Upper Providence Mont Clare",
+   "map_id": "42091-Upper Providence Mont Clare",
+   "seats": [
+    {
+     "seat": "Committeeperson",
+     "status": "empty"
+    },
+    {
+     "seat": "Committeeperson",
+     "status": "empty"
+    }
+   ]
+  },
+  {
+   "name": "Upper Providence Oaks",
+   "map_id": "42091-Upper Providence Oaks",
+   "seats": [
+    {
+     "seat": "Committeeperson",
+     "status": "filled",
+     "holder": "KATHLEEN LETO"
+    },
+    {
+     "seat": "Committeeperson",
+     "status": "filled",
+     "holder": "LORRAINE GIANGRECO"
+    }
+   ]
+  },
+  {
+   "name": "Upper Providence Trappe",
+   "map_id": "42091-Upper Providence Trappe",
+   "seats": [
+    {
+     "seat": "Committeeperson",
+     "status": "filled",
+     "holder": "JULIE MULLIN"
+    },
+    {
+     "seat": "Committeeperson",
+     "status": "filled",
+     "holder": "TIMOTHY RIGLER"
+    }
+   ]
+  },
+  {
+   "name": "Upper Salford",
+   "map_id": "42091-Upper Salford",
+   "seats": [
+    {
+     "seat": "Committeeperson",
+     "status": "filled",
+     "holder": "TED POATSY"
+    },
+    {
+     "seat": "Committeeperson",
+     "status": "filled",
+     "holder": "VIRGINIA MCELROY"
+    }
+   ]
+  },
+  {
+   "name": "West Conshohocken",
+   "map_id": "42091-West Conshohocken",
+   "seats": [
+    {
+     "seat": "Committeeperson",
+     "status": "filled",
+     "holder": "MELISSA ANN GLEBA"
+    },
+    {
+     "seat": "Committeeperson",
+     "status": "filled",
+     "holder": "WALTER C GLEBA"
+    }
+   ]
+  },
+  {
+   "name": "West Norriton 1-1",
+   "map_id": "42091-West Norriton 1-1",
+   "seats": [
+    {
+     "seat": "Committeeperson",
+     "status": "filled",
+     "holder": "ED MOYE"
+    },
+    {
+     "seat": "Committeeperson",
+     "status": "empty"
+    }
+   ]
+  },
+  {
+   "name": "West Norriton 1-2",
+   "map_id": "42091-West Norriton 1-2",
+   "seats": [
+    {
+     "seat": "Committeeperson",
+     "status": "empty"
+    },
+    {
+     "seat": "Committeeperson",
+     "status": "empty"
+    }
+   ]
+  },
+  {
+   "name": "West Norriton 2-1",
+   "map_id": "42091-West Norriton 2-1",
+   "seats": [
+    {
+     "seat": "Committeeperson",
+     "status": "filled",
+     "holder": "JOSEPH CAPALDI"
+    },
+    {
+     "seat": "Committeeperson",
+     "status": "filled",
+     "holder": "MARIAELENA CAPALDI"
+    }
+   ]
+  },
+  {
+   "name": "West Norriton 2-2",
+   "map_id": "42091-West Norriton 2-2",
+   "seats": [
+    {
+     "seat": "Committeeperson",
+     "status": "unknown"
+    },
+    {
+     "seat": "Committeeperson",
+     "status": "empty"
+    }
+   ]
+  },
+  {
+   "name": "West Norriton 3-1",
+   "map_id": "42091-West Norriton 3-1",
+   "seats": [
+    {
+     "seat": "Committeeperson",
+     "status": "unknown"
+    },
+    {
+     "seat": "Committeeperson",
+     "status": "empty"
+    }
+   ]
+  },
+  {
+   "name": "West Norriton 3-2",
+   "map_id": "42091-West Norriton 3-2",
+   "seats": [
+    {
+     "seat": "Committeeperson",
+     "status": "filled",
+     "holder": "MICHAEL BIELOSKI"
+    },
+    {
+     "seat": "Committeeperson",
+     "status": "empty"
+    }
+   ]
+  },
+  {
+   "name": "West Norriton 4-1",
+   "map_id": "42091-West Norriton 4-1",
+   "seats": [
+    {
+     "seat": "Committeeperson",
+     "status": "filled",
+     "holder": "AURORA STUSKI"
+    },
+    {
+     "seat": "Committeeperson",
+     "status": "filled",
+     "holder": "SANTINO SALAMONE"
+    }
+   ]
+  },
+  {
+   "name": "West Norriton 4-2",
+   "map_id": "42091-West Norriton 4-2",
+   "seats": [
+    {
+     "seat": "Committeeperson",
+     "status": "empty"
+    },
+    {
+     "seat": "Committeeperson",
+     "status": "empty"
+    }
+   ]
+  },
+  {
+   "name": "West Pottsgrove",
+   "map_id": "42091-West Pottsgrove",
+   "seats": [
+    {
+     "seat": "Committeeperson",
+     "status": "filled",
+     "holder": "THEODORE COFFELT"
+    },
+    {
+     "seat": "Committeeperson",
+     "status": "filled",
+     "holder": "BIPINKUMAR R PATEL"
+    }
+   ]
+  },
+  {
+   "name": "Whitemarsh East 1",
+   "map_id": "42091-Whitemarsh East 1",
+   "seats": [
+    {
+     "seat": "Committeeperson",
+     "status": "filled",
+     "holder": "FRAN X O'DONNELL"
+    },
+    {
+     "seat": "Committeeperson",
+     "status": "filled",
+     "holder": "JOHN L WILLIAMS"
+    }
+   ]
+  },
+  {
+   "name": "Whitemarsh East 2",
+   "map_id": "42091-Whitemarsh East 2",
+   "seats": [
+    {
+     "seat": "Committeeperson",
+     "status": "filled",
+     "holder": "LISA RAMOS"
+    },
+    {
+     "seat": "Committeeperson",
+     "status": "filled",
+     "holder": "LINDA NEWSUM"
+    }
+   ]
+  },
+  {
+   "name": "Whitemarsh Middle 1",
+   "map_id": "42091-Whitemarsh Middle 1",
+   "seats": [
+    {
+     "seat": "Committeeperson",
+     "status": "empty"
+    },
+    {
+     "seat": "Committeeperson",
+     "status": "empty"
+    }
+   ]
+  },
+  {
+   "name": "Whitemarsh Middle 2",
+   "map_id": "42091-Whitemarsh Middle 2",
+   "seats": [
+    {
+     "seat": "Committeeperson",
+     "status": "filled",
+     "holder": "DEBORAH NAGELE"
+    },
+    {
+     "seat": "Committeeperson",
+     "status": "filled",
+     "holder": "GEORGE NAGELE"
+    }
+   ]
+  },
+  {
+   "name": "Whitemarsh Middle 3",
+   "map_id": "42091-Whitemarsh Middle 3",
+   "seats": [
+    {
+     "seat": "Committeeperson",
+     "status": "filled",
+     "holder": "CAROL GETZ"
+    },
+    {
+     "seat": "Committeeperson",
+     "status": "filled",
+     "holder": "WALTER KEEHN"
+    }
+   ]
+  },
+  {
+   "name": "Whitemarsh Middle 4",
+   "map_id": "42091-Whitemarsh Middle 4",
+   "seats": [
+    {
+     "seat": "Committeeperson",
+     "status": "empty"
+    },
+    {
+     "seat": "Committeeperson",
+     "status": "empty"
+    }
+   ]
+  },
+  {
+   "name": "Whitemarsh Middle 5",
+   "map_id": "42091-Whitemarsh Middle 5",
+   "seats": [
+    {
+     "seat": "Committeeperson",
+     "status": "filled",
+     "holder": "MARY C MCMONAGLE"
+    },
+    {
+     "seat": "Committeeperson",
+     "status": "empty"
+    }
+   ]
+  },
+  {
+   "name": "Whitemarsh West 1",
+   "map_id": "42091-Whitemarsh West 1",
+   "seats": [
+    {
+     "seat": "Committeeperson",
+     "status": "empty"
+    },
+    {
+     "seat": "Committeeperson",
+     "status": "empty"
+    }
+   ]
+  },
+  {
+   "name": "Whitemarsh West 2",
+   "map_id": "42091-Whitemarsh West 2",
+   "seats": [
+    {
+     "seat": "Committeeperson",
+     "status": "empty"
+    },
+    {
+     "seat": "Committeeperson",
+     "status": "empty"
+    }
+   ]
+  },
+  {
+   "name": "Whitemarsh West 3",
+   "map_id": "42091-Whitemarsh West 3",
+   "seats": [
+    {
+     "seat": "Committeeperson",
+     "status": "filled",
+     "holder": "DEBORAH FRIEDMAN"
+    },
+    {
+     "seat": "Committeeperson",
+     "status": "filled",
+     "holder": "JAMES R THOMPSON"
+    }
+   ]
+  },
+  {
+   "name": "Whitpain 1",
+   "map_id": "42091-Whitpain 1",
+   "seats": [
+    {
+     "seat": "Committeeperson",
+     "status": "filled",
+     "holder": "KATHLEEN A SOBOCINSKI"
+    },
+    {
+     "seat": "Committeeperson",
+     "status": "filled",
+     "holder": "VINCENT J SOBOCINSKI JR"
+    }
+   ]
+  },
+  {
+   "name": "Whitpain 2",
+   "map_id": "42091-Whitpain 2",
+   "seats": [
+    {
+     "seat": "Committeeperson",
+     "status": "filled",
+     "holder": "PATRICIA LORENZO"
+    },
+    {
+     "seat": "Committeeperson",
+     "status": "filled",
+     "holder": "MARGARET QUINN"
+    }
+   ]
+  },
+  {
+   "name": "Whitpain 3",
+   "map_id": "42091-Whitpain 3",
+   "seats": [
+    {
+     "seat": "Committeeperson",
+     "status": "filled",
+     "holder": "MICHELLE CHESS"
+    },
+    {
+     "seat": "Committeeperson",
+     "status": "empty"
+    }
+   ]
+  },
+  {
+   "name": "Whitpain 4",
+   "map_id": "42091-Whitpain 4",
+   "seats": [
+    {
+     "seat": "Committeeperson",
+     "status": "filled",
+     "holder": "MICHAEL J O'DONOGHUE"
+    },
+    {
+     "seat": "Committeeperson",
+     "status": "empty"
+    }
+   ]
+  },
+  {
+   "name": "Whitpain 5",
+   "map_id": "42091-Whitpain 5",
+   "seats": [
+    {
+     "seat": "Committeeperson",
+     "status": "empty"
+    },
+    {
+     "seat": "Committeeperson",
+     "status": "empty"
+    }
+   ]
+  },
+  {
+   "name": "Whitpain 6",
+   "map_id": "42091-Whitpain 6",
+   "seats": [
+    {
+     "seat": "Committeeperson",
+     "status": "empty"
+    },
+    {
+     "seat": "Committeeperson",
+     "status": "empty"
+    }
+   ]
+  },
+  {
+   "name": "Whitpain 7",
+   "map_id": "42091-Whitpain 7",
+   "seats": [
+    {
+     "seat": "Committeeperson",
+     "status": "filled",
+     "holder": "BRIAN MCGRATH JR"
+    },
+    {
+     "seat": "Committeeperson",
+     "status": "filled",
+     "holder": "JOEL VARGHESE"
+    }
+   ]
+  },
+  {
+   "name": "Whitpain 8",
+   "map_id": "42091-Whitpain 8",
+   "seats": [
+    {
+     "seat": "Committeeperson",
+     "status": "unknown"
+    },
+    {
+     "seat": "Committeeperson",
+     "status": "empty"
+    }
+   ]
+  },
+  {
+   "name": "Whitpain 9",
+   "map_id": "42091-Whitpain 9",
+   "seats": [
+    {
+     "seat": "Committeeperson",
+     "status": "filled",
+     "holder": "DAVID WILSON"
+    },
+    {
+     "seat": "Committeeperson",
+     "status": "filled",
+     "holder": "WINNIE YIN"
+    }
+   ]
+  },
+  {
+   "name": "Whitpain 10",
+   "map_id": "42091-Whitpain 10",
+   "seats": [
+    {
+     "seat": "Committeeperson",
+     "status": "filled",
+     "holder": "DAVID J BYRNE"
+    },
+    {
+     "seat": "Committeeperson",
+     "status": "empty"
+    }
+   ]
+  },
+  {
+   "name": "Whitpain 11",
+   "map_id": "42091-Whitpain 11",
+   "seats": [
+    {
+     "seat": "Committeeperson",
+     "status": "filled",
+     "holder": "MAUREEN BOGUT"
+    },
+    {
+     "seat": "Committeeperson",
+     "status": "empty"
+    }
+   ]
+  },
+  {
+   "name": "Whitpain 12",
+   "map_id": "42091-Whitpain 12",
+   "seats": [
+    {
+     "seat": "Committeeperson",
+     "status": "filled",
+     "holder": "JILL LAFFERTY"
+    },
+    {
+     "seat": "Committeeperson",
+     "status": "filled",
+     "holder": "BARRY LAFFERTY"
+    }
+   ]
+  },
+  {
+   "name": "Worcester East 1",
+   "map_id": "42091-Worcester East 1",
+   "seats": [
+    {
+     "seat": "Committeeperson",
+     "status": "filled",
+     "holder": "WINIFRED STILL HAYES"
+    },
+    {
+     "seat": "Committeeperson",
+     "status": "filled",
+     "holder": "KELSEY GIVLER"
+    }
+   ]
+  },
+  {
+   "name": "Worcester East 2",
+   "map_id": "42091-Worcester East 2",
+   "seats": [
+    {
+     "seat": "Committeeperson",
+     "status": "filled",
+     "holder": "JIM MOLLICK"
+    },
+    {
+     "seat": "Committeeperson",
+     "status": "filled",
+     "holder": "ROBERT F HELD JR"
+    }
+   ]
+  },
+  {
+   "name": "Worcester East 3",
+   "map_id": "42091-Worcester East 3",
+   "seats": [
+    {
+     "seat": "Committeeperson",
+     "status": "filled",
+     "holder": "BURTON T HYNES"
+    },
+    {
+     "seat": "Committeeperson",
+     "status": "filled",
+     "holder": "WILLIAM J MCGRANE"
+    }
+   ]
+  },
+  {
+   "name": "Worcester West",
+   "map_id": "42091-Worcester West",
+   "seats": [
+    {
+     "seat": "Committeeperson",
+     "status": "filled",
+     "holder": "JEREMY M QUINN"
+    },
+    {
+     "seat": "Committeeperson",
+     "status": "filled",
+     "holder": "KAREN VAVRA"
+    }
+   ]
+  }
+ ],
+ "totals": {
+  "precincts": 428,
+  "seats": 856,
+  "filled": 329,
+  "empty": 455,
+  "empty_no_filer": 0,
+  "unknown": 72
+ },
+ "notes": "Each of 428 precincts has a \"Republican Committeeperson (Vote for 2)\" contest, so seats are labelled \"Committeeperson\". The file name says \"Unofficial\", but its pages are marked OFFICIAL RESULTS and dated 6/8/2026. The appended county notice lists the leading write-in candidate for each office eligible for write-in adjudication, with a 10-vote minimum for committeeperson, and says offices not listed did not qualify. Filled = a ballot candidate in the top two with more than the write-in total, or with any votes where no write-in was listed for the precinct. Empty = an open seat with no ballot candidate and no listed write-in. Unknown = a seat tied to a listed write-in (72 rows), because the county says it is still verifying write-in winners' eligibility. The precinct count (428) differs from the 426 in war_map/counties.geojson. Holder names come from the official results export: on each seat already counted as filled, the winning ballot candidate as printed (named write-ins are never used). Public local-roster review (2026-11-28): the undated ATRO Abington/Rockledge page lists many names in districts where the county 2026 official report has different winners or no elected candidate (for example Abington 1-1 and Rockledge). Its membership date is not established, so no seat was promoted or overwritten from that page."
+}

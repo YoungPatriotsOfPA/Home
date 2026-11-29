@@ -1,0 +1,26 @@
+.eyebrow { margin: 10px 0 6px; font-size: .72rem; font-weight: 800; letter-spacing: .14em; text-transform: uppercase; color: var(--accent-soft); }
+.panel-body .lede { color: var(--muted); }
+.kv { display: grid; grid-template-columns: 1fr auto; gap: 4px 12px; margin: 10px 0 16px; font-size: .86rem; }
+.kv span:nth-child(odd) { color: var(--muted); }
+.vbar { display: flex; height: 10px; border-radius: 999px; overflow: hidden; background: #e8f0f4; margin: 6px 0 4px; }
+.vbar span:first-child { background: var(--trump); }
+.vbar span:last-child { background: var(--harris); }
+.vrow { display: flex; justify-content: space-between; font-size: .78rem; color: var(--muted); }
+.note { background: var(--raise); border: 1px solid var(--line); border-radius: 12px; padding: 12px; font-size: .84rem; margin: 12px 0; }
+.note b { display: block; margin-bottom: 4px; }
+.note.warn { border-color: #6b4a2a; }
+.clist { list-style: none; margin: 8px 0 0; padding: 0; }
+.clist li { display: flex; justify-content: space-between; gap: 10px; padding: 7px 8px; border-radius: 8px; cursor: pointer; font-size: .86rem; }
+.clist li:hover { background: var(--raise); }
+.clist small { color: var(--muted); }
+.back { background: none; border: 0; color: #012150; padding: 0; font-weight: 700; font-size: .8rem; margin-top: 10px; }
+.legend i { display: inline-block; width: 18px; height: 10px; border-radius: 3px; vertical-align: -1px; margin-right: 4px; }
+.tabs[hidden] { display: none; }
+.committee-records { margin: 10px 0; border-top: 1px solid var(--line); padding-top: 8px; }
+.committee-records summary { cursor: pointer; font-weight: 700; }
+.committee-record-content p { color: var(--muted); margin: 8px 0; }
+.committee-record-list { margin: 8px 0; padding-left: 20px; }
+.committee-record-list li { display: grid; gap: 2px; padding: 7px 0; border-bottom: 1px solid var(--line); }
+.committee-record-list span { color: var(--muted); }
+.committee-record-list a { width: fit-content; }
+.committee-more { margin: 8px 0; padding: 7px 10px; border: 1px solid var(--line); border-radius: 8px; background: var(--raise); color: inherit; cursor: pointer; }

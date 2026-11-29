@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><link rel="icon" type="image/x-icon" href="../favicon.ico?v=20261128-logo"><link rel="icon" type="image/png" sizes="32x32" href="../assets/favicon-32.png?v=20261128-logo"><link rel="icon" type="image/png" sizes="16x16" href="../assets/favicon-16.png?v=20261128-logo"><link rel="apple-touch-icon" sizes="180x180" href="../assets/favicon-180.png?v=20261128-logo">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pennsylvania War Map | Young Patriots of Pennsylvania</title>
+<meta name="description" content="Pennsylvania's 2024 presidential results by precinct, county population and governing majority, and state legislative and congressional districts, with address search.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Source+Sans+3:wght@400;600;700&family=Tinos:wght@400;700&display=swap">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/maplibre-gl@4.7.1/dist/maplibre-gl.css">
+<link rel="stylesheet" href="war-map.css?v=20261128-at-large">
+</head>
+<body>
+<header class="topbar">
+  <a class="brand" href="../"><img src="../assets/pa-badge.png" alt=""><span>Young Patriots of Pennsylvania</span></a>
+  <h1>War Map</h1>
+  <nav class="toplinks" aria-label="Site"><a href="../">Atlas home</a><a href="../church-map.html">Churches</a><a href="anatomy/">All states</a><a class="cta" href="https://www.pavoterservices.pa.gov/Pages/PollingPlaceInfo.aspx">Polling place</a></nav>
+</header>
+<main class="stage">
+  <div id="map" role="region" aria-label="Pennsylvania map"></div>
+  <nav class="tabs" aria-label="Map layer">
+    <button type="button" data-layer="results" aria-pressed="true">Precinct results</button>
+    <button type="button" data-layer="chairs" aria-pressed="false">Empty chairs</button>
+    <button type="button" data-layer="house" aria-pressed="false">PA House</button>
+    <button type="button" data-layer="senate" aria-pressed="false">PA Senate</button>
+    <button type="button" data-layer="congress" aria-pressed="false">U.S. House</button>
+    <button type="button" data-layer="population" aria-pressed="false">Population</button>
+    <button type="button" data-layer="government" aria-pressed="false">County government</button>
+  </nav>
+  <aside class="panel" aria-label="Map details">
+    <form class="search" id="search" role="search" autocomplete="off">
+      <svg class="search-icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.6-3.6"/></svg>
+      <label class="visually-hidden" for="search-input">Search an address, ZIP, county, township or precinct</label>
+      <input id="search-input" type="search" placeholder="Your address, ZIP, township, or county" role="combobox" aria-expanded="false" aria-controls="suggestions" aria-autocomplete="list" aria-describedby="search-note">
+      <button type="submit">Find</button>
+      <ul id="suggestions" role="listbox" hidden></ul>
+    </form>
+    <p id="search-status" class="search-status" role="status"></p>
+    <div id="panel" class="panel-body" aria-live="polite"><p class="lede">Loading the map…</p></div>
+    <footer class="sources">
+      <p id="search-note">Street addresses and ZIP codes are sent to Esri's geocoder. Township, precinct and county names are searched on this page.</p>
+      <details>
+        <summary>Sources and map coverage</summary>
+        <p>The map covers 9,144 precinct polygons across all 67 counties for the November 5, 2024 presidential election. The state file lists 9,187 reporting units. The two sets do not correspond one for one. Totals count votes reported in this contest. Municipal outlines come from a later PennDOT release and are provided for navigation.</p>
+        <p>Compare the mapped results with the <a href="data/state-reported-2024.csv" download>state precinct returns (CSV)</a> or the <a href="https://www.pa.gov/agencies/dos/resources/voting-and-elections-resources/voting-and-election-statistics/election-data">Pennsylvania Department of State election archive</a>. <a href="https://github.com/YoungPatriotsOfPA/Home/tree/main/war_map/data">Map sources and matching methods</a>.</p>
+        <p><a href="https://www.nytimes.com/interactive/2025/us/elections/2024-election-map-precinct-results.html">2024 Precinct-Level Election Results, The New York Times</a> · <a href="data/NYT-LICENSE.txt">Election data terms</a>. <a href="https://github.com/YoungPatriotsOfPA/Home/tree/main/war_map/districts">District boundary and officeholder sources</a>. <a href="https://gis.penndot.pa.gov/gis/rest/services/opendata/municipalboundaries/MapServer/0">Municipal boundaries from PennDOT</a>; county outlines are dissolved from them. Population estimates as of July 1, 2025 · <a href="../map-data.json">County data and sources</a>.</p>
+        <p>District matches use simplified boundaries. Near a line, confirm with the <a href="https://www.palegis.us/find-my-legislator">General Assembly district finder</a>.</p>
+      </details>
+    </footer>
+  </aside>
+  <div id="legend" class="legend" aria-live="polite"></div>
+</main>
+<script src="https://cdn.jsdelivr.net/npm/maplibre-gl@4.7.1/dist/maplibre-gl.js"></script>
+<script src="war-map.js?v=20261128-precinct-links"></script>
+</body>
+</html>

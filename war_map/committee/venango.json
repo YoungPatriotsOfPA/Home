@@ -1,0 +1,700 @@
+{
+  "county": "Venango",
+  "checked_at": "2026-11-28",
+  "method": "election_results",
+  "election": "April 23, 2024 General Primary",
+  "as_of": "2024-05-30",
+  "seats_per_precinct": 2,
+  "sources": [
+    {
+      "url": "https://www.venangocountypa.gov/Documents/Government/Voters%20and%20Elections/Election%20Results%20Archive/2024%20Generl%20Primary%20Summary%20Report%20with%20write-ins.pdf",
+      "title": "Venango County Election Summary Report with Write-in Names, General Primary 2024 (April 23, 2024), Official Results (05/30/2024)",
+      "type": "results",
+      "as_of": "2024-05-30",
+      "sha256": "52560ab9f68a9bde346a896a08bc9254e0807f9afaa1216a9a16c1cbfbac2e9e"
+    },
+    {
+      "url": "https://www.venangocountypa.gov/Documents/Government/Voters%20and%20Elections/Election%20Results%20Archive/2026%20General%20Primary%20Election%20Summary%20with%20Writeins%20OFFICIAL.pdf",
+      "title": "Venango County General Primary 2026 Election Summary with Write-ins, Official (no Republican county committee contests on the ballot)",
+      "type": "results",
+      "as_of": "2026-11-24"
+    },
+    {
+      "url": "https://www.venangocountypa.gov/departments/voters_elections/election_results_archive.php",
+      "title": "Venango County election results archive",
+      "type": "results",
+      "as_of": "2026-11-24"
+    }
+  ],
+  "precincts": [
+    {
+      "name": "Franklin 1",
+      "map_id": "421210195",
+      "seats": [
+        {
+          "seat": "Committee Man",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committee Woman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Franklin 2",
+      "map_id": "421210225",
+      "seats": [
+        {
+          "seat": "Committee Man",
+          "status": "filled",
+          "holder": "KYLE PEASLEY",
+          "source_url": "https://www.venangocountypa.gov/Documents/Government/Voters%20and%20Elections/Election%20Results%20Archive/2024%20Generl%20Primary%20Summary%20Report%20with%20write-ins.pdf",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Committee Woman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Franklin 3",
+      "map_id": "421210265",
+      "seats": [
+        {
+          "seat": "Committee Man",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committee Woman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Oil City 1",
+      "map_id": "421210355",
+      "seats": [
+        {
+          "seat": "Committee Man",
+          "status": "filled",
+          "holder": "ERIC R REAMER",
+          "source_url": "https://www.venangocountypa.gov/Documents/Government/Voters%20and%20Elections/Election%20Results%20Archive/2024%20Generl%20Primary%20Summary%20Report%20with%20write-ins.pdf",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Committee Woman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Oil City 2",
+      "map_id": "421210375",
+      "seats": [
+        {
+          "seat": "Committee Man",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committee Woman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Oil City 3",
+      "map_id": "421210395",
+      "seats": [
+        {
+          "seat": "Committee Man",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committee Woman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Oil City 4",
+      "map_id": "421210405",
+      "seats": [
+        {
+          "seat": "Committee Man",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committee Woman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Oil City 5",
+      "map_id": "421210425",
+      "seats": [
+        {
+          "seat": "Committee Man",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committee Woman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Oil City 6",
+      "map_id": "421210445",
+      "seats": [
+        {
+          "seat": "Committee Man",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committee Woman",
+          "status": "filled",
+          "holder": "MAUREEN M JAMES",
+          "source_url": "https://www.venangocountypa.gov/Documents/Government/Voters%20and%20Elections/Election%20Results%20Archive/2024%20Generl%20Primary%20Summary%20Report%20with%20write-ins.pdf",
+          "source_checked_at": "2026-11-28"
+        }
+      ]
+    },
+    {
+      "name": "Oil City 7",
+      "map_id": "421210465",
+      "seats": [
+        {
+          "seat": "Committee Man",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committee Woman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Sugarcreek Boro 1/4",
+      "seats": [
+        {
+          "seat": "Committee Man",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committee Woman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Sugarcreek Boro 2",
+      "map_id": "421210680",
+      "seats": [
+        {
+          "seat": "Committee Man",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committee Woman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Sugarcreek Boro 3",
+      "map_id": "421210690",
+      "seats": [
+        {
+          "seat": "Committee Man",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committee Woman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Sugarcreek Boro 5",
+      "map_id": "421210695",
+      "seats": [
+        {
+          "seat": "Committee Man",
+          "status": "filled",
+          "holder": "DENNIS GRAMLEY",
+          "source_url": "https://www.venangocountypa.gov/Documents/Government/Voters%20and%20Elections/Election%20Results%20Archive/2024%20Generl%20Primary%20Summary%20Report%20with%20write-ins.pdf",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Committee Woman",
+          "status": "filled",
+          "holder": "DIANE O GRAMLEY",
+          "source_url": "https://www.venangocountypa.gov/Documents/Government/Voters%20and%20Elections/Election%20Results%20Archive/2024%20Generl%20Primary%20Summary%20Report%20with%20write-ins.pdf",
+          "source_checked_at": "2026-11-28"
+        }
+      ]
+    },
+    {
+      "name": "Allegheny Twp",
+      "map_id": "421210010",
+      "seats": [
+        {
+          "seat": "Committee Man",
+          "status": "filled",
+          "holder": "DOUGLAS A COLE",
+          "source_url": "https://www.venangocountypa.gov/Documents/Government/Voters%20and%20Elections/Election%20Results%20Archive/2024%20Generl%20Primary%20Summary%20Report%20with%20write-ins.pdf",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Committee Woman",
+          "status": "empty"
+        }
+      ]
+    },
+    {
+      "name": "Barkeyville Boro",
+      "map_id": "421210020",
+      "seats": [
+        {
+          "seat": "Committee Man",
+          "status": "empty"
+        },
+        {
+          "seat": "Committee Woman",
+          "status": "empty"
+        }
+      ]
+    },
+    {
+      "name": "Canal Twp",
+      "map_id": "421210030",
+      "seats": [
+        {
+          "seat": "Committee Man",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committee Woman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Cherrytree Twp",
+      "map_id": "421210040",
+      "seats": [
+        {
+          "seat": "Committee Man",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committee Woman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Clinton Twp",
+      "map_id": "421210050",
+      "seats": [
+        {
+          "seat": "Committee Man",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committee Woman",
+          "status": "empty"
+        }
+      ]
+    },
+    {
+      "name": "Clintonville Boro",
+      "map_id": "421210060",
+      "seats": [
+        {
+          "seat": "Committee Man",
+          "status": "filled",
+          "holder": "RODNEY C GLADD",
+          "source_url": "https://www.venangocountypa.gov/Documents/Government/Voters%20and%20Elections/Election%20Results%20Archive/2024%20Generl%20Primary%20Summary%20Report%20with%20write-ins.pdf",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Committee Woman",
+          "status": "filled",
+          "holder": "BECKY L HEDGLIN",
+          "source_url": "https://www.venangocountypa.gov/Documents/Government/Voters%20and%20Elections/Election%20Results%20Archive/2024%20Generl%20Primary%20Summary%20Report%20with%20write-ins.pdf",
+          "source_checked_at": "2026-11-28"
+        }
+      ]
+    },
+    {
+      "name": "Cooperstown Boro",
+      "map_id": "421210070",
+      "seats": [
+        {
+          "seat": "Committee Man",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committee Woman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Cornplanter Twp",
+      "map_id": "421210102",
+      "seats": [
+        {
+          "seat": "Committee Man",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committee Woman",
+          "status": "filled",
+          "holder": "JANICE OSTEN",
+          "source_url": "https://www.venangocountypa.gov/Documents/Government/Voters%20and%20Elections/Election%20Results%20Archive/2024%20Generl%20Primary%20Summary%20Report%20with%20write-ins.pdf",
+          "source_checked_at": "2026-11-28"
+        }
+      ]
+    },
+    {
+      "name": "Cranberry Twp 1",
+      "map_id": "421210116",
+      "seats": [
+        {
+          "seat": "Committee Man",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committee Woman",
+          "status": "filled",
+          "holder": "CYNTHIA L PANKRATZ",
+          "source_url": "https://www.venangocountypa.gov/Documents/Government/Voters%20and%20Elections/Election%20Results%20Archive/2024%20Generl%20Primary%20Summary%20Report%20with%20write-ins.pdf",
+          "source_checked_at": "2026-11-28"
+        }
+      ]
+    },
+    {
+      "name": "Cranberry Twp 2",
+      "map_id": "421210126",
+      "seats": [
+        {
+          "seat": "Committee Man",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committee Woman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Cranberry Twp 3",
+      "map_id": "421210136",
+      "seats": [
+        {
+          "seat": "Committee Man",
+          "status": "filled",
+          "holder": "DONALD F KELLNER",
+          "source_url": "https://www.venangocountypa.gov/Documents/Government/Voters%20and%20Elections/Election%20Results%20Archive/2024%20Generl%20Primary%20Summary%20Report%20with%20write-ins.pdf",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Committee Woman",
+          "status": "filled",
+          "holder": "BETSY KELLNER",
+          "source_url": "https://www.venangocountypa.gov/Documents/Government/Voters%20and%20Elections/Election%20Results%20Archive/2024%20Generl%20Primary%20Summary%20Report%20with%20write-ins.pdf",
+          "source_checked_at": "2026-11-28"
+        }
+      ]
+    },
+    {
+      "name": "Emlenton Boro",
+      "map_id": "421210170",
+      "seats": [
+        {
+          "seat": "Committee Man",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committee Woman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Frenchcreek Twp",
+      "map_id": "421210290",
+      "seats": [
+        {
+          "seat": "Committee Man",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committee Woman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Irwin Twp",
+      "map_id": "421210300",
+      "seats": [
+        {
+          "seat": "Committee Man",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committee Woman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Jackson Twp",
+      "map_id": "421210310",
+      "seats": [
+        {
+          "seat": "Committee Man",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committee Woman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Mineral Twp",
+      "map_id": "421210320",
+      "seats": [
+        {
+          "seat": "Committee Man",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committee Woman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Oakland Twp",
+      "map_id": "421210330",
+      "seats": [
+        {
+          "seat": "Committee Man",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committee Woman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Oilcreek Twp",
+      "map_id": "421210530",
+      "seats": [
+        {
+          "seat": "Committee Man",
+          "status": "filled",
+          "holder": "KEITH KLINGLER",
+          "source_url": "https://www.venangocountypa.gov/Documents/Government/Voters%20and%20Elections/Election%20Results%20Archive/2024%20Generl%20Primary%20Summary%20Report%20with%20write-ins.pdf",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Committee Woman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Pinegrove Twp",
+      "map_id": "421210540",
+      "seats": [
+        {
+          "seat": "Committee Man",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committee Woman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Pleasantville Boro",
+      "map_id": "421210550",
+      "seats": [
+        {
+          "seat": "Committee Man",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committee Woman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Plum Twp",
+      "map_id": "421210560",
+      "seats": [
+        {
+          "seat": "Committee Man",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committee Woman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Polk Boro",
+      "map_id": "421210570",
+      "seats": [
+        {
+          "seat": "Committee Man",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committee Woman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "President Twp",
+      "map_id": "421210580",
+      "seats": [
+        {
+          "seat": "Committee Man",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committee Woman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Richland Twp",
+      "map_id": "421210575",
+      "seats": [
+        {
+          "seat": "Committee Man",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committee Woman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Rockland Twp",
+      "map_id": "421210596",
+      "seats": [
+        {
+          "seat": "Committee Man",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committee Woman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Rouseville Boro",
+      "map_id": "421210640",
+      "seats": [
+        {
+          "seat": "Committee Man",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committee Woman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Sandycreek Twp",
+      "map_id": "421210650",
+      "seats": [
+        {
+          "seat": "Committee Man",
+          "status": "filled",
+          "holder": "GERALD WOODS",
+          "source_url": "https://www.venangocountypa.gov/Documents/Government/Voters%20and%20Elections/Election%20Results%20Archive/2024%20Generl%20Primary%20Summary%20Report%20with%20write-ins.pdf",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Committee Woman",
+          "status": "filled",
+          "holder": "LESLIE G BOYER",
+          "source_url": "https://www.venangocountypa.gov/Documents/Government/Voters%20and%20Elections/Election%20Results%20Archive/2024%20Generl%20Primary%20Summary%20Report%20with%20write-ins.pdf",
+          "source_checked_at": "2026-11-28"
+        }
+      ]
+    },
+    {
+      "name": "Scrubgrass Twp",
+      "map_id": "421210660",
+      "seats": [
+        {
+          "seat": "Committee Man",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committee Woman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Utica Boro",
+      "map_id": "421210730",
+      "seats": [
+        {
+          "seat": "Committee Man",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committee Woman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Victory Twp",
+      "map_id": "421210740",
+      "seats": [
+        {
+          "seat": "Committee Man",
+          "status": "empty"
+        },
+        {
+          "seat": "Committee Woman",
+          "status": "empty"
+        }
+      ]
+    }
+  ],
+  "totals": {
+    "precincts": 44,
+    "seats": 88,
+    "filled": 15,
+    "empty": 6,
+    "empty_no_filer": 0,
+    "unknown": 67
+  },
+  "notes": "Venango Republican committee seats were last on the ballot in the April 23, 2024 primary as one 'REP Committee Man' and one 'REP Committee Woman' per precinct (44 precincts); the May 19, 2026 primary report has Democratic committee contests but no Republican ones. A seat is 'filled' when a printed ballot candidate received votes, 'empty' when no candidate filed and zero write-in votes were cast, and 'unknown' when write-in votes were cast; this includes seats where the report names a write-in recipient, because it does not show whether that person qualified or accepted. Appointments or vacancies since 2024 are not reflected. The 15 filled ballot-candidate seats are named from the SHA-pinned 2024 official report. The election result does not verify present-day occupancy."
+}

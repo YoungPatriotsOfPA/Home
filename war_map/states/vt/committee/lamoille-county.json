@@ -1,0 +1,433 @@
+{
+  "county": "Lamoille County",
+  "checked_at": "2026-11-28",
+  "method": "roster",
+  "election": "2025 town and county committee reorganization; two-year term",
+  "as_of": "2026-11-28",
+  "sources": [
+    {
+      "url": "https://www.lamoillerepublicans.com/contact",
+      "title": "Lamoille County Republican Committee contact page listing its chair, vice chair, secretary, treasurer, and finance chair",
+      "type": "roster",
+      "as_of": "2026-11-28",
+      "sha256": "9afaadf70b0abfc998de104067e99bbcfd30cad95d379428da5a303ea88f9c72"
+    },
+    {
+      "url": "https://legislature.vermont.gov/statutes/fullchapter/17/045",
+      "title": "17 V.S.A. §§2308 and 2314: town delegates to county committees and required officers' voting membership",
+      "type": "rules",
+      "as_of": "2026-11-28"
+    },
+    {
+      "url": "https://legislature.vermont.gov/statutes/section/17/045/02308",
+      "title": "17 V.S.A. § 2308(a): at least two county committee delegates per town caucus; state committee sets actual apportionment",
+      "type": "rules",
+      "as_of": "2026-11-28"
+    },
+    {
+      "url": "https://legislature.vermont.gov/statutes/section/24/001/00009",
+      "title": "24 V.S.A. § 9: Lamoille County town list; checked November 28, 2026",
+      "type": "district_allocation",
+      "as_of": "2026-11-28"
+    },
+    {
+      "url": "https://airtable.com/app6qGaoCvvrdli4i/shrJ8hgfxqLHNlMjG",
+      "title": "VTGOP public 2025 caucus-results table: max county delegation including town chair for 9 completed Lamoille municipalities; CSV edition SHA-256 31790424935ff09b7a08fb32b3a12c95b72a1503b6828c7dc081b60b7cdc589c",
+      "type": "district_allocation",
+      "as_of": "2025-11-11"
+    },
+    {
+      "url": "https://vtgop.org/party-rules/",
+      "title": "VTGOP rules updated August 16, 2025, Rule 13: town chair joins county committee, plus two delegates and additional delegates based on Republican governor votes",
+      "type": "rules",
+      "as_of": "2025-08-16"
+    },
+    {
+      "url": "https://electionarchive.vermont.gov/contest/160972",
+      "title": "Vermont Secretary of State official 2024 governor Results CSV: Phil Scott votes by all 247 towns; Rule 13(b) capacity calculation",
+      "type": "district_allocation",
+      "as_of": "2024-11-05",
+      "sha256": "a83325cca5c41633c1d6c4aff4dd4bda93e176ce13d6caafd34fef9192e0a102"
+    }
+  ],
+  "precincts": [
+    {
+      "name": "Lamoille County Republican Committee officers",
+      "seats": [
+        {
+          "seat": "Member serving as county chair",
+          "status": "filled"
+        },
+        {
+          "seat": "Member serving as county vice chair",
+          "status": "filled"
+        },
+        {
+          "seat": "Member serving as county secretary",
+          "status": "filled"
+        },
+        {
+          "seat": "Member serving as county treasurer",
+          "status": "filled"
+        }
+      ]
+    },
+    {
+      "name": "Belvidere town caucus",
+      "seats": [
+        {
+          "seat": "Town chair serving on county committee",
+          "status": "unknown"
+        },
+        {
+          "seat": "County committee delegate 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "County committee delegate 2",
+          "status": "unknown"
+        },
+        {
+          "seat": "County committee delegate 3",
+          "status": "unknown"
+        }
+      ],
+      "allocation_source_url": "https://electionarchive.vermont.gov/contest/160972",
+      "allocation_as_of": "2024-11-05"
+    },
+    {
+      "name": "Cambridge town caucus",
+      "seats": [
+        {
+          "seat": "Town chair serving on county committee",
+          "status": "unknown"
+        },
+        {
+          "seat": "County committee delegate 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "County committee delegate 2",
+          "status": "unknown"
+        },
+        {
+          "seat": "County committee delegate 3",
+          "status": "unknown"
+        },
+        {
+          "seat": "County committee delegate 4",
+          "status": "unknown"
+        },
+        {
+          "seat": "County committee delegate 5",
+          "status": "unknown"
+        },
+        {
+          "seat": "County committee delegate 6",
+          "status": "unknown"
+        },
+        {
+          "seat": "County committee delegate 7",
+          "status": "unknown"
+        },
+        {
+          "seat": "County committee delegate 8",
+          "status": "unknown"
+        }
+      ],
+      "allocation_source_url": "https://airtable.com/app6qGaoCvvrdli4i/shrJ8hgfxqLHNlMjG",
+      "allocation_as_of": "2025-09-19"
+    },
+    {
+      "name": "Eden town caucus",
+      "seats": [
+        {
+          "seat": "Town chair serving on county committee",
+          "status": "unknown"
+        },
+        {
+          "seat": "County committee delegate 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "County committee delegate 2",
+          "status": "unknown"
+        },
+        {
+          "seat": "County committee delegate 3",
+          "status": "unknown"
+        },
+        {
+          "seat": "County committee delegate 4",
+          "status": "unknown"
+        }
+      ],
+      "allocation_source_url": "https://airtable.com/app6qGaoCvvrdli4i/shrJ8hgfxqLHNlMjG",
+      "allocation_as_of": "2025-11-11"
+    },
+    {
+      "name": "Elmore town caucus",
+      "seats": [
+        {
+          "seat": "Town chair serving on county committee",
+          "status": "unknown"
+        },
+        {
+          "seat": "County committee delegate 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "County committee delegate 2",
+          "status": "unknown"
+        },
+        {
+          "seat": "County committee delegate 3",
+          "status": "unknown"
+        },
+        {
+          "seat": "County committee delegate 4",
+          "status": "unknown"
+        }
+      ],
+      "allocation_source_url": "https://airtable.com/app6qGaoCvvrdli4i/shrJ8hgfxqLHNlMjG",
+      "allocation_as_of": "2025-09-18"
+    },
+    {
+      "name": "Hyde Park town caucus",
+      "seats": [
+        {
+          "seat": "Town chair serving on county committee",
+          "status": "unknown"
+        },
+        {
+          "seat": "County committee delegate 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "County committee delegate 2",
+          "status": "unknown"
+        },
+        {
+          "seat": "County committee delegate 3",
+          "status": "unknown"
+        },
+        {
+          "seat": "County committee delegate 4",
+          "status": "unknown"
+        },
+        {
+          "seat": "County committee delegate 5",
+          "status": "unknown"
+        },
+        {
+          "seat": "County committee delegate 6",
+          "status": "unknown"
+        },
+        {
+          "seat": "County committee delegate 7",
+          "status": "unknown"
+        }
+      ],
+      "allocation_source_url": "https://airtable.com/app6qGaoCvvrdli4i/shrJ8hgfxqLHNlMjG",
+      "allocation_as_of": "2025-09-18"
+    },
+    {
+      "name": "Johnson town caucus",
+      "seats": [
+        {
+          "seat": "Town chair serving on county committee",
+          "status": "unknown"
+        },
+        {
+          "seat": "County committee delegate 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "County committee delegate 2",
+          "status": "unknown"
+        },
+        {
+          "seat": "County committee delegate 3",
+          "status": "unknown"
+        },
+        {
+          "seat": "County committee delegate 4",
+          "status": "unknown"
+        },
+        {
+          "seat": "County committee delegate 5",
+          "status": "unknown"
+        },
+        {
+          "seat": "County committee delegate 6",
+          "status": "unknown"
+        }
+      ],
+      "allocation_source_url": "https://airtable.com/app6qGaoCvvrdli4i/shrJ8hgfxqLHNlMjG",
+      "allocation_as_of": "2025-09-24"
+    },
+    {
+      "name": "Morristown town caucus",
+      "seats": [
+        {
+          "seat": "Town chair serving on county committee",
+          "status": "unknown"
+        },
+        {
+          "seat": "County committee delegate 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "County committee delegate 2",
+          "status": "unknown"
+        },
+        {
+          "seat": "County committee delegate 3",
+          "status": "unknown"
+        },
+        {
+          "seat": "County committee delegate 4",
+          "status": "unknown"
+        },
+        {
+          "seat": "County committee delegate 5",
+          "status": "unknown"
+        },
+        {
+          "seat": "County committee delegate 6",
+          "status": "unknown"
+        },
+        {
+          "seat": "County committee delegate 7",
+          "status": "unknown"
+        },
+        {
+          "seat": "County committee delegate 8",
+          "status": "unknown"
+        },
+        {
+          "seat": "County committee delegate 9",
+          "status": "unknown"
+        },
+        {
+          "seat": "County committee delegate 10",
+          "status": "unknown"
+        }
+      ],
+      "allocation_source_url": "https://airtable.com/app6qGaoCvvrdli4i/shrJ8hgfxqLHNlMjG",
+      "allocation_as_of": "2025-09-20"
+    },
+    {
+      "name": "Stowe town caucus",
+      "seats": [
+        {
+          "seat": "Town chair serving on county committee",
+          "status": "unknown"
+        },
+        {
+          "seat": "County committee delegate 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "County committee delegate 2",
+          "status": "unknown"
+        },
+        {
+          "seat": "County committee delegate 3",
+          "status": "unknown"
+        },
+        {
+          "seat": "County committee delegate 4",
+          "status": "unknown"
+        },
+        {
+          "seat": "County committee delegate 5",
+          "status": "unknown"
+        },
+        {
+          "seat": "County committee delegate 6",
+          "status": "unknown"
+        },
+        {
+          "seat": "County committee delegate 7",
+          "status": "unknown"
+        },
+        {
+          "seat": "County committee delegate 8",
+          "status": "unknown"
+        },
+        {
+          "seat": "County committee delegate 9",
+          "status": "unknown"
+        },
+        {
+          "seat": "County committee delegate 10",
+          "status": "unknown"
+        }
+      ],
+      "allocation_source_url": "https://airtable.com/app6qGaoCvvrdli4i/shrJ8hgfxqLHNlMjG",
+      "allocation_as_of": "2025-10-10"
+    },
+    {
+      "name": "Waterville town caucus",
+      "seats": [
+        {
+          "seat": "Town chair serving on county committee",
+          "status": "unknown"
+        },
+        {
+          "seat": "County committee delegate 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "County committee delegate 2",
+          "status": "unknown"
+        },
+        {
+          "seat": "County committee delegate 3",
+          "status": "unknown"
+        }
+      ],
+      "allocation_source_url": "https://airtable.com/app6qGaoCvvrdli4i/shrJ8hgfxqLHNlMjG",
+      "allocation_as_of": "2025-09-29"
+    },
+    {
+      "name": "Wolcott town caucus",
+      "seats": [
+        {
+          "seat": "Town chair serving on county committee",
+          "status": "unknown"
+        },
+        {
+          "seat": "County committee delegate 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "County committee delegate 2",
+          "status": "unknown"
+        },
+        {
+          "seat": "County committee delegate 3",
+          "status": "unknown"
+        },
+        {
+          "seat": "County committee delegate 4",
+          "status": "unknown"
+        }
+      ],
+      "allocation_source_url": "https://airtable.com/app6qGaoCvvrdli4i/shrJ8hgfxqLHNlMjG",
+      "allocation_as_of": "2025-09-18"
+    }
+  ],
+  "totals": {
+    "precincts": 11,
+    "seats": 73,
+    "filled": 4,
+    "empty": 0,
+    "empty_no_filer": 0,
+    "unknown": 69
+  },
+  "coverage": "partial",
+  "coverage_note": "20 statutory minimum town-delegate positions are listed across 10 named towns, plus 4 previously sourced officer roles. Actual state-party apportionment, current occupants, and vacancies are unverified. No cities, gores, or unorganized townships are listed in the county statute. VTGOP public 2025 caucus results verify a maximum county-committee delegation including the town chair for 9 completed municipalities in this county; the table does not list member names or certify current occupancy. All 2025-cycle town delegation capacities now follow Rule 13(b) and official 2024 governor votes; elected members and any Rule 13(c) additions are unverified. Town chairs already listed in separate local committee units are not double-counted.",
+  "notes": "The county party's contact page is undated; these four named officers are marked filled at the November 28, 2026 website check date, not at a certified election date. The page also lists a finance chair, omitted because the public source does not establish whether that is a separate voting county committee seat. Vermont law requires each organized town to elect at least two delegates but leaves any additional allocation to the state party. A missing public name is not a vacancy. 17 V.S.A. § 2308(a) entitles each town caucus to at least two county committee delegates; 24 V.S.A. § 9 lists 10 named towns here. These 20 positions are a statutory lower bound, not proof the caucuses met or a complete party allocation. Every delegate position is occupancy-unknown. No cities, gores, or unorganized townships are listed in the county statute. Officer roles are recorded separately and may overlap in people with town delegates; no distinct-person total is asserted. Sources checked November 28, 2026."
+}

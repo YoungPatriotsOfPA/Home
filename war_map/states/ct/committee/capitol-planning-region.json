@@ -1,0 +1,840 @@
+{
+ "county": "Capitol Planning Region",
+ "checked_at": "2026-11-28",
+ "method": "seat_allocation",
+ "election": "2026 Republican town committee selections in Bloomfield, East Hartford and South Windsor",
+ "as_of": "2026-11-28",
+ "seats_per_precinct": null,
+ "sources": [
+  {
+   "url": "https://www.easthartfordct.gov/sites/g/files/vyhlif9241/f/news/town_committee_legal_notice_rep_2026.pdf",
+   "title": "East Hartford Town Clerk 2026 Republican town committee legal notice: seven districts, 60 positions, 33 endorsed candidates",
+   "type": "district_allocation",
+   "as_of": "2026-11-28",
+   "sha256": "953cfce1914006b700ddbfd83168a53f4beb500e6f36777189b0bb0a45e14959"
+  },
+  {
+   "url": "https://www.southwindsor-ct.gov/DocumentCenter/View/19171/Republican-Town-Committee-Party-Endorsed-Candidates",
+   "title": "South Windsor Town Clerk January 10, 2026 Republican town committee legal notice: 55 positions, 46 endorsed candidates",
+   "type": "district_allocation",
+   "as_of": "2026-01-10",
+   "sha256": "6e5970ddd6dca6416c7f467f883f6bed028ef6d4145713d118c9bd0cd2111218"
+  },
+  {
+   "url": "https://www.southwindsor-ct.gov/sites/g/files/vyhlif8416/f/uploads/working_list_board_commission_listing_as_of_4-23-26.pdf",
+   "title": "Town of South Windsor elected and appointed officials, April 23, 2026, page 23: Republican Town Committee leadership only; not a complete membership roster",
+   "type": "roster",
+   "as_of": "2026-04-23"
+  },
+  {
+   "url": "https://www.southwindsor-ct.gov/AgendaCenter/ViewFile/Minutes/_11162026-792",
+   "title": "South Windsor Town Council November 16, 2026 minutes identify Miguel Proano as chair of the South Windsor Republican Town Committee",
+   "type": "roster",
+   "as_of": "2026-11-16"
+  },
+  {
+   "url": "https://bloomfieldct.gov/1196/Legal-Notices",
+   "title": "Bloomfield Town Clerk January 8, 2026 legal notice: 60 Republican town committee at-large positions and 20 endorsed candidates",
+   "type": "district_allocation",
+   "as_of": "2026-01-08"
+  },
+  {
+   "url": "https://portal.ct.gov/-/media/OPM/IGPP/Municipal-Directories/Municipalities-Planning-Region-COG.pdf",
+   "title": "Connecticut Office of Policy and Management municipality-to-planning-region directory (Bloomfield in Capitol)",
+   "type": "directory",
+   "as_of": "2026-11-28"
+  }
+ ],
+ "precincts": [
+  {
+   "name": "East Hartford District 1",
+   "seats": [
+    {
+     "seat": "Town committee member 1",
+     "status": "unknown"
+    },
+    {
+     "seat": "Town committee member 2",
+     "status": "unknown"
+    },
+    {
+     "seat": "Town committee member 3",
+     "status": "unknown"
+    },
+    {
+     "seat": "Town committee member 4",
+     "status": "unknown"
+    },
+    {
+     "seat": "Town committee member 5",
+     "status": "unknown"
+    },
+    {
+     "seat": "Town committee member 6",
+     "status": "unknown"
+    },
+    {
+     "seat": "Town committee member 7",
+     "status": "unknown"
+    },
+    {
+     "seat": "Town committee member 8",
+     "status": "unknown"
+    }
+   ]
+  },
+  {
+   "name": "East Hartford District 2",
+   "seats": [
+    {
+     "seat": "Town committee member 1",
+     "status": "unknown"
+    },
+    {
+     "seat": "Town committee member 2",
+     "status": "unknown"
+    },
+    {
+     "seat": "Town committee member 3",
+     "status": "unknown"
+    },
+    {
+     "seat": "Town committee member 4",
+     "status": "unknown"
+    },
+    {
+     "seat": "Town committee member 5",
+     "status": "unknown"
+    },
+    {
+     "seat": "Town committee member 6",
+     "status": "unknown"
+    },
+    {
+     "seat": "Town committee member 7",
+     "status": "unknown"
+    }
+   ]
+  },
+  {
+   "name": "East Hartford District 3",
+   "seats": [
+    {
+     "seat": "Town committee member 1",
+     "status": "unknown"
+    },
+    {
+     "seat": "Town committee member 2",
+     "status": "unknown"
+    },
+    {
+     "seat": "Town committee member 3",
+     "status": "unknown"
+    },
+    {
+     "seat": "Town committee member 4",
+     "status": "unknown"
+    },
+    {
+     "seat": "Town committee member 5",
+     "status": "unknown"
+    }
+   ]
+  },
+  {
+   "name": "East Hartford District 4",
+   "seats": [
+    {
+     "seat": "Town committee member 1",
+     "status": "unknown"
+    },
+    {
+     "seat": "Town committee member 2",
+     "status": "unknown"
+    },
+    {
+     "seat": "Town committee member 3",
+     "status": "unknown"
+    },
+    {
+     "seat": "Town committee member 4",
+     "status": "unknown"
+    },
+    {
+     "seat": "Town committee member 5",
+     "status": "unknown"
+    },
+    {
+     "seat": "Town committee member 6",
+     "status": "unknown"
+    },
+    {
+     "seat": "Town committee member 7",
+     "status": "unknown"
+    },
+    {
+     "seat": "Town committee member 8",
+     "status": "unknown"
+    },
+    {
+     "seat": "Town committee member 9",
+     "status": "unknown"
+    }
+   ]
+  },
+  {
+   "name": "East Hartford District 5",
+   "seats": [
+    {
+     "seat": "Town committee member 1",
+     "status": "unknown"
+    },
+    {
+     "seat": "Town committee member 2",
+     "status": "unknown"
+    },
+    {
+     "seat": "Town committee member 3",
+     "status": "unknown"
+    },
+    {
+     "seat": "Town committee member 4",
+     "status": "unknown"
+    },
+    {
+     "seat": "Town committee member 5",
+     "status": "unknown"
+    },
+    {
+     "seat": "Town committee member 6",
+     "status": "unknown"
+    },
+    {
+     "seat": "Town committee member 7",
+     "status": "unknown"
+    },
+    {
+     "seat": "Town committee member 8",
+     "status": "unknown"
+    },
+    {
+     "seat": "Town committee member 9",
+     "status": "unknown"
+    }
+   ]
+  },
+  {
+   "name": "East Hartford District 6",
+   "seats": [
+    {
+     "seat": "Town committee member 1",
+     "status": "unknown"
+    },
+    {
+     "seat": "Town committee member 2",
+     "status": "unknown"
+    },
+    {
+     "seat": "Town committee member 3",
+     "status": "unknown"
+    },
+    {
+     "seat": "Town committee member 4",
+     "status": "unknown"
+    },
+    {
+     "seat": "Town committee member 5",
+     "status": "unknown"
+    },
+    {
+     "seat": "Town committee member 6",
+     "status": "unknown"
+    },
+    {
+     "seat": "Town committee member 7",
+     "status": "unknown"
+    },
+    {
+     "seat": "Town committee member 8",
+     "status": "unknown"
+    },
+    {
+     "seat": "Town committee member 9",
+     "status": "unknown"
+    },
+    {
+     "seat": "Town committee member 10",
+     "status": "unknown"
+    }
+   ]
+  },
+  {
+   "name": "East Hartford District 7",
+   "seats": [
+    {
+     "seat": "Town committee member 1",
+     "status": "unknown"
+    },
+    {
+     "seat": "Town committee member 2",
+     "status": "unknown"
+    },
+    {
+     "seat": "Town committee member 3",
+     "status": "unknown"
+    },
+    {
+     "seat": "Town committee member 4",
+     "status": "unknown"
+    },
+    {
+     "seat": "Town committee member 5",
+     "status": "unknown"
+    },
+    {
+     "seat": "Town committee member 6",
+     "status": "unknown"
+    },
+    {
+     "seat": "Town committee member 7",
+     "status": "unknown"
+    },
+    {
+     "seat": "Town committee member 8",
+     "status": "unknown"
+    },
+    {
+     "seat": "Town committee member 9",
+     "status": "unknown"
+    },
+    {
+     "seat": "Town committee member 10",
+     "status": "unknown"
+    },
+    {
+     "seat": "Town committee member 11",
+     "status": "unknown"
+    },
+    {
+     "seat": "Town committee member 12",
+     "status": "unknown"
+    }
+   ]
+  },
+  {
+   "name": "South Windsor Republican Town Committee at-large",
+   "seats": [
+    {
+     "seat": "Town committee member 1",
+     "status": "unknown"
+    },
+    {
+     "seat": "Town committee member 2",
+     "status": "unknown"
+    },
+    {
+     "seat": "Town committee member 3",
+     "status": "unknown"
+    },
+    {
+     "seat": "Town committee member 4",
+     "status": "unknown"
+    },
+    {
+     "seat": "Town committee member 5",
+     "status": "unknown"
+    },
+    {
+     "seat": "Town committee member 6",
+     "status": "unknown"
+    },
+    {
+     "seat": "Town committee member 7",
+     "status": "unknown"
+    },
+    {
+     "seat": "Town committee member 8",
+     "status": "unknown"
+    },
+    {
+     "seat": "Town committee member 9",
+     "status": "unknown"
+    },
+    {
+     "seat": "Town committee member 10",
+     "status": "unknown"
+    },
+    {
+     "seat": "Town committee member 11",
+     "status": "unknown"
+    },
+    {
+     "seat": "Town committee member 12",
+     "status": "unknown"
+    },
+    {
+     "seat": "Town committee member 13",
+     "status": "unknown"
+    },
+    {
+     "seat": "Town committee member 14",
+     "status": "unknown"
+    },
+    {
+     "seat": "Town committee member 15",
+     "status": "unknown"
+    },
+    {
+     "seat": "Town committee member 16",
+     "status": "unknown"
+    },
+    {
+     "seat": "Town committee member 17",
+     "status": "unknown"
+    },
+    {
+     "seat": "Town committee member 18",
+     "status": "unknown"
+    },
+    {
+     "seat": "Town committee member 19",
+     "status": "unknown"
+    },
+    {
+     "seat": "Town committee member 20",
+     "status": "unknown"
+    },
+    {
+     "seat": "Town committee member 21",
+     "status": "unknown"
+    },
+    {
+     "seat": "Town committee member 22",
+     "status": "unknown"
+    },
+    {
+     "seat": "Town committee member 23",
+     "status": "unknown"
+    },
+    {
+     "seat": "Town committee member 24",
+     "status": "unknown"
+    },
+    {
+     "seat": "Town committee member 25",
+     "status": "unknown"
+    },
+    {
+     "seat": "Town committee member 26",
+     "status": "unknown"
+    },
+    {
+     "seat": "Town committee member 27",
+     "status": "unknown"
+    },
+    {
+     "seat": "Town committee member 28",
+     "status": "unknown"
+    },
+    {
+     "seat": "Town committee member 29",
+     "status": "unknown"
+    },
+    {
+     "seat": "Town committee member 30",
+     "status": "unknown"
+    },
+    {
+     "seat": "Town committee member 31",
+     "status": "unknown"
+    },
+    {
+     "seat": "Town committee member 32",
+     "status": "unknown"
+    },
+    {
+     "seat": "Town committee member 33",
+     "status": "unknown"
+    },
+    {
+     "seat": "Town committee member 34",
+     "status": "unknown"
+    },
+    {
+     "seat": "Town committee member 35",
+     "status": "unknown"
+    },
+    {
+     "seat": "Town committee member 36",
+     "status": "unknown"
+    },
+    {
+     "seat": "Town committee member 37",
+     "status": "unknown"
+    },
+    {
+     "seat": "Town committee member 38",
+     "status": "unknown"
+    },
+    {
+     "seat": "Town committee member 39",
+     "status": "unknown"
+    },
+    {
+     "seat": "Town committee member 40",
+     "status": "unknown"
+    },
+    {
+     "seat": "Town committee member 41",
+     "status": "unknown"
+    },
+    {
+     "seat": "Town committee member 42",
+     "status": "unknown"
+    },
+    {
+     "seat": "Town committee member 43",
+     "status": "unknown"
+    },
+    {
+     "seat": "Town committee member 44",
+     "status": "unknown"
+    },
+    {
+     "seat": "Town committee member 45",
+     "status": "unknown"
+    },
+    {
+     "seat": "Town committee member 46",
+     "status": "unknown"
+    },
+    {
+     "seat": "Town committee member 47",
+     "status": "unknown"
+    },
+    {
+     "seat": "Town committee member 48",
+     "status": "unknown"
+    },
+    {
+     "seat": "Town committee member 49",
+     "status": "unknown"
+    },
+    {
+     "seat": "Town committee member 50",
+     "status": "unknown"
+    },
+    {
+     "seat": "Town committee member 51",
+     "status": "unknown"
+    },
+    {
+     "seat": "Town committee member 52",
+     "status": "unknown"
+    },
+    {
+     "seat": "Town committee member 53",
+     "status": "unknown"
+    },
+    {
+     "seat": "Town committee member 54",
+     "status": "unknown"
+    },
+    {
+     "seat": "Town committee member 55",
+     "status": "unknown"
+    }
+   ]
+  },
+  {
+   "name": "Bloomfield Republican Town Committee at-large",
+   "seats": [
+    {
+     "seat": "Town committee member 1",
+     "status": "unknown"
+    },
+    {
+     "seat": "Town committee member 2",
+     "status": "unknown"
+    },
+    {
+     "seat": "Town committee member 3",
+     "status": "unknown"
+    },
+    {
+     "seat": "Town committee member 4",
+     "status": "unknown"
+    },
+    {
+     "seat": "Town committee member 5",
+     "status": "unknown"
+    },
+    {
+     "seat": "Town committee member 6",
+     "status": "unknown"
+    },
+    {
+     "seat": "Town committee member 7",
+     "status": "unknown"
+    },
+    {
+     "seat": "Town committee member 8",
+     "status": "unknown"
+    },
+    {
+     "seat": "Town committee member 9",
+     "status": "unknown"
+    },
+    {
+     "seat": "Town committee member 10",
+     "status": "unknown"
+    },
+    {
+     "seat": "Town committee member 11",
+     "status": "unknown"
+    },
+    {
+     "seat": "Town committee member 12",
+     "status": "unknown"
+    },
+    {
+     "seat": "Town committee member 13",
+     "status": "unknown"
+    },
+    {
+     "seat": "Town committee member 14",
+     "status": "unknown"
+    },
+    {
+     "seat": "Town committee member 15",
+     "status": "unknown"
+    },
+    {
+     "seat": "Town committee member 16",
+     "status": "unknown"
+    },
+    {
+     "seat": "Town committee member 17",
+     "status": "unknown"
+    },
+    {
+     "seat": "Town committee member 18",
+     "status": "unknown"
+    },
+    {
+     "seat": "Town committee member 19",
+     "status": "unknown"
+    },
+    {
+     "seat": "Town committee member 20",
+     "status": "unknown"
+    },
+    {
+     "seat": "Town committee member 21",
+     "status": "unknown"
+    },
+    {
+     "seat": "Town committee member 22",
+     "status": "unknown"
+    },
+    {
+     "seat": "Town committee member 23",
+     "status": "unknown"
+    },
+    {
+     "seat": "Town committee member 24",
+     "status": "unknown"
+    },
+    {
+     "seat": "Town committee member 25",
+     "status": "unknown"
+    },
+    {
+     "seat": "Town committee member 26",
+     "status": "unknown"
+    },
+    {
+     "seat": "Town committee member 27",
+     "status": "unknown"
+    },
+    {
+     "seat": "Town committee member 28",
+     "status": "unknown"
+    },
+    {
+     "seat": "Town committee member 29",
+     "status": "unknown"
+    },
+    {
+     "seat": "Town committee member 30",
+     "status": "unknown"
+    },
+    {
+     "seat": "Town committee member 31",
+     "status": "unknown"
+    },
+    {
+     "seat": "Town committee member 32",
+     "status": "unknown"
+    },
+    {
+     "seat": "Town committee member 33",
+     "status": "unknown"
+    },
+    {
+     "seat": "Town committee member 34",
+     "status": "unknown"
+    },
+    {
+     "seat": "Town committee member 35",
+     "status": "unknown"
+    },
+    {
+     "seat": "Town committee member 36",
+     "status": "unknown"
+    },
+    {
+     "seat": "Town committee member 37",
+     "status": "unknown"
+    },
+    {
+     "seat": "Town committee member 38",
+     "status": "unknown"
+    },
+    {
+     "seat": "Town committee member 39",
+     "status": "unknown"
+    },
+    {
+     "seat": "Town committee member 40",
+     "status": "unknown"
+    },
+    {
+     "seat": "Town committee member 41",
+     "status": "unknown"
+    },
+    {
+     "seat": "Town committee member 42",
+     "status": "unknown"
+    },
+    {
+     "seat": "Town committee member 43",
+     "status": "unknown"
+    },
+    {
+     "seat": "Town committee member 44",
+     "status": "unknown"
+    },
+    {
+     "seat": "Town committee member 45",
+     "status": "unknown"
+    },
+    {
+     "seat": "Town committee member 46",
+     "status": "unknown"
+    },
+    {
+     "seat": "Town committee member 47",
+     "status": "unknown"
+    },
+    {
+     "seat": "Town committee member 48",
+     "status": "unknown"
+    },
+    {
+     "seat": "Town committee member 49",
+     "status": "unknown"
+    },
+    {
+     "seat": "Town committee member 50",
+     "status": "unknown"
+    },
+    {
+     "seat": "Town committee member 51",
+     "status": "unknown"
+    },
+    {
+     "seat": "Town committee member 52",
+     "status": "unknown"
+    },
+    {
+     "seat": "Town committee member 53",
+     "status": "unknown"
+    },
+    {
+     "seat": "Town committee member 54",
+     "status": "unknown"
+    },
+    {
+     "seat": "Town committee member 55",
+     "status": "unknown"
+    },
+    {
+     "seat": "Town committee member 56",
+     "status": "unknown"
+    },
+    {
+     "seat": "Town committee member 57",
+     "status": "unknown"
+    },
+    {
+     "seat": "Town committee member 58",
+     "status": "unknown"
+    },
+    {
+     "seat": "Town committee member 59",
+     "status": "unknown"
+    },
+    {
+     "seat": "Town committee member 60",
+     "status": "unknown"
+    }
+   ]
+  }
+ ],
+ "totals": {
+  "precincts": 9,
+  "seats": 175,
+  "filled": 0,
+  "empty": 0,
+  "empty_no_filer": 0,
+  "unknown": 175
+ },
+ "coverage": "partial",
+ "coverage_note": "Bloomfield has 60 at-large Republican town committee positions; East Hartford has 60 across seven districts; South Windsor has 55 at-large positions. Other Capitol Planning Region towns are not inventoried. All occupants and vacancies remain unverified.",
+ "notes": "The East Hartford clerk notice lists 33 party-endorsed candidates; the South Windsor notice lists 46. These notices establish the positions to be elected, not who won or currently serves. No unendorsed position is treated as vacant. Sources checked November 28, 2026. The town's April 23, 2026 official directory identified five South Windsor Republican Town Committee officers. November 16, 2026 Town Council minutes identify Miguel Proano as chair, superseding the earlier chair and first-vice-chair entries. Three other officers remain listed with their April dates; their present roles are unverified. This leadership is not a full roster and does not change any seat from unknown to filled. The Bloomfield clerk notice dated January 8, 2026 lists 20 endorsed candidates for 60 authorized seats. It does not certify final election or current membership, so all 60 positions remain unknown; the 40 not covered by the endorsed slate are not asserted vacant. OPM assigns Bloomfield to the Capitol Planning Region.",
+ "verified_leadership": [
+  {
+   "town": "South Windsor",
+   "name": "Miguel Proano",
+   "role": "Chairperson",
+   "as_of": "2026-11-16",
+   "source_url": "https://www.southwindsor-ct.gov/AgendaCenter/ViewFile/Minutes/_11162026-792",
+   "checked_at": "2026-11-28"
+  },
+  {
+   "town": "South Windsor",
+   "name": "Lorilynn Gaudette Jones",
+   "role": "Second vice chair and nominating chair",
+   "as_of": "2026-04-23",
+   "source_url": "https://www.southwindsor-ct.gov/sites/g/files/vyhlif8416/f/uploads/working_list_board_commission_listing_as_of_4-23-26.pdf",
+   "checked_at": "2026-11-28"
+  },
+  {
+   "town": "South Windsor",
+   "name": "Renee Powell",
+   "role": "Recording secretary",
+   "as_of": "2026-04-23",
+   "source_url": "https://www.southwindsor-ct.gov/sites/g/files/vyhlif8416/f/uploads/working_list_board_commission_listing_as_of_4-23-26.pdf",
+   "checked_at": "2026-11-28"
+  },
+  {
+   "town": "South Windsor",
+   "name": "Richard Balboni",
+   "role": "Treasurer",
+   "as_of": "2026-04-23",
+   "source_url": "https://www.southwindsor-ct.gov/sites/g/files/vyhlif8416/f/uploads/working_list_board_commission_listing_as_of_4-23-26.pdf",
+   "checked_at": "2026-11-28"
+  }
+ ]
+}

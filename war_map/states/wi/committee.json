@@ -1,0 +1,2210 @@
+{
+ "state": "WI",
+ "checked_at": "2026-11-28",
+ "structure": {
+  "summary": "Wisconsin Statutes \u00a78.17(1)(b) provides one party committeeman or committeewoman per defined election district, selected at a county party meeting after the partisan primary; \u00a78.17(5) provides for county committees and later appointments. The Republican Party of Wisconsin constitution requires county officers and county charters. Pepin County's 11 statutory district positions are fully inventoried from its 2026 county notice; their occupancy remains unknown. No complete current roster or 2026 county meeting return was verified elsewhere.",
+  "source": "https://wisgop.org/constitution/",
+  "source_title": "Republican Party of Wisconsin Constitution (amended May 17, 2025), Articles V and VI, Section 5",
+  "county_directory": "https://wisgop.org/county-parties/",
+  "seat_data_source": "County party meeting returns, district lists, bylaws, and current membership rosters",
+  "ward_data_source": "https://services1.arcgis.com/FDsAtKBk8Hy4cAH0/ArcGIS/rest/services/WI_Municipal_Wards_Current/FeatureServer/0",
+  "ward_data_title": "Wisconsin Legislature LTSB July 2026 municipal ward GIS service (geographic source, not committee seat or occupancy evidence)",
+  "law_source": "https://docs.legis.wisconsin.gov/statutes/statutes/8/17",
+  "law_title": "Wisconsin Statutes \u00a78.17(1)(b), (5) (current text checked November 28, 2026)"
+ },
+ "totals": {
+  "seats": 531,
+  "precincts": 531,
+  "filled": 0,
+  "empty": 0,
+  "empty_no_filer": 0,
+  "unknown": 531
+ },
+ "notes": "State totals include only counties with a complete seat list. Counties with no inventory or partial lists are excluded. Election outcomes may not reflect later appointments. Seat status follows war_map/committee/README.md.",
+ "counties": [
+  {
+   "slug": "adams-county",
+   "name": "Adams County",
+   "method": "seat_allocation",
+   "election": "2026 Wisconsin partisan-primary county committee cycle; organization results unverified",
+   "as_of": "2026-04-07",
+   "checked_at": "2026-11-28",
+   "totals": {
+    "precincts": 19,
+    "seats": 19,
+    "filled": 0,
+    "empty": 0,
+    "empty_no_filer": 0,
+    "unknown": 19
+   },
+   "coverage": "partial",
+   "coverage_note": "The April 2026 clerk notice identifies 20 municipal districts touching Adams County. Nineteen are wholly in Adams and listed here. Wisconsin Dells spans four counties, so its one district seat is recorded separately at state level until the member's county of residence is verified. County committee capacity and all occupants remain unverified."
+  },
+  {
+   "slug": "ashland-county",
+   "name": "Ashland County",
+   "method": "seat_allocation",
+   "election": "2026 Wisconsin county party committee cycle; membership unverified",
+   "as_of": "2026-07-01",
+   "checked_at": "2026-11-28",
+   "totals": {
+    "precincts": 21,
+    "seats": 21,
+    "filled": 0,
+    "empty": 0,
+    "empty_no_filer": 0,
+    "unknown": 21
+   },
+   "coverage": "partial",
+   "coverage_note": "Lower bound: 21 statutory positions are listed, including six City of Ashland aldermanic districts wholly in Ashland County. City District 1 crosses the Bayfield line and its county committee assignment is unresolved. All occupant and vacancy statuses are unknown."
+  },
+  {
+   "slug": "barron-county",
+   "name": "Barron County",
+   "method": "seat_allocation",
+   "election": "2026 Wisconsin county party committee cycle; membership unverified",
+   "as_of": "2026-07-01",
+   "checked_at": "2026-11-28",
+   "totals": {
+    "precincts": 37,
+    "seats": 37,
+    "filled": 0,
+    "empty": 0,
+    "empty_no_filer": 0,
+    "unknown": 37
+   },
+   "coverage": "partial",
+   "coverage_note": "This is a lower bound: 37 statutory districts are verified in 34 municipalities wholly within Barron County and stable in both 2026 ward snapshots. 2 other municipality entries are omitted because county-line, ward, or large town/village rules need reconciliation. All member occupancy and vacancies are unverified."
+  },
+  {
+   "slug": "bayfield-county",
+   "name": "Bayfield County",
+   "method": "seat_allocation",
+   "election": "2026 Wisconsin county party committee cycle; membership unverified",
+   "as_of": "2026-07-01",
+   "checked_at": "2026-11-28",
+   "totals": {
+    "precincts": 28,
+    "seats": 28,
+    "filled": 0,
+    "empty": 0,
+    "empty_no_filer": 0,
+    "unknown": 28
+   },
+   "coverage": "partial",
+   "coverage_note": "Lower bound: 28 statutory districts are verified wholly in Bayfield County. Part of City of Ashland Aldermanic District 1 lies in Bayfield County, but the district crosses into Ashland County and its committee member county of residence is unverified. All occupant and vacancy statuses are unknown."
+  },
+  {
+   "slug": "brown-county",
+   "name": "Brown County",
+   "method": "seat_allocation",
+   "election": "2026 Wisconsin county party committee cycle; membership unverified",
+   "as_of": "2026-07-01",
+   "checked_at": "2026-11-28",
+   "totals": {
+    "precincts": 19,
+    "seats": 19,
+    "filled": 0,
+    "empty": 0,
+    "empty_no_filer": 0,
+    "unknown": 19
+   },
+   "coverage": "partial",
+   "coverage_note": "This is a lower bound: 19 statutory districts include 13 verified municipalities wholly within Brown County, plus one minimum unit in each of 6 large towns or villages. 12 municipality entries still need county-line or exact ward-group reconciliation. All member occupancy and vacancies are unverified. The county party separately publishes nine executive committee names, but none are tied to a statutory election district in that source.",
+   "verified_leadership": [
+    {
+     "role": "Brown County Chairman",
+     "name": "Douglas Reich",
+     "source_url": "https://www.bcrepublicans.net/contact",
+     "checked_at": "2026-11-28"
+    },
+    {
+     "role": "Brown County First Vice Chair",
+     "name": "Matt Roeser",
+     "source_url": "https://www.bcrepublicans.net/contact",
+     "checked_at": "2026-11-28"
+    },
+    {
+     "role": "Brown County Second Vice Chair",
+     "name": "Dixon Wolfe",
+     "source_url": "https://www.bcrepublicans.net/contact",
+     "checked_at": "2026-11-28"
+    },
+    {
+     "role": "Brown County Secretary",
+     "name": "Robin Saldana",
+     "source_url": "https://www.bcrepublicans.net/contact",
+     "checked_at": "2026-11-28"
+    },
+    {
+     "role": "Brown County Treasurer",
+     "name": "Jeffrey Edgecombe",
+     "source_url": "https://www.bcrepublicans.net/contact",
+     "checked_at": "2026-11-28"
+    },
+    {
+     "role": "Brown County Member at Large 1",
+     "name": "Myra Geraldson",
+     "source_url": "https://www.bcrepublicans.net/contact",
+     "checked_at": "2026-11-28"
+    },
+    {
+     "role": "Brown County Member at Large 2",
+     "name": "Franklin Pride",
+     "source_url": "https://www.bcrepublicans.net/contact",
+     "checked_at": "2026-11-28"
+    },
+    {
+     "role": "Brown County Member at Large 3",
+     "name": "Steven Graham",
+     "source_url": "https://www.bcrepublicans.net/contact",
+     "checked_at": "2026-11-28"
+    },
+    {
+     "role": "Brown County Member at Large 4",
+     "name": "Chris Wery",
+     "source_url": "https://www.bcrepublicans.net/contact",
+     "checked_at": "2026-11-28"
+    }
+   ]
+  },
+  {
+   "slug": "buffalo-county",
+   "name": "Buffalo County",
+   "method": "seat_allocation",
+   "election": "2026 Wisconsin county party committee cycle; membership unverified",
+   "as_of": "2026-07-01",
+   "checked_at": "2026-11-28",
+   "totals": {
+    "precincts": 23,
+    "seats": 23,
+    "filled": 0,
+    "empty": 0,
+    "empty_no_filer": 0,
+    "unknown": 23
+   },
+   "coverage": "full",
+   "coverage_note": "All 23 statutory election districts are listed from the official municipality table and matching January and July 2026 clerk-submitted ward snapshots. Every 2020 Census municipality population is at most 7,500. Current members and vacancies are unverified."
+  },
+  {
+   "slug": "burnett-county",
+   "name": "Burnett County",
+   "method": "seat_allocation",
+   "election": "2026 Wisconsin county party committee cycle; membership unverified",
+   "as_of": "2026-07-01",
+   "checked_at": "2026-11-28",
+   "totals": {
+    "precincts": 24,
+    "seats": 24,
+    "filled": 0,
+    "empty": 0,
+    "empty_no_filer": 0,
+    "unknown": 24
+   },
+   "coverage": "full",
+   "coverage_note": "All 24 statutory election districts are listed from the official municipality table and matching January and July 2026 clerk-submitted ward snapshots. Every 2020 Census municipality population is at most 7,500. Current members and vacancies are unverified."
+  },
+  {
+   "slug": "calumet-county",
+   "name": "Calumet County",
+   "method": "roster",
+   "election": null,
+   "as_of": "2026-11-28",
+   "checked_at": "2026-11-28",
+   "totals": {
+    "precincts": 1,
+    "seats": 12,
+    "filled": 11,
+    "empty": 1,
+    "empty_no_filer": 0,
+    "unknown": 0
+   },
+   "coverage": "partial",
+   "coverage_note": "Only the party's published executive board officers and at-large positions are represented. The first vice chair is explicitly labeled vacant on the undated live page checked November 28, 2026; this is a page-date observation, not a certified future vacancy. Statutory election-district committee positions and the full county membership are unverified."
+  },
+  {
+   "slug": "chippewa-county",
+   "name": "Chippewa County",
+   "method": "roster",
+   "election": null,
+   "as_of": "2026-11-28",
+   "checked_at": "2026-11-28",
+   "totals": {
+    "precincts": 1,
+    "seats": 7,
+    "filled": 7,
+    "empty": 0,
+    "empty_no_filer": 0,
+    "unknown": 0
+   },
+   "coverage": "partial",
+   "coverage_note": "The party homepage lists four elected officers and three other executive committee members. Statutory election-district committee seats, all other county party positions, and vacancies are not enumerated."
+  },
+  {
+   "slug": "clark-county",
+   "name": "Clark County",
+   "method": "seat_allocation",
+   "election": "2026 Wisconsin county party committee cycle; membership unverified",
+   "as_of": "2026-07-01",
+   "checked_at": "2026-11-28",
+   "totals": {
+    "precincts": 41,
+    "seats": 41,
+    "filled": 0,
+    "empty": 0,
+    "empty_no_filer": 0,
+    "unknown": 41
+   },
+   "coverage": "partial",
+   "coverage_note": "This is a lower bound: 41 statutory districts are verified in 41 municipalities wholly within Clark County and stable in both 2026 ward snapshots. 5 other municipality entries are omitted because county-line, ward, or large town/village rules need reconciliation. All member occupancy and vacancies are unverified."
+  },
+  {
+   "slug": "columbia-county",
+   "name": "Columbia County",
+   "method": "seat_allocation",
+   "election": "2026 Wisconsin county party committee cycle; membership unverified",
+   "as_of": "2026-07-01",
+   "checked_at": "2026-11-28",
+   "totals": {
+    "precincts": 40,
+    "seats": 40,
+    "filled": 0,
+    "empty": 0,
+    "empty_no_filer": 0,
+    "unknown": 40
+   },
+   "coverage": "partial",
+   "coverage_note": "This is a lower bound: 40 statutory districts are verified in 32 municipalities wholly within Columbia County and stable in both 2026 ward snapshots. 3 other municipality entries are omitted because county-line, ward, or large town/village rules need reconciliation. All member occupancy and vacancies are unverified."
+  },
+  {
+   "slug": "crawford-county",
+   "name": "Crawford County",
+   "method": "seat_allocation",
+   "election": "2026 Wisconsin county party committee cycle; membership unverified",
+   "as_of": "2026-07-01",
+   "checked_at": "2026-11-28",
+   "totals": {
+    "precincts": 21,
+    "seats": 21,
+    "filled": 0,
+    "empty": 0,
+    "empty_no_filer": 0,
+    "unknown": 21
+   },
+   "coverage": "partial",
+   "coverage_note": "Lower bound: 21 statutory districts are wholly in Crawford County. Village of De Soto spans Crawford and Vernon Counties; the party member\u2019s county of residence, and therefore county committee assignment, is unverified. All occupants and vacancies remain unknown."
+  },
+  {
+   "slug": "dane-county",
+   "name": "Dane County",
+   "method": "seat_allocation",
+   "election": "2026 Wisconsin county party committee cycle; membership unverified",
+   "as_of": "2026-07-01",
+   "checked_at": "2026-11-28",
+   "totals": {
+    "precincts": 93,
+    "seats": 93,
+    "filled": 0,
+    "empty": 0,
+    "empty_no_filer": 0,
+    "unknown": 93
+   },
+   "coverage": "partial",
+   "coverage_note": "This is a lower bound: 93 statutory districts include 49 verified municipalities wholly within Dane County, plus one minimum unit in each of 6 large towns or villages. 11 municipality entries still need county-line or exact ward-group reconciliation. All member occupancy and vacancies are unverified."
+  },
+  {
+   "slug": "dodge-county",
+   "name": "Dodge County",
+   "method": "seat_allocation",
+   "election": "2026 Wisconsin county party committee cycle; membership unverified",
+   "as_of": "2026-07-01",
+   "checked_at": "2026-11-28",
+   "totals": {
+    "precincts": 51,
+    "seats": 51,
+    "filled": 0,
+    "empty": 0,
+    "empty_no_filer": 0,
+    "unknown": 51
+   },
+   "coverage": "partial",
+   "coverage_note": "This is a lower bound: 51 statutory districts are verified in 38 municipalities wholly within Dodge County and stable in both 2026 ward snapshots. 5 other municipality entries are omitted because county-line, ward, or large town/village rules need reconciliation. All member occupancy and vacancies are unverified."
+  },
+  {
+   "slug": "door-county",
+   "name": "Door County",
+   "method": "seat_allocation",
+   "election": "2026 Wisconsin county party committee cycle; membership unverified",
+   "as_of": "2026-07-01",
+   "checked_at": "2026-11-28",
+   "totals": {
+    "precincts": 25,
+    "seats": 25,
+    "filled": 0,
+    "empty": 0,
+    "empty_no_filer": 0,
+    "unknown": 25
+   },
+   "coverage": "full",
+   "coverage_note": "All 25 statutory districts are inventoried: 18 towns/villages from the 2026 DOA municipality table and seven City of Sturgeon Bay aldermanic districts from the official 2025\u20132026 county directory. Occupancy is unverified."
+  },
+  {
+   "slug": "douglas-county",
+   "name": "Douglas County",
+   "method": "seat_allocation",
+   "election": "2026 Wisconsin county party committee cycle; membership unverified",
+   "as_of": "2026-07-01",
+   "checked_at": "2026-11-28",
+   "totals": {
+    "precincts": 31,
+    "seats": 31,
+    "filled": 0,
+    "empty": 0,
+    "empty_no_filer": 0,
+    "unknown": 31
+   },
+   "coverage": "full",
+   "coverage_note": "All 31 statutory election districts are listed from the official municipality table and matching January and July 2026 clerk-submitted ward snapshots. Cities above 7,500 people use their aldermanic districts: Superior (10). Current members and vacancies are unverified."
+  },
+  {
+   "slug": "dunn-county",
+   "name": "Dunn County",
+   "method": "seat_allocation",
+   "election": "2026 Wisconsin county party committee cycle; membership unverified",
+   "as_of": "2026-07-01",
+   "checked_at": "2026-11-28",
+   "totals": {
+    "precincts": 40,
+    "seats": 40,
+    "filled": 0,
+    "empty": 0,
+    "empty_no_filer": 0,
+    "unknown": 40
+   },
+   "coverage": "full",
+   "coverage_note": "All 40 statutory election districts are listed from the official municipality table and matching January and July 2026 clerk-submitted ward snapshots. Cities above 7,500 people use their aldermanic districts: Menomonie (11). Current members and vacancies are unverified."
+  },
+  {
+   "slug": "eau-claire-county",
+   "name": "Eau Claire County",
+   "method": "seat_allocation",
+   "election": "2026 Wisconsin county party committee cycle; membership unverified",
+   "as_of": "2026-07-01",
+   "checked_at": "2026-11-28",
+   "totals": {
+    "precincts": 22,
+    "seats": 22,
+    "filled": 0,
+    "empty": 0,
+    "empty_no_filer": 0,
+    "unknown": 22
+   },
+   "coverage": "partial",
+   "coverage_note": "This is a lower bound: 22 statutory districts include 16 verified municipalities wholly within Eau Claire County, plus one minimum unit in each of 1 large towns or villages. 3 municipality entries still need county-line or exact ward-group reconciliation. All member occupancy and vacancies are unverified."
+  },
+  {
+   "slug": "florence-county",
+   "name": "Florence County",
+   "method": "seat_allocation",
+   "election": "2026 Wisconsin partisan-primary county committee cycle; organization results unverified",
+   "as_of": "2026-04-07",
+   "checked_at": "2026-11-28",
+   "totals": {
+    "precincts": 8,
+    "seats": 8,
+    "filled": 0,
+    "empty": 0,
+    "empty_no_filer": 0,
+    "unknown": 8
+   },
+   "coverage": "full",
+   "coverage_note": "All eight statutory election-district positions are listed; no 2026 county party election return or current member roster was verified. Every occupant remains unknown. Separate officer roles are not counted as additional district positions."
+  },
+  {
+   "slug": "fond-du-lac-county",
+   "name": "Fond du Lac County",
+   "method": "seat_allocation",
+   "election": "2026 Wisconsin county party committee cycle; membership unverified",
+   "as_of": "2026-07-01",
+   "checked_at": "2026-11-28",
+   "totals": {
+    "precincts": 35,
+    "seats": 42,
+    "filled": 8,
+    "empty": 0,
+    "empty_no_filer": 0,
+    "unknown": 34
+   },
+   "coverage": "partial",
+   "coverage_note": "This is a partial inventory: 34 statutory districts are verified in 31 municipalities wholly within Fond du Lac County and stable in both 2026 ward snapshots; all district occupants remain unknown. The party separately names eight leadership roles. Three other municipality entries are omitted because county-line, ward, or large town/village rules need reconciliation. Current vacancies are unverified."
+  },
+  {
+   "slug": "forest-county",
+   "name": "Forest County",
+   "method": "seat_allocation",
+   "election": "2026 Wisconsin county party committee cycle; membership unverified",
+   "as_of": "2026-07-01",
+   "checked_at": "2026-11-28",
+   "totals": {
+    "precincts": 15,
+    "seats": 15,
+    "filled": 0,
+    "empty": 0,
+    "empty_no_filer": 0,
+    "unknown": 15
+   },
+   "coverage": "full",
+   "coverage_note": "All 15 statutory election districts are listed from the official municipality table and matching January and July 2026 clerk-submitted ward snapshots. Every 2020 Census municipality population is at most 7,500. Current members and vacancies are unverified."
+  },
+  {
+   "slug": "grant-county",
+   "name": "Grant County",
+   "method": "seat_allocation",
+   "election": "2026 Wisconsin county party committee cycle; membership unverified",
+   "as_of": "2026-07-01",
+   "checked_at": "2026-11-28",
+   "totals": {
+    "precincts": 50,
+    "seats": 50,
+    "filled": 0,
+    "empty": 0,
+    "empty_no_filer": 0,
+    "unknown": 50
+   },
+   "coverage": "partial",
+   "coverage_note": "This is a lower bound: 50 statutory districts are verified in 47 municipalities wholly within Grant County and stable in both 2026 ward snapshots. 5 other municipality entries are omitted because county-line, ward, or large town/village rules need reconciliation. All member occupancy and vacancies are unverified."
+  },
+  {
+   "slug": "green-county",
+   "name": "Green County",
+   "method": "seat_allocation",
+   "election": "2026 Wisconsin county party committee cycle; membership unverified",
+   "as_of": "2026-07-01",
+   "checked_at": "2026-11-28",
+   "totals": {
+    "precincts": 20,
+    "seats": 20,
+    "filled": 0,
+    "empty": 0,
+    "empty_no_filer": 0,
+    "unknown": 20
+   },
+   "coverage": "partial",
+   "coverage_note": "This is a lower bound: 20 statutory districts are verified in 20 municipalities wholly within Green County and stable in both 2026 ward snapshots. 4 other municipality entries are omitted because county-line, ward, or large town/village rules need reconciliation. All member occupancy and vacancies are unverified. The party separately names six executive committee leaders; their statutory district seats and any overlap with those positions are unverified.",
+   "verified_leadership": [
+    {
+     "role": "County party chair",
+     "name": "John Fandrich",
+     "source_url": "https://greencountygop.org/6855-2/",
+     "checked_at": "2026-11-28"
+    },
+    {
+     "role": "First vice chair",
+     "name": "Barb Peterson",
+     "source_url": "https://greencountygop.org/6855-2/",
+     "checked_at": "2026-11-28"
+    },
+    {
+     "role": "Second vice chair",
+     "name": "Mick McClain",
+     "source_url": "https://greencountygop.org/6855-2/",
+     "checked_at": "2026-11-28"
+    },
+    {
+     "role": "Secretary",
+     "name": "Peter Fill",
+     "source_url": "https://greencountygop.org/6855-2/",
+     "checked_at": "2026-11-28"
+    },
+    {
+     "role": "Treasurer",
+     "name": "Dawn Morris",
+     "source_url": "https://greencountygop.org/6855-2/",
+     "checked_at": "2026-11-28"
+    },
+    {
+     "role": "Communications director",
+     "name": "Ellie Peterson",
+     "source_url": "https://greencountygop.org/6855-2/",
+     "checked_at": "2026-11-28"
+    }
+   ]
+  },
+  {
+   "slug": "green-lake-county",
+   "name": "Green Lake County",
+   "method": "seat_allocation",
+   "election": "2026 Wisconsin county party committee cycle; membership unverified",
+   "as_of": "2026-07-01",
+   "checked_at": "2026-11-28",
+   "totals": {
+    "precincts": 15,
+    "seats": 15,
+    "filled": 0,
+    "empty": 0,
+    "empty_no_filer": 0,
+    "unknown": 15
+   },
+   "coverage": "partial",
+   "coverage_note": "This is a lower bound: 15 statutory districts are verified in 15 municipalities wholly within Green Lake County and stable in both 2026 ward snapshots. 1 other municipality entries are omitted because county-line, ward, or large town/village rules need reconciliation. All member occupancy and vacancies are unverified."
+  },
+  {
+   "slug": "iowa-county",
+   "name": "Iowa County",
+   "method": "seat_allocation",
+   "election": "2026 Wisconsin county party committee cycle; membership unverified",
+   "as_of": "2026-07-01",
+   "checked_at": "2026-11-28",
+   "totals": {
+    "precincts": 25,
+    "seats": 25,
+    "filled": 0,
+    "empty": 0,
+    "empty_no_filer": 0,
+    "unknown": 25
+   },
+   "coverage": "partial",
+   "coverage_note": "This is a lower bound: 25 statutory districts are verified in 25 municipalities wholly within Iowa County and stable in both 2026 ward snapshots. 4 other municipality entries are omitted because county-line, ward, or large town/village rules need reconciliation. All member occupancy and vacancies are unverified."
+  },
+  {
+   "slug": "iron-county",
+   "name": "Iron County",
+   "method": "seat_allocation",
+   "election": "2026 Wisconsin partisan-primary county committee cycle; organization results unverified",
+   "as_of": "2026-04-07",
+   "checked_at": "2026-11-28",
+   "totals": {
+    "precincts": 12,
+    "seats": 12,
+    "filled": 0,
+    "empty": 0,
+    "empty_no_filer": 0,
+    "unknown": 12
+   },
+   "coverage": "full",
+   "coverage_note": "All 12 statutory election-district positions are listed; no 2026 county party election return or current member roster was verified. Every occupant remains unknown. Separate officer roles are not counted as additional district positions."
+  },
+  {
+   "slug": "jackson-county",
+   "name": "Jackson County",
+   "method": "seat_allocation",
+   "election": "2026 Wisconsin county party committee cycle; membership unverified",
+   "as_of": "2026-07-01",
+   "checked_at": "2026-11-28",
+   "totals": {
+    "precincts": 27,
+    "seats": 27,
+    "filled": 0,
+    "empty": 0,
+    "empty_no_filer": 0,
+    "unknown": 27
+   },
+   "coverage": "full",
+   "coverage_note": "All 27 statutory election districts are listed from the official municipality table and matching January and July 2026 clerk-submitted ward snapshots. Every 2020 Census municipality population is at most 7,500. Current members and vacancies are unverified."
+  },
+  {
+   "slug": "jefferson-county",
+   "name": "Jefferson County",
+   "method": "seat_allocation",
+   "election": "2026 Wisconsin county party committee cycle; membership unverified",
+   "as_of": "2026-07-01",
+   "checked_at": "2026-11-28",
+   "totals": {
+    "precincts": 21,
+    "seats": 21,
+    "filled": 0,
+    "empty": 0,
+    "empty_no_filer": 0,
+    "unknown": 21
+   },
+   "coverage": "partial",
+   "coverage_note": "This is a lower bound: 21 statutory districts are verified in 21 municipalities wholly within Jefferson County and stable in both 2026 ward snapshots. 6 other municipality entries are omitted because county-line, ward, or large town/village rules need reconciliation. All member occupancy and vacancies are unverified."
+  },
+  {
+   "slug": "juneau-county",
+   "name": "Juneau County",
+   "method": "seat_allocation",
+   "election": "2026 Wisconsin county party committee cycle; membership unverified",
+   "as_of": "2026-07-01",
+   "checked_at": "2026-11-28",
+   "totals": {
+    "precincts": 28,
+    "seats": 28,
+    "filled": 0,
+    "empty": 0,
+    "empty_no_filer": 0,
+    "unknown": 28
+   },
+   "coverage": "partial",
+   "coverage_note": "This is a lower bound: 28 statutory districts are verified in 28 municipalities wholly within Juneau County and stable in both 2026 ward snapshots. 1 other municipality entries are omitted because county-line, ward, or large town/village rules need reconciliation. All member occupancy and vacancies are unverified. The party separately names three 2025\u20132027 officers; its vice chair is labelled vacant on the checked page, but later changes are unverified. Leadership overlap with statutory district seats is unknown.",
+   "verified_leadership": [
+    {
+     "role": "County party chair",
+     "name": "Roger Lipski",
+     "source_url": "https://www.gopjuneaucowi.org/about-us",
+     "checked_at": "2026-11-28"
+    },
+    {
+     "role": "Secretary",
+     "name": "Linda Vega",
+     "source_url": "https://www.gopjuneaucowi.org/about-us",
+     "checked_at": "2026-11-28"
+    },
+    {
+     "role": "Treasurer",
+     "name": "Ted Czajkowski",
+     "source_url": "https://www.gopjuneaucowi.org/about-us",
+     "checked_at": "2026-11-28"
+    }
+   ]
+  },
+  {
+   "slug": "kenosha-county",
+   "name": "Kenosha County",
+   "method": "seat_allocation",
+   "election": "2026 Wisconsin county party committee cycle; membership unverified",
+   "as_of": "2026-07-01",
+   "checked_at": "2026-11-28",
+   "totals": {
+    "precincts": 28,
+    "seats": 28,
+    "filled": 0,
+    "empty": 0,
+    "empty_no_filer": 0,
+    "unknown": 28
+   },
+   "coverage": "partial",
+   "coverage_note": "This is a lower bound: 28 statutory districts include 9 verified municipalities wholly within Kenosha County, plus one minimum unit in each of 3 large towns or villages. 4 municipality entries still need county-line or exact ward-group reconciliation. All member occupancy and vacancies are unverified."
+  },
+  {
+   "slug": "kewaunee-county",
+   "name": "Kewaunee County",
+   "method": "seat_allocation",
+   "election": "2026 Wisconsin county party committee cycle; membership unverified",
+   "as_of": "2026-07-01",
+   "checked_at": "2026-11-28",
+   "totals": {
+    "precincts": 14,
+    "seats": 14,
+    "filled": 0,
+    "empty": 0,
+    "empty_no_filer": 0,
+    "unknown": 14
+   },
+   "coverage": "full",
+   "coverage_note": "All 14 statutory election districts are listed from the official municipality table and matching January and July 2026 clerk-submitted ward snapshots. Every 2020 Census municipality population is at most 7,500. Current members and vacancies are unverified."
+  },
+  {
+   "slug": "la-crosse-county",
+   "name": "La Crosse County",
+   "method": "seat_allocation",
+   "election": "2026 Wisconsin county party committee cycle; membership unverified",
+   "as_of": "2026-07-01",
+   "checked_at": "2026-11-28",
+   "totals": {
+    "precincts": 30,
+    "seats": 30,
+    "filled": 0,
+    "empty": 0,
+    "empty_no_filer": 0,
+    "unknown": 30
+   },
+   "coverage": "partial",
+   "coverage_note": "This is a lower bound: 30 statutory districts include 15 verified municipalities wholly within La Crosse County, plus one minimum unit in each of 1 large towns or villages. 3 municipality entries still need county-line or exact ward-group reconciliation. All member occupancy and vacancies are unverified."
+  },
+  {
+   "slug": "lafayette-county",
+   "name": "Lafayette County",
+   "method": "seat_allocation",
+   "election": "2026 Wisconsin county party committee cycle; membership unverified",
+   "as_of": "2026-07-01",
+   "checked_at": "2026-11-28",
+   "totals": {
+    "precincts": 25,
+    "seats": 25,
+    "filled": 0,
+    "empty": 0,
+    "empty_no_filer": 0,
+    "unknown": 25
+   },
+   "coverage": "partial",
+   "coverage_note": "This is a lower bound: 25 statutory districts are verified in 25 municipalities wholly within Lafayette County and stable in both 2026 ward snapshots. 3 other municipality entries are omitted because county-line, ward, or large town/village rules need reconciliation. All member occupancy and vacancies are unverified."
+  },
+  {
+   "slug": "langlade-county",
+   "name": "Langlade County",
+   "method": "seat_allocation",
+   "election": "2026 Wisconsin county party committee cycle; membership unverified",
+   "as_of": "2026-07-01",
+   "checked_at": "2026-11-28",
+   "totals": {
+    "precincts": 27,
+    "seats": 27,
+    "filled": 0,
+    "empty": 0,
+    "empty_no_filer": 0,
+    "unknown": 27
+   },
+   "coverage": "full",
+   "coverage_note": "All 27 statutory election districts are listed from the official municipality table and matching January and July 2026 clerk-submitted ward snapshots. Cities above 7,500 people use their aldermanic districts: Antigo (9). Current members and vacancies are unverified."
+  },
+  {
+   "slug": "lincoln-county",
+   "name": "Lincoln County",
+   "method": "seat_allocation",
+   "election": "2026 Wisconsin county party committee cycle; membership unverified",
+   "as_of": "2026-07-01",
+   "checked_at": "2026-11-28",
+   "totals": {
+    "precincts": 25,
+    "seats": 25,
+    "filled": 0,
+    "empty": 0,
+    "empty_no_filer": 0,
+    "unknown": 25
+   },
+   "coverage": "full",
+   "coverage_note": "All 25 statutory election districts are listed from the official municipality table and matching January and July 2026 clerk-submitted ward snapshots. Cities above 7,500 people use their aldermanic districts: Merrill (8). Current members and vacancies are unverified. Ten named county party executive leaders are shown separately; their district-seat occupancy is unverified.",
+   "verified_leadership": [
+    {
+     "role": "Chair",
+     "name": "Jay Downey",
+     "source_url": "https://rplcwi.com/executive-committee-",
+     "checked_at": "2026-11-28"
+    },
+    {
+     "role": "Vice Chair",
+     "name": "Greg Hartwig",
+     "source_url": "https://rplcwi.com/executive-committee-",
+     "checked_at": "2026-11-28"
+    },
+    {
+     "role": "Second Vice Chair",
+     "name": "Jon Weiler",
+     "source_url": "https://rplcwi.com/executive-committee-",
+     "checked_at": "2026-11-28"
+    },
+    {
+     "role": "Secretary",
+     "name": "Ursula Sterns",
+     "source_url": "https://rplcwi.com/executive-committee-",
+     "checked_at": "2026-11-28"
+    },
+    {
+     "role": "Treasurer",
+     "name": "Lori Downey",
+     "source_url": "https://rplcwi.com/executive-committee-",
+     "checked_at": "2026-11-28"
+    },
+    {
+     "role": "Member at Large 1",
+     "name": "Landis Holdorf",
+     "source_url": "https://rplcwi.com/executive-committee-",
+     "checked_at": "2026-11-28"
+    },
+    {
+     "role": "Member at Large 2",
+     "name": "Dylan Anderson",
+     "source_url": "https://rplcwi.com/executive-committee-",
+     "checked_at": "2026-11-28"
+    },
+    {
+     "role": "Member at Large 3",
+     "name": "Randy Detert",
+     "source_url": "https://rplcwi.com/executive-committee-",
+     "checked_at": "2026-11-28"
+    },
+    {
+     "role": "Young Republican Representative",
+     "name": "Riley Anderson",
+     "source_url": "https://rplcwi.com/executive-committee-",
+     "checked_at": "2026-11-28"
+    },
+    {
+     "role": "Member at Large 4",
+     "name": "Calvin Callahan",
+     "source_url": "https://rplcwi.com/executive-committee-",
+     "checked_at": "2026-11-28"
+    }
+   ]
+  },
+  {
+   "slug": "manitowoc-county",
+   "name": "Manitowoc County",
+   "method": "seat_allocation",
+   "election": "2026 Wisconsin county party committee cycle; membership unverified",
+   "as_of": "2026-07-01",
+   "checked_at": "2026-11-28",
+   "totals": {
+    "precincts": 39,
+    "seats": 39,
+    "filled": 0,
+    "empty": 0,
+    "empty_no_filer": 0,
+    "unknown": 39
+   },
+   "coverage": "partial",
+   "coverage_note": "This is a lower bound: 39 statutory districts are documented in 29 Manitowoc County municipalities. Two Rivers contributes at least one district at each of its two polling locations; its exact April 15 ward combinations remain unverified. City of Kiel crosses the county line and remains unresolved. All member occupancy and vacancies are unverified."
+  },
+  {
+   "slug": "marathon-county",
+   "name": "Marathon County",
+   "method": "seat_allocation",
+   "election": "2026 Wisconsin county party committee cycle; membership unverified",
+   "as_of": "2026-07-01",
+   "checked_at": "2026-11-28",
+   "totals": {
+    "precincts": 64,
+    "seats": 64,
+    "filled": 0,
+    "empty": 0,
+    "empty_no_filer": 0,
+    "unknown": 64
+   },
+   "coverage": "partial",
+   "coverage_note": "This is a lower bound: 64 statutory districts include 52 verified municipalities wholly within Marathon County, plus one minimum unit in each of 2 large towns or villages. 9 municipality entries still need county-line or exact ward-group reconciliation. All member occupancy and vacancies are unverified."
+  },
+  {
+   "slug": "marinette-county",
+   "name": "Marinette County",
+   "method": "seat_allocation",
+   "election": "2026 Wisconsin county party committee cycle; membership unverified",
+   "as_of": "2026-07-01",
+   "checked_at": "2026-11-28",
+   "totals": {
+    "precincts": 32,
+    "seats": 32,
+    "filled": 0,
+    "empty": 0,
+    "empty_no_filer": 0,
+    "unknown": 32
+   },
+   "coverage": "full",
+   "coverage_note": "All 32 statutory election districts are listed from the official municipality table and matching January and July 2026 clerk-submitted ward snapshots. Cities above 7,500 people use their aldermanic districts: Marinette (8). Current members and vacancies are unverified."
+  },
+  {
+   "slug": "marquette-county",
+   "name": "Marquette County",
+   "method": "seat_allocation",
+   "election": "2026 Wisconsin county party committee cycle; membership unverified",
+   "as_of": "2026-07-01",
+   "checked_at": "2026-11-28",
+   "totals": {
+    "precincts": 19,
+    "seats": 19,
+    "filled": 0,
+    "empty": 0,
+    "empty_no_filer": 0,
+    "unknown": 19
+   },
+   "coverage": "full",
+   "coverage_note": "All 19 statutory election districts are listed from the official municipality table and matching January and July 2026 clerk-submitted ward snapshots. Every 2020 Census municipality population is at most 7,500. Current members and vacancies are unverified."
+  },
+  {
+   "slug": "menominee-county",
+   "name": "Menominee County",
+   "method": "seat_allocation",
+   "election": "2026 Wisconsin partisan-primary county committee cycle; organization results unverified",
+   "as_of": "2026-11-28",
+   "checked_at": "2026-11-28",
+   "totals": {
+    "precincts": 1,
+    "seats": 1,
+    "filled": 0,
+    "empty": 0,
+    "empty_no_filer": 0,
+    "unknown": 1
+   },
+   "coverage": "full",
+   "coverage_note": "The single 2026 Menominee County municipality yields one statutory party election-district position; no 2026 county party election return, party organization record, or current member roster was verified. Its occupant remains unknown. Separate officer roles are excluded."
+  },
+  {
+   "slug": "milwaukee-county",
+   "name": "Milwaukee County",
+   "method": "seat_allocation",
+   "election": "2026 Wisconsin county party committee cycle; membership unverified",
+   "as_of": "2026-07-01",
+   "checked_at": "2026-11-28",
+   "totals": {
+    "precincts": 60,
+    "seats": 60,
+    "filled": 0,
+    "empty": 0,
+    "empty_no_filer": 0,
+    "unknown": 60
+   },
+   "coverage": "partial",
+   "coverage_note": "This is a lower bound: 60 statutory districts include 12 verified municipalities wholly within Milwaukee County, plus one minimum unit in each of 5 large towns or villages. 7 municipality entries still need county-line or exact ward-group reconciliation. All member occupancy and vacancies are unverified.",
+   "verified_leadership": [
+    {
+     "role": "County party chair",
+     "name": "Hilario DeLeon",
+     "source_url": "https://wisgop.org/counties/milwaukee/",
+     "checked_at": "2026-11-28"
+    }
+   ]
+  },
+  {
+   "slug": "monroe-county",
+   "name": "Monroe County",
+   "method": "seat_allocation",
+   "election": "2026 Wisconsin county party committee cycle; membership unverified",
+   "as_of": "2026-07-01",
+   "checked_at": "2026-11-28",
+   "totals": {
+    "precincts": 48,
+    "seats": 48,
+    "filled": 0,
+    "empty": 0,
+    "empty_no_filer": 0,
+    "unknown": 48
+   },
+   "coverage": "partial",
+   "coverage_note": "This is a lower bound: 48 statutory districts are verified in 34 municipalities wholly within Monroe County and stable in both 2026 ward snapshots. 2 other municipality entries are omitted because county-line, ward, or large town/village rules need reconciliation. All member occupancy and vacancies are unverified."
+  },
+  {
+   "slug": "oconto-county",
+   "name": "Oconto County",
+   "method": "seat_allocation",
+   "election": "2026 Wisconsin county party committee cycle; membership unverified",
+   "as_of": "2026-07-01",
+   "checked_at": "2026-11-28",
+   "totals": {
+    "precincts": 28,
+    "seats": 28,
+    "filled": 0,
+    "empty": 0,
+    "empty_no_filer": 0,
+    "unknown": 28
+   },
+   "coverage": "partial",
+   "coverage_note": "This is a lower bound: 28 statutory districts are verified in 28 municipalities wholly within Oconto County and stable in both 2026 ward snapshots. 1 other municipality entries are omitted because county-line, ward, or large town/village rules need reconciliation. All member occupancy and vacancies are unverified."
+  },
+  {
+   "slug": "oneida-county",
+   "name": "Oneida County",
+   "method": "seat_allocation",
+   "election": "2026 Wisconsin county party committee cycle; membership unverified",
+   "as_of": "2026-07-01",
+   "checked_at": "2026-11-28",
+   "totals": {
+    "precincts": 28,
+    "seats": 28,
+    "filled": 0,
+    "empty": 0,
+    "empty_no_filer": 0,
+    "unknown": 28
+   },
+   "coverage": "full",
+   "coverage_note": "All 28 statutory election districts are listed from the official municipality table and matching January and July 2026 clerk-submitted ward snapshots. Cities above 7,500 people use their aldermanic districts: Rhinelander (8). Current members and vacancies are unverified."
+  },
+  {
+   "slug": "outagamie-county",
+   "name": "Outagamie County",
+   "method": "seat_allocation",
+   "election": "2026 Wisconsin county party committee cycle; membership unverified",
+   "as_of": "2026-07-01",
+   "checked_at": "2026-11-28",
+   "totals": {
+    "precincts": 28,
+    "seats": 28,
+    "filled": 0,
+    "empty": 0,
+    "empty_no_filer": 0,
+    "unknown": 28
+   },
+   "coverage": "partial",
+   "coverage_note": "This is a lower bound: 28 statutory districts include 26 verified municipalities wholly within Outagamie County, plus one minimum unit in each of 2 large towns or villages. 10 municipality entries still need county-line or exact ward-group reconciliation. All member occupancy and vacancies are unverified."
+  },
+  {
+   "slug": "ozaukee-county",
+   "name": "Ozaukee County",
+   "method": "seat_allocation",
+   "election": "2026 Wisconsin county party committee cycle; membership unverified",
+   "as_of": "2026-07-01",
+   "checked_at": "2026-11-28",
+   "totals": {
+    "precincts": 26,
+    "seats": 26,
+    "filled": 0,
+    "empty": 0,
+    "empty_no_filer": 0,
+    "unknown": 26
+   },
+   "coverage": "partial",
+   "coverage_note": "This is a lower bound: 26 statutory districts include 12 verified municipalities wholly within Ozaukee County, plus one minimum unit in each of 1 large towns or villages. 4 municipality entries still need county-line or exact ward-group reconciliation. All member occupancy and vacancies are unverified."
+  },
+  {
+   "slug": "pepin-county",
+   "name": "Pepin County",
+   "method": "seat_allocation",
+   "election": "2026 Wisconsin partisan-primary county committee cycle; organization results unverified",
+   "as_of": "2026-04-07",
+   "checked_at": "2026-11-28",
+   "totals": {
+    "precincts": 11,
+    "seats": 11,
+    "filled": 0,
+    "empty": 0,
+    "empty_no_filer": 0,
+    "unknown": 11
+   },
+   "coverage": "full",
+   "coverage_note": "All 11 statutory election-district positions are listed from the April 2026 county notice and \u00a7 8.17; no 2026 county party election return or current member roster was found. Every seat's occupant remains unverified. County party officer roles are separate and may overlap district members."
+  },
+  {
+   "slug": "pierce-county",
+   "name": "Pierce County",
+   "method": "seat_allocation",
+   "election": "2026 Wisconsin county party committee cycle; membership unverified",
+   "as_of": "2026-07-01",
+   "checked_at": "2026-11-28",
+   "totals": {
+    "precincts": 26,
+    "seats": 26,
+    "filled": 0,
+    "empty": 0,
+    "empty_no_filer": 0,
+    "unknown": 26
+   },
+   "coverage": "partial",
+   "coverage_note": "Lower bound: 26 Pierce County statutory districts are verified. This includes River Falls Aldermanic Districts 2, 3, and 4, wholly in Pierce County; its District 1 is in St. Croix County. The cross-county Village of Spring Valley remains unresolved. All member occupancy and vacancies are unverified."
+  },
+  {
+   "slug": "polk-county",
+   "name": "Polk County",
+   "method": "seat_allocation",
+   "election": "2026 Wisconsin county party committee cycle; membership unverified",
+   "as_of": "2026-07-01",
+   "checked_at": "2026-11-28",
+   "totals": {
+    "precincts": 35,
+    "seats": 35,
+    "filled": 0,
+    "empty": 0,
+    "empty_no_filer": 0,
+    "unknown": 35
+   },
+   "coverage": "partial",
+   "coverage_note": "This is a lower bound: 35 statutory districts are verified in 35 municipalities wholly within Polk County and stable in both 2026 ward snapshots. One other municipality entry is omitted because county-line, ward, or large town/village rules need reconciliation. The county party 2025\u20132027 executive committee roster names 14 people separately, without assigning them to statutory district seats. All district-seat occupancy and vacancies are unverified.",
+   "verified_leadership": [
+    {
+     "role": "Chairman",
+     "name": "John Kraft",
+     "source_url": "https://polkcountyrepublicans.com/committee/",
+     "checked_at": "2026-11-28"
+    },
+    {
+     "role": "Vice Chairman",
+     "name": "Pat Cahill",
+     "source_url": "https://polkcountyrepublicans.com/committee/",
+     "checked_at": "2026-11-28"
+    },
+    {
+     "role": "Second Vice Chairman",
+     "name": "Terry Guanella",
+     "source_url": "https://polkcountyrepublicans.com/committee/",
+     "checked_at": "2026-11-28"
+    },
+    {
+     "role": "Executive Committee member",
+     "name": "Pat Peterson",
+     "source_url": "https://polkcountyrepublicans.com/committee/",
+     "checked_at": "2026-11-28"
+    },
+    {
+     "role": "Executive Committee member",
+     "name": "Pat Seabloom",
+     "source_url": "https://polkcountyrepublicans.com/committee/",
+     "checked_at": "2026-11-28"
+    },
+    {
+     "role": "Executive Committee member",
+     "name": "Carol Otto",
+     "source_url": "https://polkcountyrepublicans.com/committee/",
+     "checked_at": "2026-11-28"
+    },
+    {
+     "role": "Executive Committee member",
+     "name": "Dana Egler",
+     "source_url": "https://polkcountyrepublicans.com/committee/",
+     "checked_at": "2026-11-28"
+    },
+    {
+     "role": "Executive Committee member",
+     "name": "Dianne Joachim",
+     "source_url": "https://polkcountyrepublicans.com/committee/",
+     "checked_at": "2026-11-28"
+    },
+    {
+     "role": "Executive Committee member",
+     "name": "Bryan King",
+     "source_url": "https://polkcountyrepublicans.com/committee/",
+     "checked_at": "2026-11-28"
+    },
+    {
+     "role": "Executive Committee member",
+     "name": "Joanne Glasspoole",
+     "source_url": "https://polkcountyrepublicans.com/committee/",
+     "checked_at": "2026-11-28"
+    },
+    {
+     "role": "Executive Committee member",
+     "name": "Larry Kugler",
+     "source_url": "https://polkcountyrepublicans.com/committee/",
+     "checked_at": "2026-11-28"
+    },
+    {
+     "role": "Executive Committee member",
+     "name": "Gae Magnafici",
+     "source_url": "https://polkcountyrepublicans.com/committee/",
+     "checked_at": "2026-11-28"
+    },
+    {
+     "role": "Executive Committee member",
+     "name": "Kari Liljeblad",
+     "source_url": "https://polkcountyrepublicans.com/committee/",
+     "checked_at": "2026-11-28"
+    },
+    {
+     "role": "Executive Committee member",
+     "name": "Kimberlee Simones",
+     "source_url": "https://polkcountyrepublicans.com/committee/",
+     "checked_at": "2026-11-28"
+    }
+   ]
+  },
+  {
+   "slug": "portage-county",
+   "name": "Portage County",
+   "method": "seat_allocation",
+   "election": "2026 Wisconsin county party committee cycle; membership unverified",
+   "as_of": "2026-07-01",
+   "checked_at": "2026-11-28",
+   "totals": {
+    "precincts": 37,
+    "seats": 37,
+    "filled": 0,
+    "empty": 0,
+    "empty_no_filer": 0,
+    "unknown": 37
+   },
+   "coverage": "partial",
+   "coverage_note": "Lower bound: 36 statutory districts from the 2026 DOA/LTSB sources plus at least one Village of Plover district supported by its ward-combination resolution and current election page. The cross-county Village of Milladore remains omitted; countywide capacity and all occupants and vacancies are unverified."
+  },
+  {
+   "slug": "price-county",
+   "name": "Price County",
+   "method": "seat_allocation",
+   "election": "2026 Wisconsin county party committee cycle; membership unverified",
+   "as_of": "2026-07-01",
+   "checked_at": "2026-11-28",
+   "totals": {
+    "precincts": 22,
+    "seats": 22,
+    "filled": 0,
+    "empty": 0,
+    "empty_no_filer": 0,
+    "unknown": 22
+   },
+   "coverage": "full",
+   "coverage_note": "All 22 statutory election districts are listed from the official municipality table and matching January and July 2026 clerk-submitted ward snapshots. Every 2020 Census municipality population is at most 7,500. Current members and vacancies are unverified."
+  },
+  {
+   "slug": "racine-county",
+   "name": "Racine County",
+   "method": "seat_allocation",
+   "election": "2026 Wisconsin county party committee cycle; membership unverified",
+   "as_of": "2026-07-01",
+   "checked_at": "2026-11-28",
+   "totals": {
+    "precincts": 30,
+    "seats": 30,
+    "filled": 0,
+    "empty": 0,
+    "empty_no_filer": 0,
+    "unknown": 30
+   },
+   "coverage": "partial",
+   "coverage_note": "This is a lower bound: 30 statutory districts include 13 verified municipalities wholly within Racine County, plus one minimum unit in each of 3 large towns or villages. 4 municipality entries still need county-line or exact ward-group reconciliation. All member occupancy and vacancies are unverified."
+  },
+  {
+   "slug": "richland-county",
+   "name": "Richland County",
+   "method": "seat_allocation",
+   "election": "2026 Wisconsin county party committee cycle; membership unverified",
+   "as_of": "2026-07-01",
+   "checked_at": "2026-11-28",
+   "totals": {
+    "precincts": 20,
+    "seats": 20,
+    "filled": 0,
+    "empty": 0,
+    "empty_no_filer": 0,
+    "unknown": 20
+   },
+   "coverage": "partial",
+   "coverage_note": "This is a lower bound: 20 statutory districts are verified in 20 municipalities wholly within Richland County and stable in both 2026 ward snapshots. 2 other municipality entries are omitted because county-line, ward, or large town/village rules need reconciliation. All member occupancy and vacancies are unverified."
+  },
+  {
+   "slug": "rock-county",
+   "name": "Rock County",
+   "method": "seat_allocation",
+   "election": "2026 Wisconsin county party committee cycle; membership unverified",
+   "as_of": "2026-07-01",
+   "checked_at": "2026-11-28",
+   "totals": {
+    "precincts": 25,
+    "seats": 25,
+    "filled": 0,
+    "empty": 0,
+    "empty_no_filer": 0,
+    "unknown": 25
+   },
+   "coverage": "partial",
+   "coverage_note": "This is a lower bound: 25 statutory districts include 24 verified municipalities wholly within Rock County, plus one minimum unit in each of 1 large towns or villages. 5 municipality entries still need county-line or exact ward-group reconciliation. All member occupancy and vacancies are unverified. The party separately names eight executive committee leaders; their statutory district seat occupancy and any overlap with those positions are unverified.",
+   "verified_leadership": [
+    {
+     "role": "County party chairwoman",
+     "name": "Leslie Hubert",
+     "source_url": "https://rockgop.org/about-us/",
+     "checked_at": "2026-11-28"
+    },
+    {
+     "role": "First vice chair",
+     "name": "Andreina Patilliet",
+     "source_url": "https://rockgop.org/about-us/",
+     "checked_at": "2026-11-28"
+    },
+    {
+     "role": "Second vice chair",
+     "name": "Dan Hubert",
+     "source_url": "https://rockgop.org/about-us/",
+     "checked_at": "2026-11-28"
+    },
+    {
+     "role": "Secretary",
+     "name": "April Whitledge",
+     "source_url": "https://rockgop.org/about-us/",
+     "checked_at": "2026-11-28"
+    },
+    {
+     "role": "Treasurer",
+     "name": "Eric Barbour",
+     "source_url": "https://rockgop.org/about-us/",
+     "checked_at": "2026-11-28"
+    },
+    {
+     "role": "Executive committee member at-large",
+     "name": "Kathy Schulz",
+     "source_url": "https://rockgop.org/about-us/",
+     "checked_at": "2026-11-28"
+    },
+    {
+     "role": "Executive committee member at-large",
+     "name": "Bruce Danielson",
+     "source_url": "https://rockgop.org/about-us/",
+     "checked_at": "2026-11-28"
+    },
+    {
+     "role": "Past chairman",
+     "name": "Theresa Allen-Hubka",
+     "source_url": "https://rockgop.org/about-us/",
+     "checked_at": "2026-11-28"
+    }
+   ]
+  },
+  {
+   "slug": "rusk-county",
+   "name": "Rusk County",
+   "method": "seat_allocation",
+   "election": "2026 Wisconsin county party committee cycle; membership unverified",
+   "as_of": "2026-07-01",
+   "checked_at": "2026-11-28",
+   "totals": {
+    "precincts": 33,
+    "seats": 33,
+    "filled": 0,
+    "empty": 0,
+    "empty_no_filer": 0,
+    "unknown": 33
+   },
+   "coverage": "full",
+   "coverage_note": "All 33 statutory election districts are listed from the official municipality table and matching January and July 2026 clerk-submitted ward snapshots. Every 2020 Census municipality population is at most 7,500. Current members and vacancies are unverified."
+  },
+  {
+   "slug": "sauk-county",
+   "name": "Sauk County",
+   "method": "seat_allocation",
+   "election": "2026 Wisconsin county party committee cycle; membership unverified",
+   "as_of": "2026-07-01",
+   "checked_at": "2026-11-28",
+   "totals": {
+    "precincts": 48,
+    "seats": 48,
+    "filled": 0,
+    "empty": 0,
+    "empty_no_filer": 0,
+    "unknown": 48
+   },
+   "coverage": "partial",
+   "coverage_note": "This is a lower bound: 48 statutory districts are verified in 37 municipalities wholly within Sauk County and stable in both 2026 ward snapshots. 2 other municipality entries are omitted because county-line, ward, or large town/village rules need reconciliation. All member occupancy and vacancies are unverified."
+  },
+  {
+   "slug": "sawyer-county",
+   "name": "Sawyer County",
+   "method": "seat_allocation",
+   "election": "2026 Wisconsin county party committee cycle; membership unverified",
+   "as_of": "2026-07-01",
+   "checked_at": "2026-11-28",
+   "totals": {
+    "precincts": 21,
+    "seats": 21,
+    "filled": 0,
+    "empty": 0,
+    "empty_no_filer": 0,
+    "unknown": 21
+   },
+   "coverage": "full",
+   "coverage_note": "All 21 statutory election districts are listed from the official municipality table and matching January and July 2026 clerk-submitted ward snapshots. Every 2020 Census municipality population is at most 7,500. Current members and vacancies are unverified."
+  },
+  {
+   "slug": "shawano-county",
+   "name": "Shawano County",
+   "method": "seat_allocation",
+   "election": "2026 Wisconsin county party committee cycle; membership unverified",
+   "as_of": "2026-07-01",
+   "checked_at": "2026-11-28",
+   "totals": {
+    "precincts": 34,
+    "seats": 34,
+    "filled": 0,
+    "empty": 0,
+    "empty_no_filer": 0,
+    "unknown": 34
+   },
+   "coverage": "partial",
+   "coverage_note": "This is a lower bound: 34 statutory districts are verified in 34 municipalities wholly within Shawano County and stable in both 2026 ward snapshots. 4 other municipality entries are omitted because county-line, ward, or large town/village rules need reconciliation. All member occupancy and vacancies are unverified."
+  },
+  {
+   "slug": "sheboygan-county",
+   "name": "Sheboygan County",
+   "method": "seat_allocation",
+   "election": "2026 Wisconsin county party committee cycle; membership unverified",
+   "as_of": "2026-07-01",
+   "checked_at": "2026-11-28",
+   "totals": {
+    "precincts": 42,
+    "seats": 42,
+    "filled": 0,
+    "empty": 0,
+    "empty_no_filer": 0,
+    "unknown": 42
+   },
+   "coverage": "partial",
+   "coverage_note": "This is a lower bound: 42 statutory districts are verified in 28 municipalities wholly within Sheboygan County. Town of Sheboygan contributes at least one; any additional \u00a78.17 units on April 15, 2026 remain unverified. All member occupancy and vacancies are unverified. The county party separately names eight executive committee leaders; the vice chair is listed TBA, which is not a verified vacancy. Leadership overlap with statutory district seats is unknown.",
+   "verified_leadership": [
+    {
+     "role": "County party chairperson",
+     "name": "Micah Pearce",
+     "source_url": "https://republicanpartyofsheboygancounty.com/about/",
+     "checked_at": "2026-11-28"
+    },
+    {
+     "role": "Secretary",
+     "name": "Ruth M. Luedtke",
+     "source_url": "https://republicanpartyofsheboygancounty.com/about/",
+     "checked_at": "2026-11-28"
+    },
+    {
+     "role": "Treasurer",
+     "name": "Judy VanWattingen",
+     "source_url": "https://republicanpartyofsheboygancounty.com/about/",
+     "checked_at": "2026-11-28"
+    },
+    {
+     "role": "Membership chair",
+     "name": "Dennis Gasper",
+     "source_url": "https://republicanpartyofsheboygancounty.com/about/",
+     "checked_at": "2026-11-28"
+    },
+    {
+     "role": "Campaign chair",
+     "name": "Tyler Welsch",
+     "source_url": "https://republicanpartyofsheboygancounty.com/about/",
+     "checked_at": "2026-11-28"
+    },
+    {
+     "role": "Electronic communications chair",
+     "name": "Carrie Stuckmann",
+     "source_url": "https://republicanpartyofsheboygancounty.com/about/",
+     "checked_at": "2026-11-28"
+    },
+    {
+     "role": "Events chair",
+     "name": "Haley Pearce",
+     "source_url": "https://republicanpartyofsheboygancounty.com/about/",
+     "checked_at": "2026-11-28"
+    },
+    {
+     "role": "Finance chair",
+     "name": "Andrew Servin",
+     "source_url": "https://republicanpartyofsheboygancounty.com/about/",
+     "checked_at": "2026-11-28"
+    }
+   ]
+  },
+  {
+   "slug": "st-croix-county",
+   "name": "St. Croix County",
+   "method": "seat_allocation",
+   "election": "2026 Wisconsin county party committee cycle; membership unverified",
+   "as_of": "2026-07-01",
+   "checked_at": "2026-11-28",
+   "totals": {
+    "precincts": 32,
+    "seats": 32,
+    "filled": 0,
+    "empty": 0,
+    "empty_no_filer": 0,
+    "unknown": 32
+   },
+   "coverage": "partial",
+   "coverage_note": "Lower bound: 32 St. Croix County statutory districts are verified, including City of River Falls Aldermanic District 1, wholly in St. Croix County. Other city and large-town units and the cross-county Village of Spring Valley remain unresolved. All member occupancy and vacancies are unverified."
+  },
+  {
+   "slug": "taylor-county",
+   "name": "Taylor County",
+   "method": "seat_allocation",
+   "election": "2026 Wisconsin county party committee cycle; membership unverified",
+   "as_of": "2026-07-01",
+   "checked_at": "2026-11-28",
+   "totals": {
+    "precincts": 27,
+    "seats": 27,
+    "filled": 0,
+    "empty": 0,
+    "empty_no_filer": 0,
+    "unknown": 27
+   },
+   "coverage": "full",
+   "coverage_note": "All 27 statutory election districts are listed from the official municipality table and matching January and July 2026 clerk-submitted ward snapshots. Every 2020 Census municipality population is at most 7,500. Current members and vacancies are unverified."
+  },
+  {
+   "slug": "trempealeau-county",
+   "name": "Trempealeau County",
+   "method": "seat_allocation",
+   "election": "2026 Wisconsin county party committee cycle; membership unverified",
+   "as_of": "2026-07-01",
+   "checked_at": "2026-11-28",
+   "totals": {
+    "precincts": 26,
+    "seats": 26,
+    "filled": 0,
+    "empty": 0,
+    "empty_no_filer": 0,
+    "unknown": 26
+   },
+   "coverage": "full",
+   "coverage_note": "All 26 statutory election districts are listed from the official municipality table and matching January and July 2026 clerk-submitted ward snapshots. Every 2020 Census municipality population is at most 7,500. Current members and vacancies are unverified."
+  },
+  {
+   "slug": "vernon-county",
+   "name": "Vernon County",
+   "method": "roster",
+   "election": "2025-2027 county party executive committee term",
+   "as_of": "2026-11-28",
+   "checked_at": "2026-11-28",
+   "totals": {
+    "precincts": 1,
+    "seats": 16,
+    "filled": 16,
+    "empty": 0,
+    "empty_no_filer": 0,
+    "unknown": 0
+   },
+   "coverage": "partial",
+   "coverage_note": "The party page names four elected officers and 15 current executive committee members for the 2025-2027 term. Three officers also appear in the executive member list, leaving 16 distinct listed people. These are documented leadership members only; additional ex-officio roles, statutory election-district committee seats, and vacancy status are unverified."
+  },
+  {
+   "slug": "vilas-county",
+   "name": "Vilas County",
+   "method": "seat_allocation",
+   "election": "2026 Wisconsin county party committee cycle; membership unverified",
+   "as_of": "2026-07-01",
+   "checked_at": "2026-11-28",
+   "totals": {
+    "precincts": 15,
+    "seats": 15,
+    "filled": 0,
+    "empty": 0,
+    "empty_no_filer": 0,
+    "unknown": 15
+   },
+   "coverage": "full",
+   "coverage_note": "All 15 statutory election districts are listed from the official municipality table and matching January and July 2026 clerk-submitted ward snapshots. Every 2020 Census municipality population is at most 7,500. Current members and vacancies are unverified."
+  },
+  {
+   "slug": "walworth-county",
+   "name": "Walworth County",
+   "method": "roster",
+   "election": "2025\u20132026 executive board term",
+   "as_of": "2026-11-28",
+   "checked_at": "2026-11-28",
+   "totals": {
+    "precincts": 1,
+    "seats": 4,
+    "filled": 4,
+    "empty": 0,
+    "empty_no_filer": 0,
+    "unknown": 0
+   },
+   "coverage": "partial",
+   "coverage_note": "The party's 2025\u20132026 page names four executive officers. It does not enumerate statutory election-district committee seats or the full county committee."
+  },
+  {
+   "slug": "washburn-county",
+   "name": "Washburn County",
+   "method": "seat_allocation",
+   "election": "2026 Wisconsin county party committee cycle; membership unverified",
+   "as_of": "2026-07-01",
+   "checked_at": "2026-11-28",
+   "totals": {
+    "precincts": 25,
+    "seats": 25,
+    "filled": 0,
+    "empty": 0,
+    "empty_no_filer": 0,
+    "unknown": 25
+   },
+   "coverage": "full",
+   "coverage_note": "All 25 statutory election districts are listed from the official municipality table and matching January and July 2026 clerk-submitted ward snapshots. Every 2020 Census municipality population is at most 7,500. Current members and vacancies are unverified."
+  },
+  {
+   "slug": "washington-county",
+   "name": "Washington County",
+   "method": "seat_allocation",
+   "election": "2026 Wisconsin county party committee cycle; membership unverified",
+   "as_of": "2026-07-01",
+   "checked_at": "2026-11-28",
+   "totals": {
+    "precincts": 24,
+    "seats": 24,
+    "filled": 0,
+    "empty": 0,
+    "empty_no_filer": 0,
+    "unknown": 24
+   },
+   "coverage": "partial",
+   "coverage_note": "This is a lower bound: 24 statutory districts include 15 verified municipalities wholly within Washington County, plus one minimum unit in each of 2 large towns or villages. 6 municipality entries still need county-line or exact ward-group reconciliation. All member occupancy and vacancies are unverified."
+  },
+  {
+   "slug": "waukesha-county",
+   "name": "Waukesha County",
+   "method": "roster",
+   "election": null,
+   "as_of": "2026-11-28",
+   "checked_at": "2026-11-28",
+   "totals": {
+    "precincts": 1,
+    "seats": 6,
+    "filled": 6,
+    "empty": 0,
+    "empty_no_filer": 0,
+    "unknown": 0
+   },
+   "coverage": "partial",
+   "coverage_note": "The county party lists a chair, vice chair, and four board members. Its page has no roster date or term, and does not establish statutory election-district positions, the full county committee, or vacancies. Staff listed separately are excluded."
+  },
+  {
+   "slug": "waupaca-county",
+   "name": "Waupaca County",
+   "method": "seat_allocation",
+   "election": "2026 Wisconsin county party committee cycle; membership unverified",
+   "as_of": "2026-07-01",
+   "checked_at": "2026-11-28",
+   "totals": {
+    "precincts": 32,
+    "seats": 32,
+    "filled": 0,
+    "empty": 0,
+    "empty_no_filer": 0,
+    "unknown": 32
+   },
+   "coverage": "partial",
+   "coverage_note": "This is a lower bound: 32 statutory districts are verified in 32 municipalities wholly within Waupaca County and stable in both 2026 ward snapshots. 2 other municipality entries are omitted because county-line, ward, or large town/village rules need reconciliation. All member occupancy and vacancies are unverified."
+  },
+  {
+   "slug": "waushara-county",
+   "name": "Waushara County",
+   "method": "seat_allocation",
+   "election": "2026 Wisconsin county party committee cycle; membership unverified",
+   "as_of": "2026-07-01",
+   "checked_at": "2026-11-28",
+   "totals": {
+    "precincts": 25,
+    "seats": 25,
+    "filled": 0,
+    "empty": 0,
+    "empty_no_filer": 0,
+    "unknown": 25
+   },
+   "coverage": "partial",
+   "coverage_note": "This is a lower bound: 25 statutory districts are verified in 25 municipalities wholly within Waushara County and stable in both 2026 ward snapshots. 1 other municipality entries are omitted because county-line, ward, or large town/village rules need reconciliation. All member occupancy and vacancies are unverified."
+  },
+  {
+   "slug": "winnebago-county",
+   "name": "Winnebago County",
+   "method": "seat_allocation",
+   "election": "2026 Wisconsin county party committee cycle; membership unverified",
+   "as_of": "2026-07-01",
+   "checked_at": "2026-11-28",
+   "totals": {
+    "precincts": 20,
+    "seats": 20,
+    "filled": 0,
+    "empty": 0,
+    "empty_no_filer": 0,
+    "unknown": 20
+   },
+   "coverage": "partial",
+   "coverage_note": "This is a lower bound: 20 statutory districts are verified in 18 municipalities wholly within Winnebago County and stable in both 2026 ward snapshots. 4 other municipality entries are omitted because county-line, ward, or large town/village rules need reconciliation. All member occupancy and vacancies are unverified."
+  },
+  {
+   "slug": "wood-county",
+   "name": "Wood County",
+   "method": "seat_allocation",
+   "election": "2026 Wisconsin county party committee cycle; membership unverified",
+   "as_of": "2026-07-01",
+   "checked_at": "2026-11-28",
+   "totals": {
+    "precincts": 39,
+    "seats": 39,
+    "filled": 0,
+    "empty": 0,
+    "empty_no_filer": 0,
+    "unknown": 39
+   },
+   "coverage": "partial",
+   "coverage_note": "This is a lower bound: 39 statutory districts include 31 verified municipalities wholly within Wood County, plus one minimum unit in each of 1 large towns or villages. 3 municipality entries still need county-line or exact ward-group reconciliation. All member occupancy and vacancies are unverified."
+  }
+ ],
+ "counties_total": 72,
+ "counties_counted": 24,
+ "cross_county": {
+  "checked_at": "2026-11-28",
+  "coverage": "partial",
+  "election": "2026 Wisconsin county party committee cycle; membership unverified",
+  "as_of": "2026-07-01",
+  "sources": [
+   {
+    "url": "https://docs.legis.wisconsin.gov/statutes/statutes/8/17",
+    "title": "Wisconsin Statutes \u00a7 8.17(1)(b), (5)(a): one party representative per statutory election district; county committee membership by residence",
+    "type": "rules",
+    "as_of": "2026-11-28"
+   },
+   {
+    "url": "https://docs.legis.wisconsin.gov/statutes/statutes/990/01/29",
+    "title": "Wisconsin Statutes \u00a7 990.01(29): population means latest federal census",
+    "type": "rules",
+    "as_of": "2026-11-28"
+   },
+   {
+    "url": "https://doa.wi.gov/DIR/Final_Ests_MCD_2026.xlsx",
+    "title": "Wisconsin Department of Administration 2026 minor civil divisions: 2020 Census population and county-crossing municipality flags",
+    "type": "district_allocation",
+    "as_of": "2026-11-28",
+    "sha256": "9ca8d6282e927708f5018412422729f465fb3d7d69ea9da45cc88ae725b5cbac"
+   },
+   {
+    "url": "https://services1.arcgis.com/FDsAtKBk8Hy4cAH0/ArcGIS/rest/services/WI_Municipal_Wards_January/FeatureServer/0",
+    "title": "Wisconsin LTSB January 2026 county-clerk municipal ward snapshot",
+    "type": "district_allocation",
+    "as_of": "2026-11-28",
+    "sha256": "0945f71f4c23839c18064a72bb370f8115fe9f51f5707f76fea6ce5010ab6395"
+   },
+   {
+    "url": "https://services1.arcgis.com/FDsAtKBk8Hy4cAH0/ArcGIS/rest/services/WI_Municipal_Wards_July/FeatureServer/0",
+    "title": "Wisconsin LTSB July 2026 county-clerk municipal ward snapshot",
+    "type": "district_allocation",
+    "as_of": "2026-11-28",
+    "sha256": "b5d7826cf5bb8e83545c6d3d4c90d2b135dc0441f9d2ebcfaff06048caae3128"
+   }
+  ],
+  "districts": [
+   {
+    "name": "City of Abbotsford statutory election district",
+    "counties": [
+     "Clark County",
+     "Marathon County"
+    ],
+    "population_2020": 2275,
+    "seats": [
+     {
+      "seat": "Election-district committeeman or committeewoman",
+      "status": "unknown"
+     }
+    ]
+   },
+   {
+    "name": "City of Berlin statutory election district",
+    "counties": [
+     "Green Lake County",
+     "Waushara County"
+    ],
+    "population_2020": 5571,
+    "seats": [
+     {
+      "seat": "Election-district committeeman or committeewoman",
+      "status": "unknown"
+     }
+    ]
+   },
+   {
+    "name": "City of Brodhead statutory election district",
+    "counties": [
+     "Green County",
+     "Rock County"
+    ],
+    "population_2020": 3274,
+    "seats": [
+     {
+      "seat": "Election-district committeeman or committeewoman",
+      "status": "unknown"
+     }
+    ]
+   },
+   {
+    "name": "City of Colby statutory election district",
+    "counties": [
+     "Clark County",
+     "Marathon County"
+    ],
+    "population_2020": 1952,
+    "seats": [
+     {
+      "seat": "Election-district committeeman or committeewoman",
+      "status": "unknown"
+     }
+    ]
+   },
+   {
+    "name": "City of Cuba City statutory election district",
+    "counties": [
+     "Grant County",
+     "Lafayette County"
+    ],
+    "population_2020": 2138,
+    "seats": [
+     {
+      "seat": "Election-district committeeman or committeewoman",
+      "status": "unknown"
+     }
+    ]
+   },
+   {
+    "name": "City of Edgerton statutory election district",
+    "counties": [
+     "Dane County",
+     "Rock County"
+    ],
+    "population_2020": 5945,
+    "seats": [
+     {
+      "seat": "Election-district committeeman or committeewoman",
+      "status": "unknown"
+     }
+    ]
+   },
+   {
+    "name": "City of Kiel statutory election district",
+    "counties": [
+     "Calumet County",
+     "Manitowoc County"
+    ],
+    "population_2020": 3932,
+    "seats": [
+     {
+      "seat": "Election-district committeeman or committeewoman",
+      "status": "unknown"
+     }
+    ]
+   },
+   {
+    "name": "City of Marion statutory election district",
+    "counties": [
+     "Shawano County",
+     "Waupaca County"
+    ],
+    "population_2020": 1324,
+    "seats": [
+     {
+      "seat": "Election-district committeeman or committeewoman",
+      "status": "unknown"
+     }
+    ]
+   },
+   {
+    "name": "City of New London statutory election district",
+    "counties": [
+     "Outagamie County",
+     "Waupaca County"
+    ],
+    "population_2020": 7348,
+    "seats": [
+     {
+      "seat": "Election-district committeeman or committeewoman",
+      "status": "unknown"
+     }
+    ]
+   },
+   {
+    "name": "City of Wisconsin Dells statutory election district",
+    "counties": [
+     "Adams County",
+     "Columbia County",
+     "Juneau County",
+     "Sauk County"
+    ],
+    "population_2020": 2942,
+    "seats": [
+     {
+      "seat": "Election-district committeeman or committeewoman",
+      "status": "unknown"
+     }
+    ]
+   },
+   {
+    "name": "Village of Bayside statutory election district",
+    "counties": [
+     "Milwaukee County",
+     "Ozaukee County"
+    ],
+    "population_2020": 4482,
+    "seats": [
+     {
+      "seat": "Election-district committeeman or committeewoman",
+      "status": "unknown"
+     }
+    ]
+   },
+   {
+    "name": "Village of Belleville statutory election district",
+    "counties": [
+     "Dane County",
+     "Green County"
+    ],
+    "population_2020": 2491,
+    "seats": [
+     {
+      "seat": "Election-district committeeman or committeewoman",
+      "status": "unknown"
+     }
+    ]
+   },
+   {
+    "name": "Village of Birnamwood statutory election district",
+    "counties": [
+     "Marathon County",
+     "Shawano County"
+    ],
+    "population_2020": 730,
+    "seats": [
+     {
+      "seat": "Election-district committeeman or committeewoman",
+      "status": "unknown"
+     }
+    ]
+   },
+   {
+    "name": "Village of Blanchardville statutory election district",
+    "counties": [
+     "Iowa County",
+     "Lafayette County"
+    ],
+    "population_2020": 807,
+    "seats": [
+     {
+      "seat": "Election-district committeeman or committeewoman",
+      "status": "unknown"
+     }
+    ]
+   },
+   {
+    "name": "Village of Brooklyn statutory election district",
+    "counties": [
+     "Dane County",
+     "Green County"
+    ],
+    "population_2020": 1524,
+    "seats": [
+     {
+      "seat": "Election-district committeeman or committeewoman",
+      "status": "unknown"
+     }
+    ]
+   },
+   {
+    "name": "Village of Cambridge statutory election district",
+    "counties": [
+     "Dane County",
+     "Jefferson County"
+    ],
+    "population_2020": 1638,
+    "seats": [
+     {
+      "seat": "Election-district committeeman or committeewoman",
+      "status": "unknown"
+     }
+    ]
+   },
+   {
+    "name": "Village of Cazenovia statutory election district",
+    "counties": [
+     "Richland County",
+     "Sauk County"
+    ],
+    "population_2020": 363,
+    "seats": [
+     {
+      "seat": "Election-district committeeman or committeewoman",
+      "status": "unknown"
+     }
+    ]
+   },
+   {
+    "name": "Village of De Soto statutory election district",
+    "counties": [
+     "Crawford County",
+     "Vernon County"
+    ],
+    "population_2020": 309,
+    "seats": [
+     {
+      "seat": "Election-district committeeman or committeewoman",
+      "status": "unknown"
+     }
+    ]
+   },
+   {
+    "name": "Village of Dorchester statutory election district",
+    "counties": [
+     "Clark County",
+     "Marathon County"
+    ],
+    "population_2020": 849,
+    "seats": [
+     {
+      "seat": "Election-district committeeman or committeewoman",
+      "status": "unknown"
+     }
+    ]
+   },
+   {
+    "name": "Village of Genoa City statutory election district",
+    "counties": [
+     "Kenosha County",
+     "Walworth County"
+    ],
+    "population_2020": 2982,
+    "seats": [
+     {
+      "seat": "Election-district committeeman or committeewoman",
+      "status": "unknown"
+     }
+    ]
+   },
+   {
+    "name": "Village of Hazel Green statutory election district",
+    "counties": [
+     "Grant County",
+     "Lafayette County"
+    ],
+    "population_2020": 1173,
+    "seats": [
+     {
+      "seat": "Election-district committeeman or committeewoman",
+      "status": "unknown"
+     }
+    ]
+   },
+   {
+    "name": "Village of Lac La Belle statutory election district",
+    "counties": [
+     "Jefferson County",
+     "Waukesha County"
+    ],
+    "population_2020": 281,
+    "seats": [
+     {
+      "seat": "Election-district committeeman or committeewoman",
+      "status": "unknown"
+     }
+    ]
+   },
+   {
+    "name": "Village of Livingston statutory election district",
+    "counties": [
+     "Grant County",
+     "Iowa County"
+    ],
+    "population_2020": 637,
+    "seats": [
+     {
+      "seat": "Election-district committeeman or committeewoman",
+      "status": "unknown"
+     }
+    ]
+   },
+   {
+    "name": "Village of Montfort statutory election district",
+    "counties": [
+     "Grant County",
+     "Iowa County"
+    ],
+    "population_2020": 705,
+    "seats": [
+     {
+      "seat": "Election-district committeeman or committeewoman",
+      "status": "unknown"
+     }
+    ]
+   },
+   {
+    "name": "Village of Muscoda statutory election district",
+    "counties": [
+     "Grant County",
+     "Iowa County"
+    ],
+    "population_2020": 1307,
+    "seats": [
+     {
+      "seat": "Election-district committeeman or committeewoman",
+      "status": "unknown"
+     }
+    ]
+   },
+   {
+    "name": "Village of New Auburn statutory election district",
+    "counties": [
+     "Barron County",
+     "Chippewa County"
+    ],
+    "population_2020": 562,
+    "seats": [
+     {
+      "seat": "Election-district committeeman or committeewoman",
+      "status": "unknown"
+     }
+    ]
+   },
+   {
+    "name": "Village of Newburg statutory election district",
+    "counties": [
+     "Ozaukee County",
+     "Washington County"
+    ],
+    "population_2020": 1142,
+    "seats": [
+     {
+      "seat": "Election-district committeeman or committeewoman",
+      "status": "unknown"
+     }
+    ]
+   },
+   {
+    "name": "Village of Randolph statutory election district",
+    "counties": [
+     "Columbia County",
+     "Dodge County"
+    ],
+    "population_2020": 1796,
+    "seats": [
+     {
+      "seat": "Election-district committeeman or committeewoman",
+      "status": "unknown"
+     }
+    ]
+   },
+   {
+    "name": "Village of Spring Valley statutory election district",
+    "counties": [
+     "Pierce County",
+     "St. Croix County"
+    ],
+    "population_2020": 1401,
+    "seats": [
+     {
+      "seat": "Election-district committeeman or committeewoman",
+      "status": "unknown"
+     }
+    ]
+   },
+   {
+    "name": "Village of Turtle Lake statutory election district",
+    "counties": [
+     "Barron County",
+     "Polk County"
+    ],
+    "population_2020": 1037,
+    "seats": [
+     {
+      "seat": "Election-district committeeman or committeewoman",
+      "status": "unknown"
+     }
+    ]
+   },
+   {
+    "name": "Village of Unity statutory election district",
+    "counties": [
+     "Clark County",
+     "Marathon County"
+    ],
+    "population_2020": 384,
+    "seats": [
+     {
+      "seat": "Election-district committeeman or committeewoman",
+      "status": "unknown"
+     }
+    ]
+   },
+   {
+    "name": "Village of Viola statutory election district",
+    "counties": [
+     "Richland County",
+     "Vernon County"
+    ],
+    "population_2020": 676,
+    "seats": [
+     {
+      "seat": "Election-district committeeman or committeewoman",
+      "status": "unknown"
+     }
+    ]
+   },
+   {
+    "name": "Village of Wrightstown statutory election district",
+    "counties": [
+     "Brown County",
+     "Outagamie County"
+    ],
+    "population_2020": 3179,
+    "seats": [
+     {
+      "seat": "Election-district committeeman or committeewoman",
+      "status": "unknown"
+     }
+    ]
+   }
+  ],
+  "totals": {
+   "districts": 33,
+   "seats": 33,
+   "filled": 0,
+   "empty": 0,
+   "empty_no_filer": 0,
+   "unknown": 33
+  },
+  "notes": "These 33 small cities and villages span county lines. Each has one statewide statutory party district seat under \u00a7 8.17(1)(b), but its current occupant and the county of residence under \u00a7 8.17(5)(a) are unverified. They are displayed separately and excluded from every county and statewide complete-county total. Other cross-county municipalities, including those above 7,500 people or with a zero-population county fragment in the 2020 Census workbook, remain unresolved."
+ }
+}

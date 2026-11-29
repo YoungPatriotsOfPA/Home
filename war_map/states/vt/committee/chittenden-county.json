@@ -1,0 +1,1343 @@
+{
+  "county": "Chittenden County",
+  "checked_at": "2026-11-28",
+  "method": "seat_allocation",
+  "election": "2025 town caucus reorganization; two-year term",
+  "as_of": "2026-11-28",
+  "sources": [
+    {
+      "url": "https://www.btvgop.org/",
+      "title": "Burlington Republican Committee, Who We Are: four current officers",
+      "type": "roster",
+      "as_of": "2026-11-28"
+    },
+    {
+      "url": "https://www.essexrepublicans.org/contact-us",
+      "title": "Essex Town Republican Committee current executive committee: four different officers",
+      "type": "roster",
+      "as_of": "2026-11-28"
+    },
+    {
+      "url": "https://legislature.vermont.gov/statutes/section/17/045/02314",
+      "title": "17 V.S.A. §2314: party committee officers become voting committee members upon election",
+      "type": "rules",
+      "as_of": "2026-11-28"
+    },
+    {
+      "url": "https://legislature.vermont.gov/statutes/section/17/045/02308",
+      "title": "17 V.S.A. § 2308(a): each town caucus is entitled to at least two county committee delegates; actual allocation is set by state committee",
+      "type": "rules",
+      "as_of": "2026-11-28"
+    },
+    {
+      "url": "https://legislature.vermont.gov/statutes/section/24/001/00005",
+      "title": "24 V.S.A. § 5: Chittenden County named towns; city, gore, unorganized territory and lake distinctions retained",
+      "type": "district_allocation",
+      "as_of": "2026-11-28"
+    },
+    {
+      "url": "https://legislature.vermont.gov/statutes/section/17/041/02103",
+      "title": "17 V.S.A. § 2103(34): for Vermont election law, town includes city",
+      "type": "rules",
+      "as_of": "2026-11-28"
+    },
+    {
+      "url": "https://sos.vermont.gov/vsara/learn/municipalities/vermont-cities",
+      "title": "Vermont Secretary of State: ten incorporated cities and their counties",
+      "type": "district_allocation",
+      "as_of": "2026-11-28"
+    },
+    {
+      "url": "https://airtable.com/app6qGaoCvvrdli4i/shrJ8hgfxqLHNlMjG",
+      "title": "VTGOP public 2025 caucus-results table: max county delegation including town chair for 14 completed Chittenden municipalities; CSV edition SHA-256 31790424935ff09b7a08fb32b3a12c95b72a1503b6828c7dc081b60b7cdc589c",
+      "type": "district_allocation",
+      "as_of": "2025-10-06"
+    },
+    {
+      "url": "https://vtgop.org/party-rules/",
+      "title": "VTGOP rules updated August 16, 2025, Rule 13: town chair joins county committee, plus two delegates and additional delegates based on Republican governor votes",
+      "type": "rules",
+      "as_of": "2025-08-16"
+    },
+    {
+      "url": "https://electionarchive.vermont.gov/contest/160972",
+      "title": "Vermont Secretary of State official 2024 governor Results CSV: Phil Scott votes by all 247 towns; Rule 13(b) capacity calculation",
+      "type": "district_allocation",
+      "as_of": "2024-11-05",
+      "sha256": "a83325cca5c41633c1d6c4aff4dd4bda93e176ce13d6caafd34fef9192e0a102"
+    }
+  ],
+  "precincts": [
+    {
+      "name": "Burlington Republican Committee",
+      "seats": [
+        {
+          "seat": "Member serving as chair",
+          "status": "filled"
+        },
+        {
+          "seat": "Member serving as vice chair",
+          "status": "filled"
+        },
+        {
+          "seat": "Member serving as treasurer",
+          "status": "filled"
+        },
+        {
+          "seat": "Member serving as secretary",
+          "status": "filled"
+        }
+      ]
+    },
+    {
+      "name": "Essex Town Republican Committee",
+      "seats": [
+        {
+          "seat": "Member serving as chair",
+          "status": "filled"
+        },
+        {
+          "seat": "Member serving as vice chair",
+          "status": "filled"
+        },
+        {
+          "seat": "Member serving as treasurer",
+          "status": "filled"
+        },
+        {
+          "seat": "Member serving as secretary",
+          "status": "filled"
+        }
+      ]
+    },
+    {
+      "name": "Bolton town caucus",
+      "seats": [
+        {
+          "seat": "Town chair serving on county committee",
+          "status": "unknown"
+        },
+        {
+          "seat": "County committee delegate 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "County committee delegate 2",
+          "status": "unknown"
+        },
+        {
+          "seat": "County committee delegate 3",
+          "status": "unknown"
+        },
+        {
+          "seat": "County committee delegate 4",
+          "status": "unknown"
+        }
+      ],
+      "allocation_source_url": "https://electionarchive.vermont.gov/contest/160972",
+      "allocation_as_of": "2024-11-05"
+    },
+    {
+      "name": "Charlotte town caucus",
+      "seats": [
+        {
+          "seat": "Town chair serving on county committee",
+          "status": "unknown"
+        },
+        {
+          "seat": "County committee delegate 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "County committee delegate 2",
+          "status": "unknown"
+        },
+        {
+          "seat": "County committee delegate 3",
+          "status": "unknown"
+        },
+        {
+          "seat": "County committee delegate 4",
+          "status": "unknown"
+        },
+        {
+          "seat": "County committee delegate 5",
+          "status": "unknown"
+        },
+        {
+          "seat": "County committee delegate 6",
+          "status": "unknown"
+        },
+        {
+          "seat": "County committee delegate 7",
+          "status": "unknown"
+        },
+        {
+          "seat": "County committee delegate 8",
+          "status": "unknown"
+        },
+        {
+          "seat": "County committee delegate 9",
+          "status": "unknown"
+        }
+      ],
+      "allocation_source_url": "https://airtable.com/app6qGaoCvvrdli4i/shrJ8hgfxqLHNlMjG",
+      "allocation_as_of": "2025-09-18"
+    },
+    {
+      "name": "Colchester town caucus",
+      "seats": [
+        {
+          "seat": "Town chair serving on county committee",
+          "status": "unknown"
+        },
+        {
+          "seat": "County committee delegate 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "County committee delegate 2",
+          "status": "unknown"
+        },
+        {
+          "seat": "County committee delegate 3",
+          "status": "unknown"
+        },
+        {
+          "seat": "County committee delegate 4",
+          "status": "unknown"
+        },
+        {
+          "seat": "County committee delegate 5",
+          "status": "unknown"
+        },
+        {
+          "seat": "County committee delegate 6",
+          "status": "unknown"
+        },
+        {
+          "seat": "County committee delegate 7",
+          "status": "unknown"
+        },
+        {
+          "seat": "County committee delegate 8",
+          "status": "unknown"
+        },
+        {
+          "seat": "County committee delegate 9",
+          "status": "unknown"
+        },
+        {
+          "seat": "County committee delegate 10",
+          "status": "unknown"
+        },
+        {
+          "seat": "County committee delegate 11",
+          "status": "unknown"
+        },
+        {
+          "seat": "County committee delegate 12",
+          "status": "unknown"
+        },
+        {
+          "seat": "County committee delegate 13",
+          "status": "unknown"
+        },
+        {
+          "seat": "County committee delegate 14",
+          "status": "unknown"
+        },
+        {
+          "seat": "County committee delegate 15",
+          "status": "unknown"
+        },
+        {
+          "seat": "County committee delegate 16",
+          "status": "unknown"
+        },
+        {
+          "seat": "County committee delegate 17",
+          "status": "unknown"
+        },
+        {
+          "seat": "County committee delegate 18",
+          "status": "unknown"
+        },
+        {
+          "seat": "County committee delegate 19",
+          "status": "unknown"
+        },
+        {
+          "seat": "County committee delegate 20",
+          "status": "unknown"
+        },
+        {
+          "seat": "County committee delegate 21",
+          "status": "unknown"
+        },
+        {
+          "seat": "County committee delegate 22",
+          "status": "unknown"
+        },
+        {
+          "seat": "County committee delegate 23",
+          "status": "unknown"
+        },
+        {
+          "seat": "County committee delegate 24",
+          "status": "unknown"
+        },
+        {
+          "seat": "County committee delegate 25",
+          "status": "unknown"
+        },
+        {
+          "seat": "County committee delegate 26",
+          "status": "unknown"
+        },
+        {
+          "seat": "County committee delegate 27",
+          "status": "unknown"
+        }
+      ],
+      "allocation_source_url": "https://airtable.com/app6qGaoCvvrdli4i/shrJ8hgfxqLHNlMjG",
+      "allocation_as_of": "2025-09-19"
+    },
+    {
+      "name": "Essex town caucus",
+      "seats": [
+        {
+          "seat": "County committee delegate 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "County committee delegate 2",
+          "status": "unknown"
+        },
+        {
+          "seat": "County committee delegate 3",
+          "status": "unknown"
+        },
+        {
+          "seat": "County committee delegate 4",
+          "status": "unknown"
+        },
+        {
+          "seat": "County committee delegate 5",
+          "status": "unknown"
+        },
+        {
+          "seat": "County committee delegate 6",
+          "status": "unknown"
+        },
+        {
+          "seat": "County committee delegate 7",
+          "status": "unknown"
+        },
+        {
+          "seat": "County committee delegate 8",
+          "status": "unknown"
+        },
+        {
+          "seat": "County committee delegate 9",
+          "status": "unknown"
+        },
+        {
+          "seat": "County committee delegate 10",
+          "status": "unknown"
+        },
+        {
+          "seat": "County committee delegate 11",
+          "status": "unknown"
+        },
+        {
+          "seat": "County committee delegate 12",
+          "status": "unknown"
+        },
+        {
+          "seat": "County committee delegate 13",
+          "status": "unknown"
+        },
+        {
+          "seat": "County committee delegate 14",
+          "status": "unknown"
+        },
+        {
+          "seat": "County committee delegate 15",
+          "status": "unknown"
+        },
+        {
+          "seat": "County committee delegate 16",
+          "status": "unknown"
+        },
+        {
+          "seat": "County committee delegate 17",
+          "status": "unknown"
+        },
+        {
+          "seat": "County committee delegate 18",
+          "status": "unknown"
+        },
+        {
+          "seat": "County committee delegate 19",
+          "status": "unknown"
+        },
+        {
+          "seat": "County committee delegate 20",
+          "status": "unknown"
+        }
+      ],
+      "allocation_source_url": "https://airtable.com/app6qGaoCvvrdli4i/shrJ8hgfxqLHNlMjG",
+      "allocation_as_of": "2025-09-19"
+    },
+    {
+      "name": "Hinesburg town caucus",
+      "seats": [
+        {
+          "seat": "Town chair serving on county committee",
+          "status": "unknown"
+        },
+        {
+          "seat": "County committee delegate 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "County committee delegate 2",
+          "status": "unknown"
+        },
+        {
+          "seat": "County committee delegate 3",
+          "status": "unknown"
+        },
+        {
+          "seat": "County committee delegate 4",
+          "status": "unknown"
+        },
+        {
+          "seat": "County committee delegate 5",
+          "status": "unknown"
+        },
+        {
+          "seat": "County committee delegate 6",
+          "status": "unknown"
+        },
+        {
+          "seat": "County committee delegate 7",
+          "status": "unknown"
+        },
+        {
+          "seat": "County committee delegate 8",
+          "status": "unknown"
+        },
+        {
+          "seat": "County committee delegate 9",
+          "status": "unknown"
+        },
+        {
+          "seat": "County committee delegate 10",
+          "status": "unknown"
+        }
+      ],
+      "allocation_source_url": "https://electionarchive.vermont.gov/contest/160972",
+      "allocation_as_of": "2024-11-05"
+    },
+    {
+      "name": "Huntington town caucus",
+      "seats": [
+        {
+          "seat": "Town chair serving on county committee",
+          "status": "unknown"
+        },
+        {
+          "seat": "County committee delegate 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "County committee delegate 2",
+          "status": "unknown"
+        },
+        {
+          "seat": "County committee delegate 3",
+          "status": "unknown"
+        },
+        {
+          "seat": "County committee delegate 4",
+          "status": "unknown"
+        },
+        {
+          "seat": "County committee delegate 5",
+          "status": "unknown"
+        }
+      ],
+      "allocation_source_url": "https://airtable.com/app6qGaoCvvrdli4i/shrJ8hgfxqLHNlMjG",
+      "allocation_as_of": "2025-09-26"
+    },
+    {
+      "name": "Jericho town caucus",
+      "seats": [
+        {
+          "seat": "Town chair serving on county committee",
+          "status": "unknown"
+        },
+        {
+          "seat": "County committee delegate 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "County committee delegate 2",
+          "status": "unknown"
+        },
+        {
+          "seat": "County committee delegate 3",
+          "status": "unknown"
+        },
+        {
+          "seat": "County committee delegate 4",
+          "status": "unknown"
+        },
+        {
+          "seat": "County committee delegate 5",
+          "status": "unknown"
+        },
+        {
+          "seat": "County committee delegate 6",
+          "status": "unknown"
+        },
+        {
+          "seat": "County committee delegate 7",
+          "status": "unknown"
+        },
+        {
+          "seat": "County committee delegate 8",
+          "status": "unknown"
+        },
+        {
+          "seat": "County committee delegate 9",
+          "status": "unknown"
+        },
+        {
+          "seat": "County committee delegate 10",
+          "status": "unknown"
+        },
+        {
+          "seat": "County committee delegate 11",
+          "status": "unknown"
+        }
+      ],
+      "allocation_source_url": "https://airtable.com/app6qGaoCvvrdli4i/shrJ8hgfxqLHNlMjG",
+      "allocation_as_of": "2025-09-23"
+    },
+    {
+      "name": "Milton town caucus",
+      "seats": [
+        {
+          "seat": "Town chair serving on county committee",
+          "status": "unknown"
+        },
+        {
+          "seat": "County committee delegate 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "County committee delegate 2",
+          "status": "unknown"
+        },
+        {
+          "seat": "County committee delegate 3",
+          "status": "unknown"
+        },
+        {
+          "seat": "County committee delegate 4",
+          "status": "unknown"
+        },
+        {
+          "seat": "County committee delegate 5",
+          "status": "unknown"
+        },
+        {
+          "seat": "County committee delegate 6",
+          "status": "unknown"
+        },
+        {
+          "seat": "County committee delegate 7",
+          "status": "unknown"
+        },
+        {
+          "seat": "County committee delegate 8",
+          "status": "unknown"
+        },
+        {
+          "seat": "County committee delegate 9",
+          "status": "unknown"
+        },
+        {
+          "seat": "County committee delegate 10",
+          "status": "unknown"
+        },
+        {
+          "seat": "County committee delegate 11",
+          "status": "unknown"
+        },
+        {
+          "seat": "County committee delegate 12",
+          "status": "unknown"
+        },
+        {
+          "seat": "County committee delegate 13",
+          "status": "unknown"
+        },
+        {
+          "seat": "County committee delegate 14",
+          "status": "unknown"
+        },
+        {
+          "seat": "County committee delegate 15",
+          "status": "unknown"
+        },
+        {
+          "seat": "County committee delegate 16",
+          "status": "unknown"
+        },
+        {
+          "seat": "County committee delegate 17",
+          "status": "unknown"
+        },
+        {
+          "seat": "County committee delegate 18",
+          "status": "unknown"
+        },
+        {
+          "seat": "County committee delegate 19",
+          "status": "unknown"
+        }
+      ],
+      "allocation_source_url": "https://airtable.com/app6qGaoCvvrdli4i/shrJ8hgfxqLHNlMjG",
+      "allocation_as_of": "2025-09-24"
+    },
+    {
+      "name": "Richmond town caucus",
+      "seats": [
+        {
+          "seat": "Town chair serving on county committee",
+          "status": "unknown"
+        },
+        {
+          "seat": "County committee delegate 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "County committee delegate 2",
+          "status": "unknown"
+        },
+        {
+          "seat": "County committee delegate 3",
+          "status": "unknown"
+        },
+        {
+          "seat": "County committee delegate 4",
+          "status": "unknown"
+        },
+        {
+          "seat": "County committee delegate 5",
+          "status": "unknown"
+        },
+        {
+          "seat": "County committee delegate 6",
+          "status": "unknown"
+        },
+        {
+          "seat": "County committee delegate 7",
+          "status": "unknown"
+        },
+        {
+          "seat": "County committee delegate 8",
+          "status": "unknown"
+        },
+        {
+          "seat": "County committee delegate 9",
+          "status": "unknown"
+        }
+      ],
+      "allocation_source_url": "https://airtable.com/app6qGaoCvvrdli4i/shrJ8hgfxqLHNlMjG",
+      "allocation_as_of": "2025-09-17"
+    },
+    {
+      "name": "St. George town caucus",
+      "seats": [
+        {
+          "seat": "Town chair serving on county committee",
+          "status": "unknown"
+        },
+        {
+          "seat": "County committee delegate 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "County committee delegate 2",
+          "status": "unknown"
+        },
+        {
+          "seat": "County committee delegate 3",
+          "status": "unknown"
+        }
+      ],
+      "allocation_source_url": "https://airtable.com/app6qGaoCvvrdli4i/shrJ8hgfxqLHNlMjG",
+      "allocation_as_of": "2025-09-10"
+    },
+    {
+      "name": "Shelburne town caucus",
+      "seats": [
+        {
+          "seat": "Town chair serving on county committee",
+          "status": "unknown"
+        },
+        {
+          "seat": "County committee delegate 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "County committee delegate 2",
+          "status": "unknown"
+        },
+        {
+          "seat": "County committee delegate 3",
+          "status": "unknown"
+        },
+        {
+          "seat": "County committee delegate 4",
+          "status": "unknown"
+        },
+        {
+          "seat": "County committee delegate 5",
+          "status": "unknown"
+        },
+        {
+          "seat": "County committee delegate 6",
+          "status": "unknown"
+        },
+        {
+          "seat": "County committee delegate 7",
+          "status": "unknown"
+        },
+        {
+          "seat": "County committee delegate 8",
+          "status": "unknown"
+        },
+        {
+          "seat": "County committee delegate 9",
+          "status": "unknown"
+        },
+        {
+          "seat": "County committee delegate 10",
+          "status": "unknown"
+        },
+        {
+          "seat": "County committee delegate 11",
+          "status": "unknown"
+        },
+        {
+          "seat": "County committee delegate 12",
+          "status": "unknown"
+        },
+        {
+          "seat": "County committee delegate 13",
+          "status": "unknown"
+        },
+        {
+          "seat": "County committee delegate 14",
+          "status": "unknown"
+        },
+        {
+          "seat": "County committee delegate 15",
+          "status": "unknown"
+        }
+      ],
+      "allocation_source_url": "https://airtable.com/app6qGaoCvvrdli4i/shrJ8hgfxqLHNlMjG",
+      "allocation_as_of": "2025-10-06"
+    },
+    {
+      "name": "Underhill town caucus",
+      "seats": [
+        {
+          "seat": "Town chair serving on county committee",
+          "status": "unknown"
+        },
+        {
+          "seat": "County committee delegate 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "County committee delegate 2",
+          "status": "unknown"
+        },
+        {
+          "seat": "County committee delegate 3",
+          "status": "unknown"
+        },
+        {
+          "seat": "County committee delegate 4",
+          "status": "unknown"
+        },
+        {
+          "seat": "County committee delegate 5",
+          "status": "unknown"
+        },
+        {
+          "seat": "County committee delegate 6",
+          "status": "unknown"
+        },
+        {
+          "seat": "County committee delegate 7",
+          "status": "unknown"
+        },
+        {
+          "seat": "County committee delegate 8",
+          "status": "unknown"
+        }
+      ],
+      "allocation_source_url": "https://electionarchive.vermont.gov/contest/160972",
+      "allocation_as_of": "2024-11-05"
+    },
+    {
+      "name": "Westford town caucus",
+      "seats": [
+        {
+          "seat": "Town chair serving on county committee",
+          "status": "unknown"
+        },
+        {
+          "seat": "County committee delegate 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "County committee delegate 2",
+          "status": "unknown"
+        },
+        {
+          "seat": "County committee delegate 3",
+          "status": "unknown"
+        },
+        {
+          "seat": "County committee delegate 4",
+          "status": "unknown"
+        },
+        {
+          "seat": "County committee delegate 5",
+          "status": "unknown"
+        },
+        {
+          "seat": "County committee delegate 6",
+          "status": "unknown"
+        }
+      ],
+      "allocation_source_url": "https://airtable.com/app6qGaoCvvrdli4i/shrJ8hgfxqLHNlMjG",
+      "allocation_as_of": "2025-09-19"
+    },
+    {
+      "name": "Williston town caucus",
+      "seats": [
+        {
+          "seat": "Town chair serving on county committee",
+          "status": "unknown"
+        },
+        {
+          "seat": "County committee delegate 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "County committee delegate 2",
+          "status": "unknown"
+        },
+        {
+          "seat": "County committee delegate 3",
+          "status": "unknown"
+        },
+        {
+          "seat": "County committee delegate 4",
+          "status": "unknown"
+        },
+        {
+          "seat": "County committee delegate 5",
+          "status": "unknown"
+        },
+        {
+          "seat": "County committee delegate 6",
+          "status": "unknown"
+        },
+        {
+          "seat": "County committee delegate 7",
+          "status": "unknown"
+        },
+        {
+          "seat": "County committee delegate 8",
+          "status": "unknown"
+        },
+        {
+          "seat": "County committee delegate 9",
+          "status": "unknown"
+        },
+        {
+          "seat": "County committee delegate 10",
+          "status": "unknown"
+        },
+        {
+          "seat": "County committee delegate 11",
+          "status": "unknown"
+        },
+        {
+          "seat": "County committee delegate 12",
+          "status": "unknown"
+        },
+        {
+          "seat": "County committee delegate 13",
+          "status": "unknown"
+        },
+        {
+          "seat": "County committee delegate 14",
+          "status": "unknown"
+        },
+        {
+          "seat": "County committee delegate 15",
+          "status": "unknown"
+        },
+        {
+          "seat": "County committee delegate 16",
+          "status": "unknown"
+        },
+        {
+          "seat": "County committee delegate 17",
+          "status": "unknown"
+        },
+        {
+          "seat": "County committee delegate 18",
+          "status": "unknown"
+        },
+        {
+          "seat": "County committee delegate 19",
+          "status": "unknown"
+        },
+        {
+          "seat": "County committee delegate 20",
+          "status": "unknown"
+        }
+      ],
+      "allocation_source_url": "https://airtable.com/app6qGaoCvvrdli4i/shrJ8hgfxqLHNlMjG",
+      "allocation_as_of": "2025-09-17"
+    },
+    {
+      "name": "Burlington city caucus",
+      "seats": [
+        {
+          "seat": "County committee delegate 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "County committee delegate 2",
+          "status": "unknown"
+        },
+        {
+          "seat": "County committee delegate 3",
+          "status": "unknown"
+        },
+        {
+          "seat": "County committee delegate 4",
+          "status": "unknown"
+        },
+        {
+          "seat": "County committee delegate 5",
+          "status": "unknown"
+        },
+        {
+          "seat": "County committee delegate 6",
+          "status": "unknown"
+        },
+        {
+          "seat": "County committee delegate 7",
+          "status": "unknown"
+        },
+        {
+          "seat": "County committee delegate 8",
+          "status": "unknown"
+        },
+        {
+          "seat": "County committee delegate 9",
+          "status": "unknown"
+        },
+        {
+          "seat": "County committee delegate 10",
+          "status": "unknown"
+        },
+        {
+          "seat": "County committee delegate 11",
+          "status": "unknown"
+        },
+        {
+          "seat": "County committee delegate 12",
+          "status": "unknown"
+        },
+        {
+          "seat": "County committee delegate 13",
+          "status": "unknown"
+        },
+        {
+          "seat": "County committee delegate 14",
+          "status": "unknown"
+        },
+        {
+          "seat": "County committee delegate 15",
+          "status": "unknown"
+        },
+        {
+          "seat": "County committee delegate 16",
+          "status": "unknown"
+        },
+        {
+          "seat": "County committee delegate 17",
+          "status": "unknown"
+        },
+        {
+          "seat": "County committee delegate 18",
+          "status": "unknown"
+        },
+        {
+          "seat": "County committee delegate 19",
+          "status": "unknown"
+        },
+        {
+          "seat": "County committee delegate 20",
+          "status": "unknown"
+        },
+        {
+          "seat": "County committee delegate 21",
+          "status": "unknown"
+        },
+        {
+          "seat": "County committee delegate 22",
+          "status": "unknown"
+        },
+        {
+          "seat": "County committee delegate 23",
+          "status": "unknown"
+        },
+        {
+          "seat": "County committee delegate 24",
+          "status": "unknown"
+        },
+        {
+          "seat": "County committee delegate 25",
+          "status": "unknown"
+        },
+        {
+          "seat": "County committee delegate 26",
+          "status": "unknown"
+        },
+        {
+          "seat": "County committee delegate 27",
+          "status": "unknown"
+        },
+        {
+          "seat": "County committee delegate 28",
+          "status": "unknown"
+        },
+        {
+          "seat": "County committee delegate 29",
+          "status": "unknown"
+        },
+        {
+          "seat": "County committee delegate 30",
+          "status": "unknown"
+        },
+        {
+          "seat": "County committee delegate 31",
+          "status": "unknown"
+        },
+        {
+          "seat": "County committee delegate 32",
+          "status": "unknown"
+        },
+        {
+          "seat": "County committee delegate 33",
+          "status": "unknown"
+        },
+        {
+          "seat": "County committee delegate 34",
+          "status": "unknown"
+        },
+        {
+          "seat": "County committee delegate 35",
+          "status": "unknown"
+        },
+        {
+          "seat": "County committee delegate 36",
+          "status": "unknown"
+        }
+      ],
+      "allocation_source_url": "https://airtable.com/app6qGaoCvvrdli4i/shrJ8hgfxqLHNlMjG",
+      "allocation_as_of": "2025-09-26"
+    },
+    {
+      "name": "South Burlington city caucus",
+      "seats": [
+        {
+          "seat": "Town chair serving on county committee",
+          "status": "unknown"
+        },
+        {
+          "seat": "County committee delegate 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "County committee delegate 2",
+          "status": "unknown"
+        },
+        {
+          "seat": "County committee delegate 3",
+          "status": "unknown"
+        },
+        {
+          "seat": "County committee delegate 4",
+          "status": "unknown"
+        },
+        {
+          "seat": "County committee delegate 5",
+          "status": "unknown"
+        },
+        {
+          "seat": "County committee delegate 6",
+          "status": "unknown"
+        },
+        {
+          "seat": "County committee delegate 7",
+          "status": "unknown"
+        },
+        {
+          "seat": "County committee delegate 8",
+          "status": "unknown"
+        },
+        {
+          "seat": "County committee delegate 9",
+          "status": "unknown"
+        },
+        {
+          "seat": "County committee delegate 10",
+          "status": "unknown"
+        },
+        {
+          "seat": "County committee delegate 11",
+          "status": "unknown"
+        },
+        {
+          "seat": "County committee delegate 12",
+          "status": "unknown"
+        },
+        {
+          "seat": "County committee delegate 13",
+          "status": "unknown"
+        },
+        {
+          "seat": "County committee delegate 14",
+          "status": "unknown"
+        },
+        {
+          "seat": "County committee delegate 15",
+          "status": "unknown"
+        },
+        {
+          "seat": "County committee delegate 16",
+          "status": "unknown"
+        },
+        {
+          "seat": "County committee delegate 17",
+          "status": "unknown"
+        },
+        {
+          "seat": "County committee delegate 18",
+          "status": "unknown"
+        },
+        {
+          "seat": "County committee delegate 19",
+          "status": "unknown"
+        },
+        {
+          "seat": "County committee delegate 20",
+          "status": "unknown"
+        },
+        {
+          "seat": "County committee delegate 21",
+          "status": "unknown"
+        },
+        {
+          "seat": "County committee delegate 22",
+          "status": "unknown"
+        },
+        {
+          "seat": "County committee delegate 23",
+          "status": "unknown"
+        },
+        {
+          "seat": "County committee delegate 24",
+          "status": "unknown"
+        },
+        {
+          "seat": "County committee delegate 25",
+          "status": "unknown"
+        },
+        {
+          "seat": "County committee delegate 26",
+          "status": "unknown"
+        },
+        {
+          "seat": "County committee delegate 27",
+          "status": "unknown"
+        },
+        {
+          "seat": "County committee delegate 28",
+          "status": "unknown"
+        },
+        {
+          "seat": "County committee delegate 29",
+          "status": "unknown"
+        },
+        {
+          "seat": "County committee delegate 30",
+          "status": "unknown"
+        },
+        {
+          "seat": "County committee delegate 31",
+          "status": "unknown"
+        }
+      ],
+      "allocation_source_url": "https://airtable.com/app6qGaoCvvrdli4i/shrJ8hgfxqLHNlMjG",
+      "allocation_as_of": "2025-09-25"
+    },
+    {
+      "name": "Winooski city caucus",
+      "seats": [
+        {
+          "seat": "Town chair serving on county committee",
+          "status": "unknown"
+        },
+        {
+          "seat": "County committee delegate 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "County committee delegate 2",
+          "status": "unknown"
+        },
+        {
+          "seat": "County committee delegate 3",
+          "status": "unknown"
+        },
+        {
+          "seat": "County committee delegate 4",
+          "status": "unknown"
+        },
+        {
+          "seat": "County committee delegate 5",
+          "status": "unknown"
+        },
+        {
+          "seat": "County committee delegate 6",
+          "status": "unknown"
+        },
+        {
+          "seat": "County committee delegate 7",
+          "status": "unknown"
+        },
+        {
+          "seat": "County committee delegate 8",
+          "status": "unknown"
+        }
+      ],
+      "allocation_source_url": "https://electionarchive.vermont.gov/contest/160972",
+      "allocation_as_of": "2024-11-05"
+    },
+    {
+      "name": "Essex Junction city caucus",
+      "seats": [
+        {
+          "seat": "Town chair serving on county committee",
+          "status": "unknown"
+        },
+        {
+          "seat": "County committee delegate 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "County committee delegate 2",
+          "status": "unknown"
+        },
+        {
+          "seat": "County committee delegate 3",
+          "status": "unknown"
+        },
+        {
+          "seat": "County committee delegate 4",
+          "status": "unknown"
+        },
+        {
+          "seat": "County committee delegate 5",
+          "status": "unknown"
+        },
+        {
+          "seat": "County committee delegate 6",
+          "status": "unknown"
+        },
+        {
+          "seat": "County committee delegate 7",
+          "status": "unknown"
+        },
+        {
+          "seat": "County committee delegate 8",
+          "status": "unknown"
+        },
+        {
+          "seat": "County committee delegate 9",
+          "status": "unknown"
+        },
+        {
+          "seat": "County committee delegate 10",
+          "status": "unknown"
+        },
+        {
+          "seat": "County committee delegate 11",
+          "status": "unknown"
+        },
+        {
+          "seat": "County committee delegate 12",
+          "status": "unknown"
+        },
+        {
+          "seat": "County committee delegate 13",
+          "status": "unknown"
+        },
+        {
+          "seat": "County committee delegate 14",
+          "status": "unknown"
+        },
+        {
+          "seat": "County committee delegate 15",
+          "status": "unknown"
+        },
+        {
+          "seat": "County committee delegate 16",
+          "status": "unknown"
+        }
+      ],
+      "allocation_source_url": "https://airtable.com/app6qGaoCvvrdli4i/shrJ8hgfxqLHNlMjG",
+      "allocation_as_of": "2025-09-23"
+    }
+  ],
+  "totals": {
+    "precincts": 20,
+    "seats": 281,
+    "filled": 8,
+    "empty": 0,
+    "empty_no_filer": 0,
+    "unknown": 273
+  },
+  "coverage": "partial",
+  "coverage_note": "36 statutory minimum county-delegate positions are listed across 14 towns and 4 incorporated cities. Vermont election law includes cities in “town”; each city therefore has the same two-delegate minimum. Actual GOP state committee apportionment may be larger. Caucus outcomes, current occupants, and vacancies remain unverified. Existing town committee officer roles are documented separately and do not establish county delegate identity. VTGOP public 2025 caucus results verify a maximum county-committee delegation including the town chair for 14 completed municipalities in this county; the table does not list member names or certify current occupancy. All 2025-cycle town delegation capacities now follow Rule 13(b) and official 2024 governor votes; elected members and any Rule 13(c) additions are unverified. Town chairs already listed in separate local committee units are not double-counted.",
+  "notes": "17 V.S.A. § 2103(34) includes cities in “town” for election law. Under § 2308(a), each town or city caucus is entitled to elect at least two county committee delegates, producing a 36-position statutory lower bound across these 18 municipalities. This does not prove the caucuses met or establish the actual state-party allocation. All delegate occupancy remains unknown. Gores, unorganized territory, and Lake Champlain areas are not counted as separate town or city caucuses. The separately sourced Burlington and Essex town committee officer roles remain distinct from unknown county delegates. Sources checked November 28, 2026."
+}

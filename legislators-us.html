@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Choose a state to find its legislature, congressional delegation, and available voting and bill records.">
+  <title>Who Represents the USA? | Young Patriots of Pennsylvania</title>
+  <link rel="icon" href="assets/favicon-32.png">
+  <link rel="stylesheet" href="theme.css">
+  <link rel="stylesheet" href="legislators-us.css">
+  <script src="legislators-us.js" defer></script>
+</head>
+<body class="us-atlas">
+  <a class="skip-link" href="#main">Skip to main content</a>
+  <header class="us-header">
+    <div class="us-wrap">
+      <a class="us-brand" href="index.html"><img src="assets/pa-badge.png" width="43" height="43" alt="">Young Patriots of Pennsylvania</a>
+      <nav aria-label="Main navigation"><a href="index.html#counties">PA County Atlas</a><a href="legislators.html">PA Legislator Explorer</a></nav>
+    </div>
+  </header>
+  <main id="main">
+    <div class="us-intro">
+      <p class="us-kicker">U.S. Legislature Atlas</p>
+      <h1>Who represents the USA?</h1>
+      <p>Pick a state to find your lawmakers, read legislative records, and see what we’ve indexed.</p>
+      <p id="atlas-progress"></p>
+    </div>
+    <div class="us-layout">
+      <div class="us-map-panel">
+        <div class="us-map-head">
+          <h2>Choose a state</h2>
+          <div class="us-picker">
+          <label for="state-search">Search states<input type="search" id="state-search" placeholder="e.g. Ohio or OH" autocomplete="off" disabled></label>
+          <label for="state-select">State list
+            <select id="state-select" disabled><option>Loading states…</option></select>
+          </label>
+          </div>
+        </div>
+        <div class="us-map">
+          <svg id="state-map" viewBox="-65 5 1030 610" role="group" aria-label="Interactive map of all 50 states"></svg>
+        </div>
+        <div class="us-legend" aria-label="Map legend"><span><i></i>State explorer</span><span><i></i>Bills and roll calls</span><span><i></i>Selected state</span></div>
+      </div>
+      <section id="state-details" class="us-details" aria-labelledby="state-title">
+        <p class="us-status" id="state-coverage">Full explorer</p>
+        <h2 id="state-title" tabindex="-1">Pennsylvania</h2>
+        <div id="state-resources"><p>Browse the directory, look up recorded votes, or see the dated X activity snapshot.</p><a class="us-primary" href="legislators.html">Open Pennsylvania explorer</a></div>
+      </section>
+    </div>
+    <p id="state-announcement" class="us-sr" role="status"></p>
+    <p class="us-source">Map boundaries from the <a href="https://github.com/topojson/us-atlas">U.S. Atlas project</a>, based on Census Bureau cartographic boundaries. Alaska and Hawaii are shown in insets.</p>
+    <noscript><p>Enable JavaScript to select a state, or use the <a href="https://www.ncsl.org/about-state-legislatures/bill-tracking-and-subscription-services-on-legislative-websites">state legislative sources directory</a>.</p></noscript>
+  </main>
+  <footer class="us-footer"><div class="us-wrap"><a href="index.html">Young Patriots of Pennsylvania</a><span>Public legislative records and official sources</span></div></footer>
+</body>
+</html>

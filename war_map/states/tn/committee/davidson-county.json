@@ -1,0 +1,180 @@
+{
+ "county": "Davidson County",
+ "checked_at": "2026-11-28",
+ "method": "seat_allocation",
+ "election": "2025-2027 county reorganization term; August 6, 2026 State Executive Committee election",
+ "as_of": "2026-11-28",
+ "sources": [
+  {
+   "url": "https://assets.cdn.filesafe.space/VoG25WOn7mCCHyC8V5pG/media/6a3b5505967e20d627d3b1d7.pdf",
+   "title": "Davidson County Republican Party bylaws adopted July 22, 2025, Article II Section 3",
+   "type": "rules",
+   "as_of": "2025-07-22",
+   "sha256": "4b85ffdb34c80702c83d2f0da638f3d570f28eea708396449f5c277ea66c2090"
+  },
+  {
+   "url": "https://www.nashville.gov/sites/default/files/2026-06/2026_Davidson_County_Election_Calendar.pdf?ct=1781280343",
+   "title": "Davidson County Election Commission 2026 calendar identifying SEC Districts 17, 19, 20 and 21",
+   "type": "district_allocation",
+   "as_of": "2026-06",
+   "sha256": "eca10d59a8e947f35b06b166fc851680f568992e53daeee202bcd41c1030d7e7"
+  },
+  {
+   "url": "https://gopnashville.org/about#committee",
+   "title": "Davidson County Republican Party live County Executive Committee leadership page, undated; checked November 28, 2026",
+   "type": "roster",
+   "as_of": "2026-11-28"
+  },
+  {
+   "url": "https://tngop.org/state-executive-committee",
+   "title": "Tennessee Republican Party State Executive Committee roster, Districts 17, 19, 20 and 21; checked November 28, 2026",
+   "type": "roster",
+   "as_of": "2026-11-28",
+   "sha256": "0840f0cb11de024063127bd502670cd2ea5d2b871ef0f159629bf10d1283ad4d"
+  }
+ ],
+ "precincts": [
+  {
+   "name": "County Executive Committee voting positions",
+   "seats": [
+    {
+     "seat": "Chairperson",
+     "status": "filled",
+     "holder": "Johnny Ellis",
+     "source_url": "https://gopnashville.org/about#committee",
+     "source_checked_at": "2026-11-28"
+    },
+    {
+     "seat": "First Vice-Chairperson",
+     "status": "unknown"
+    },
+    {
+     "seat": "Second Vice-Chairperson",
+     "status": "filled",
+     "holder": "Spencer Anastasio",
+     "source_url": "https://gopnashville.org/about#committee",
+     "source_checked_at": "2026-11-28"
+    },
+    {
+     "seat": "Communications Secretary",
+     "status": "unknown"
+    },
+    {
+     "seat": "Recording Secretary",
+     "status": "filled",
+     "holder": "Diana DeVille",
+     "source_url": "https://gopnashville.org/about#committee",
+     "source_checked_at": "2026-11-28"
+    },
+    {
+     "seat": "Treasurer",
+     "status": "unknown"
+    },
+    {
+     "seat": "Vice-Treasurer",
+     "status": "filled",
+     "holder": "Wendy Rampy",
+     "source_url": "https://gopnashville.org/about#committee",
+     "source_checked_at": "2026-11-28"
+    },
+    {
+     "seat": "Immediate Past Chairperson",
+     "status": "unknown"
+    },
+    {
+     "seat": "State Executive Committee District 17 Committeeman",
+     "status": "filled",
+     "holder": "Brad Lytle",
+     "source_url": "https://tngop.org/state-executive-committee",
+     "source_checked_at": "2026-11-28"
+    },
+    {
+     "seat": "State Executive Committee District 17 Committeewoman",
+     "status": "filled",
+     "holder": "Terri Nicholson",
+     "source_url": "https://tngop.org/state-executive-committee",
+     "source_checked_at": "2026-11-28"
+    },
+    {
+     "seat": "State Executive Committee District 19 Committeeman",
+     "status": "filled",
+     "holder": "Steve Brubaker",
+     "source_url": "https://tngop.org/state-executive-committee",
+     "source_checked_at": "2026-11-28"
+    },
+    {
+     "seat": "State Executive Committee District 19 Committeewoman",
+     "status": "empty",
+     "source_url": "https://tngop.org/state-executive-committee",
+     "source_checked_at": "2026-11-28"
+    },
+    {
+     "seat": "State Executive Committee District 20 Committeeman",
+     "status": "filled",
+     "holder": "Ron McDow",
+     "source_url": "https://tngop.org/state-executive-committee",
+     "source_checked_at": "2026-11-28"
+    },
+    {
+     "seat": "State Executive Committee District 20 Committeewoman",
+     "status": "filled",
+     "holder": "Lulu Elam",
+     "source_url": "https://tngop.org/state-executive-committee",
+     "source_checked_at": "2026-11-28"
+    },
+    {
+     "seat": "State Executive Committee District 21 Committeeman",
+     "status": "empty",
+     "source_url": "https://tngop.org/state-executive-committee",
+     "source_checked_at": "2026-11-28"
+    },
+    {
+     "seat": "State Executive Committee District 21 Committeewoman",
+     "status": "filled",
+     "holder": "LaRawn Scaife Rhea",
+     "source_url": "https://tngop.org/state-executive-committee",
+     "source_checked_at": "2026-11-28"
+    },
+    {
+     "seat": "Nashville Young Republicans Chairperson",
+     "status": "filled",
+     "holder": "Meredith Miller",
+     "source_url": "https://gopnashville.org/about#committee",
+     "source_checked_at": "2026-11-28"
+    },
+    {
+     "seat": "Nashville Republican Women President",
+     "status": "filled",
+     "holder": "Janet Barcroft",
+     "source_url": "https://gopnashville.org/about#committee",
+     "source_checked_at": "2026-11-28"
+    }
+   ]
+  }
+ ],
+ "totals": {
+  "precincts": 1,
+  "seats": 18,
+  "filled": 12,
+  "empty": 2,
+  "empty_no_filer": 0,
+  "unknown": 4
+ },
+ "coverage": "full",
+ "coverage_note": "The July 2025 bylaws currently allocate seven officers, an immediate past chair, eight SEC positions and two auxiliary leaders. Five regional vice-chair positions do not take effect until the 2027 reorganization (Article II Section 12 C) and are excluded. The county election calendar identifies four relevant Senate districts. The state party currently labels two SEC positions vacant; four local roles lack verified current occupancy. The undated county page’s local Vacant labels are not treated as established vacancies.",
+ "notes": "Eighteen current voting positions are counted under Article II Sections 3 and 12 C of the adopted county bylaws. Five regional vice-chair positions become effective only after the 2027 reorganization. The county leadership page presently names West and North regional vice chairs, but they are not counted as current voting positions. The page lists First Vice Chair, Communications Secretary, Treasurer and Immediate Past Chair as Vacant; those four remain unknown because no dated selection or vacancy certification was found. The state GOP roster is used for SEC occupancy. A person can hold more than one role under the bylaws, so positions do not necessarily equal unique people or votes. No precinct captain or district chair is counted as a CEC voting seat.",
+ "verified_leadership": [
+  {
+   "role": "West Regional Vice-Chairperson",
+   "name": "Steve Farina",
+   "source_url": "https://gopnashville.org/about#committee",
+   "checked_at": "2026-11-28"
+  },
+  {
+   "role": "North Regional Vice-Chairperson",
+   "name": "Kippi Braswell",
+   "source_url": "https://gopnashville.org/about#committee",
+   "checked_at": "2026-11-28"
+  }
+ ]
+}

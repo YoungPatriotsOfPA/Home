@@ -1,0 +1,638 @@
+{
+  "county": "Northwest Hills Planning Region",
+  "checked_at": "2026-11-28",
+  "method": "seat_allocation",
+  "election": "2026 Republican town committee selections in Barkhamsted, Harwinton, Hartland, Salisbury and Sharon",
+  "as_of": "2026-11-28",
+  "seats_per_precinct": null,
+  "sources": [
+    {
+      "url": "https://www.harwinton.gov/DocumentCenter/View/828/LEGAL-NOTICE-endorsements-Republican",
+      "title": "Harwinton Town Clerk 2026 legal notice: 30 at-large Republican town committee positions, 24 endorsed candidates",
+      "type": "candidate_listing",
+      "as_of": "2026-11-28",
+      "sha256": "e484be164963798622340290fef35360be0bc0592d6a99b4b698fa692147a8ce"
+    },
+    {
+      "url": "https://portal.ct.gov/-/media/OPM/IGPP/Municipal-Directories/Municipalities-Planning-Region-COG.pdf",
+      "title": "Connecticut OPM municipality-to-planning-region directory: Harwinton, Hartland, Sharon, Barkhamsted and Salisbury in Northwest Hills",
+      "type": "directory",
+      "as_of": "2026-11-28"
+    },
+    {
+      "url": "https://www.hartlandct.org/images/2026_Legal_Notices_for_RepTown_Com_Endorsements.pdf",
+      "title": "Hartland Town Clerk January 20, 2026 legal notice: 15 at-large Republican town committee positions, 12 party-endorsed candidates; checked November 28, 2026",
+      "type": "seat_allocation",
+      "as_of": "2026-01-20",
+      "sha256": "e73c3437191ed41dcc354510b7446959760a585ce52d1ac7457829e4453ffc8a"
+    },
+    {
+      "url": "https://www.sharonct.gov/AgendaCenter/ViewFile/Agenda/_01162026-845",
+      "title": "Sharon Town Clerk 2026 legal notice, on town website: 20 at-large Republican town committee positions and 8 endorsed candidates; source has no printed date",
+      "type": "seat_allocation",
+      "as_of": "2026-11-28",
+      "sha256": "9697e4624547f08bf25a607a7b22205ecfb853353ed4beef46a6b0086edeca46"
+    },
+    {
+      "url": "https://municipal-documents.s3.amazonaws.com/uploads/barkhamsted-ct/town-clerk/documents/notices/146607/Legal%20notice%20Rep%20Comm%20members.doc",
+      "title": "Barkhamsted Town Clerk legal notice posted January 14, 2026: 35 at-large Republican town committee positions and 24 endorsed candidates",
+      "type": "seat_allocation",
+      "as_of": "2026-01-14",
+      "sha256": "dbe3191caeddb59d1edf50124783d20f8ab4ad96690692cf3de3511e0b6a126e"
+    },
+    {
+      "url": "https://lakevillejournal.com/legal-notices-january-22-2026",
+      "title": "Salisbury Town Clerk January 22, 2026 legal notice published in The Lakeville Journal: 30 at-large Republican town committee positions, 12 party-endorsed candidates",
+      "type": "seat_allocation",
+      "as_of": "2026-01-22"
+    }
+  ],
+  "precincts": [
+    {
+      "name": "Harwinton Republican Town Committee at-large",
+      "seats": [
+        {
+          "seat": "Member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member 2",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member 3",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member 4",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member 5",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member 6",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member 7",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member 8",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member 9",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member 10",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member 11",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member 12",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member 13",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member 14",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member 15",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member 16",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member 17",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member 18",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member 19",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member 20",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member 21",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member 22",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member 23",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member 24",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member 25",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member 26",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member 27",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member 28",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member 29",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member 30",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Hartland Republican Town Committee at-large",
+      "seats": [
+        {
+          "seat": "Member 1",
+          "status": "unknown",
+          "source_url": "https://www.hartlandct.org/images/2026_Legal_Notices_for_RepTown_Com_Endorsements.pdf",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Member 2",
+          "status": "unknown",
+          "source_url": "https://www.hartlandct.org/images/2026_Legal_Notices_for_RepTown_Com_Endorsements.pdf",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Member 3",
+          "status": "unknown",
+          "source_url": "https://www.hartlandct.org/images/2026_Legal_Notices_for_RepTown_Com_Endorsements.pdf",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Member 4",
+          "status": "unknown",
+          "source_url": "https://www.hartlandct.org/images/2026_Legal_Notices_for_RepTown_Com_Endorsements.pdf",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Member 5",
+          "status": "unknown",
+          "source_url": "https://www.hartlandct.org/images/2026_Legal_Notices_for_RepTown_Com_Endorsements.pdf",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Member 6",
+          "status": "unknown",
+          "source_url": "https://www.hartlandct.org/images/2026_Legal_Notices_for_RepTown_Com_Endorsements.pdf",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Member 7",
+          "status": "unknown",
+          "source_url": "https://www.hartlandct.org/images/2026_Legal_Notices_for_RepTown_Com_Endorsements.pdf",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Member 8",
+          "status": "unknown",
+          "source_url": "https://www.hartlandct.org/images/2026_Legal_Notices_for_RepTown_Com_Endorsements.pdf",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Member 9",
+          "status": "unknown",
+          "source_url": "https://www.hartlandct.org/images/2026_Legal_Notices_for_RepTown_Com_Endorsements.pdf",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Member 10",
+          "status": "unknown",
+          "source_url": "https://www.hartlandct.org/images/2026_Legal_Notices_for_RepTown_Com_Endorsements.pdf",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Member 11",
+          "status": "unknown",
+          "source_url": "https://www.hartlandct.org/images/2026_Legal_Notices_for_RepTown_Com_Endorsements.pdf",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Member 12",
+          "status": "unknown",
+          "source_url": "https://www.hartlandct.org/images/2026_Legal_Notices_for_RepTown_Com_Endorsements.pdf",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Member 13",
+          "status": "unknown",
+          "source_url": "https://www.hartlandct.org/images/2026_Legal_Notices_for_RepTown_Com_Endorsements.pdf",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Member 14",
+          "status": "unknown",
+          "source_url": "https://www.hartlandct.org/images/2026_Legal_Notices_for_RepTown_Com_Endorsements.pdf",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Member 15",
+          "status": "unknown",
+          "source_url": "https://www.hartlandct.org/images/2026_Legal_Notices_for_RepTown_Com_Endorsements.pdf",
+          "source_checked_at": "2026-11-28"
+        }
+      ]
+    },
+    {
+      "name": "Sharon Republican Town Committee at-large",
+      "seats": [
+        {
+          "seat": "Town committee member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Town committee member 2",
+          "status": "unknown"
+        },
+        {
+          "seat": "Town committee member 3",
+          "status": "unknown"
+        },
+        {
+          "seat": "Town committee member 4",
+          "status": "unknown"
+        },
+        {
+          "seat": "Town committee member 5",
+          "status": "unknown"
+        },
+        {
+          "seat": "Town committee member 6",
+          "status": "unknown"
+        },
+        {
+          "seat": "Town committee member 7",
+          "status": "unknown"
+        },
+        {
+          "seat": "Town committee member 8",
+          "status": "unknown"
+        },
+        {
+          "seat": "Town committee member 9",
+          "status": "unknown"
+        },
+        {
+          "seat": "Town committee member 10",
+          "status": "unknown"
+        },
+        {
+          "seat": "Town committee member 11",
+          "status": "unknown"
+        },
+        {
+          "seat": "Town committee member 12",
+          "status": "unknown"
+        },
+        {
+          "seat": "Town committee member 13",
+          "status": "unknown"
+        },
+        {
+          "seat": "Town committee member 14",
+          "status": "unknown"
+        },
+        {
+          "seat": "Town committee member 15",
+          "status": "unknown"
+        },
+        {
+          "seat": "Town committee member 16",
+          "status": "unknown"
+        },
+        {
+          "seat": "Town committee member 17",
+          "status": "unknown"
+        },
+        {
+          "seat": "Town committee member 18",
+          "status": "unknown"
+        },
+        {
+          "seat": "Town committee member 19",
+          "status": "unknown"
+        },
+        {
+          "seat": "Town committee member 20",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Barkhamsted Republican Town Committee at-large",
+      "seats": [
+        {
+          "seat": "Town committee member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Town committee member 2",
+          "status": "unknown"
+        },
+        {
+          "seat": "Town committee member 3",
+          "status": "unknown"
+        },
+        {
+          "seat": "Town committee member 4",
+          "status": "unknown"
+        },
+        {
+          "seat": "Town committee member 5",
+          "status": "unknown"
+        },
+        {
+          "seat": "Town committee member 6",
+          "status": "unknown"
+        },
+        {
+          "seat": "Town committee member 7",
+          "status": "unknown"
+        },
+        {
+          "seat": "Town committee member 8",
+          "status": "unknown"
+        },
+        {
+          "seat": "Town committee member 9",
+          "status": "unknown"
+        },
+        {
+          "seat": "Town committee member 10",
+          "status": "unknown"
+        },
+        {
+          "seat": "Town committee member 11",
+          "status": "unknown"
+        },
+        {
+          "seat": "Town committee member 12",
+          "status": "unknown"
+        },
+        {
+          "seat": "Town committee member 13",
+          "status": "unknown"
+        },
+        {
+          "seat": "Town committee member 14",
+          "status": "unknown"
+        },
+        {
+          "seat": "Town committee member 15",
+          "status": "unknown"
+        },
+        {
+          "seat": "Town committee member 16",
+          "status": "unknown"
+        },
+        {
+          "seat": "Town committee member 17",
+          "status": "unknown"
+        },
+        {
+          "seat": "Town committee member 18",
+          "status": "unknown"
+        },
+        {
+          "seat": "Town committee member 19",
+          "status": "unknown"
+        },
+        {
+          "seat": "Town committee member 20",
+          "status": "unknown"
+        },
+        {
+          "seat": "Town committee member 21",
+          "status": "unknown"
+        },
+        {
+          "seat": "Town committee member 22",
+          "status": "unknown"
+        },
+        {
+          "seat": "Town committee member 23",
+          "status": "unknown"
+        },
+        {
+          "seat": "Town committee member 24",
+          "status": "unknown"
+        },
+        {
+          "seat": "Town committee member 25",
+          "status": "unknown"
+        },
+        {
+          "seat": "Town committee member 26",
+          "status": "unknown"
+        },
+        {
+          "seat": "Town committee member 27",
+          "status": "unknown"
+        },
+        {
+          "seat": "Town committee member 28",
+          "status": "unknown"
+        },
+        {
+          "seat": "Town committee member 29",
+          "status": "unknown"
+        },
+        {
+          "seat": "Town committee member 30",
+          "status": "unknown"
+        },
+        {
+          "seat": "Town committee member 31",
+          "status": "unknown"
+        },
+        {
+          "seat": "Town committee member 32",
+          "status": "unknown"
+        },
+        {
+          "seat": "Town committee member 33",
+          "status": "unknown"
+        },
+        {
+          "seat": "Town committee member 34",
+          "status": "unknown"
+        },
+        {
+          "seat": "Town committee member 35",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Salisbury Republican Town Committee at-large",
+      "seats": [
+        {
+          "seat": "Town committee member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Town committee member 2",
+          "status": "unknown"
+        },
+        {
+          "seat": "Town committee member 3",
+          "status": "unknown"
+        },
+        {
+          "seat": "Town committee member 4",
+          "status": "unknown"
+        },
+        {
+          "seat": "Town committee member 5",
+          "status": "unknown"
+        },
+        {
+          "seat": "Town committee member 6",
+          "status": "unknown"
+        },
+        {
+          "seat": "Town committee member 7",
+          "status": "unknown"
+        },
+        {
+          "seat": "Town committee member 8",
+          "status": "unknown"
+        },
+        {
+          "seat": "Town committee member 9",
+          "status": "unknown"
+        },
+        {
+          "seat": "Town committee member 10",
+          "status": "unknown"
+        },
+        {
+          "seat": "Town committee member 11",
+          "status": "unknown"
+        },
+        {
+          "seat": "Town committee member 12",
+          "status": "unknown"
+        },
+        {
+          "seat": "Town committee member 13",
+          "status": "unknown"
+        },
+        {
+          "seat": "Town committee member 14",
+          "status": "unknown"
+        },
+        {
+          "seat": "Town committee member 15",
+          "status": "unknown"
+        },
+        {
+          "seat": "Town committee member 16",
+          "status": "unknown"
+        },
+        {
+          "seat": "Town committee member 17",
+          "status": "unknown"
+        },
+        {
+          "seat": "Town committee member 18",
+          "status": "unknown"
+        },
+        {
+          "seat": "Town committee member 19",
+          "status": "unknown"
+        },
+        {
+          "seat": "Town committee member 20",
+          "status": "unknown"
+        },
+        {
+          "seat": "Town committee member 21",
+          "status": "unknown"
+        },
+        {
+          "seat": "Town committee member 22",
+          "status": "unknown"
+        },
+        {
+          "seat": "Town committee member 23",
+          "status": "unknown"
+        },
+        {
+          "seat": "Town committee member 24",
+          "status": "unknown"
+        },
+        {
+          "seat": "Town committee member 25",
+          "status": "unknown"
+        },
+        {
+          "seat": "Town committee member 26",
+          "status": "unknown"
+        },
+        {
+          "seat": "Town committee member 27",
+          "status": "unknown"
+        },
+        {
+          "seat": "Town committee member 28",
+          "status": "unknown"
+        },
+        {
+          "seat": "Town committee member 29",
+          "status": "unknown"
+        },
+        {
+          "seat": "Town committee member 30",
+          "status": "unknown"
+        }
+      ]
+    }
+  ],
+  "totals": {
+    "precincts": 5,
+    "seats": 130,
+    "filled": 0,
+    "empty": 0,
+    "empty_no_filer": 0,
+    "unknown": 130
+  },
+  "coverage": "partial",
+  "coverage_note": "Barkhamsted has 35, Harwinton 30, Hartland 15, Salisbury 30, and Sharon 20 authorized at-large Republican town committee positions. Other Northwest Hills towns are not inventoried. All 130 occupants and any vacancies remain unverified.",
+  "notes": "The Harwinton clerk notice lists 24 endorsed candidates for 30 authorized positions and a conditional March 3, 2026 primary. The Hartland town clerk notice posted January 20, 2026 lists 12 endorsed candidates for 15 authorized positions and the same conditional primary date. These notices establish seat capacity, not final election or current membership. Neither the six Harwinton nor the three Hartland positions without initial endorsements are asserted vacant. The Connecticut OPM directory assigns both towns to Northwest Hills. Sources checked November 28, 2026. The Sharon town clerk notice on the town website lists eight endorsed candidates for 20 authorized at-large positions and a conditional March 3, 2026 primary. The notice has no printed date; it was checked November 28, 2026. No final membership or vacancy is inferred. The Connecticut OPM directory assigns Sharon to Northwest Hills. The Barkhamsted town clerk notice posted January 14, 2026 lists 24 endorsed candidates for 35 authorized at-large positions and a conditional March 3 primary. It establishes capacity, not final membership. Its source edition and the Sharon notice are SHA-256 pinned. No occupancy or vacancy is inferred. The Salisbury town clerk notice published January 22, 2026 lists 12 endorsed candidates for 30 authorized at-large positions and a conditional March 3 primary. It is a source for capacity only; current holders and vacancies are unverified."
+}

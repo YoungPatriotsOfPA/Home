@@ -1,0 +1,1274 @@
+{
+  "county": "Lycoming",
+  "checked_at": "2026-11-28",
+  "method": "roster",
+  "election": "May 19, 2026 General Primary",
+  "as_of": "2026-11-24",
+  "seats_per_precinct": 2,
+  "sources": [
+    {
+      "url": "https://www.lycomingcountypa.gov/Documents/Government/Departments/Voter%20Services/PreviousResults/2026GPOfficial.pdf",
+      "title": "Lycoming County May 19, 2026 General Primary - Official Results",
+      "type": "results",
+      "as_of": "2026-05-26"
+    },
+    {
+      "url": "https://www.lycomingcountypa.gov/government/departments/voter_services/previouselectionresults.php",
+      "title": "Lycoming County Voter Services - Previous Election Results",
+      "type": "results",
+      "as_of": "2026-11-24"
+    },
+    {
+      "url": "https://www.lycomingcountypa.gov/Documents/Government/Departments/Voter%20Services/PreviousResults/2026GPOfficial.pdf",
+      "title": "Official results export, used for holder names (results.pdf)",
+      "type": "results",
+      "as_of": "2026-05-26",
+      "sha256": "303afe43fe56bf92ce610e6fcb51fa617228de90d57df76933f3cf110c79fee2"
+    },
+    {
+      "url": "https://www.lycomingcountypa.gov/Documents/Government/Departments/Voter%20Services/RepublicanCommittee.pdf",
+      "title": "Lycoming County Office of Voter Services, Republican Committee roster, 2026-2030 term, printed 2026-11-24",
+      "type": "roster",
+      "as_of": "2026-11-24",
+      "sha256": "47d0f72a64ea81c6da046a13e4e8c8fe9ffd23d27107d2e975c09c9112ee3fdc"
+    }
+  ],
+  "precincts": [
+    {
+      "name": "Anthony",
+      "map_id": "420810010",
+      "seats": [
+        {
+          "seat": "Member 1",
+          "status": "filled",
+          "holder": "Charles J. Griffis"
+        },
+        {
+          "seat": "Member 2",
+          "status": "filled",
+          "holder": "Candie M. Griffis"
+        }
+      ]
+    },
+    {
+      "name": "Armstrong",
+      "map_id": "420810020",
+      "seats": [
+        {
+          "seat": "Member 1",
+          "status": "filled",
+          "holder": "Christopher Branton"
+        },
+        {
+          "seat": "Member 2",
+          "status": "filled",
+          "holder": "Susan A. Branton"
+        }
+      ]
+    },
+    {
+      "name": "Bastress",
+      "map_id": "420810030",
+      "seats": [
+        {
+          "seat": "Member 1",
+          "status": "filled",
+          "holder": "Andrew C. Eckard"
+        },
+        {
+          "seat": "Member 2",
+          "status": "filled",
+          "holder": "Doris R. Bush"
+        }
+      ]
+    },
+    {
+      "name": "Brady",
+      "map_id": "420810040",
+      "seats": [
+        {
+          "seat": "Member 1",
+          "status": "filled",
+          "holder": "Daniel K. Ramacher"
+        },
+        {
+          "seat": "Member 2",
+          "status": "filled",
+          "holder": "Debra K. Hacker"
+        }
+      ]
+    },
+    {
+      "name": "Brown",
+      "map_id": "420810050",
+      "seats": [
+        {
+          "seat": "Member 1",
+          "status": "empty"
+        },
+        {
+          "seat": "Member 2",
+          "status": "empty"
+        }
+      ]
+    },
+    {
+      "name": "Cascade",
+      "map_id": "420810060",
+      "seats": [
+        {
+          "seat": "Member 1",
+          "status": "empty"
+        },
+        {
+          "seat": "Member 2",
+          "status": "empty"
+        }
+      ]
+    },
+    {
+      "name": "Clinton",
+      "map_id": "420810075",
+      "seats": [
+        {
+          "seat": "Member 1",
+          "status": "filled",
+          "holder": "Steven L. Letcher"
+        },
+        {
+          "seat": "Member 2",
+          "status": "filled",
+          "holder": "Vicki L. Weller"
+        }
+      ]
+    },
+    {
+      "name": "Cogan House",
+      "map_id": "420810090",
+      "seats": [
+        {
+          "seat": "Member 1",
+          "status": "filled",
+          "holder": "Chad J. Riley"
+        },
+        {
+          "seat": "Member 2",
+          "status": "filled",
+          "holder": "Rebekah A. Riley"
+        }
+      ]
+    },
+    {
+      "name": "Cummings",
+      "map_id": "420810100",
+      "seats": [
+        {
+          "seat": "Member 1",
+          "status": "filled",
+          "holder": "Donald C. Peters"
+        },
+        {
+          "seat": "Member 2",
+          "status": "filled",
+          "holder": "Cheryl A. Peters"
+        }
+      ]
+    },
+    {
+      "name": "Duboistown",
+      "map_id": "420810110",
+      "seats": [
+        {
+          "seat": "Member 1",
+          "status": "filled",
+          "holder": "Harry J. Rogers, Jr."
+        },
+        {
+          "seat": "Member 2",
+          "status": "filled",
+          "holder": "Doris A. Rankinen"
+        }
+      ]
+    },
+    {
+      "name": "Eldred",
+      "map_id": "420810120",
+      "seats": [
+        {
+          "seat": "Member 1",
+          "status": "filled",
+          "holder": "Cody L. Hoover"
+        },
+        {
+          "seat": "Member 2",
+          "status": "filled",
+          "holder": "Brenda R. Hoover"
+        }
+      ]
+    },
+    {
+      "name": "Fairfield",
+      "map_id": "420810130",
+      "seats": [
+        {
+          "seat": "Member 1",
+          "status": "empty"
+        },
+        {
+          "seat": "Member 2",
+          "status": "filled",
+          "holder": "Carol J. Manwaring"
+        }
+      ]
+    },
+    {
+      "name": "Franklin",
+      "map_id": "420810140",
+      "seats": [
+        {
+          "seat": "Member 1",
+          "status": "empty"
+        },
+        {
+          "seat": "Member 2",
+          "status": "empty"
+        }
+      ]
+    },
+    {
+      "name": "Gamble",
+      "map_id": "420810150",
+      "seats": [
+        {
+          "seat": "Member 1",
+          "status": "filled",
+          "holder": "Stephan P. Brady"
+        },
+        {
+          "seat": "Member 2",
+          "status": "filled",
+          "holder": "Jennifer L. Brady"
+        }
+      ]
+    },
+    {
+      "name": "Hepburn",
+      "map_id": "420810160",
+      "seats": [
+        {
+          "seat": "Member 1",
+          "status": "filled",
+          "holder": "Joseph D. Hamm"
+        },
+        {
+          "seat": "Member 2",
+          "status": "filled",
+          "holder": "Melissa K. Hamm"
+        }
+      ]
+    },
+    {
+      "name": "Hughesville 1",
+      "map_id": "420810170",
+      "seats": [
+        {
+          "seat": "Member 1",
+          "status": "empty"
+        },
+        {
+          "seat": "Member 2",
+          "status": "empty"
+        }
+      ]
+    },
+    {
+      "name": "Hughesville 2",
+      "map_id": "420810180",
+      "seats": [
+        {
+          "seat": "Member 1",
+          "status": "filled",
+          "holder": "James W. Wool"
+        },
+        {
+          "seat": "Member 2",
+          "status": "filled",
+          "holder": "Doreen C. Shannon"
+        }
+      ]
+    },
+    {
+      "name": "Jackson",
+      "map_id": "420810190",
+      "seats": [
+        {
+          "seat": "Member 1",
+          "status": "filled",
+          "holder": "Michael T. Maneval"
+        },
+        {
+          "seat": "Member 2",
+          "status": "filled",
+          "holder": "Sally F. Maneval"
+        }
+      ]
+    },
+    {
+      "name": "Jersey Shore 1",
+      "map_id": "420810200",
+      "seats": [
+        {
+          "seat": "Member 1",
+          "status": "filled",
+          "holder": "Andrew A. Kitchen"
+        },
+        {
+          "seat": "Member 2",
+          "status": "filled",
+          "holder": "Crystal L. Kitchen"
+        }
+      ]
+    },
+    {
+      "name": "Jersey Shore 2",
+      "map_id": "420810210",
+      "seats": [
+        {
+          "seat": "Member 1",
+          "status": "filled",
+          "holder": "Jacob M. Potter"
+        },
+        {
+          "seat": "Member 2",
+          "status": "filled",
+          "holder": "Dakota I. Potter"
+        }
+      ]
+    },
+    {
+      "name": "Jersey Shore 3",
+      "map_id": "420810220",
+      "seats": [
+        {
+          "seat": "Member 1",
+          "status": "filled",
+          "holder": "Christopher W. Kutza"
+        },
+        {
+          "seat": "Member 2",
+          "status": "filled",
+          "holder": "Katelyn A. Wasson"
+        }
+      ]
+    },
+    {
+      "name": "Jersey Shore 4",
+      "map_id": "420810230",
+      "seats": [
+        {
+          "seat": "Member 1",
+          "status": "filled",
+          "holder": "Stephen P. Kanski, Sr."
+        },
+        {
+          "seat": "Member 2",
+          "status": "filled",
+          "holder": "Sarah A. Fritts"
+        }
+      ]
+    },
+    {
+      "name": "Jordan",
+      "map_id": "420810240",
+      "seats": [
+        {
+          "seat": "Member 1",
+          "status": "empty"
+        },
+        {
+          "seat": "Member 2",
+          "status": "empty"
+        }
+      ]
+    },
+    {
+      "name": "Lewis",
+      "map_id": "420810250",
+      "seats": [
+        {
+          "seat": "Member 1",
+          "status": "filled",
+          "holder": "Randy D. Myers"
+        },
+        {
+          "seat": "Member 2",
+          "status": "filled",
+          "holder": "Barbie A. Myers"
+        }
+      ]
+    },
+    {
+      "name": "Limestone",
+      "map_id": "420810260",
+      "seats": [
+        {
+          "seat": "Member 1",
+          "status": "filled",
+          "holder": "Victor W. Welshans"
+        },
+        {
+          "seat": "Member 2",
+          "status": "filled",
+          "holder": "Christina R. Strayer"
+        }
+      ]
+    },
+    {
+      "name": "Loyalsock 1",
+      "map_id": "420810270",
+      "seats": [
+        {
+          "seat": "Member 1",
+          "status": "filled",
+          "holder": "Michael J. Zicolello"
+        },
+        {
+          "seat": "Member 2",
+          "status": "empty"
+        }
+      ]
+    },
+    {
+      "name": "Loyalsock 2",
+      "map_id": "420810280",
+      "seats": [
+        {
+          "seat": "Member 1",
+          "status": "filled",
+          "holder": "Jacob B. Stopper"
+        },
+        {
+          "seat": "Member 2",
+          "status": "empty"
+        }
+      ]
+    },
+    {
+      "name": "Loyalsock 3",
+      "map_id": "420810290",
+      "seats": [
+        {
+          "seat": "Member 1",
+          "status": "empty"
+        },
+        {
+          "seat": "Member 2",
+          "status": "empty"
+        }
+      ]
+    },
+    {
+      "name": "Loyalsock 4",
+      "map_id": "420810300",
+      "seats": [
+        {
+          "seat": "Member 1",
+          "status": "filled",
+          "holder": "Ryan A. Workman"
+        },
+        {
+          "seat": "Member 2",
+          "status": "filled",
+          "holder": "Ann M. Workman"
+        }
+      ]
+    },
+    {
+      "name": "Loyalsock 5",
+      "map_id": "420810310",
+      "seats": [
+        {
+          "seat": "Member 1",
+          "status": "filled",
+          "holder": "Joshua P. Mozug"
+        },
+        {
+          "seat": "Member 2",
+          "status": "filled",
+          "holder": "Kendra M. Mozug"
+        }
+      ]
+    },
+    {
+      "name": "Loyalsock 6",
+      "map_id": "420810320",
+      "seats": [
+        {
+          "seat": "Member 1",
+          "status": "filled",
+          "holder": "Benjamin P. Marzo"
+        },
+        {
+          "seat": "Member 2",
+          "status": "filled",
+          "holder": "Jessica L. Marzo"
+        }
+      ]
+    },
+    {
+      "name": "Loyalsock 7",
+      "map_id": "420810330",
+      "seats": [
+        {
+          "seat": "Member 1",
+          "status": "filled",
+          "holder": "Lonnie E. Hawkins"
+        },
+        {
+          "seat": "Member 2",
+          "status": "empty"
+        }
+      ]
+    },
+    {
+      "name": "Lycoming Twp",
+      "map_id": "420810340",
+      "seats": [
+        {
+          "seat": "Member 1",
+          "status": "filled",
+          "holder": "Howard C. Persun"
+        },
+        {
+          "seat": "Member 2",
+          "status": "filled",
+          "holder": "Ruth E. Persun"
+        }
+      ]
+    },
+    {
+      "name": "McHenry",
+      "map_id": "420810350",
+      "seats": [
+        {
+          "seat": "Member 1",
+          "status": "filled",
+          "holder": "Michael A. Koch"
+        },
+        {
+          "seat": "Member 2",
+          "status": "empty"
+        }
+      ]
+    },
+    {
+      "name": "McIntyre",
+      "map_id": "420810360",
+      "seats": [
+        {
+          "seat": "Member 1",
+          "status": "empty"
+        },
+        {
+          "seat": "Member 2",
+          "status": "filled",
+          "holder": "Lori B. Knowlden"
+        }
+      ]
+    },
+    {
+      "name": "McNett",
+      "map_id": "420810370",
+      "seats": [
+        {
+          "seat": "Member 1",
+          "status": "empty"
+        },
+        {
+          "seat": "Member 2",
+          "status": "empty"
+        }
+      ]
+    },
+    {
+      "name": "Mifflin",
+      "map_id": "420810380",
+      "seats": [
+        {
+          "seat": "Member 1",
+          "status": "filled",
+          "holder": "Robert K. Pryor"
+        },
+        {
+          "seat": "Member 2",
+          "status": "filled",
+          "holder": "Carol A. Pryor"
+        }
+      ]
+    },
+    {
+      "name": "Mill Creek",
+      "map_id": "420810390",
+      "seats": [
+        {
+          "seat": "Member 1",
+          "status": "filled",
+          "holder": "Ahron B. Stine"
+        },
+        {
+          "seat": "Member 2",
+          "status": "filled",
+          "holder": "Krysten R. Stine"
+        }
+      ]
+    },
+    {
+      "name": "Montgomery",
+      "map_id": "420810400",
+      "seats": [
+        {
+          "seat": "Member 1",
+          "status": "empty"
+        },
+        {
+          "seat": "Member 2",
+          "status": "filled",
+          "holder": "Joyce I. McRae"
+        }
+      ]
+    },
+    {
+      "name": "Montoursville 1",
+      "map_id": "420810410",
+      "seats": [
+        {
+          "seat": "Member 1",
+          "status": "filled",
+          "holder": "Kenneth M. DiRocco"
+        },
+        {
+          "seat": "Member 2",
+          "status": "empty"
+        }
+      ]
+    },
+    {
+      "name": "Montoursville 2",
+      "map_id": "420810420",
+      "seats": [
+        {
+          "seat": "Member 1",
+          "status": "filled",
+          "holder": "Garrett F. Whiteman"
+        },
+        {
+          "seat": "Member 2",
+          "status": "filled",
+          "holder": "Dee A. Whiteman"
+        }
+      ]
+    },
+    {
+      "name": "Montoursville 3",
+      "map_id": "420810430",
+      "seats": [
+        {
+          "seat": "Member 1",
+          "status": "filled",
+          "holder": "Erik J. Houser"
+        },
+        {
+          "seat": "Member 2",
+          "status": "filled",
+          "holder": "Tina M. McCloy"
+        }
+      ]
+    },
+    {
+      "name": "Moreland",
+      "map_id": "420810440",
+      "seats": [
+        {
+          "seat": "Member 1",
+          "status": "empty"
+        },
+        {
+          "seat": "Member 2",
+          "status": "filled",
+          "holder": "Charlotte F. Dudek"
+        }
+      ]
+    },
+    {
+      "name": "Muncy Boro",
+      "seats": [
+        {
+          "seat": "Member 1",
+          "status": "empty"
+        },
+        {
+          "seat": "Member 2",
+          "status": "empty"
+        }
+      ]
+    },
+    {
+      "name": "Muncy Creek",
+      "map_id": "420810480",
+      "seats": [
+        {
+          "seat": "Member 1",
+          "status": "filled",
+          "holder": "Eric W. Newcomer"
+        },
+        {
+          "seat": "Member 2",
+          "status": "filled",
+          "holder": "Cindy S. Newcomer"
+        }
+      ]
+    },
+    {
+      "name": "Muncy Twp",
+      "map_id": "420810450",
+      "seats": [
+        {
+          "seat": "Member 1",
+          "status": "empty"
+        },
+        {
+          "seat": "Member 2",
+          "status": "filled",
+          "holder": "Susan S. Everett"
+        }
+      ]
+    },
+    {
+      "name": "Nippenose",
+      "map_id": "420810490",
+      "seats": [
+        {
+          "seat": "Member 1",
+          "status": "filled",
+          "holder": "Anson A. Willits"
+        },
+        {
+          "seat": "Member 2",
+          "status": "filled",
+          "holder": "Cherie M. Willits"
+        }
+      ]
+    },
+    {
+      "name": "Old Lycoming 1",
+      "map_id": "420810500",
+      "seats": [
+        {
+          "seat": "Member 1",
+          "status": "filled",
+          "holder": "Adam W. Grimes, II"
+        },
+        {
+          "seat": "Member 2",
+          "status": "filled",
+          "holder": "Allison C. Grimes"
+        }
+      ]
+    },
+    {
+      "name": "Old Lycoming 2",
+      "map_id": "420810510",
+      "seats": [
+        {
+          "seat": "Member 1",
+          "status": "filled",
+          "holder": "Darryle W. Mahaffey"
+        },
+        {
+          "seat": "Member 2",
+          "status": "filled",
+          "holder": "Lori A. Mahaffey"
+        }
+      ]
+    },
+    {
+      "name": "Penn",
+      "map_id": "420810520",
+      "seats": [
+        {
+          "seat": "Member 1",
+          "status": "empty"
+        },
+        {
+          "seat": "Member 2",
+          "status": "empty"
+        }
+      ]
+    },
+    {
+      "name": "Piatt",
+      "map_id": "420810530",
+      "seats": [
+        {
+          "seat": "Member 1",
+          "status": "filled",
+          "holder": "Steven D. Helm"
+        },
+        {
+          "seat": "Member 2",
+          "status": "filled",
+          "holder": "Shelley A.R. Helm"
+        }
+      ]
+    },
+    {
+      "name": "Picture Rocks",
+      "map_id": "420810540",
+      "seats": [
+        {
+          "seat": "Member 1",
+          "status": "empty"
+        },
+        {
+          "seat": "Member 2",
+          "status": "empty"
+        }
+      ]
+    },
+    {
+      "name": "Pine",
+      "map_id": "420810550",
+      "seats": [
+        {
+          "seat": "Member 1",
+          "status": "empty"
+        },
+        {
+          "seat": "Member 2",
+          "status": "empty"
+        }
+      ]
+    },
+    {
+      "name": "Plunketts Creek",
+      "map_id": "420810560",
+      "seats": [
+        {
+          "seat": "Member 1",
+          "status": "filled",
+          "holder": "Britt D. Bassett"
+        },
+        {
+          "seat": "Member 2",
+          "status": "filled",
+          "holder": "Lynda A. Ambrose"
+        }
+      ]
+    },
+    {
+      "name": "Porter",
+      "map_id": "420810570",
+      "seats": [
+        {
+          "seat": "Member 1",
+          "status": "filled",
+          "holder": "Stephen M. Coran"
+        },
+        {
+          "seat": "Member 2",
+          "status": "filled",
+          "holder": "Dilonna M. Coran"
+        }
+      ]
+    },
+    {
+      "name": "Salladasburg",
+      "map_id": "420810580",
+      "seats": [
+        {
+          "seat": "Member 1",
+          "status": "empty"
+        },
+        {
+          "seat": "Member 2",
+          "status": "empty"
+        }
+      ]
+    },
+    {
+      "name": "Shrewsbury",
+      "map_id": "420810590",
+      "seats": [
+        {
+          "seat": "Member 1",
+          "status": "empty"
+        },
+        {
+          "seat": "Member 2",
+          "status": "empty"
+        }
+      ]
+    },
+    {
+      "name": "South Wmspt 1",
+      "map_id": "420810600",
+      "seats": [
+        {
+          "seat": "Member 1",
+          "status": "filled",
+          "holder": "John J. Engel, Jr."
+        },
+        {
+          "seat": "Member 2",
+          "status": "empty"
+        }
+      ]
+    },
+    {
+      "name": "South Wmspt 2-1",
+      "map_id": "420810610",
+      "seats": [
+        {
+          "seat": "Member 1",
+          "status": "filled",
+          "holder": "Ralph H. Steer"
+        },
+        {
+          "seat": "Member 2",
+          "status": "filled",
+          "holder": "Rebecca A. Steer"
+        }
+      ]
+    },
+    {
+      "name": "South Wmspt 2-2",
+      "map_id": "420810620",
+      "seats": [
+        {
+          "seat": "Member 1",
+          "status": "filled",
+          "holder": "Joseph A. Engel, II"
+        },
+        {
+          "seat": "Member 2",
+          "status": "filled",
+          "holder": "Jamie L. Steer"
+        }
+      ]
+    },
+    {
+      "name": "South Wmspt 3",
+      "map_id": "420810630",
+      "seats": [
+        {
+          "seat": "Member 1",
+          "status": "filled",
+          "holder": "David A. Geise"
+        },
+        {
+          "seat": "Member 2",
+          "status": "filled",
+          "holder": "Mary C. Geise"
+        }
+      ]
+    },
+    {
+      "name": "Susquehanna",
+      "map_id": "420810640",
+      "seats": [
+        {
+          "seat": "Member 1",
+          "status": "filled",
+          "holder": "Marshall R. Corbin"
+        },
+        {
+          "seat": "Member 2",
+          "status": "filled",
+          "holder": "Tricia M. Corbin"
+        }
+      ]
+    },
+    {
+      "name": "Upper Fairfield",
+      "map_id": "420810650",
+      "seats": [
+        {
+          "seat": "Member 1",
+          "status": "filled",
+          "holder": "John C. O'Neal"
+        },
+        {
+          "seat": "Member 2",
+          "status": "filled",
+          "holder": "Terri L. O'Neal"
+        }
+      ]
+    },
+    {
+      "name": "Washington",
+      "map_id": "420810660",
+      "seats": [
+        {
+          "seat": "Member 1",
+          "status": "filled",
+          "holder": "Craig A. Flick"
+        },
+        {
+          "seat": "Member 2",
+          "status": "filled",
+          "holder": "Teresa A. Flick"
+        }
+      ]
+    },
+    {
+      "name": "Watson",
+      "map_id": "420810670",
+      "seats": [
+        {
+          "seat": "Member 1",
+          "status": "filled",
+          "holder": "Wlliam L. Pfirman, Jr."
+        },
+        {
+          "seat": "Member 2",
+          "status": "filled",
+          "holder": "Ann Marie Schuler-Pfirman"
+        }
+      ]
+    },
+    {
+      "name": "Wolf",
+      "map_id": "420810850",
+      "seats": [
+        {
+          "seat": "Member 1",
+          "status": "filled",
+          "holder": "Floyd R. Swales, Jr."
+        },
+        {
+          "seat": "Member 2",
+          "status": "filled",
+          "holder": "Rebecca A. Swales"
+        }
+      ]
+    },
+    {
+      "name": "Woodward",
+      "map_id": "420810860",
+      "seats": [
+        {
+          "seat": "Member 1",
+          "status": "filled",
+          "holder": "Jeffrey J. Stroehmann"
+        },
+        {
+          "seat": "Member 2",
+          "status": "filled",
+          "holder": "Sara G. Hafner"
+        }
+      ]
+    },
+    {
+      "name": "Williamsport 1",
+      "map_id": "420810682",
+      "seats": [
+        {
+          "seat": "Member 1",
+          "status": "empty"
+        },
+        {
+          "seat": "Member 2",
+          "status": "empty"
+        }
+      ]
+    },
+    {
+      "name": "Williamsport 2",
+      "map_id": "420810692",
+      "seats": [
+        {
+          "seat": "Member 1",
+          "status": "filled",
+          "holder": "Adam C. Welteroth"
+        },
+        {
+          "seat": "Member 2",
+          "status": "filled",
+          "holder": "Taquila D. Lee"
+        }
+      ]
+    },
+    {
+      "name": "Williamsport 3",
+      "map_id": "420810702",
+      "seats": [
+        {
+          "seat": "Member 1",
+          "status": "empty"
+        },
+        {
+          "seat": "Member 2",
+          "status": "filled",
+          "holder": "Cammy L. Hemenway"
+        }
+      ]
+    },
+    {
+      "name": "Williamsport 4",
+      "map_id": "420810712",
+      "seats": [
+        {
+          "seat": "Member 1",
+          "status": "empty"
+        },
+        {
+          "seat": "Member 2",
+          "status": "filled",
+          "holder": "Betty L. Bloomer"
+        }
+      ]
+    },
+    {
+      "name": "Williamsport 5",
+      "seats": [
+        {
+          "seat": "Member 1",
+          "status": "filled",
+          "holder": "Gregory S. Balliet"
+        },
+        {
+          "seat": "Member 2",
+          "status": "empty"
+        }
+      ]
+    },
+    {
+      "name": "Williamsport 6",
+      "map_id": "420810732",
+      "seats": [
+        {
+          "seat": "Member 1",
+          "status": "filled",
+          "holder": "John W. Holt"
+        },
+        {
+          "seat": "Member 2",
+          "status": "empty"
+        }
+      ]
+    },
+    {
+      "name": "Williamsport 7",
+      "map_id": "420810742",
+      "seats": [
+        {
+          "seat": "Member 1",
+          "status": "empty"
+        },
+        {
+          "seat": "Member 2",
+          "status": "empty"
+        }
+      ]
+    },
+    {
+      "name": "Williamsport 8",
+      "map_id": "420810752",
+      "seats": [
+        {
+          "seat": "Member 1",
+          "status": "empty"
+        },
+        {
+          "seat": "Member 2",
+          "status": "empty"
+        }
+      ]
+    },
+    {
+      "name": "Williamsport 9",
+      "map_id": "420810762",
+      "seats": [
+        {
+          "seat": "Member 1",
+          "status": "empty"
+        },
+        {
+          "seat": "Member 2",
+          "status": "empty"
+        }
+      ]
+    },
+    {
+      "name": "Williamsport 10",
+      "map_id": "420810772",
+      "seats": [
+        {
+          "seat": "Member 1",
+          "status": "filled",
+          "holder": "Curtis L. Henry"
+        },
+        {
+          "seat": "Member 2",
+          "status": "filled",
+          "holder": "Patricia Beck Henry"
+        }
+      ]
+    },
+    {
+      "name": "Williamsport 11",
+      "map_id": "420810782",
+      "seats": [
+        {
+          "seat": "Member 1",
+          "status": "filled",
+          "holder": "Edward R. Carl"
+        },
+        {
+          "seat": "Member 2",
+          "status": "filled",
+          "holder": "Michele C. Greene"
+        }
+      ]
+    },
+    {
+      "name": "Williamsport 12",
+      "map_id": "420810792",
+      "seats": [
+        {
+          "seat": "Member 1",
+          "status": "empty"
+        },
+        {
+          "seat": "Member 2",
+          "status": "empty"
+        }
+      ]
+    },
+    {
+      "name": "Williamsport 13",
+      "map_id": "420810802",
+      "seats": [
+        {
+          "seat": "Member 1",
+          "status": "filled",
+          "holder": "Matthew M. Gartner"
+        },
+        {
+          "seat": "Member 2",
+          "status": "filled",
+          "holder": "Sandra L. Douglass"
+        }
+      ]
+    }
+  ],
+  "totals": {
+    "precincts": 80,
+    "seats": 160,
+    "filled": 109,
+    "empty": 51,
+    "empty_no_filer": 0,
+    "unknown": 0
+  },
+  "notes": "The county Voter Services 2026-2030 Republican Committee roster, printed 2026-11-24, lists exactly two positions in each of the 80 precincts in the official 2026 primary inventory. It explicitly labels 109 members and 51 vacancies as of that print date. The roster calls both positions \"Committee Member\" and does not assign the election ballot's male/female labels to named members; positions are listed as Member 1 and Member 2 in roster order. Later appointments are not captured."
+}

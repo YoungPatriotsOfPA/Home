@@ -1,0 +1,70 @@
+{
+ "county": "Williamson County",
+ "checked_at": "2026-11-28",
+ "method": "seat_allocation",
+ "election": "March 4, 2025 County Executive Committee reorganization",
+ "as_of": "2025-03-04",
+ "sources": [
+  {
+   "url": "https://williamsongop.org/2025/03/05/2025-wcrp-reorganization-results/",
+   "title": "Williamson County Republican Party March 5, 2025 reorganization results",
+   "type": "results",
+   "as_of": "2025-03-05"
+  },
+  {
+   "url": "https://tngop.org/tngop-bylaws-",
+   "title": "Tennessee Republican Party bylaws, amended August 8, 2026, Article VIII",
+   "type": "rules",
+   "as_of": "2026-11-28"
+  },
+  {
+   "url": "https://williamsongop.org/wp-content/uploads/2026/02/WCRP-Bylaws-2025-2027.pdf",
+   "title": "Williamson County Republican Party bylaws approved September 30, 2025, Article II Section 2",
+   "type": "rules",
+   "as_of": "2026-11-28",
+   "sha256": "63b7611fa21fdc6eb0f5492bcb70da317c81606282fafe99221f5d5b0ba5a5c2"
+  },
+  {
+   "url": "https://williamsoncounty-tn.gov/DocumentCenter/View/29314/StateCandidatesAugNovFairviewCourtClerkRevFeb17th?bidId=",
+   "title": "Williamson County Election Commission 2026 notice listing State Executive Committee Districts 27 and 28",
+   "type": "district_allocation",
+   "as_of": "2026-11-28",
+   "sha256": "7dda001f6db143c6f987acb5dda363a611ec2e1fc5306dd4f9e7ca31ecaa5b88"
+  },
+  {
+   "url": "https://tngop.org/state-executive-committee",
+   "title": "Tennessee Republican Party State Executive Committee roster, districts 27 and 28",
+   "type": "roster",
+   "as_of": "2026-11-28",
+   "sha256": "0840f0cb11de024063127bd502670cd2ea5d2b871ef0f159629bf10d1283ad4d"
+  },
+  {"url": "https://www.nfrw.org/directory", "title": "National Federation of Republican Women directory lists RW of Williamson Co., Brentwood, Tennessee", "type": "source_directory", "as_of": "2026-11-28", "checked_at": "2026-11-28"},
+  {"url": "https://tnyrf.org/chap/", "title": "Tennessee Young Republicans chapter directory lists Williamson County chapter; directory warns it is being updated", "type": "source_directory", "as_of": "2026-11-28", "checked_at": "2026-11-28"}
+ ],
+ "precincts": [
+  {
+   "name": "County Executive Committee officers",
+   "seats": [
+    {"seat": "Chair", "status": "filled"},
+    {"seat": "First vice chair", "status": "filled"},
+    {"seat": "Second vice chair", "status": "filled"},
+    {"seat": "Third vice chair", "status": "filled"},
+    {"seat": "Treasurer", "status": "filled"},
+    {"seat": "Assistant treasurer", "status": "filled"},
+    {"seat": "Secretary", "status": "filled"},
+    {"seat": "Assistant secretary", "status": "filled"},
+    {"seat": "Immediate past chair", "status": "filled"},
+    {"seat": "State Executive Committeeman, District 27", "status": "filled"},
+    {"seat": "State Executive Committeewoman, District 27", "status": "filled"},
+    {"seat": "State Executive Committeeman, District 28", "status": "filled"},
+    {"seat": "State Executive Committeewoman, District 28", "status": "filled"},
+    {"seat": "Federated Republican Women president", "status": "unknown"},
+    {"seat": "Young Republicans chair or state-chair-appointed representative", "status": "unknown"}
+   ]
+  }
+ ],
+ "totals": {"precincts": 1, "seats": 15, "filled": 13, "empty": 0, "empty_no_filer": 0, "unknown": 2},
+ "coverage": "full",
+ "coverage_note": "The approved county bylaws enumerate eight elected officers, immediate past chair, all four SEC members from the two districts listed in the county's 2026 notice, and one representative each for Republican Women and Young Republicans. The auxiliary roles' occupancy is unknown; no vacancies are certified. Officer and past-chair statuses come from the March 2025 reorganization account, while SEC statuses come from the state party roster checked November 2026. This is a complete seat allocation with mixed-date occupancy evidence, not a certified current roll.",
+ "notes": "The county party names eight distinct March 4, 2025 officer winners and identifies outgoing chair Debbie Deaver as past chair. County bylaws approved September 30, 2025 include the past chair as a voting member. The official 2026 election notice lists SEC Districts 27 and 28; the state GOP page lists two named members for each. The same person could hold more than one CEC position and cast only one vote under bylaws Article II Section 2(B), but none of the 13 verified roles uses a duplicate person in the cited evidence. Later officer replacements and auxiliary appointments are not independently verified. The National Federation of Republican Women directory checked November 28, 2026 lists RW of Williamson Co., Brentwood; the Tennessee Young Republicans directory lists its Williamson County chapter and warns that the directory is being updated. These directory entries establish local organizations for the conditional CEC role categories, but do not identify the selected women’s club president, YR chair, CEC eligibility, an appointment, or any vacancy."
+}

@@ -1,0 +1,61 @@
+{
+  "county": "Knox County",
+  "checked_at": "2026-11-28",
+  "method": "roster",
+  "election": "County party leadership; full municipal-delegate cycle unverified",
+  "as_of": "2026-11-28",
+  "sources": [
+    {
+      "url": "https://mainegop.com/party-resources-knox-county/",
+      "title": "Maine GOP Knox County leadership page; publication date not stated",
+      "type": "roster",
+      "as_of": "2026-11-28",
+      "sha256": "a4ed17f7a1dda6ebf5b3a14e97ca64ffb9700dfaea011843c9ccbae4864857ee"
+    }
+  ],
+  "precincts": [
+    {
+      "name": "County party leadership roles displayed by state party",
+      "seats": [
+        {
+          "seat": "Chair",
+          "status": "filled",
+          "source_url": "https://mainegop.com/party-resources-knox-county/",
+          "source_checked_at": "2026-11-28",
+          "holder": "Heather Sprague"
+        },
+        {
+          "seat": "Vice Chair",
+          "status": "filled",
+          "source_url": "https://mainegop.com/party-resources-knox-county/",
+          "source_checked_at": "2026-11-28",
+          "holder": "Cory Raymond"
+        },
+        {
+          "seat": "Secretary",
+          "status": "filled",
+          "source_url": "https://mainegop.com/party-resources-knox-county/",
+          "source_checked_at": "2026-11-28",
+          "holder": "Margaret St. Pierre"
+        },
+        {
+          "seat": "Treasurer",
+          "status": "unknown",
+          "source_url": "https://mainegop.com/party-resources-knox-county/",
+          "source_checked_at": "2026-11-28"
+        }
+      ]
+    }
+  ],
+  "totals": {
+    "precincts": 1,
+    "seats": 4,
+    "filled": 3,
+    "empty": 0,
+    "empty_no_filer": 0,
+    "unknown": 1
+  },
+  "coverage": "partial",
+  "coverage_note": "The state GOP page displays 3 named county leadership roles among 4 listed roles counted here. The page is undated; any VACANT label is unknown, not a verified current vacancy. Municipal delegate seats, full capacity, and vacancies are unverified.",
+  "notes": "Roles are current page display at the check date, not an election certification. An unnamed Events Coordinator listing is excluded as an ancillary role. The county committee may contain additional voting delegates from municipalities; no countywide capacity or vacancy inference is made."
+}

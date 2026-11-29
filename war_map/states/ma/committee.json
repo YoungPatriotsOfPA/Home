@@ -1,0 +1,286 @@
+{
+ "state": "MA",
+ "checked_at": "2026-11-28",
+ "structure": {
+  "summary": "Ward committees in cities and town committees in towns, 3 to 35 members as each committee sets, elected on the presidential primary ballot for 4-year terms. Next: the 2028 presidential primary.",
+  "source": "https://malegislature.gov/Laws/GeneralLaws/PartI/TitleVIII/Chapter52/Section2",
+  "source_title": "Mass. Gen. Laws c.52 \u00a7\u00a72, 9",
+  "size_rule_source": "https://malegislature.gov/Laws/GeneralLaws/PartI/TitleVIII/Chapter52/Section9",
+  "seat_data_source": "Municipal clerks' certified 2024 ward and town committee results and later committee vacancy appointments; these results are not certified to the Secretary of the Commonwealth.",
+  "number_to_elect_source": "https://www.sec.state.ma.us/divisions/elections/download/getting-on-the-ballot/2024-number-to-be-elected.xlsx",
+  "certification_source": "https://www.sec.state.ma.us/divisions/elections/getting-on-the-ballot/how-to-run-ward.htm"
+ },
+ "totals": {
+  "seats": 17659,
+  "precincts": 600,
+  "filled": 598,
+  "empty": 0,
+  "empty_no_filer": 0,
+  "unknown": 17061
+ },
+ "notes": "State totals include only counties with a complete seat list. Counties with no inventory or partial lists are excluded. Election outcomes may not reflect later appointments. Seat status follows war_map/committee/README.md.",
+ "counties": [
+  {
+   "slug": "barnstable-county",
+   "name": "Barnstable County",
+   "method": "seat_allocation",
+   "election": "March 5, 2024 Presidential Primary; 2024\u20132028 ward/town committee term",
+   "as_of": "2026-11-28",
+   "checked_at": "2026-11-28",
+   "totals": {
+    "precincts": 15,
+    "seats": 460,
+    "filled": 39,
+    "empty": 0,
+    "empty_no_filer": 0,
+    "unknown": 421
+   },
+   "coverage": "full",
+   "coverage_note": "All 2024 election ward/town committee position capacities are listed. Four Harwich officers are confirmed on the current party page and in the official 2024 return; other current occupants are unverified."
+  },
+  {
+   "slug": "berkshire-county",
+   "name": "Berkshire County",
+   "method": "seat_allocation",
+   "election": "March 5, 2024 Presidential Primary; 2024\u20132028 ward/town committee term",
+   "as_of": "2024-03-05",
+   "checked_at": "2026-11-28",
+   "totals": {
+    "precincts": 42,
+    "seats": 744,
+    "filled": 0,
+    "empty": 0,
+    "empty_no_filer": 0,
+    "unknown": 744
+   },
+   "coverage": "full",
+   "coverage_note": "All 2024 election ward/town committee position capacities are listed; current occupancy is unverified except separately sourced local roster members."
+  },
+  {
+   "slug": "bristol-county",
+   "name": "Bristol County",
+   "method": "seat_allocation",
+   "election": "March 5, 2024 Presidential Primary; 2024\u20132028 ward/town committee term",
+   "as_of": "2026-01-22",
+   "checked_at": "2026-11-28",
+   "totals": {
+    "precincts": 45,
+    "seats": 1349,
+    "filled": 3,
+    "empty": 0,
+    "empty_no_filer": 0,
+    "unknown": 1346
+   },
+   "coverage": "full",
+   "coverage_note": "All 2024 election ward/town committee position capacities are listed; current occupancy is unverified except separately sourced local roster members."
+  },
+  {
+   "slug": "dukes-county",
+   "name": "Dukes County",
+   "method": "seat_allocation",
+   "election": "March 5, 2024 Presidential Primary; 2024\u20132028 ward/town committee term",
+   "as_of": "2024-03-05",
+   "checked_at": "2026-11-28",
+   "totals": {
+    "precincts": 7,
+    "seats": 63,
+    "filled": 0,
+    "empty": 0,
+    "empty_no_filer": 0,
+    "unknown": 63
+   },
+   "coverage": "full",
+   "coverage_note": "All 2024 election ward/town committee position capacities are listed; current occupancy is unverified except separately sourced local roster members."
+  },
+  {
+   "slug": "essex-county",
+   "name": "Essex County",
+   "method": "seat_allocation",
+   "election": "March 5, 2024 Presidential Primary; 2024\u20132028 ward/town committee term",
+   "as_of": "2024-03-05",
+   "checked_at": "2026-11-28",
+   "totals": {
+    "precincts": 76,
+    "seats": 2518,
+    "filled": 61,
+    "empty": 0,
+    "empty_no_filer": 0,
+    "unknown": 2457
+   },
+   "coverage": "full",
+   "coverage_note": "All 2024 election ward/town committee position capacities are listed; current occupancy is unverified except separately sourced local roster members."
+  },
+  {
+   "slug": "franklin-county",
+   "name": "Franklin County",
+   "method": "seat_allocation",
+   "election": "March 5, 2024 Presidential Primary; 2024\u20132028 ward/town committee term",
+   "as_of": "2024-03-05",
+   "checked_at": "2026-11-28",
+   "totals": {
+    "precincts": 26,
+    "seats": 480,
+    "filled": 0,
+    "empty": 0,
+    "empty_no_filer": 0,
+    "unknown": 480
+   },
+   "coverage": "full",
+   "coverage_note": "All 2024 election ward/town committee position capacities are listed; current occupancy is unverified except separately sourced local roster members."
+  },
+  {
+   "slug": "hampden-county",
+   "name": "Hampden County",
+   "method": "seat_allocation",
+   "election": "March 5, 2024 Presidential Primary; 2024\u20132028 ward/town committee term",
+   "as_of": "2026-11-28",
+   "checked_at": "2026-11-28",
+   "totals": {
+    "precincts": 49,
+    "seats": 1507,
+    "filled": 27,
+    "empty": 0,
+    "empty_no_filer": 0,
+    "unknown": 1480
+   },
+   "coverage": "full",
+   "coverage_note": "All 2024 election ward/town committee position capacities are listed; current occupancy is unverified except separately sourced local roster members."
+  },
+  {
+   "slug": "hampshire-county",
+   "name": "Hampshire County",
+   "method": "seat_allocation",
+   "election": "March 5, 2024 Presidential Primary; 2024\u20132028 ward/town committee term",
+   "as_of": "2024-03-05",
+   "checked_at": "2026-11-28",
+   "totals": {
+    "precincts": 26,
+    "seats": 613,
+    "filled": 0,
+    "empty": 0,
+    "empty_no_filer": 0,
+    "unknown": 613
+   },
+   "coverage": "full",
+   "coverage_note": "All 2024 election ward/town committee position capacities are listed; current occupancy is unverified except separately sourced local roster members."
+  },
+  {
+   "slug": "middlesex-county",
+   "name": "Middlesex County",
+   "method": "seat_allocation",
+   "election": "March 5, 2024 Presidential Primary; 2024\u20132028 ward/town committee term",
+   "as_of": "2026-11-28",
+   "checked_at": "2026-11-28",
+   "totals": {
+    "precincts": 132,
+    "seats": 4094,
+    "filled": 260,
+    "empty": 0,
+    "empty_no_filer": 0,
+    "unknown": 3834
+   },
+   "coverage": "full",
+   "coverage_note": "All 2024 election ward/town committee position capacities are listed. Named filled seats reflect separately sourced clerk rosters or certified primary winners; current membership after the evidence dates remains unverified."
+  },
+  {
+   "slug": "nantucket-county",
+   "name": "Nantucket County",
+   "method": "seat_allocation",
+   "election": "March 5, 2024 Presidential Primary; 2024\u20132028 ward/town committee term",
+   "as_of": "2024-03-05",
+   "checked_at": "2026-11-28",
+   "totals": {
+    "precincts": 1,
+    "seats": 35,
+    "filled": 0,
+    "empty": 0,
+    "empty_no_filer": 0,
+    "unknown": 35
+   },
+   "coverage": "full",
+   "coverage_note": "All 2024 election ward/town committee position capacities are listed; current occupancy is unverified except separately sourced local roster members.",
+   "verified_leadership": [
+    {
+     "role": "Nantucket Republican Town Committee Chair",
+     "name": "Toby Brown",
+     "source_url": "https://massgop.com/our-party/rtc-chairs/",
+     "checked_at": "2026-11-28"
+    }
+   ]
+  },
+  {
+   "slug": "norfolk-county",
+   "name": "Norfolk County",
+   "method": "seat_allocation",
+   "election": "March 5, 2024 Presidential Primary; 2024\u20132028 ward/town committee term",
+   "as_of": "2024-03-05",
+   "checked_at": "2026-11-28",
+   "totals": {
+    "precincts": 33,
+    "seats": 1060,
+    "filled": 22,
+    "empty": 0,
+    "empty_no_filer": 0,
+    "unknown": 1038
+   },
+   "coverage": "full",
+   "coverage_note": "All 2024 election ward/town committee position capacities are listed; current occupancy is unverified except separately sourced local roster members."
+  },
+  {
+   "slug": "plymouth-county",
+   "name": "Plymouth County",
+   "method": "seat_allocation",
+   "election": "March 5, 2024 Presidential Primary; 2024\u20132028 ward/town committee term",
+   "as_of": "2026-04-02",
+   "checked_at": "2026-11-28",
+   "totals": {
+    "precincts": 33,
+    "seats": 1113,
+    "filled": 47,
+    "empty": 0,
+    "empty_no_filer": 0,
+    "unknown": 1066
+   },
+   "coverage": "full",
+   "coverage_note": "All 2024 election ward/town committee position capacities are listed; current occupancy is unverified except separately sourced local roster members."
+  },
+  {
+   "slug": "suffolk-county",
+   "name": "Suffolk County",
+   "method": "seat_allocation",
+   "election": "March 5, 2024 Presidential Primary; 2024\u20132028 ward/town committee term",
+   "as_of": "2024-03-05",
+   "checked_at": "2026-11-28",
+   "totals": {
+    "precincts": 33,
+    "seats": 1006,
+    "filled": 26,
+    "empty": 0,
+    "empty_no_filer": 0,
+    "unknown": 980
+   },
+   "coverage": "full",
+   "coverage_note": "All 2024 election ward/town committee position capacities are listed. Named election winners are verified at their source date; later membership changes are unverified."
+  },
+  {
+   "slug": "worcester-county",
+   "name": "Worcester County",
+   "method": "seat_allocation",
+   "election": "March 5, 2024 Presidential Primary; 2024\u20132028 ward/town committee term",
+   "as_of": "2024-03-05",
+   "checked_at": "2026-11-28",
+   "totals": {
+    "precincts": 82,
+    "seats": 2617,
+    "filled": 113,
+    "empty": 0,
+    "empty_no_filer": 0,
+    "unknown": 2504
+   },
+   "coverage": "full",
+   "coverage_note": "All 2024 election ward/town committee position capacities are listed; current occupancy is unverified except separately sourced local roster members."
+  }
+ ],
+ "counties_total": 14,
+ "counties_counted": 14
+}

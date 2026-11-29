@@ -1,0 +1,98 @@
+{
+  "county": "Lincoln County",
+  "checked_at": "2026-11-28",
+  "method": "roster",
+  "election": "County party leadership; full municipal-delegate cycle unverified",
+  "as_of": "2026-11-28",
+  "sources": [
+    {
+      "url": "https://lincolncountyrepublicans.org/our-leadership-team",
+      "title": "Lincoln County Republican Committee current leadership and county membership description",
+      "type": "roster",
+      "as_of": "2026-11-28",
+      "sha256": "13cc799b892417591759d53158743bfd3f2d709c7443a2ddb56061d25010d6ba"
+    },
+    {
+      "url": "https://www.mainecampaignfinancedisclosure.com/public/registrations/r_01ktq1x62xfegbxzwxpv02q3c2",
+      "title": "Maine Ethics Commission approved Lincoln County Republican Committee registration, submitted June 9, 2026; names chair and treasurer",
+      "type": "roster",
+      "as_of": "2026-06-09"
+    }
+  ],
+  "precincts": [
+    {
+      "name": "County party leadership roles",
+      "seats": [
+        {
+          "seat": "Chair",
+          "status": "filled",
+          "source_url": "https://lincolncountyrepublicans.org/our-leadership-team",
+          "source_checked_at": "2026-11-28",
+          "holder": "Patty Minerich"
+        },
+        {
+          "seat": "Vice Chair",
+          "status": "filled",
+          "source_url": "https://lincolncountyrepublicans.org/our-leadership-team",
+          "source_checked_at": "2026-11-28",
+          "holder": "Liliana Thelander"
+        },
+        {
+          "seat": "Secretary",
+          "status": "filled",
+          "source_url": "https://lincolncountyrepublicans.org/our-leadership-team",
+          "source_checked_at": "2026-11-28",
+          "holder": "Bill Morrison"
+        },
+        {
+          "seat": "Treasurer",
+          "status": "filled",
+          "source_url": "https://lincolncountyrepublicans.org/our-leadership-team",
+          "source_checked_at": "2026-11-28",
+          "holder": "Mary Batakis"
+        },
+        {
+          "seat": "Finance Chair",
+          "status": "unknown"
+        }
+      ]
+    }
+  ],
+  "totals": {
+    "precincts": 1,
+    "seats": 5,
+    "filled": 4,
+    "empty": 0,
+    "empty_no_filer": 0,
+    "unknown": 1
+  },
+  "coverage": "partial",
+  "coverage_note": "The county party lists four named leaders and labels its finance chair TBA. TBA is treated as unknown, not a confirmed vacancy. Town committees elect additional county voting members under a registration-based formula; their current allocation, occupants, and vacancies are not published here.",
+  "notes": "The party also lists two state committee representatives, excluded from this county-role tally to avoid overlap. The party page was checked November 28, 2026. Its undated leadership listing may change before the next county organization. The Maine Ethics Commission approved party registration submitted June 9, 2026 independently names Mary Batakis as treasurer and Patty Minerich as chair (the county page spells the chair's first name Patricia). This filing corroborates those two officer roles at its submission date, not the complete county voting roll.",
+  "verified_leadership": [
+    {
+      "role": "Chair",
+      "name": "Patricia Minerich",
+      "source_url": "https://lincolncountyrepublicans.org/our-leadership-team",
+      "checked_at": "2026-11-28"
+    },
+    {
+      "role": "Vice Chair",
+      "name": "Liliana Thelander",
+      "source_url": "https://lincolncountyrepublicans.org/our-leadership-team",
+      "checked_at": "2026-11-28"
+    },
+    {
+      "role": "Secretary",
+      "name": "William Morrison",
+      "source_url": "https://lincolncountyrepublicans.org/our-leadership-team",
+      "checked_at": "2026-11-28"
+    },
+    {
+      "role": "Treasurer",
+      "name": "Mary Batakis",
+      "source_url": "https://lincolncountyrepublicans.org/our-leadership-team",
+      "checked_at": "2026-11-28"
+    }
+  ]
+}

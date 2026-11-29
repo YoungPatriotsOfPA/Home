@@ -1,0 +1,740 @@
+{
+  "county": "Carbon",
+  "checked_at": "2026-11-28",
+  "method": "election_results",
+  "election": "May 19, 2026 General Primary",
+  "as_of": "2026-06-02",
+  "seats_per_precinct": null,
+  "sources": [
+    {
+      "url": "https://www.carboncountypa.gov/Document%20Center/Service/Elections%20Voter%20Registration/2026%20General%20Primary%205-19-2026/ElectionSummaryReportRPT%20Final%20Official%20060226.pdf",
+      "title": "Carbon County 2026 General Primary, 61-page OFFICIAL RESULTS report, generated June 2, 2026; 24 Republican Committee Person municipal contests, each with printed Vote for allocation. Linked from the county Results Current page; direct curl returned HTTP 404 on November 28, 2026.",
+      "type": "results",
+      "as_of": "2026-06-02"
+    },
+    {
+      "url": "https://www.carboncountypa.gov/services/elections_voter_registration/results/past.php",
+      "title": "Carbon County official past election results directory; checked November 28, 2026, but the live directory did not list the 2026 primary report",
+      "type": "source_directory",
+      "as_of": "2026-11-28"
+    },
+    {
+      "url": "https://www.carboncountypa.gov/Document%20Center/Service/Elections%20Voter%20Registration/Results/Past/2022/Official%20May%2017,%202022%20General%20PrimaryRPT.pdf",
+      "title": "Carbon County Official Election Summary Report, May 17, 2022 General Primary: source of the municipal seat structure",
+      "type": "results",
+      "as_of": "2022-06-02"
+    },
+    {
+      "url": "https://carbongop.com/about/",
+      "title": "Carbon County Republican Committee member directory; undated and contains conflicting or stale entries, so it is not used for current seat status",
+      "type": "roster",
+      "as_of": "2026-11-28"
+    }
+  ],
+  "precincts": [
+    {
+      "name": "Banks Township",
+      "seats": [
+        {
+          "seat": "Member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Beaver Meadows Borough",
+      "map_id": "420250040",
+      "seats": [
+        {
+          "seat": "Member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Bowmanstown Borough",
+      "map_id": "420250050",
+      "seats": [
+        {
+          "seat": "Member 1",
+          "status": "filled",
+          "holder": "Michael P Beishline",
+          "source_url": "https://www.carboncountypa.gov/Document%20Center/Service/Elections%20Voter%20Registration/2026%20General%20Primary%205-19-2026/ElectionSummaryReportRPT%20Final%20Official%20060226.pdf",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Member 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "East Penn Township At Large",
+      "seats": [
+        {
+          "seat": "Member 1",
+          "status": "filled",
+          "holder": "Rochelle Pasquariello",
+          "source_url": "https://www.carboncountypa.gov/Document%20Center/Service/Elections%20Voter%20Registration/2026%20General%20Primary%205-19-2026/ElectionSummaryReportRPT%20Final%20Official%20060226.pdf",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Member 2",
+          "status": "filled",
+          "holder": "Kathy Henderson",
+          "source_url": "https://www.carboncountypa.gov/Document%20Center/Service/Elections%20Voter%20Registration/2026%20General%20Primary%205-19-2026/ElectionSummaryReportRPT%20Final%20Official%20060226.pdf",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Member 3",
+          "status": "filled",
+          "holder": "Lee Becker",
+          "source_url": "https://www.carboncountypa.gov/Document%20Center/Service/Elections%20Voter%20Registration/2026%20General%20Primary%205-19-2026/ElectionSummaryReportRPT%20Final%20Official%20060226.pdf",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Member 4",
+          "status": "filled",
+          "holder": "Darin Dotter",
+          "source_url": "https://www.carboncountypa.gov/Document%20Center/Service/Elections%20Voter%20Registration/2026%20General%20Primary%205-19-2026/ElectionSummaryReportRPT%20Final%20Official%20060226.pdf",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Member 5",
+          "status": "filled",
+          "holder": "Timm Berger",
+          "source_url": "https://www.carboncountypa.gov/Document%20Center/Service/Elections%20Voter%20Registration/2026%20General%20Primary%205-19-2026/ElectionSummaryReportRPT%20Final%20Official%20060226.pdf",
+          "source_checked_at": "2026-11-28"
+        }
+      ]
+    },
+    {
+      "name": "East Side Borough",
+      "map_id": "420250070",
+      "seats": [
+        {
+          "seat": "Member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Franklin Township At Large",
+      "seats": [
+        {
+          "seat": "Member 1",
+          "status": "filled",
+          "holder": "Jason Frey",
+          "source_url": "https://www.carboncountypa.gov/Document%20Center/Service/Elections%20Voter%20Registration/2026%20General%20Primary%205-19-2026/ElectionSummaryReportRPT%20Final%20Official%20060226.pdf",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Member 2",
+          "status": "filled",
+          "holder": "Ty Poole",
+          "source_url": "https://www.carboncountypa.gov/Document%20Center/Service/Elections%20Voter%20Registration/2026%20General%20Primary%205-19-2026/ElectionSummaryReportRPT%20Final%20Official%20060226.pdf",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Member 3",
+          "status": "filled",
+          "holder": "Katie Kokinda",
+          "source_url": "https://www.carboncountypa.gov/Document%20Center/Service/Elections%20Voter%20Registration/2026%20General%20Primary%205-19-2026/ElectionSummaryReportRPT%20Final%20Official%20060226.pdf",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Member 4",
+          "status": "filled",
+          "holder": "Stacey Kuklentz",
+          "source_url": "https://www.carboncountypa.gov/Document%20Center/Service/Elections%20Voter%20Registration/2026%20General%20Primary%205-19-2026/ElectionSummaryReportRPT%20Final%20Official%20060226.pdf",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Member 5",
+          "status": "filled",
+          "holder": "Brandy Frey",
+          "source_url": "https://www.carboncountypa.gov/Document%20Center/Service/Elections%20Voter%20Registration/2026%20General%20Primary%205-19-2026/ElectionSummaryReportRPT%20Final%20Official%20060226.pdf",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Member 6",
+          "status": "filled",
+          "holder": "Fred Rodger Kemmerer Jr",
+          "source_url": "https://www.carboncountypa.gov/Document%20Center/Service/Elections%20Voter%20Registration/2026%20General%20Primary%205-19-2026/ElectionSummaryReportRPT%20Final%20Official%20060226.pdf",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Member 7",
+          "status": "filled",
+          "holder": "Tyler Poole",
+          "source_url": "https://www.carboncountypa.gov/Document%20Center/Service/Elections%20Voter%20Registration/2026%20General%20Primary%205-19-2026/ElectionSummaryReportRPT%20Final%20Official%20060226.pdf",
+          "source_checked_at": "2026-11-28"
+        }
+      ]
+    },
+    {
+      "name": "Jim Thorpe Borough At Large",
+      "seats": [
+        {
+          "seat": "Member 1",
+          "status": "filled",
+          "holder": "Michael J Sofranko",
+          "source_url": "https://www.carboncountypa.gov/Document%20Center/Service/Elections%20Voter%20Registration/2026%20General%20Primary%205-19-2026/ElectionSummaryReportRPT%20Final%20Official%20060226.pdf",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Member 2",
+          "status": "filled",
+          "holder": "Kayla E Herman",
+          "source_url": "https://www.carboncountypa.gov/Document%20Center/Service/Elections%20Voter%20Registration/2026%20General%20Primary%205-19-2026/ElectionSummaryReportRPT%20Final%20Official%20060226.pdf",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Member 3",
+          "status": "filled",
+          "holder": "Donna L Gentile",
+          "source_url": "https://www.carboncountypa.gov/Document%20Center/Service/Elections%20Voter%20Registration/2026%20General%20Primary%205-19-2026/ElectionSummaryReportRPT%20Final%20Official%20060226.pdf",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Member 4",
+          "status": "filled",
+          "holder": "Edith Berger",
+          "source_url": "https://www.carboncountypa.gov/Document%20Center/Service/Elections%20Voter%20Registration/2026%20General%20Primary%205-19-2026/ElectionSummaryReportRPT%20Final%20Official%20060226.pdf",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Member 5",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member 6",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member 7",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Kidder Township North",
+      "seats": [
+        {
+          "seat": "Member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Kidder Township South",
+      "seats": [
+        {
+          "seat": "Member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Lansford Borough At Large",
+      "seats": [
+        {
+          "seat": "Member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member 2",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member 3",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member 4",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Lausanne Township",
+      "map_id": "420250210",
+      "seats": [
+        {
+          "seat": "Member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Lehigh Township",
+      "map_id": "420250220",
+      "seats": [
+        {
+          "seat": "Member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Lehighton Borough At Large",
+      "seats": [
+        {
+          "seat": "Member 1",
+          "status": "filled",
+          "holder": "Wayne Nothstein",
+          "source_url": "https://www.carboncountypa.gov/Document%20Center/Service/Elections%20Voter%20Registration/2026%20General%20Primary%205-19-2026/ElectionSummaryReportRPT%20Final%20Official%20060226.pdf",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Member 2",
+          "status": "filled",
+          "holder": "Michael J Hopstock",
+          "source_url": "https://www.carboncountypa.gov/Document%20Center/Service/Elections%20Voter%20Registration/2026%20General%20Primary%205-19-2026/ElectionSummaryReportRPT%20Final%20Official%20060226.pdf",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Member 3",
+          "status": "filled",
+          "holder": "April Walker",
+          "source_url": "https://www.carboncountypa.gov/Document%20Center/Service/Elections%20Voter%20Registration/2026%20General%20Primary%205-19-2026/ElectionSummaryReportRPT%20Final%20Official%20060226.pdf",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Member 4",
+          "status": "filled",
+          "holder": "Duane A Dellecker",
+          "source_url": "https://www.carboncountypa.gov/Document%20Center/Service/Elections%20Voter%20Registration/2026%20General%20Primary%205-19-2026/ElectionSummaryReportRPT%20Final%20Official%20060226.pdf",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Member 5",
+          "status": "filled",
+          "holder": "Bethanne G Hauser",
+          "source_url": "https://www.carboncountypa.gov/Document%20Center/Service/Elections%20Voter%20Registration/2026%20General%20Primary%205-19-2026/ElectionSummaryReportRPT%20Final%20Official%20060226.pdf",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Member 6",
+          "status": "filled",
+          "holder": "Joy Beers",
+          "source_url": "https://www.carboncountypa.gov/Document%20Center/Service/Elections%20Voter%20Registration/2026%20General%20Primary%205-19-2026/ElectionSummaryReportRPT%20Final%20Official%20060226.pdf",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Member 7",
+          "status": "filled",
+          "holder": "Jeremy T Glaush",
+          "source_url": "https://www.carboncountypa.gov/Document%20Center/Service/Elections%20Voter%20Registration/2026%20General%20Primary%205-19-2026/ElectionSummaryReportRPT%20Final%20Official%20060226.pdf",
+          "source_checked_at": "2026-11-28"
+        }
+      ]
+    },
+    {
+      "name": "Lower Towamensing Township At Large",
+      "seats": [
+        {
+          "seat": "Member 1",
+          "status": "filled",
+          "holder": "Doyle Heffley",
+          "source_url": "https://www.carboncountypa.gov/Document%20Center/Service/Elections%20Voter%20Registration/2026%20General%20Primary%205-19-2026/ElectionSummaryReportRPT%20Final%20Official%20060226.pdf",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Member 2",
+          "status": "filled",
+          "holder": "Jean A Papay",
+          "source_url": "https://www.carboncountypa.gov/Document%20Center/Service/Elections%20Voter%20Registration/2026%20General%20Primary%205-19-2026/ElectionSummaryReportRPT%20Final%20Official%20060226.pdf",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Member 3",
+          "status": "filled",
+          "holder": "Kellie Heffley",
+          "source_url": "https://www.carboncountypa.gov/Document%20Center/Service/Elections%20Voter%20Registration/2026%20General%20Primary%205-19-2026/ElectionSummaryReportRPT%20Final%20Official%20060226.pdf",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Member 4",
+          "status": "filled",
+          "holder": "Earl Paules",
+          "source_url": "https://www.carboncountypa.gov/Document%20Center/Service/Elections%20Voter%20Registration/2026%20General%20Primary%205-19-2026/ElectionSummaryReportRPT%20Final%20Official%20060226.pdf",
+          "source_checked_at": "2026-11-28"
+        }
+      ]
+    },
+    {
+      "name": "Mahoning Township At Large Township",
+      "seats": [
+        {
+          "seat": "Member 1",
+          "status": "filled",
+          "holder": "Larry K Heffley",
+          "source_url": "https://www.carboncountypa.gov/Document%20Center/Service/Elections%20Voter%20Registration/2026%20General%20Primary%205-19-2026/ElectionSummaryReportRPT%20Final%20Official%20060226.pdf",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Member 2",
+          "status": "filled",
+          "holder": "Wallace Putkowski",
+          "source_url": "https://www.carboncountypa.gov/Document%20Center/Service/Elections%20Voter%20Registration/2026%20General%20Primary%205-19-2026/ElectionSummaryReportRPT%20Final%20Official%20060226.pdf",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Member 3",
+          "status": "filled",
+          "holder": "David Yeakel",
+          "source_url": "https://www.carboncountypa.gov/Document%20Center/Service/Elections%20Voter%20Registration/2026%20General%20Primary%205-19-2026/ElectionSummaryReportRPT%20Final%20Official%20060226.pdf",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Member 4",
+          "status": "filled",
+          "holder": "Montana Confer",
+          "source_url": "https://www.carboncountypa.gov/Document%20Center/Service/Elections%20Voter%20Registration/2026%20General%20Primary%205-19-2026/ElectionSummaryReportRPT%20Final%20Official%20060226.pdf",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Member 5",
+          "status": "filled",
+          "holder": "Shellylee Yeakel",
+          "source_url": "https://www.carboncountypa.gov/Document%20Center/Service/Elections%20Voter%20Registration/2026%20General%20Primary%205-19-2026/ElectionSummaryReportRPT%20Final%20Official%20060226.pdf",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Member 6",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Nesquehoning Borough At Large",
+      "seats": [
+        {
+          "seat": "Member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member 2",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member 3",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member 4",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Packer Township",
+      "map_id": "420250320",
+      "seats": [
+        {
+          "seat": "Member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Palmerton Borough At Large",
+      "seats": [
+        {
+          "seat": "Member 1",
+          "status": "filled",
+          "holder": "John Rodrigues",
+          "source_url": "https://www.carboncountypa.gov/Document%20Center/Service/Elections%20Voter%20Registration/2026%20General%20Primary%205-19-2026/ElectionSummaryReportRPT%20Final%20Official%20060226.pdf",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Member 2",
+          "status": "filled",
+          "holder": "Kevin Zelienka",
+          "source_url": "https://www.carboncountypa.gov/Document%20Center/Service/Elections%20Voter%20Registration/2026%20General%20Primary%205-19-2026/ElectionSummaryReportRPT%20Final%20Official%20060226.pdf",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Member 3",
+          "status": "filled",
+          "holder": "Gina Rodrigues",
+          "source_url": "https://www.carboncountypa.gov/Document%20Center/Service/Elections%20Voter%20Registration/2026%20General%20Primary%205-19-2026/ElectionSummaryReportRPT%20Final%20Official%20060226.pdf",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Member 4",
+          "status": "filled",
+          "holder": "Lexi Merkel",
+          "source_url": "https://www.carboncountypa.gov/Document%20Center/Service/Elections%20Voter%20Registration/2026%20General%20Primary%205-19-2026/ElectionSummaryReportRPT%20Final%20Official%20060226.pdf",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Member 5",
+          "status": "filled",
+          "holder": "Patricia L Seyford",
+          "source_url": "https://www.carboncountypa.gov/Document%20Center/Service/Elections%20Voter%20Registration/2026%20General%20Primary%205-19-2026/ElectionSummaryReportRPT%20Final%20Official%20060226.pdf",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Member 6",
+          "status": "filled",
+          "holder": "Danielle Paules",
+          "source_url": "https://www.carboncountypa.gov/Document%20Center/Service/Elections%20Voter%20Registration/2026%20General%20Primary%205-19-2026/ElectionSummaryReportRPT%20Final%20Official%20060226.pdf",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Member 7",
+          "status": "filled",
+          "holder": "Ronald W Seyford",
+          "source_url": "https://www.carboncountypa.gov/Document%20Center/Service/Elections%20Voter%20Registration/2026%20General%20Primary%205-19-2026/ElectionSummaryReportRPT%20Final%20Official%20060226.pdf",
+          "source_checked_at": "2026-11-28"
+        }
+      ]
+    },
+    {
+      "name": "Parryville Borough",
+      "map_id": "420250360",
+      "seats": [
+        {
+          "seat": "Member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Penn Forest Township At Large",
+      "seats": [
+        {
+          "seat": "Member 1",
+          "status": "filled",
+          "holder": "Christian Bartulovich",
+          "source_url": "https://www.carboncountypa.gov/Document%20Center/Service/Elections%20Voter%20Registration/2026%20General%20Primary%205-19-2026/ElectionSummaryReportRPT%20Final%20Official%20060226.pdf",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Member 2",
+          "status": "filled",
+          "holder": "Brandon Bell",
+          "source_url": "https://www.carboncountypa.gov/Document%20Center/Service/Elections%20Voter%20Registration/2026%20General%20Primary%205-19-2026/ElectionSummaryReportRPT%20Final%20Official%20060226.pdf",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Member 3",
+          "status": "filled",
+          "holder": "Rebecca Hassenbein",
+          "source_url": "https://www.carboncountypa.gov/Document%20Center/Service/Elections%20Voter%20Registration/2026%20General%20Primary%205-19-2026/ElectionSummaryReportRPT%20Final%20Official%20060226.pdf",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Member 4",
+          "status": "filled",
+          "holder": "Richard Hoffman",
+          "source_url": "https://www.carboncountypa.gov/Document%20Center/Service/Elections%20Voter%20Registration/2026%20General%20Primary%205-19-2026/ElectionSummaryReportRPT%20Final%20Official%20060226.pdf",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Member 5",
+          "status": "filled",
+          "holder": "James Nelson",
+          "source_url": "https://www.carboncountypa.gov/Document%20Center/Service/Elections%20Voter%20Registration/2026%20General%20Primary%205-19-2026/ElectionSummaryReportRPT%20Final%20Official%20060226.pdf",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Member 6",
+          "status": "filled",
+          "holder": "Kayla Semmel",
+          "source_url": "https://www.carboncountypa.gov/Document%20Center/Service/Elections%20Voter%20Registration/2026%20General%20Primary%205-19-2026/ElectionSummaryReportRPT%20Final%20Official%20060226.pdf",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Member 7",
+          "status": "filled",
+          "holder": "Robert Salerno",
+          "source_url": "https://www.carboncountypa.gov/Document%20Center/Service/Elections%20Voter%20Registration/2026%20General%20Primary%205-19-2026/ElectionSummaryReportRPT%20Final%20Official%20060226.pdf",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Member 8",
+          "status": "filled",
+          "holder": "James Denier",
+          "source_url": "https://www.carboncountypa.gov/Document%20Center/Service/Elections%20Voter%20Registration/2026%20General%20Primary%205-19-2026/ElectionSummaryReportRPT%20Final%20Official%20060226.pdf",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Member 9",
+          "status": "filled",
+          "holder": "Janet Nelson",
+          "source_url": "https://www.carboncountypa.gov/Document%20Center/Service/Elections%20Voter%20Registration/2026%20General%20Primary%205-19-2026/ElectionSummaryReportRPT%20Final%20Official%20060226.pdf",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Member 10",
+          "status": "filled",
+          "holder": "Vincent Prete",
+          "source_url": "https://www.carboncountypa.gov/Document%20Center/Service/Elections%20Voter%20Registration/2026%20General%20Primary%205-19-2026/ElectionSummaryReportRPT%20Final%20Official%20060226.pdf",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Member 11",
+          "status": "filled",
+          "holder": "Melanie J Prete",
+          "source_url": "https://www.carboncountypa.gov/Document%20Center/Service/Elections%20Voter%20Registration/2026%20General%20Primary%205-19-2026/ElectionSummaryReportRPT%20Final%20Official%20060226.pdf",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Member 12",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member 13",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member 14",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member 15",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member 16",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Summit Hill Borough At Large",
+      "seats": [
+        {
+          "seat": "Member 1",
+          "status": "filled",
+          "holder": "John Kupec",
+          "source_url": "https://www.carboncountypa.gov/Document%20Center/Service/Elections%20Voter%20Registration/2026%20General%20Primary%205-19-2026/ElectionSummaryReportRPT%20Final%20Official%20060226.pdf",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Member 2",
+          "status": "filled",
+          "holder": "Bryan Smith",
+          "source_url": "https://www.carboncountypa.gov/Document%20Center/Service/Elections%20Voter%20Registration/2026%20General%20Primary%205-19-2026/ElectionSummaryReportRPT%20Final%20Official%20060226.pdf",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Member 3",
+          "status": "filled",
+          "holder": "Alicia Kupec",
+          "source_url": "https://www.carboncountypa.gov/Document%20Center/Service/Elections%20Voter%20Registration/2026%20General%20Primary%205-19-2026/ElectionSummaryReportRPT%20Final%20Official%20060226.pdf",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Member 4",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Towamensing Township At Large",
+      "seats": [
+        {
+          "seat": "Member 1",
+          "status": "filled",
+          "holder": "David Severino",
+          "source_url": "https://www.carboncountypa.gov/Document%20Center/Service/Elections%20Voter%20Registration/2026%20General%20Primary%205-19-2026/ElectionSummaryReportRPT%20Final%20Official%20060226.pdf",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Member 2",
+          "status": "filled",
+          "holder": "Frank A Latsch",
+          "source_url": "https://www.carboncountypa.gov/Document%20Center/Service/Elections%20Voter%20Registration/2026%20General%20Primary%205-19-2026/ElectionSummaryReportRPT%20Final%20Official%20060226.pdf",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Member 3",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member 4",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Weatherly Borough At Large",
+      "seats": [
+        {
+          "seat": "Member 1",
+          "status": "filled",
+          "holder": "April Hauser",
+          "source_url": "https://www.carboncountypa.gov/Document%20Center/Service/Elections%20Voter%20Registration/2026%20General%20Primary%205-19-2026/ElectionSummaryReportRPT%20Final%20Official%20060226.pdf",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Member 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Weissport Borough",
+      "map_id": "420250460",
+      "seats": [
+        {
+          "seat": "Member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member 2",
+          "status": "unknown"
+        }
+      ]
+    }
+  ],
+  "totals": {
+    "precincts": 24,
+    "seats": 99,
+    "filled": 57,
+    "empty": 0,
+    "empty_no_filer": 0,
+    "unknown": 42
+  },
+  "notes": "Carbon County's 61-page 2026 OFFICIAL RESULTS PDF enumerates Republican committee contests for all 24 municipal units. Their printed Vote for capacities sum to 99 seats. Several constituencies span multiple polling precincts and cannot be assigned to one map polygon. The report was retrieved through a public web archive and checked November 28, 2026; the direct county PDF URL returned HTTP 404. It identifies 57 filed Republican ballot candidates who won within the printed municipal allocations; their names are counted filled as of the June 2 election certification. The remaining 42 seats are unknown: write-in acceptance, later party appointments, and current vacancies are not established. The report places contest headings after result tables and splits Penn Forest across a page break; the checked snapshot records those alignments. The undated party directory contains stale or conflicting entries and was not used for seat status."
+}

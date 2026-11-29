@@ -1,0 +1,986 @@
+{
+  "county": "Somerset",
+  "checked_at": "2026-11-28",
+  "method": "candidate_listing",
+  "election": "May 19, 2026 General Primary",
+  "as_of": "2026-05-05",
+  "seats_per_precinct": 2,
+  "sources": [
+    {
+      "url": "http://www.co.somerset.pa.us/pages/voters/electionresults.asp",
+      "title": "Somerset County Election Results page (only November 3, 2026 general election files posted)",
+      "type": "results",
+      "as_of": "2026-11-24"
+    },
+    {
+      "url": "http://www.co.somerset.pa.us/files/voter_files/ElectionResultsUpload/Precient%20by%20Precient%20Report.pdf",
+      "title": "Somerset County 2026 General Election official precinct report (source of precinct names)",
+      "type": "results",
+      "as_of": "2026-11-12"
+    },
+    {
+      "url": "https://www.co.somerset.pa.us/files/voter_files/Notices/S2026UMOVA.pdf",
+      "title": "Somerset County 2026 General Primary official military and overseas ballot notice: two county committee members per election precinct",
+      "type": "rules",
+      "as_of": "2026-05-19"
+    },
+    {
+      "url": "https://www.co.somerset.pa.us/files/voter_files/Notices/Candidates.pdf",
+      "title": "Somerset County Board of Elections May 5, 2026 official list of candidates filed for Republican county committee seats",
+      "type": "candidate_listing",
+      "as_of": "2026-05-05"
+    },
+    {
+      "url": "https://www.co.somerset.pa.us/files/voter_files/ElectionResults/2026/Unofficial%20Precinct%20Results.pdf",
+      "title": "Somerset County Board of Elections May 19, 2026 general primary unofficial precinct results: all 67 Republican county committee contests; 63 precincts report write-in votes",
+      "type": "results",
+      "as_of": "2026-05-19",
+      "sha256": "48bb8154977885f261d7f89b508b92b82b2478baccaaad226032ea3f039615b3"
+    }
+  ],
+  "precincts": [
+    {
+      "name": "Addison Borough",
+      "map_id": "421110020",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "empty_no_filer"
+        },
+        {
+          "seat": "Member",
+          "status": "empty_no_filer"
+        }
+      ]
+    },
+    {
+      "name": "Addison Township",
+      "map_id": "421110010",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "empty_no_filer"
+        },
+        {
+          "seat": "Member",
+          "status": "empty_no_filer"
+        }
+      ]
+    },
+    {
+      "name": "Allegheny Township",
+      "map_id": "421110030",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "empty_no_filer"
+        },
+        {
+          "seat": "Member",
+          "status": "empty_no_filer"
+        }
+      ]
+    },
+    {
+      "name": "Benson Borough",
+      "map_id": "421110040",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "empty_no_filer"
+        },
+        {
+          "seat": "Member",
+          "status": "empty_no_filer"
+        }
+      ]
+    },
+    {
+      "name": "Berlin Borough",
+      "map_id": "421110050",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "empty_no_filer"
+        },
+        {
+          "seat": "Member",
+          "status": "empty_no_filer"
+        }
+      ]
+    },
+    {
+      "name": "Black Township",
+      "map_id": "421110060",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "empty_no_filer"
+        },
+        {
+          "seat": "Member",
+          "status": "empty_no_filer"
+        }
+      ]
+    },
+    {
+      "name": "Boswell Borough",
+      "map_id": "421110070",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "empty_no_filer"
+        },
+        {
+          "seat": "Member",
+          "status": "empty_no_filer"
+        }
+      ]
+    },
+    {
+      "name": "Brothersvalley Township",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "empty_no_filer"
+        },
+        {
+          "seat": "Member",
+          "status": "empty_no_filer"
+        }
+      ]
+    },
+    {
+      "name": "Casselman Borough",
+      "map_id": "421110100",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "empty_no_filer"
+        },
+        {
+          "seat": "Member",
+          "status": "empty_no_filer"
+        }
+      ]
+    },
+    {
+      "name": "Central City Borough",
+      "map_id": "421110110",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "empty_no_filer"
+        },
+        {
+          "seat": "Member",
+          "status": "empty_no_filer"
+        }
+      ]
+    },
+    {
+      "name": "Conemaugh Township No. 1",
+      "map_id": "421110120",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "empty_no_filer"
+        },
+        {
+          "seat": "Member",
+          "status": "empty_no_filer"
+        }
+      ]
+    },
+    {
+      "name": "Conemaugh Township No. 2",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "empty_no_filer"
+        },
+        {
+          "seat": "Member",
+          "status": "empty_no_filer"
+        }
+      ]
+    },
+    {
+      "name": "Conemaugh Township No. 3",
+      "map_id": "421110140",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "empty_no_filer"
+        },
+        {
+          "seat": "Member",
+          "status": "empty_no_filer"
+        }
+      ]
+    },
+    {
+      "name": "Conemaugh Township No. 4",
+      "map_id": "421110150",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "empty_no_filer"
+        },
+        {
+          "seat": "Member",
+          "status": "empty_no_filer"
+        }
+      ]
+    },
+    {
+      "name": "Conemaugh Township No. 5",
+      "map_id": "421110160",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "empty_no_filer"
+        },
+        {
+          "seat": "Member",
+          "status": "empty_no_filer"
+        }
+      ]
+    },
+    {
+      "name": "Confluence Borough",
+      "map_id": "421110170",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "empty_no_filer"
+        },
+        {
+          "seat": "Member",
+          "status": "empty_no_filer"
+        }
+      ]
+    },
+    {
+      "name": "Elk Lick Township",
+      "map_id": "421110180",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Fairhope Township",
+      "map_id": "421110190",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "empty_no_filer"
+        },
+        {
+          "seat": "Member",
+          "status": "empty_no_filer"
+        }
+      ]
+    },
+    {
+      "name": "Garrett Borough",
+      "map_id": "421110200",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "empty_no_filer"
+        },
+        {
+          "seat": "Member",
+          "status": "empty_no_filer"
+        }
+      ]
+    },
+    {
+      "name": "Greenville Township",
+      "map_id": "421110210",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "empty_no_filer"
+        },
+        {
+          "seat": "Member",
+          "status": "empty_no_filer"
+        }
+      ]
+    },
+    {
+      "name": "Hooversville Borough",
+      "map_id": "421110220",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "empty_no_filer"
+        },
+        {
+          "seat": "Member",
+          "status": "empty_no_filer"
+        }
+      ]
+    },
+    {
+      "name": "Indian Lake Borough",
+      "map_id": "421110230",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "empty_no_filer"
+        },
+        {
+          "seat": "Member",
+          "status": "empty_no_filer"
+        }
+      ]
+    },
+    {
+      "name": "Jefferson Township",
+      "map_id": "421110240",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "empty_no_filer"
+        },
+        {
+          "seat": "Member",
+          "status": "empty_no_filer"
+        }
+      ]
+    },
+    {
+      "name": "Jenner Township No. 1",
+      "map_id": "421110250",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "empty_no_filer"
+        },
+        {
+          "seat": "Member",
+          "status": "empty_no_filer"
+        }
+      ]
+    },
+    {
+      "name": "Jenner Township No. 2",
+      "map_id": "421110260",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "empty_no_filer"
+        },
+        {
+          "seat": "Member",
+          "status": "empty_no_filer"
+        }
+      ]
+    },
+    {
+      "name": "Jenner Township No. 3",
+      "map_id": "421110270",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "empty_no_filer"
+        },
+        {
+          "seat": "Member",
+          "status": "empty_no_filer"
+        }
+      ]
+    },
+    {
+      "name": "Jennerstown Borough",
+      "map_id": "421110280",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "empty_no_filer"
+        },
+        {
+          "seat": "Member",
+          "status": "empty_no_filer"
+        }
+      ]
+    },
+    {
+      "name": "Larimer Township",
+      "map_id": "421110290",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "empty_no_filer"
+        },
+        {
+          "seat": "Member",
+          "status": "empty_no_filer"
+        }
+      ]
+    },
+    {
+      "name": "Lincoln Township",
+      "map_id": "421110300",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "empty_no_filer"
+        },
+        {
+          "seat": "Member",
+          "status": "empty_no_filer"
+        }
+      ]
+    },
+    {
+      "name": "Lower Turkeyfoot Township",
+      "map_id": "421110310",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member",
+          "status": "empty_no_filer"
+        }
+      ]
+    },
+    {
+      "name": "Meyersdale Borough",
+      "map_id": "421110320",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "empty_no_filer"
+        },
+        {
+          "seat": "Member",
+          "status": "empty_no_filer"
+        }
+      ]
+    },
+    {
+      "name": "Middlecreek Township",
+      "map_id": "421110330",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "empty_no_filer"
+        },
+        {
+          "seat": "Member",
+          "status": "empty_no_filer"
+        }
+      ]
+    },
+    {
+      "name": "Milford Township",
+      "map_id": "421110340",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "empty_no_filer"
+        },
+        {
+          "seat": "Member",
+          "status": "empty_no_filer"
+        }
+      ]
+    },
+    {
+      "name": "New Baltimore Borough",
+      "map_id": "421110350",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "empty_no_filer"
+        },
+        {
+          "seat": "Member",
+          "status": "empty_no_filer"
+        }
+      ]
+    },
+    {
+      "name": "New Centerville Borough",
+      "map_id": "421110360",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "empty_no_filer"
+        },
+        {
+          "seat": "Member",
+          "status": "empty_no_filer"
+        }
+      ]
+    },
+    {
+      "name": "Northampton Township",
+      "map_id": "421110370",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "empty_no_filer"
+        },
+        {
+          "seat": "Member",
+          "status": "empty_no_filer"
+        }
+      ]
+    },
+    {
+      "name": "Ogle Township",
+      "map_id": "421110380",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "empty_no_filer"
+        },
+        {
+          "seat": "Member",
+          "status": "empty_no_filer"
+        }
+      ]
+    },
+    {
+      "name": "Paint Borough",
+      "map_id": "421110420",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "empty_no_filer"
+        },
+        {
+          "seat": "Member",
+          "status": "empty_no_filer"
+        }
+      ]
+    },
+    {
+      "name": "Paint Township No. 1",
+      "map_id": "421110390",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "empty_no_filer"
+        },
+        {
+          "seat": "Member",
+          "status": "empty_no_filer"
+        }
+      ]
+    },
+    {
+      "name": "Paint Township No. 2",
+      "map_id": "421110400",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "empty_no_filer"
+        },
+        {
+          "seat": "Member",
+          "status": "empty_no_filer"
+        }
+      ]
+    },
+    {
+      "name": "Paint Township No. 3",
+      "map_id": "421110410",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "empty_no_filer"
+        },
+        {
+          "seat": "Member",
+          "status": "empty_no_filer"
+        }
+      ]
+    },
+    {
+      "name": "Quemahoning Township",
+      "map_id": "421110430",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "empty_no_filer"
+        },
+        {
+          "seat": "Member",
+          "status": "empty_no_filer"
+        }
+      ]
+    },
+    {
+      "name": "Rockwood Borough",
+      "map_id": "421110440",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "empty_no_filer"
+        },
+        {
+          "seat": "Member",
+          "status": "empty_no_filer"
+        }
+      ]
+    },
+    {
+      "name": "Salisbury Borough",
+      "map_id": "421110450",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "empty_no_filer"
+        },
+        {
+          "seat": "Member",
+          "status": "empty_no_filer"
+        }
+      ]
+    },
+    {
+      "name": "Seven Springs Borough",
+      "map_id": "421110460",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "empty_no_filer"
+        },
+        {
+          "seat": "Member",
+          "status": "empty_no_filer"
+        }
+      ]
+    },
+    {
+      "name": "Shade Township No. 1",
+      "map_id": "421110470",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "empty_no_filer"
+        },
+        {
+          "seat": "Member",
+          "status": "empty_no_filer"
+        }
+      ]
+    },
+    {
+      "name": "Shade Township No. 2",
+      "map_id": "421110480",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "empty_no_filer"
+        },
+        {
+          "seat": "Member",
+          "status": "empty_no_filer"
+        }
+      ]
+    },
+    {
+      "name": "Shade Township No. 3",
+      "map_id": "421110490",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "empty_no_filer"
+        },
+        {
+          "seat": "Member",
+          "status": "empty_no_filer"
+        }
+      ]
+    },
+    {
+      "name": "Shanksville Borough",
+      "map_id": "421110500",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "empty_no_filer"
+        },
+        {
+          "seat": "Member",
+          "status": "empty_no_filer"
+        }
+      ]
+    },
+    {
+      "name": "Somerset Borough East",
+      "map_id": "421110550",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "empty_no_filer"
+        },
+        {
+          "seat": "Member",
+          "status": "empty_no_filer"
+        }
+      ]
+    },
+    {
+      "name": "Somerset Borough Northwest",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "empty_no_filer"
+        },
+        {
+          "seat": "Member",
+          "status": "empty_no_filer"
+        }
+      ]
+    },
+    {
+      "name": "Somerset Borough Southwest",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Somerset Township No. 1",
+      "map_id": "421110510",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "empty_no_filer"
+        },
+        {
+          "seat": "Member",
+          "status": "empty_no_filer"
+        }
+      ]
+    },
+    {
+      "name": "Somerset Township No. 2",
+      "map_id": "421110520",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "empty_no_filer"
+        },
+        {
+          "seat": "Member",
+          "status": "empty_no_filer"
+        }
+      ]
+    },
+    {
+      "name": "Somerset Township No. 3",
+      "map_id": "421110530",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member",
+          "status": "empty_no_filer"
+        }
+      ]
+    },
+    {
+      "name": "Somerset Township No. 4",
+      "map_id": "421110540",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "empty_no_filer"
+        },
+        {
+          "seat": "Member",
+          "status": "empty_no_filer"
+        }
+      ]
+    },
+    {
+      "name": "Southampton Township",
+      "map_id": "421110580",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "empty_no_filer"
+        },
+        {
+          "seat": "Member",
+          "status": "empty_no_filer"
+        }
+      ]
+    },
+    {
+      "name": "Stonycreek Township",
+      "map_id": "421110590",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "empty_no_filer"
+        },
+        {
+          "seat": "Member",
+          "status": "empty_no_filer"
+        }
+      ]
+    },
+    {
+      "name": "Stoystown Borough",
+      "map_id": "421110600",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "empty_no_filer"
+        },
+        {
+          "seat": "Member",
+          "status": "empty_no_filer"
+        }
+      ]
+    },
+    {
+      "name": "Summit Township",
+      "map_id": "421110610",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "empty_no_filer"
+        },
+        {
+          "seat": "Member",
+          "status": "empty_no_filer"
+        }
+      ]
+    },
+    {
+      "name": "Upper Turkeyfoot Township",
+      "map_id": "421110620",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "empty_no_filer"
+        },
+        {
+          "seat": "Member",
+          "status": "empty_no_filer"
+        }
+      ]
+    },
+    {
+      "name": "Ursina Borough",
+      "map_id": "421110630",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "empty_no_filer"
+        },
+        {
+          "seat": "Member",
+          "status": "empty_no_filer"
+        }
+      ]
+    },
+    {
+      "name": "Wellersburg Borough",
+      "map_id": "421110640",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "empty_no_filer"
+        },
+        {
+          "seat": "Member",
+          "status": "empty_no_filer"
+        }
+      ]
+    },
+    {
+      "name": "Windber Borough No. 1",
+      "map_id": "421110650",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "empty_no_filer"
+        },
+        {
+          "seat": "Member",
+          "status": "empty_no_filer"
+        }
+      ]
+    },
+    {
+      "name": "Windber Borough No. 2",
+      "map_id": "421110660",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "empty_no_filer"
+        },
+        {
+          "seat": "Member",
+          "status": "empty_no_filer"
+        }
+      ]
+    },
+    {
+      "name": "Windber Borough No. 3",
+      "map_id": "421110670",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "empty_no_filer"
+        },
+        {
+          "seat": "Member",
+          "status": "empty_no_filer"
+        }
+      ]
+    },
+    {
+      "name": "Windber Borough No. 4",
+      "map_id": "421110680",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "empty_no_filer"
+        },
+        {
+          "seat": "Member",
+          "status": "empty_no_filer"
+        }
+      ]
+    }
+  ],
+  "totals": {
+    "precincts": 67,
+    "seats": 134,
+    "filled": 0,
+    "empty": 0,
+    "empty_no_filer": 128,
+    "unknown": 6
+  },
+  "notes": "The official 2026 primary ballot notice specifies two Republican county committee members per election precinct. The May 5 filed-candidate notice lists two candidates in Elk Lick Township, one in Lower Turkeyfoot Township, and one in Somerset Township No. 3; no other Republican county committee candidates filed. It also reports that a Democratic candidate was inadvertently printed on the Republican ballot in Somerset Borough Southwest. These six positions are unknown because the candidate list does not certify winners or resolve the printing error. The remaining 128 positions are empty_no_filer, which means no Republican filed a nomination petition, not a verified current vacancy: write-ins or later appointments may have filled them. No candidate names are stored. The county-published May 19, 2026 unofficial primary report lists all 67 Republican county committee contests: 63 precincts had at least one write-in vote (754 write-in votes total), while Benson Borough, Casselman Borough, New Baltimore Borough, and Paint Township No. 3 had zero. Four filed Republican candidates appear with votes and a Democratic candidate appears in Somerset Borough Southwest; this election-night report is not a certified winner or current-membership roster. Therefore no seat is promoted to filled or declared currently vacant from it. The archived report URL and PDF checksum were checked November 28, 2026."
+}

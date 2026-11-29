@@ -1,0 +1,226 @@
+{
+  "county": "Adams County",
+  "checked_at": "2026-11-28",
+  "method": "seat_allocation",
+  "election": "2026 Wisconsin partisan-primary county committee cycle; organization results unverified",
+  "as_of": "2026-04-07",
+  "sources": [
+    {
+      "url": "https://docs.legis.wisconsin.gov/statutes/statutes/8/17",
+      "title": "Wisconsin Statutes § 8.17(1)(b), (5): one party representative per defined election district",
+      "type": "rules",
+      "as_of": "2026-11-28"
+    },
+    {
+      "url": "https://docs.legis.wisconsin.gov/statutes/statutes/990/01/29",
+      "title": "Wisconsin Statutes § 990.01(29): population means the latest federal regular or special census",
+      "type": "rules",
+      "as_of": "2026-11-28"
+    },
+    {
+      "url": "https://doa.wi.gov/DIR/Final_Ests_MCD_2026.xlsx",
+      "title": "Wisconsin Department of Administration official 2026 minor civil divisions and 2020 Census counts",
+      "type": "district_allocation",
+      "as_of": "2026-11-28",
+      "sha256": "9ca8d6282e927708f5018412422729f465fb3d7d69ea9da45cc88ae725b5cbac"
+    },
+    {
+      "url": "https://doa.wi.gov/DIR/Final_Ests_Muni_2026.xlsx",
+      "title": "Wisconsin Department of Administration official 2026 municipalities: Wisconsin Dells 2020 population 2,942 across counties",
+      "type": "district_allocation",
+      "as_of": "2026-11-28",
+      "sha256": "e5e6a085e1025fb9915450abe7db52ea2740d48ff6bf23aae4457f9481019d74"
+    },
+    {
+      "url": "https://storage.googleapis.com/juniper-media-library/80/2026/03/Type%20D%20Notice%20-%20April%207%202026%20Spring%20Election.pdf",
+      "title": "Adams County Clerk April 7, 2026 polling-place notice listing all 20 municipalities",
+      "type": "district_allocation",
+      "as_of": "2026-04-07",
+      "sha256": "ddb6ff6e0760e498f2adc93c6d18eb7d3b1def153d0459909fc0445f0eeef8e8"
+    }
+  ],
+  "precincts": [
+    {
+      "name": "Town of Adams",
+      "seats": [
+        {
+          "seat": "Election-district committeeman or committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Town of Big Flats",
+      "seats": [
+        {
+          "seat": "Election-district committeeman or committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Town of Colburn",
+      "seats": [
+        {
+          "seat": "Election-district committeeman or committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Town of Dell Prairie",
+      "seats": [
+        {
+          "seat": "Election-district committeeman or committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Town of Easton",
+      "seats": [
+        {
+          "seat": "Election-district committeeman or committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Town of Jackson",
+      "seats": [
+        {
+          "seat": "Election-district committeeman or committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Town of Leola",
+      "seats": [
+        {
+          "seat": "Election-district committeeman or committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Town of Lincoln",
+      "seats": [
+        {
+          "seat": "Election-district committeeman or committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Town of Monroe",
+      "seats": [
+        {
+          "seat": "Election-district committeeman or committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Town of New Chester",
+      "seats": [
+        {
+          "seat": "Election-district committeeman or committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Town of New Haven",
+      "seats": [
+        {
+          "seat": "Election-district committeeman or committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Town of Preston",
+      "seats": [
+        {
+          "seat": "Election-district committeeman or committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Town of Quincy",
+      "seats": [
+        {
+          "seat": "Election-district committeeman or committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Town of Richfield",
+      "seats": [
+        {
+          "seat": "Election-district committeeman or committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Town of Rome",
+      "seats": [
+        {
+          "seat": "Election-district committeeman or committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Town of Springville",
+      "seats": [
+        {
+          "seat": "Election-district committeeman or committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Town of Strongs Prairie",
+      "seats": [
+        {
+          "seat": "Election-district committeeman or committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Village of Friendship",
+      "seats": [
+        {
+          "seat": "Election-district committeeman or committeewoman",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "City of Adams",
+      "seats": [
+        {
+          "seat": "Election-district committeeman or committeewoman",
+          "status": "unknown"
+        }
+      ]
+    }
+  ],
+  "totals": {
+    "precincts": 19,
+    "seats": 19,
+    "filled": 0,
+    "empty": 0,
+    "empty_no_filer": 0,
+    "unknown": 19
+  },
+  "coverage": "partial",
+  "coverage_note": "The April 2026 clerk notice identifies 20 municipal districts touching Adams County. Nineteen are wholly in Adams and listed here. Wisconsin Dells spans four counties, so its one district seat is recorded separately at state level until the member's county of residence is verified. County committee capacity and all occupants remain unverified.",
+  "notes": "The April 7, 2026 county clerk notice identifies 17 towns, one village, and two cities before the statute’s April 15 district reference date. The statewide 2020 Census minor-civil-division counts are below 7,500 for each Adams County municipality. Wisconsin Dells spans counties; its whole-city 2020 Census count is 2,942, also below the threshold. Section 8.17(1)(b) assigns one party representative to the municipality, but § 8.17(5)(a) assigns that representative to the county committee where the person resides. Without a current representative's residence, the Wisconsin Dells seat cannot be attributed to Adams and is recorded at state level. The other 19 municipality districts are wholly in Adams. Officer roles are separate and are not double-counted. No occupancy or vacancy is inferred from the polling notice."
+}

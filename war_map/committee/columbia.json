@@ -1,0 +1,689 @@
+{
+  "county": "Columbia",
+  "checked_at": "2026-11-28",
+  "method": "election_results",
+  "election": "May 19, 2026 General Primary",
+  "as_of": "2026-06-04",
+  "seats_per_precinct": 2,
+  "sources": [
+    {
+      "url": "https://columbiapa.org/voter/2026/2026GeneralPrimaryCertifiedResults.pdf",
+      "title": "Columbia County 2026 General Primary Election Certified Results (Election Summary Report)",
+      "type": "results",
+      "as_of": "2026-06-04",
+      "sha256": "d63d1809f1895bddf91d1605a977e98acb4becd30a0994aeea1c07f4a1ab0987"
+    },
+    {
+      "url": "https://columbiapa.org/voter/index.php",
+      "title": "Columbia County Voter Registrations/Elections",
+      "type": "results",
+      "as_of": "2026-11-24"
+    }
+  ],
+  "precincts": [
+    {
+      "name": "BEAVER TWP",
+      "map_id": "420370010",
+      "seats": [
+        {
+          "seat": "Committee Person",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committee Person",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "BENTON TWP",
+      "map_id": "420370020",
+      "seats": [
+        {
+          "seat": "Committee Person",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committee Person",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "BENTON BOROUGH",
+      "map_id": "420370030",
+      "seats": [
+        {
+          "seat": "Committee Person",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committee Person",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "BERWICK 1ST WARD",
+      "seats": [
+        {
+          "seat": "Committee Person",
+          "status": "filled",
+          "holder": "John Wilmington",
+          "source_url": "https://columbiapa.org/voter/2026/2026GeneralPrimaryCertifiedResults.pdf",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Committee Person",
+          "status": "filled",
+          "holder": "Teresa Kesler",
+          "source_url": "https://columbiapa.org/voter/2026/2026GeneralPrimaryCertifiedResults.pdf",
+          "source_checked_at": "2026-11-28"
+        }
+      ]
+    },
+    {
+      "name": "BERWICK 2ND WARD",
+      "map_id": "420370070",
+      "seats": [
+        {
+          "seat": "Committee Person",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committee Person",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "BERWICK 3RD WARD",
+      "seats": [
+        {
+          "seat": "Committee Person",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committee Person",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "BERWICK 4TH WARD",
+      "seats": [
+        {
+          "seat": "Committee Person",
+          "status": "filled",
+          "holder": "Andrew Shecktor",
+          "source_url": "https://columbiapa.org/voter/2026/2026GeneralPrimaryCertifiedResults.pdf",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Committee Person",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "BLOOMSBURG 1ST WARD",
+      "map_id": "420370130",
+      "seats": [
+        {
+          "seat": "Committee Person",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committee Person",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "BLOOMSBURG 2ND WARD",
+      "map_id": "420370140",
+      "seats": [
+        {
+          "seat": "Committee Person",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committee Person",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "BLOOMSBURG 3-1 WARD",
+      "map_id": "420370150",
+      "seats": [
+        {
+          "seat": "Committee Person",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committee Person",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "BLOOMSBURG 3-2 WARD",
+      "map_id": "420370160",
+      "seats": [
+        {
+          "seat": "Committee Person",
+          "status": "empty"
+        },
+        {
+          "seat": "Committee Person",
+          "status": "empty"
+        }
+      ]
+    },
+    {
+      "name": "BLOOMSBURG 4TH WARD",
+      "map_id": "420370172",
+      "seats": [
+        {
+          "seat": "Committee Person",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committee Person",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "BRIARCREEK NORTHEAST",
+      "seats": [
+        {
+          "seat": "Committee Person",
+          "status": "filled",
+          "holder": "Mary Victoria Woodward",
+          "source_url": "https://columbiapa.org/voter/2026/2026GeneralPrimaryCertifiedResults.pdf",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Committee Person",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "BRIARCREEK TWP WEST",
+      "seats": [
+        {
+          "seat": "Committee Person",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committee Person",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "BRIARCREEK BOROUGH",
+      "map_id": "420370250",
+      "seats": [
+        {
+          "seat": "Committee Person",
+          "status": "empty"
+        },
+        {
+          "seat": "Committee Person",
+          "status": "empty"
+        }
+      ]
+    },
+    {
+      "name": "CATAWISSA TWP",
+      "map_id": "420370260",
+      "seats": [
+        {
+          "seat": "Committee Person",
+          "status": "filled",
+          "holder": "Bethany Leadbeter",
+          "source_url": "https://columbiapa.org/voter/2026/2026GeneralPrimaryCertifiedResults.pdf",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Committee Person",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "CATAWISSA BOROUGH",
+      "seats": [
+        {
+          "seat": "Committee Person",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committee Person",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "CENTRALIA BOROUGH",
+      "map_id": "420370285",
+      "seats": [
+        {
+          "seat": "Committee Person",
+          "status": "empty"
+        },
+        {
+          "seat": "Committee Person",
+          "status": "empty"
+        }
+      ]
+    },
+    {
+      "name": "CLEVELAND TWP",
+      "map_id": "420370310",
+      "seats": [
+        {
+          "seat": "Committee Person",
+          "status": "filled",
+          "holder": "Rita Helwig",
+          "source_url": "https://columbiapa.org/voter/2026/2026GeneralPrimaryCertifiedResults.pdf",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Committee Person",
+          "status": "filled",
+          "holder": "Roy Bunger",
+          "source_url": "https://columbiapa.org/voter/2026/2026GeneralPrimaryCertifiedResults.pdf",
+          "source_checked_at": "2026-11-28"
+        }
+      ]
+    },
+    {
+      "name": "CONYNGHAM TWP",
+      "map_id": "420370335",
+      "seats": [
+        {
+          "seat": "Committee Person",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committee Person",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "FISHINGCREEK TWP",
+      "seats": [
+        {
+          "seat": "Committee Person",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committee Person",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "FRANKLIN TWP",
+      "map_id": "420370390",
+      "seats": [
+        {
+          "seat": "Committee Person",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committee Person",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "GREENWOOD TWP",
+      "map_id": "420370375",
+      "seats": [
+        {
+          "seat": "Committee Person",
+          "status": "filled",
+          "holder": "Theodore J. Benza, Jr.",
+          "source_url": "https://columbiapa.org/voter/2026/2026GeneralPrimaryCertifiedResults.pdf",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Committee Person",
+          "status": "filled",
+          "holder": "Renee E. Benza",
+          "source_url": "https://columbiapa.org/voter/2026/2026GeneralPrimaryCertifiedResults.pdf",
+          "source_checked_at": "2026-11-28"
+        }
+      ]
+    },
+    {
+      "name": "HEMLOCK TWP",
+      "seats": [
+        {
+          "seat": "Committee Person",
+          "status": "filled",
+          "holder": "Linda Quodomine",
+          "source_url": "https://columbiapa.org/voter/2026/2026GeneralPrimaryCertifiedResults.pdf",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Committee Person",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "JACKSON TWP",
+      "map_id": "420370440",
+      "seats": [
+        {
+          "seat": "Committee Person",
+          "status": "filled",
+          "holder": "William Toth",
+          "source_url": "https://columbiapa.org/voter/2026/2026GeneralPrimaryCertifiedResults.pdf",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Committee Person",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "LOCUST TWP",
+      "map_id": "420370425",
+      "seats": [
+        {
+          "seat": "Committee Person",
+          "status": "filled",
+          "holder": "Carol Fraley",
+          "source_url": "https://columbiapa.org/voter/2026/2026GeneralPrimaryCertifiedResults.pdf",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Committee Person",
+          "status": "filled",
+          "holder": "Jill Haas",
+          "source_url": "https://columbiapa.org/voter/2026/2026GeneralPrimaryCertifiedResults.pdf",
+          "source_checked_at": "2026-11-28"
+        }
+      ]
+    },
+    {
+      "name": "MADISON TWP",
+      "map_id": "420370470",
+      "seats": [
+        {
+          "seat": "Committee Person",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committee Person",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "MAIN TWP",
+      "map_id": "420370480",
+      "seats": [
+        {
+          "seat": "Committee Person",
+          "status": "filled",
+          "holder": "Cindy Hoffman",
+          "source_url": "https://columbiapa.org/voter/2026/2026GeneralPrimaryCertifiedResults.pdf",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Committee Person",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "MIFFLIN TWP",
+      "map_id": "420370490",
+      "seats": [
+        {
+          "seat": "Committee Person",
+          "status": "filled",
+          "holder": "Tina Ryman",
+          "source_url": "https://columbiapa.org/voter/2026/2026GeneralPrimaryCertifiedResults.pdf",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Committee Person",
+          "status": "filled",
+          "holder": "Mark Ryman",
+          "source_url": "https://columbiapa.org/voter/2026/2026GeneralPrimaryCertifiedResults.pdf",
+          "source_checked_at": "2026-11-28"
+        }
+      ]
+    },
+    {
+      "name": "MILLVILLE BOROUGH",
+      "map_id": "420370500",
+      "seats": [
+        {
+          "seat": "Committee Person",
+          "status": "filled",
+          "holder": "Ferne E. Yost",
+          "source_url": "https://columbiapa.org/voter/2026/2026GeneralPrimaryCertifiedResults.pdf",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Committee Person",
+          "status": "filled",
+          "holder": "Micah S. Felber",
+          "source_url": "https://columbiapa.org/voter/2026/2026GeneralPrimaryCertifiedResults.pdf",
+          "source_checked_at": "2026-11-28"
+        }
+      ]
+    },
+    {
+      "name": "MONTOUR TWP",
+      "map_id": "420370510",
+      "seats": [
+        {
+          "seat": "Committee Person",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committee Person",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "MOUNT PLEASANT TWP",
+      "map_id": "420370520",
+      "seats": [
+        {
+          "seat": "Committee Person",
+          "status": "filled",
+          "holder": "David J. Mcelwee",
+          "source_url": "https://columbiapa.org/voter/2026/2026GeneralPrimaryCertifiedResults.pdf",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Committee Person",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "NORTH CENTRE TWP",
+      "map_id": "420370530",
+      "seats": [
+        {
+          "seat": "Committee Person",
+          "status": "filled",
+          "holder": "Dolly B. Anderson",
+          "source_url": "https://columbiapa.org/voter/2026/2026GeneralPrimaryCertifiedResults.pdf",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Committee Person",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "ORANGE TWP",
+      "map_id": "420370540",
+      "seats": [
+        {
+          "seat": "Committee Person",
+          "status": "filled",
+          "holder": "Janelle Neidig",
+          "source_url": "https://columbiapa.org/voter/2026/2026GeneralPrimaryCertifiedResults.pdf",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Committee Person",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "ORANGEVILLE BOROUGH",
+      "map_id": "420370550",
+      "seats": [
+        {
+          "seat": "Committee Person",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committee Person",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "PINE TWP",
+      "map_id": "420370535",
+      "seats": [
+        {
+          "seat": "Committee Person",
+          "status": "filled",
+          "holder": "Stephen Mercurio",
+          "source_url": "https://columbiapa.org/voter/2026/2026GeneralPrimaryCertifiedResults.pdf",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Committee Person",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "ROARINGCREEK TWP",
+      "seats": [
+        {
+          "seat": "Committee Person",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committee Person",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "SCOTT TWP EAST",
+      "seats": [
+        {
+          "seat": "Committee Person",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committee Person",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "SCOTT TWP WEST",
+      "seats": [
+        {
+          "seat": "Committee Person",
+          "status": "filled",
+          "holder": "Steven Silverstein",
+          "source_url": "https://columbiapa.org/voter/2026/2026GeneralPrimaryCertifiedResults.pdf",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Committee Person",
+          "status": "filled",
+          "holder": "Harold Arthur Wheeler",
+          "source_url": "https://columbiapa.org/voter/2026/2026GeneralPrimaryCertifiedResults.pdf",
+          "source_checked_at": "2026-11-28"
+        }
+      ]
+    },
+    {
+      "name": "SOUTH CENTRE TWP",
+      "map_id": "420370620",
+      "seats": [
+        {
+          "seat": "Committee Person",
+          "status": "filled",
+          "holder": "Doyle L. Shadle",
+          "source_url": "https://columbiapa.org/voter/2026/2026GeneralPrimaryCertifiedResults.pdf",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Committee Person",
+          "status": "empty"
+        }
+      ]
+    },
+    {
+      "name": "STILLWATER BOROUGH",
+      "map_id": "420370630",
+      "seats": [
+        {
+          "seat": "Committee Person",
+          "status": "empty"
+        },
+        {
+          "seat": "Committee Person",
+          "status": "empty"
+        }
+      ]
+    },
+    {
+      "name": "SUGARLOAF TWP",
+      "map_id": "420370640",
+      "seats": [
+        {
+          "seat": "Committee Person",
+          "status": "filled",
+          "holder": "Gregory Fraley",
+          "source_url": "https://columbiapa.org/voter/2026/2026GeneralPrimaryCertifiedResults.pdf",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Committee Person",
+          "status": "unknown"
+        }
+      ]
+    }
+  ],
+  "totals": {
+    "precincts": 42,
+    "seats": 84,
+    "filled": 26,
+    "empty": 9,
+    "empty_no_filer": 0,
+    "unknown": 49
+  },
+  "notes": "Columbia County listed one Republican COMMITTEE PERSON contest per precinct (42 precincts, Vote For 2, not gender-designated) in the certified 2026 primary report. A named ballot candidate who received votes is filled. Seats left only to write-ins are unknown, including where the report names write-in recipients marked (WI), because it does not say whether a write-in qualified or accepted. Seats with no candidate and zero votes are empty. Cleveland Twp had two candidates tied at 72 votes for the two seats, so both are filled. The report misspells two headers (REPULICAN Fishingcreek Twp, RUBLICAN Greenwood Twp); they are included. Appointments after the primary are not captured. The 26 already-counted ballot winners are named from the county's certified June 4 report; this election snapshot does not establish whether each still serves after later resignations or appointments."
+}

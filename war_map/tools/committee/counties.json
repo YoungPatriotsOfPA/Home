@@ -1,0 +1,954 @@
+{
+ "about": "One entry per county: where its Republican committee results come from. platform picks the reader in lib/. clarity.verified is true once the election ID has been checked against the 2026 primary. cycle_years is how often the county elects committee seats (null until confirmed from party rules or an official election notice).",
+ "updated": "2026-11-28",
+ "counties": [
+  {
+   "county": "Adams",
+   "slug": "adams",
+   "current_method": "election_results",
+   "platform": "textreport",
+   "election": "May 20, 2025 Municipal Primary",
+   "cycle_years": 4,
+   "cycle_evidence": {
+    "url": "https://www.adamscountypa.gov/getmedia/f1d63c2d-481a-4d63-9170-b7f01c56a63a/2025-NOTICE-OF-MUNICIPAL-PRIMARY-ELECTION.pdf",
+    "as_of": "2025-02-19",
+    "checked_at": "2026-11-28",
+    "detail": "Official 2025 municipal primary notice lists each Republican Committee Member contest as a four-year term; the same election cycle would next recur in 2029, subject to future party rule changes."
+   },
+   "textreport": {
+    "election_id": "2025-primary",
+    "version": "official",
+    "url": "https://www.adamscountypa.gov/getmedia/26d20d82-6443-4d28-8390-deca1715b958/b-Precinct-Summary-Results.pdf",
+    "contest_pattern": "^REP Republican (?<seat>Committee Member) (?<precinct>.+)$",
+    "any_contest": "^(REP|DEM|LIB|GRN|NON|IND)\\s+\\S",
+    "title": "precinct summary results",
+    "end": "^(Not Assigned|Total Votes Cast|Contest Totals)\\b"
+   }
+  },
+  {
+   "county": "Allegheny",
+   "slug": "allegheny",
+   "current_method": "election_results",
+   "platform": "clarity",
+   "clarity": {
+    "site": "PA/Allegheny",
+    "election_id": "126196",
+    "verified": true,
+    "version": "374579"
+   },
+   "election": "May 19, 2026 General Primary",
+   "cycle_years": 4,
+   "cycle_evidence": {
+    "url": "https://assets.nationbuilder.com/alleghenygop/pages/14/attachments/original/1649263501/RCAC_Bylaws_%282020%29.pdf?1649263501=",
+    "as_of": "2020",
+    "checked_at": "2026-11-28",
+    "detail": "Section 2.2 says district committee members are elected at Pennsylvania gubernatorial primaries. This indicates a four-year election cycle, subject to later rule changes."
+   },
+   "notes": "Clarity blocks scripted and headless access (HTTP 403), so the Summary CSV export is downloaded by a person from the results page Downloads menu."
+  },
+  {
+   "county": "Armstrong",
+   "slug": "armstrong",
+   "current_method": "election_results",
+   "platform": "manual",
+   "election": "May 19, 2026 General Primary",
+   "cycle_years": null
+  },
+  {
+   "county": "Beaver",
+   "slug": "beaver",
+   "current_method": "election_results",
+   "platform": "textreport",
+   "election": "April 23, 2024 General Primary",
+   "cycle_years": null,
+   "textreport": {
+    "election_id": "2024-primary",
+    "version": "official",
+    "url": "https://www.beavercountypa.gov/getmedia/2145b2e1-e2ae-4e76-a59e-7d5ceb30769d/April-2024-Summary-Report.pdf",
+    "title": "official results report",
+    "contest_pattern": "^REP REPUBLICAN (?<seat>COMMITTEEMAN|COMMITTEEWOMAN) (?<precinct>.+)$",
+    "any_contest": "^(REP|DEM|LIB|GRN|NON|IND)\\s+\\S",
+    "end": "^(Not Assigned|Total Votes Cast|Contest Totals)\\b"
+   }
+  },
+  {
+   "county": "Bedford",
+   "slug": "bedford",
+   "current_method": "election_results",
+   "platform": "textreport",
+   "election": "April 23, 2024 General Primary",
+   "cycle_years": null,
+   "textreport": {
+    "election_id": "2024-primary",
+    "version": "official",
+    "url": "https://www.bedfordcountypa.org/OfficialElectionSummaryDistrictReportRPT.pdf",
+    "title": "official results report",
+    "contest_pattern": "^Republican (?<seat>Committee Person) - (?<precinct>.+?)(?: \\(REP\\))?(?: \\(Vote(?: for(?: (?<n>\\d+)\\))?)?)?$",
+    "any_contest": "\\(Vote(?: for(?: \\d+\\))?)?$",
+    "end": "^Total Votes\\s+[\\d,]"
+   }
+  },
+  {
+   "county": "Berks",
+   "slug": "berks",
+   "current_method": "election_results",
+   "platform": "textreport",
+   "election": "May 19, 2026 General Primary",
+   "cycle_years": 4,
+   "cycle_evidence": {
+    "url": "https://www.berkspa.gov/getmedia/b3a59209-144f-48fa-b95b-16033293fc49/1.Candidate-Instructions-2026.pdf",
+    "as_of": "2026-05-19",
+    "checked_at": "2026-11-28",
+    "detail": "Berks County Election Services 2026 candidate instructions state that all county committee positions have four-year terms."
+   },
+   "textreport": {
+    "election_id": "2026-primary",
+    "version": "official",
+    "url": "https://www.berkspa.gov/getmedia/3b6ee6f8-7498-47d9-bf3c-ab7203d0517e/Summary-Report-5-19-2026.pdf",
+    "contest_pattern": "^REP County (?<seat>Committeeman|Committeewoman|Committeeperson) (?<precinct>.+)$",
+    "any_contest": "^(REP|DEM|LIB|GRN|NON|IND)\\s+\\S",
+    "title": "summary report",
+    "end": "^(Not Assigned|Total Votes Cast|Contest Totals)\\b"
+   }
+  },
+  {
+   "county": "Blair",
+   "slug": "blair",
+   "current_method": "election_results",
+   "platform": "textreport",
+   "election": "May 20, 2025 Municipal Primary",
+   "cycle_years": null,
+   "textreport": {
+    "election_id": "2025-primary",
+    "version": "official",
+    "url": "https://www.blaircountypa.gov/getmedia/d0d60212-69ad-4f36-af9d-7c26e2319bc4/Official-Summary-Results-Report.pdf",
+    "contest_pattern": "^REP (?<seat>COUNTY COMMITTEE) (?<precinct>.+)$",
+    "any_contest": "^(REP|DEM|LIB|GRN|NON|IND)\\s+\\S",
+    "end": "^(Not Assigned|Total Votes Cast|Contest Totals)\\b",
+    "title": "official results report"
+   }
+  },
+  {
+   "county": "Bradford",
+   "slug": "bradford",
+   "current_method": "election_results",
+   "platform": "manual",
+   "election": "April 23, 2024 General Primary",
+   "cycle_years": null
+  },
+  {
+   "county": "Bucks",
+   "slug": "bucks",
+   "current_method": "election_results",
+   "platform": "textreport",
+   "election": "May 19, 2026 General Primary",
+   "cycle_years": 2,
+   "cycle_evidence": {
+    "url": "https://www.buckscounty.gov/DocumentCenter/View/25920/2026-General-Primary---Official-Candidate-Listing---UPD-4-9-2026",
+    "as_of": "2026-04-09",
+    "checked_at": "2026-11-28",
+    "detail": "County Board of Elections official 2026 candidate list labels Republican Committeeman and Committeewoman contests as two-year terms; next regular election is projected for 2028, subject to rule changes."
+   },
+   "textreport": {
+    "election_id": "2026-primary",
+    "version": "official",
+    "url": "https://www.buckscounty.gov/DocumentCenter/View/27504",
+    "page": "https://www.buckscounty.gov/1206/Election-Results",
+    "title": "certified results report",
+    "contest_pattern": "^(?<precinct>.+?) (?<seat>COMMITTEEMAN|COMMITTEEWOMAN) \\(Rep\\) \\(Vote for (?<n>\\d+)\\)$",
+    "any_contest": "\\(Vote for \\d+\\)$",
+    "end": "^Total\\s+[\\d,]",
+    "precinct_aliases": {
+     "UPPER SOUTHAMTPON TOWNSHIP WEST 1": "UPPER SOUTHAMPTON TOWNSHIP WEST 1",
+     "WARRINGTON TOWNSHIP DISTIRCT 4": "WARRINGTON TOWNSHIP DISTRICT 4",
+     "YARDLY BOROUGH": "YARDLEY BOROUGH"
+    }
+   }
+  },
+  {
+   "county": "Butler",
+   "slug": "butler",
+   "current_method": "election_results",
+   "platform": "textreport",
+   "election": "May 19, 2026 General Primary",
+   "cycle_years": null,
+   "textreport": {
+    "election_id": "2026-primary",
+    "version": "official",
+    "url": "https://butlercountypa.gov/DocumentCenter/View/13313/SUMMARY-REPORT-PDF",
+    "contest_pattern": "^REP REPUBLICAN PRECINCT (?<seat>COMMITTEEMAN|COMMITTEEWOMAN) (?<precinct>.+)$",
+    "any_contest": "^(REP|DEM|LIB|GRN|NON|IND)\\s+\\S",
+    "end": "^(Not Assigned|Total Votes Cast|Contest Totals)\\b",
+    "title": "official results report"
+   }
+  },
+  {
+   "county": "Cambria",
+   "slug": "cambria",
+   "current_method": "election_results",
+   "platform": "electionware",
+   "election": "May 19, 2026 General Primary",
+   "cycle_years": null,
+   "notes": "Official results are an Electionware election summary PDF on cambriacountypa.gov (not on Clarity; Clarity 127572 is the November 2026 general). The site refuses scripted requests, so the PDF is downloaded by a person. One contest per precinct, \"REP REPUBLICAN COUNTY COMMITTEE PERSONS <precinct>\", vote for 2.",
+   "electionware": {
+    "election_id": "2026-primary",
+    "version": "official",
+    "url": "https://www.cambriacountypa.gov/download/515/2026-general-primary/14981/cambria_pa_dos_official_summary_text_groups_6-8-26.pdf",
+    "page": "https://www.cambriacountypa.gov/election-office/"
+   }
+  },
+  {
+   "county": "Cameron",
+   "slug": "cameron",
+   "current_method": "election_results",
+   "platform": "manual",
+   "election": "May 19, 2026 General Primary (unofficial results)",
+   "cycle_years": null
+  },
+  {
+   "county": "Carbon",
+   "slug": "carbon",
+   "current_method": "election_results",
+   "platform": "manual",
+   "election": "May 19, 2026 General Primary",
+   "cycle_years": null
+  },
+  {
+   "county": "Centre",
+   "slug": "centre",
+   "current_method": "seat_allocation",
+   "platform": "manual",
+   "election": "Appointed by the county chair under party bylaws; no 2026 precinct committee ballot",
+   "cycle_years": null
+  },
+  {
+   "county": "Chester",
+   "slug": "chester",
+   "current_method": "election_results",
+   "platform": "textreport",
+   "election": "May 19, 2026 General Primary",
+   "cycle_years": 2,
+   "textreport": {
+    "election_id": "2026-primary",
+    "version": "official",
+    "url": "https://www.chesco.org/DocumentCenter/View/85012",
+    "page": "https://www.chesco.org/3979/Archived-Election-Results",
+    "title": "Electionware election summary",
+    "contest_pattern": "^REP Republican County (?<seat>Committee Member) (?<precinct>.+)$",
+    "any_contest": "^(REP|DEM|LIB|GRN|NON|IND)\\s+\\S",
+    "end": "^(Not Assigned|Total Votes Cast|Contest Totals)\\b"
+   }
+  },
+  {
+   "county": "Clarion",
+   "slug": "clarion",
+   "current_method": "election_results",
+   "platform": "manual",
+   "election": "April 23, 2024 General Primary",
+   "cycle_years": null
+  },
+  {
+   "county": "Clearfield",
+   "slug": "clearfield",
+   "current_method": "election_results",
+   "platform": "textreport",
+   "election": "April 23, 2024 General Primary",
+   "cycle_years": null,
+   "textreport": {
+    "election_id": "2024-primary",
+    "version": "official",
+    "url": "https://clearfieldcountypa.gov/DocumentCenter/View/129/Precinct-Report-PDF",
+    "title": "official results report",
+    "contest_pattern": "^REP (?<seat>MEMBER) OF THE REPUBLICAN COUNTY COMMITTEE (?<precinct>.+)$",
+    "any_contest": "^(REP|DEM|LIB|GRN|NON|IND|Rep|Dem)\\s+\\S",
+    "end": "^(Not Assigned|Total Votes Cast|Contest Totals)\\b"
+   }
+  },
+  {
+   "county": "Clinton",
+   "slug": "clinton",
+   "current_method": "election_results",
+   "platform": "manual",
+   "election": "May 19, 2026 General Primary",
+   "cycle_years": null
+  },
+  {
+   "county": "Columbia",
+   "slug": "columbia",
+   "current_method": "election_results",
+   "platform": "manual",
+   "election": "May 19, 2026 General Primary",
+   "cycle_years": null
+  },
+  {
+   "county": "Crawford",
+   "slug": "crawford",
+   "current_method": "election_results",
+   "platform": "clarity",
+   "clarity": {
+    "site": "PA/Crawford",
+    "election_id": "126362",
+    "version": "378478",
+    "verified": true,
+    "party": "REP",
+    "contest_pattern": "^LOCAL REPUBLICAN (?<seat>COMMITTEEPEOPLE) for (?<precinct>.+?) \\(REP\\)$"
+   },
+   "election": "May 19, 2026 General Primary",
+   "cycle_years": 4,
+   "cycle_evidence": {
+    "url": "https://crawfordcountypa.net/wp-content/uploads/2026/04/2026-Primary-UMOVA-Notice.pdf",
+    "as_of": "2026-04",
+    "checked_at": "2026-11-28",
+    "detail": "Official 2026 primary notice lists Republican County Committee as a four-year term; the same election cycle would next recur in 2030, subject to future party rule changes."
+   },
+   "notes": "Holder names are added with add-holders.mjs, keeping the statuses in the county file (the Summary CSV omits write-in rows or uses county-specific write-in labels)."
+  },
+  {
+   "county": "Cumberland",
+   "slug": "cumberland",
+   "current_method": "election_results",
+   "platform": "textreport",
+   "election": "May 19, 2026 General Primary",
+   "cycle_years": 4,
+   "textreport": {
+    "election_id": "2026-primary",
+    "version": "official",
+    "url": "https://records.ccpa.net/Weblink_Public/ElectronicFile.aspx?docid=1897331&dbid=7&repo=County-of-Cumberland-8",
+    "contest_pattern": "^REP (?<seat>COMMITTEEMAN|COMMITTEEWOMAN) - 4 YEAR TERM (?<precinct>.+)$",
+    "any_contest": "^(REP|DEM|LIB|GRN|NON|IND)\\s+\\S",
+    "title": "result book summary, Republican",
+    "end": "^(Not Assigned|Total Votes Cast|Contest Totals)\\b"
+   }
+  },
+  {
+   "county": "Dauphin",
+   "slug": "dauphin",
+   "current_method": "election_results",
+   "platform": "manual",
+   "election": "May 19, 2026 General Primary",
+   "cycle_years": 4
+  },
+  {
+   "county": "Delaware",
+   "slug": "delaware",
+   "current_method": "election_results",
+   "platform": "clarity",
+   "clarity": {
+    "site": "PA/Delaware",
+    "election_id": "120839",
+    "version": "338133",
+    "verified": true,
+    "party": "REP",
+    "contest_pattern": "^(?<seat>Committeeman|Committeewoman), (?<precinct>.+)$"
+   },
+   "election": "April 23, 2024 General Primary",
+   "cycle_years": 4,
+   "notes": "Republican committee is elected in presidential-year primaries; election 120839 is the April 23, 2024 primary. Holder names are added with add-holders.mjs, keeping the statuses in the county file.",
+   "cycle_evidence": {
+    "url": "https://www.delcopa.gov/sites/default/files/2025-07/Write-in%20Cumulative%20Results%20with%20Aliases-5-1-2024%2004-55-31%20PM.pdf",
+    "as_of": "2024-05-01",
+    "checked_at": "2026-11-28",
+    "detail": "County-hosted May 1, 2024 Republican committee write-in resolution report labels precinct Committeeman and Committeewoman contests as four-year terms. The vote totals are marked unofficial and are not used to infer winners or vacancies."
+   }
+  },
+  {
+   "county": "Elk",
+   "slug": "elk",
+   "current_method": "none_found",
+   "platform": "manual",
+   "election": "Republican county committee selection method unverified",
+   "cycle_years": null
+  },
+  {
+   "county": "Erie",
+   "slug": "erie",
+   "current_method": "election_results",
+   "platform": "textreport",
+   "election": "May 19, 2026 General Primary",
+   "cycle_years": null,
+   "textreport": {
+    "election_id": "2026-primary",
+    "version": "official",
+    "url": "https://www.eriecountycouncilpa.gov/uploads/modules/resources/031365_2026_general_primary_official_results.pdf",
+    "title": "official results report",
+    "contest_pattern": "^(?<precinct>.+?) REPUBLICAN (?<seat>COMMITTEE PERSON)(?: \\(Vote(?: for(?: (?<n>\\d+)\\))?)?)?$",
+    "any_contest": "\\(Vote(?: for(?: \\d+\\))?)?$",
+    "end": "^Total Votes\\s+[\\d,]"
+   }
+  },
+  {
+   "county": "Fayette",
+   "slug": "fayette",
+   "current_method": "election_results",
+   "platform": "manual",
+   "election": "May 19, 2026 General Primary; four-year county committee term",
+   "cycle_years": 4
+  },
+  {
+   "county": "Forest",
+   "slug": "forest",
+   "current_method": "seat_allocation",
+   "platform": "manual",
+   "election": "May 19, 2026 General Primary; Republican committee member contest",
+   "cycle_years": null
+  },
+  {
+   "county": "Franklin",
+   "slug": "franklin",
+   "current_method": "roster",
+   "platform": "livevoterturnout",
+   "results_url": "https://www.livevoterturnout.com/ENR/franklinpaenr/14/en/Index_14.html",
+   "election": "May 19, 2026 General Primary",
+   "cycle_years": null
+  },
+  {
+   "county": "Fulton",
+   "slug": "fulton",
+   "current_method": "seat_allocation",
+   "platform": "manual",
+   "election": "Appointment permitted; committee election cycle not stated by the party",
+   "cycle_years": null
+  },
+  {
+   "county": "Greene",
+   "slug": "greene",
+   "current_method": "election_results",
+   "platform": "manual",
+   "election": "May 19, 2026 General Primary",
+   "cycle_years": null
+  },
+  {
+   "county": "Huntingdon",
+   "slug": "huntingdon",
+   "current_method": "election_results",
+   "platform": "textreport",
+   "election": "May 19, 2026 General Primary",
+   "cycle_years": null,
+   "textreport": {
+    "election_id": "2026-primary",
+    "version": "official",
+    "url": "https://www.huntingdoncountypa.gov/getmedia/d4f9a9cb-a099-4ce3-ae35-811271050617/Final-Precinct-Summary.pdf",
+    "title": "official results report",
+    "contest_pattern": "^REP (?<seat>MEMBER) OF REPUBLICAN COUNTY COMMITTEE (?<precinct>.+)$",
+    "any_contest": "^(REP|DEM|LIB|GRN|NON|IND|Rep|Dem)\\s+\\S",
+    "end": "^(Not Assigned|Total Votes Cast|Contest Totals)\\b"
+   }
+  },
+  {
+   "county": "Indiana",
+   "slug": "indiana",
+   "current_method": "election_results",
+   "platform": "textreport",
+   "election": "May 19, 2026 General Primary",
+   "cycle_years": 4,
+   "cycle_evidence": {
+    "url": "https://www.indianacountypa.gov/wp-content/uploads/Republican-Candidates-May-19-2026.pdf",
+    "as_of": "2026-05-19",
+    "checked_at": "2026-11-28",
+    "detail": "Official 2026 Republican candidate list marks each County Committee contest as a four-year term; the same election cycle would next recur in 2030, subject to future party rule changes."
+   },
+   "textreport": {
+    "election_id": "2026-primary",
+    "version": "official",
+    "url": "https://www.indianacountypa.gov/wp-content/uploads/May-19-2026-Summary-Report-Second-Signing.pdf",
+    "contest_pattern": "^REP REP (?<seat>COUNTY COMM) (?<precinct>.+)$",
+    "any_contest": "^(REP|DEM|LIB|GRN|NON|IND)\\s+\\S",
+    "end": "^(Not Assigned|Total Votes Cast|Contest Totals)\\b",
+    "title": "official results report"
+   }
+  },
+  {
+   "county": "Jefferson",
+   "slug": "jefferson",
+   "current_method": "election_results",
+   "platform": "textreport",
+   "election": "April 23, 2024 General Primary",
+   "cycle_years": null,
+   "textreport": {
+    "election_id": "2024-primary",
+    "version": "official",
+    "url": "https://www.jeffersoncountypa.gov/wp-content/uploads/2024/05/ElectionSummaryReportRPTOfficial.pdf",
+    "title": "official results report",
+    "contest_pattern": "^Republican (?<seat>Committeeperson) \\(4 Yr\\) - (?<precinct>.+?)(?: \\(Rep\\))?(?: \\(Vote(?: for(?: (?<n>\\d+)\\))?)?)?$",
+    "any_contest": "\\(Vote(?: for(?: \\d+\\))?)?$",
+    "end": "^Total Votes\\s+[\\d,]"
+   }
+  },
+  {
+   "county": "Juniata",
+   "slug": "juniata",
+   "current_method": "election_results",
+   "platform": "textreport",
+   "election": "May 19, 2026 General Primary",
+   "cycle_years": null,
+   "textreport": {
+    "election_id": "2026-primary",
+    "version": "official",
+    "url": "https://www.juniatacountypa.gov/DocumentCenter/View/417/2026-Primary-Precinct-Report-PDF",
+    "title": "official precinct summary",
+    "contest_pattern": "^(?<precinct>.+?) REPUBLICAN (?<seat>COMMITTEEPERSON)$",
+    "end": "^(Not Assigned|Total Votes Cast|Contest Totals)\\b"
+   }
+  },
+  {
+   "county": "Lackawanna",
+   "slug": "lackawanna",
+   "current_method": "election_results",
+   "platform": "textreport",
+   "election": "May 19, 2026 General Primary",
+   "cycle_years": null,
+   "textreport": {
+    "election_id": "2026-primary",
+    "version": "official",
+    "url": "https://www.lackawannacounty.org/Document_center/Department/Elections/P26.SUM.Certified.pdf",
+    "contest_pattern": "^REP DISTRICT (?<seat>COMMITTEEMAN|COMMITTEEWOMAN) (?<precinct>.+)$",
+    "any_contest": "^(REP|DEM|LIB|GRN|NON|IND)\\s+\\S",
+    "end": "^(Not Assigned|Total Votes Cast|Contest Totals)\\b",
+    "title": "official results report"
+   }
+  },
+  {
+   "county": "Lancaster",
+   "slug": "lancaster",
+   "current_method": "election_results",
+   "platform": "textreport",
+   "election": "May 19, 2026 General Primary",
+   "cycle_years": 2,
+   "textreport": {
+    "election_id": "2026-primary",
+    "version": "official",
+    "url": "https://electionresults.lancastercountypa.gov/cdn/results/01000000-0c90-bed5-2b89-08dc580b8c0e/Detailed%20Results_2b17c9e4-4bdc-46c9-8fac-fd472d371665.PDF",
+    "page": "https://electionresults.lancastercountypa.gov/results/public/lancaster-county-pa/elections",
+    "title": "official detailed results",
+    "contest_pattern": "^REPUBLICAN (?<seat>COMMITTEEMAN|COMMITTEEWOMAN) (?<precinct>.+)$",
+    "end": "^Total Votes Cast\\s+[\\d,]"
+   }
+  },
+  {
+   "county": "Lawrence",
+   "slug": "lawrence",
+   "current_method": "roster",
+   "platform": "roster",
+   "election": "May 20, 2025 Municipal Primary (committee term 2025-2029)",
+   "cycle_years": null,
+   "roster": {
+    "election_id": "2025-roster",
+    "version": "official",
+    "url": "https://lawrencecountypa.gov/getmedia/22a187c1-6e6d-4ea9-88a4-d7db094171e9/REPUBLICAN-COUNTY-COMMITTEE-2026-updated-NOV-19-2026.pdf",
+    "seats": 2,
+    "title": "roster revised November 19, 2026"
+   }
+  },
+  {
+   "county": "Lebanon",
+   "slug": "lebanon",
+   "current_method": "election_results",
+   "platform": "textreport",
+   "election": "April 23, 2024 Presidential Primary",
+   "cycle_years": 4,
+   "textreport": {
+    "election_id": "2024-primary",
+    "version": "official",
+    "url": "https://www.lebanoncountypa.gov/getmedia/e9cee5d6-e6e1-4548-87fe-3d4c532e06ac/Official-Primary-Precicint-Summary-Report-v-5.pdf",
+    "contest_pattern": "^REP (?<seat>MEMBER) OF REPUBLICAN COUNTY COMMITTEE (?<precinct>.+)$",
+    "any_contest": "^(REP|DEM|LIB|GRN|NON|IND)\\s+\\S",
+    "title": "precinct summary results",
+    "end": "^(Not Assigned|Total Votes Cast|Contest Totals)\\b"
+   }
+  },
+  {
+   "county": "Lehigh",
+   "slug": "lehigh",
+   "current_method": "election_results",
+   "platform": "textreport",
+   "results_url": "https://www.livevoterturnout.com/ENR/lehighpaenr/12/en/Index_12.html",
+   "election": "May 19, 2026 General Primary",
+   "cycle_years": 2,
+   "cycle_evidence": {
+    "url": "https://lehighgop.com/become-a-committee-member/",
+    "as_of": "2026-11-28",
+    "checked_at": "2026-11-28",
+    "detail": "County Republican committee says two members per precinct are elected every two years in the primary during even years; next regular election is projected for 2028, subject to rule changes."
+   },
+   "textreport": {
+    "election_id": "2026-primary",
+    "version": "official",
+    "url": "https://www.lehighcounty.org/Portals/0/PDF/Voter/Election%20Results/ResultsSummary060126a.pdf",
+    "contest_pattern": "^REP (?<seat>Member) of the County Committee (?<precinct>.+)$",
+    "any_contest": "^(REP|DEM|LIB|GRN|NON|IND)\\s+\\S",
+    "end": "^(Not Assigned|Total Votes Cast|Contest Totals)\\b",
+    "title": "official results report"
+   }
+  },
+  {
+   "county": "Luzerne",
+   "slug": "luzerne",
+   "current_method": "election_results",
+   "platform": "textreport",
+   "election": "April 23, 2024 General Primary",
+   "cycle_years": null,
+   "notes": "Republican committee is elected in presidential-year primaries. The April 23, 2024 primary results were published only as a PDF (luzernecounty.org DocumentCenter 43924), not on Clarity; Clarity 126281 is the 2026 primary, which has no Republican committee contests.",
+   "textreport": {
+    "election_id": "2024-primary",
+    "version": "official",
+    "url": "https://www.luzernecounty.org/DocumentCenter/View/43924/2024-Primary-Election-Results",
+    "contest_pattern": "^(?<seat>Member) of the Republican County Committee for (?<precinct>.+?)(?: \\(REP\\))?(?: \\(Vote(?: for \\d+\\))?)?$",
+    "any_contest": "\\((REP|DEM)\\)$",
+    "end": "^Total Votes\\s+[\\d,]",
+    "title": "2024 primary results"
+   }
+  },
+  {
+   "county": "Lycoming",
+   "slug": "lycoming",
+   "current_method": "roster",
+   "platform": "textreport",
+   "election": "May 19, 2026 General Primary",
+   "cycle_years": null,
+   "textreport": {
+    "election_id": "2026-primary",
+    "version": "official",
+    "url": "https://www.lycomingcountypa.gov/Documents/Government/Departments/Voter%20Services/PreviousResults/2026GPOfficial.pdf",
+    "page": "https://www.lycomingcountypa.gov/government/departments/voter_services/previouselectionresults.php",
+    "title": "official results report",
+    "contest_pattern": "^(?<precinct>.+?) Rep Committee \\((?<seat>M|F)\\) \\(Rep\\) \\(Vote for (?<n>\\d+)\\)",
+    "any_contest": "\\(Vote for \\d+\\)",
+    "seat_labels": {
+     "M": "Committeeman",
+     "F": "Committeewoman"
+    },
+    "notes_download": "The county site refuses scripted requests (HTTP 403); download the PDF in a browser."
+   }
+  },
+  {
+   "county": "McKean",
+   "slug": "mckean",
+   "current_method": "seat_allocation",
+   "platform": "manual",
+   "election": "May 19, 2026 General Primary",
+   "cycle_years": null
+  },
+  {
+   "county": "Mercer",
+   "slug": "mercer",
+   "current_method": "election_results",
+   "platform": "textreport",
+   "election": "May 19, 2026 General Primary",
+   "cycle_years": null,
+   "textreport": {
+    "election_id": "2026-primary",
+    "version": "official",
+    "url": "https://www.mercercountypa.gov/election/Election.Results/2026/PRIMARY/PRECINCT.pdf",
+    "contest_pattern": "^REP PRECINCT (?<seat>COMMITTEEMAN|COMMITTEEWOMAN) (?<precinct>.+)$",
+    "any_contest": "^(REP|DEM|LIB|GRN|NON|IND)\\s+\\S",
+    "end": "^(Not Assigned|Total Votes Cast|Contest Totals)\\b",
+    "title": "official results report"
+   }
+  },
+  {
+   "county": "Mifflin",
+   "slug": "mifflin",
+   "current_method": "election_results",
+   "platform": "manual",
+   "election": "May 19, 2026 General Primary",
+   "cycle_years": null
+  },
+  {
+   "county": "Monroe",
+   "slug": "monroe",
+   "current_method": "roster",
+   "platform": "htmllines",
+   "election": "May 19, 2026 General Primary",
+   "cycle_years": null,
+   "htmllines": {
+    "election_id": "2026-primary",
+    "version": "official",
+    "url": "https://agencies2.monroecountypa.gov/ElectionResults/Committee?party=Republican&id=9",
+    "title": "Republican committee results",
+    "contest_pattern": "^(?<seat>MEMBER) OF REPUBLICAN COUNTY COMMITTEE (?<precinct>.+)$"
+   }
+  },
+  {
+   "county": "Montgomery",
+   "slug": "montgomery",
+   "current_method": "election_results",
+   "platform": "textreport",
+   "election": "May 19, 2026 General Primary",
+   "cycle_years": null,
+   "textreport": {
+    "election_id": "2026-primary",
+    "version": "official",
+    "url": "https://webapp07.montcopa.org/election/2026UnofficialPrimaryElectionSummaryReport.pdf",
+    "title": "election summary report marked OFFICIAL RESULTS, dated 6/8/2026",
+    "contest_pattern": "^(?<precinct>.+?) Republican (?<seat>Committeeperson) \\(Vote for (?<n>\\d+)\\)$",
+    "any_contest": "\\(Vote for \\d+\\)$",
+    "end": "^Total Votes\\s+[\\d,]"
+   }
+  },
+  {
+   "county": "Montour",
+   "slug": "montour",
+   "current_method": "election_results",
+   "platform": "textreport",
+   "election": "May 19, 2026 General Primary",
+   "cycle_years": null,
+   "textreport": {
+    "election_id": "2026-primary",
+    "version": "official",
+    "url": "https://montourcounty.gov/getmedia/95249aa6-64cd-4f46-b216-4e94692e4604/19-May-2026-Official-Election-Summary.pdf",
+    "title": "official results report",
+    "contest_pattern": "^REP (?<seat>COMMITTEEPERSON) (?<precinct>.+)$",
+    "any_contest": "^(REP|DEM|LIB|GRN|NON|IND|Rep|Dem)\\s+\\S",
+    "end": "^(Not Assigned|Total Votes Cast|Contest Totals)\\b"
+   }
+  },
+  {
+   "county": "Northampton",
+   "slug": "northampton",
+   "current_method": "election_results",
+   "platform": "textreport",
+   "election": "May 19, 2026 General Primary",
+   "cycle_years": null,
+   "textreport": {
+    "election_id": "2026-primary",
+    "version": "official",
+    "url": "https://www.norcopa.gov/corecode/uploads/document6/uploaded_pdfs/corecode/PE26%20Precinct%20Level%20Summary%20Results_2715.pdf",
+    "contest_pattern": "^REP REPUBLICAN (?<seat>COMMITTEE PERSONS?) (?<precinct>.+)$",
+    "any_contest": "^(REP|DEM|LIB|GRN|NON|IND)\\s+\\S",
+    "title": "precinct level summary",
+    "end": "^(Not Assigned|Total Votes Cast|Contest Totals)\\b"
+   }
+  },
+  {
+   "county": "Northumberland",
+   "slug": "northumberland",
+   "current_method": "election_results",
+   "platform": "textreport",
+   "election": "May 19, 2026 General Primary",
+   "cycle_years": null,
+   "textreport": {
+    "election_id": "2026-primary",
+    "version": "official",
+    "url": "https://www.northumberlandcountypa.gov/htdocs/wp-content/uploads/documents/elections/2026_0519_official/overall.pdf",
+    "title": "official results report",
+    "contest_pattern": "^REP County (?<seat>Committeeperson) (?<precinct>.+)$",
+    "any_contest": "^(REP|DEM|LIB|GRN|NON|IND|Rep|Dem)\\s+\\S",
+    "end": "^(Not Assigned|Total Votes Cast|Contest Totals)\\b"
+   }
+  },
+  {
+   "county": "Perry",
+   "slug": "perry",
+   "current_method": "election_results",
+   "platform": "textreport",
+   "election": "April 23, 2024 General Primary",
+   "cycle_years": null,
+   "textreport": {
+    "election_id": "2024-primary",
+    "version": "official",
+    "url": "https://perryco.org/wp-content/uploads/2025/04/Statement-of-Votes-Cast-by-Precincts-for-PA_Perry_2024P_Official-198.pdf",
+    "title": "official results report",
+    "contest_pattern": "^(?<precinct>.+?) REPUBLICAN (?<seat>COMMITTEE PERSONS) \\(REP\\) \\(Vote for (?<n>\\d+)\\)$",
+    "any_contest": "\\(Vote for \\d+\\)$",
+    "end": "^Total\\s+[\\d,]"
+   }
+  },
+  {
+   "county": "Philadelphia",
+   "slug": "philadelphia",
+   "current_method": "election_results",
+   "platform": "winners",
+   "election": "May 19, 2026 General Primary",
+   "cycle_years": null,
+   "winners": {
+    "election_id": "2026-primary",
+    "version": "official",
+    "url": "https://vote.phila.gov/media/2026_PRI_COMMITTEEPEOPLE_WINNERS_REPUBLICAN.xlsx",
+    "race_column": "A",
+    "name_column": "C",
+    "race_pattern": "^(?<precinct>\\d{2}-\\d{2}) REP$",
+    "seat": "Member of the Ward Executive Committee",
+    "vote_for": 2
+   }
+  },
+  {
+   "county": "Pike",
+   "slug": "pike",
+   "current_method": "election_results",
+   "platform": "manual",
+   "election": "May 19, 2026 General Primary",
+   "cycle_years": null
+  },
+  {
+   "county": "Potter",
+   "slug": "potter",
+   "current_method": "election_results",
+   "platform": "manual",
+   "election": "May 19, 2026 General Primary; Republican committeeman and committeewoman contests",
+   "cycle_years": null
+  },
+  {
+   "county": "Schuylkill",
+   "slug": "schuylkill",
+   "current_method": "election_results",
+   "platform": "textreport",
+   "election": "May 19, 2026 General Primary",
+   "cycle_years": null,
+   "textreport": {
+    "election_id": "2026-primary",
+    "version": "official",
+    "url": "https://www.schuylkillcountypa.gov/Document_Center/Departments/Election%20Bureau/2026/Primary/Election%20Results/2026%20Primary%20Official%20Final%20Results.pdf",
+    "title": "2026 Primary Official Final Results",
+    "contest_pattern": "^Rep (?<seat>MEMBER) OF REPUBLICAN COUNTY COMMITTEE (?<precinct>.+)$",
+    "any_contest": "^(REP|DEM|LIB|GRN|NON|IND|Rep|Dem)\\s+\\S",
+    "end": "^(Not Assigned|Total Votes Cast|Contest Totals)\\b"
+   }
+  },
+  {
+   "county": "Snyder",
+   "slug": "snyder",
+   "current_method": "roster",
+   "platform": "manual",
+   "election": "April 23, 2024 General Primary (term 2024-2027)",
+   "cycle_years": null
+  },
+  {
+   "county": "Somerset",
+   "slug": "somerset",
+   "current_method": "candidate_listing",
+   "platform": "manual",
+   "election": "May 19, 2026 General Primary",
+   "cycle_years": null
+  },
+  {
+   "county": "Sullivan",
+   "slug": "sullivan",
+   "current_method": "election_results",
+   "platform": "textreport",
+   "election": "April 23, 2024 Presidential Primary",
+   "cycle_years": null,
+   "textreport": {
+    "election_id": "2024-primary",
+    "version": "official",
+    "url": "https://www.sullivancountypa.gov/s/SOVC2-OFFICIAL_PA_Sullivan_2024_Primary_bdfx.pdf",
+    "title": "official results report",
+    "contest_pattern": "^COUNTY REPUBLICAN (?<seat>COMMITTEE) - (?<precinct>.+?)(?: \\(REP\\))?(?: \\(Vote(?: for(?: (?<n>\\d+)\\))?)?)?$",
+    "any_contest": "\\(Vote(?: for(?: \\d+\\))?)?$",
+    "end": "^Total Votes\\s+[\\d,]",
+    "label_column": 0
+   }
+  },
+  {
+   "county": "Susquehanna",
+   "slug": "susquehanna",
+   "current_method": "election_results",
+   "platform": "manual",
+   "election": "May 19, 2026 General Primary",
+   "cycle_years": null
+  },
+  {
+   "county": "Tioga",
+   "slug": "tioga",
+   "current_method": "election_results",
+   "platform": "textreport",
+   "election": "May 19, 2026 General Primary",
+   "cycle_years": null,
+   "textreport": {
+    "election_id": "2026-primary",
+    "version": "official",
+    "url": "https://tiogacountypa.us/getmedia/323fceeb-bb07-486c-9912-75a93b4bae7b/Official-Primary-Election-Results-2026.pdf",
+    "title": "official results report",
+    "contest_pattern": "^REP REP COMM (?<seat>MAN|WOMAN) (?<precinct>.+)$",
+    "any_contest": "^(REP|DEM|LIB|GRN|NON|IND|Rep|Dem)\\s+\\S",
+    "end": "^(Not Assigned|Total Votes Cast|Contest Totals)\\b",
+    "seat_labels": {
+     "MAN": "Committeeman",
+     "WOMAN": "Committeewoman"
+    }
+   }
+  },
+  {
+   "county": "Union",
+   "slug": "union",
+   "current_method": "seat_allocation",
+   "platform": "manual",
+   "election": "May 19, 2026 General Primary; Republican county committee contest",
+   "cycle_years": null
+  },
+  {
+   "county": "Venango",
+   "slug": "venango",
+   "current_method": "election_results",
+   "platform": "manual",
+   "election": "April 23, 2024 General Primary",
+   "cycle_years": null
+  },
+  {
+   "county": "Warren",
+   "slug": "warren",
+   "current_method": "election_results",
+   "platform": "textreport",
+   "election": "May 19, 2026 General Primary",
+   "cycle_years": null,
+   "textreport": {
+    "election_id": "2026-primary",
+    "version": "official",
+    "url": "https://warrencountypa.gov/DocumentCenter/View/3832/Official-Results-2026-General-Primary",
+    "title": "official results report",
+    "contest_pattern": "^(?<seat>Member) of Warren County Republican Committee (?<precinct>.+?)(?: \\(REP\\))?(?: \\(Vote(?: for(?: (?<n>\\d+)\\))?)?)?$",
+    "any_contest": "\\(Vote(?: for(?: \\d+\\))?)?$",
+    "end": "^Total Votes\\s+[\\d,]"
+   }
+  },
+  {
+   "county": "Washington",
+   "slug": "washington",
+   "current_method": "election_results",
+   "platform": "manual",
+   "election": "May 19, 2026 General Primary",
+   "cycle_years": null
+  },
+  {
+   "county": "Wayne",
+   "slug": "wayne",
+   "current_method": "seat_allocation",
+   "platform": "manual",
+   "election": "April 23, 2024 General Primary county committee allocation",
+   "cycle_years": null
+  },
+  {
+   "county": "Westmoreland",
+   "slug": "westmoreland",
+   "current_method": "election_results",
+   "platform": "manual",
+   "election": "May 19, 2026 General Primary",
+   "cycle_years": null,
+   "notes": "Official Summary Results and Republican winner certification are imported together by import-westmoreland.mjs. The summary report repeats two contest headings at page breaks and wraps one title."
+  },
+  {
+   "county": "Wyoming",
+   "slug": "wyoming",
+   "current_method": "election_results",
+   "platform": "manual",
+   "election": "April 23, 2024 General Primary",
+   "cycle_years": null
+  },
+  {
+   "county": "York",
+   "slug": "york",
+   "current_method": "election_results",
+   "platform": "clarity",
+   "clarity": {
+    "site": "PA/York",
+    "election_id": "126283",
+    "version": "375422",
+    "verified": true,
+    "party": "REP",
+    "contest_pattern": "^(?<precinct>.+?) Republican (?<seat>Committeeperson) 4 Year Term$"
+   },
+   "election": "May 19, 2026 General Primary",
+   "cycle_years": null,
+   "notes": "Holder names are added with add-holders.mjs, keeping the statuses in the county file (the Summary CSV omits write-in rows or uses county-specific write-in labels)."
+  }
+ ]
+}

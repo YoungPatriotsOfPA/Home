@@ -1,0 +1,75 @@
+{
+  "county": "Penobscot County",
+  "checked_at": "2026-11-28",
+  "method": "roster",
+  "election": "County party leadership; 2026 municipal-delegate cycle unverified",
+  "as_of": "2026-11-28",
+  "seats_per_precinct": null,
+  "sources": [
+    {
+      "url": "https://millinocket.org/wp-content/uploads/2026/02/Super-Caucus-Press-Release_Feb-21-2026-2NORTHERN-PENOBSCOT-1.pdf",
+      "title": "Penobscot County Republican Committee 2026 regional caucus notice, hosted by the Town of Millinocket; municipal caucuses to elect county committee members",
+      "type": "source_directory",
+      "as_of": "2026-02-21"
+    },
+    {
+      "url": "https://millinocket.org/government/public-notices/",
+      "title": "Town of Millinocket public notices page linking the Republican regional caucus announcement",
+      "type": "source_directory",
+      "as_of": "2026-11-28"
+    },
+    {
+      "url": "https://mainegop.com/party-resources-penobscot-county/",
+      "title": "Maine GOP Penobscot County leadership page; publication date not stated",
+      "type": "roster",
+      "as_of": "2026-11-28",
+      "sha256": "328433b00ffd8e629d17d194a10719f4494efd331289ee02d2062216ff7f2dc2"
+    }
+  ],
+  "precincts": [
+    {
+      "name": "County party leadership roles displayed by state party",
+      "seats": [
+        {
+          "seat": "Chair",
+          "status": "filled",
+          "source_url": "https://mainegop.com/party-resources-penobscot-county/",
+          "source_checked_at": "2026-11-28",
+          "holder": "Arthur Nickerson"
+        },
+        {
+          "seat": "Vice Chair",
+          "status": "filled",
+          "source_url": "https://mainegop.com/party-resources-penobscot-county/",
+          "source_checked_at": "2026-11-28",
+          "holder": "Laura McIntyre"
+        },
+        {
+          "seat": "Secretary",
+          "status": "filled",
+          "source_url": "https://mainegop.com/party-resources-penobscot-county/",
+          "source_checked_at": "2026-11-28",
+          "holder": "Anne Nickerson"
+        },
+        {
+          "seat": "Treasurer",
+          "status": "filled",
+          "source_url": "https://mainegop.com/party-resources-penobscot-county/",
+          "source_checked_at": "2026-11-28",
+          "holder": "Bob Cote, Jr."
+        }
+      ]
+    }
+  ],
+  "totals": {
+    "precincts": 1,
+    "seats": 4,
+    "filled": 4,
+    "empty": 0,
+    "empty_no_filer": 0,
+    "unknown": 0
+  },
+  "coverage": "partial",
+  "coverage_note": "The undated state GOP page names four county officers, checked November 28, 2026. The 2026 municipal caucus outcome, full delegate capacity, current membership, and vacancies remain unverified.",
+  "notes": "The state party page displays four named leadership roles. Its unnamed Events Coordinator listing is excluded as an ancillary role. The 2026 caucus notice does not report results. These four roles are a partial leadership snapshot, not a complete county committee or certified current roster."
+}

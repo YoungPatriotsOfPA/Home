@@ -1,0 +1,575 @@
+{
+  "county": "Jefferson",
+  "checked_at": "2026-11-24",
+  "method": "election_results",
+  "election": "April 23, 2024 General Primary",
+  "as_of": "2024-05-01",
+  "seats_per_precinct": 2,
+  "sources": [
+    {
+      "url": "https://www.jeffersoncountypa.gov/wp-content/uploads/2024/05/ElectionSummaryReportRPTOfficial.pdf",
+      "title": "Jefferson County Election Summary Report, Closed Primary, April 23, 2024, Official Results (5/1/2024)",
+      "type": "results",
+      "as_of": "2024-05-01"
+    },
+    {
+      "url": "https://www.jeffersoncountypa.gov/wp-content/uploads/2026/05/ElectionSummaryReportRPTADJ-Final.pdf",
+      "title": "Jefferson County Election Summary Report, May 19, 2026 primary (no Republican county committee contests on the ballot)",
+      "type": "results",
+      "as_of": "2026-05-27"
+    },
+    {
+      "url": "https://www.jeffersoncountypa.gov/wp-content/uploads/2024/05/ElectionSummaryReportRPTOfficial.pdf",
+      "title": "Official results export, used for holder names (results.pdf)",
+      "type": "results",
+      "as_of": "2024-05-01",
+      "sha256": "e040fed80bce83569007b28ad27cbce83d7c7c93228c20f5f5876fa27e18386a"
+    }
+  ],
+  "precincts": [
+    {
+      "name": "Barnett Township",
+      "map_id": "420650010",
+      "seats": [
+        {
+          "seat": "Committeeperson",
+          "status": "filled",
+          "holder": "Luc Doolittle"
+        },
+        {
+          "seat": "Committeeperson",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Beaver Township",
+      "map_id": "420650020",
+      "seats": [
+        {
+          "seat": "Committeeperson",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committeeperson",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Bell Township",
+      "map_id": "420650035",
+      "seats": [
+        {
+          "seat": "Committeeperson",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committeeperson",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Big Run Borough",
+      "map_id": "420650050",
+      "seats": [
+        {
+          "seat": "Committeeperson",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committeeperson",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Brockway Borough",
+      "map_id": "420650060",
+      "seats": [
+        {
+          "seat": "Committeeperson",
+          "status": "filled",
+          "holder": "Mary Frey"
+        },
+        {
+          "seat": "Committeeperson",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Brookville 1",
+      "map_id": "420650085",
+      "seats": [
+        {
+          "seat": "Committeeperson",
+          "status": "filled",
+          "holder": "April Miller Crance"
+        },
+        {
+          "seat": "Committeeperson",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Brookville 2",
+      "map_id": "420650095",
+      "seats": [
+        {
+          "seat": "Committeeperson",
+          "status": "filled",
+          "holder": "Randon W Bartley"
+        },
+        {
+          "seat": "Committeeperson",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Clover Township",
+      "map_id": "420650120",
+      "seats": [
+        {
+          "seat": "Committeeperson",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committeeperson",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Corsica Borough",
+      "map_id": "420650130",
+      "seats": [
+        {
+          "seat": "Committeeperson",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committeeperson",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Eldred Township",
+      "map_id": "420650145",
+      "seats": [
+        {
+          "seat": "Committeeperson",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committeeperson",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Falls Creek Borough",
+      "map_id": "420650160",
+      "seats": [
+        {
+          "seat": "Committeeperson",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committeeperson",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Gaskill Township",
+      "map_id": "420650170",
+      "seats": [
+        {
+          "seat": "Committeeperson",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committeeperson",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Heath Township",
+      "map_id": "420650180",
+      "seats": [
+        {
+          "seat": "Committeeperson",
+          "status": "empty"
+        },
+        {
+          "seat": "Committeeperson",
+          "status": "empty"
+        }
+      ]
+    },
+    {
+      "name": "Henderson Township",
+      "map_id": "420650190",
+      "seats": [
+        {
+          "seat": "Committeeperson",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committeeperson",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Knox Township",
+      "map_id": "420650205",
+      "seats": [
+        {
+          "seat": "Committeeperson",
+          "status": "filled",
+          "holder": "Samuel L Bartley"
+        },
+        {
+          "seat": "Committeeperson",
+          "status": "filled",
+          "holder": "Renee Stiver"
+        }
+      ]
+    },
+    {
+      "name": "McCalmont Township",
+      "map_id": "420650225",
+      "seats": [
+        {
+          "seat": "Committeeperson",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committeeperson",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Oliver Township",
+      "map_id": "420650240",
+      "seats": [
+        {
+          "seat": "Committeeperson",
+          "status": "filled",
+          "holder": "Chad Horner"
+        },
+        {
+          "seat": "Committeeperson",
+          "status": "filled",
+          "holder": "Edward J McGinnis"
+        }
+      ]
+    },
+    {
+      "name": "Perry Township",
+      "map_id": "420650275",
+      "seats": [
+        {
+          "seat": "Committeeperson",
+          "status": "filled",
+          "holder": "Danny Kunselman"
+        },
+        {
+          "seat": "Committeeperson",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Pinecreek Township",
+      "map_id": "420650315",
+      "seats": [
+        {
+          "seat": "Committeeperson",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committeeperson",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Polk Township",
+      "map_id": "420650330",
+      "seats": [
+        {
+          "seat": "Committeeperson",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committeeperson",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Porter Township",
+      "map_id": "420650340",
+      "seats": [
+        {
+          "seat": "Committeeperson",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committeeperson",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Punxsutawney 1",
+      "map_id": "420650355",
+      "seats": [
+        {
+          "seat": "Committeeperson",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committeeperson",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Punxsutawney 2",
+      "map_id": "420650375",
+      "seats": [
+        {
+          "seat": "Committeeperson",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committeeperson",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Punxsutawney 3",
+      "map_id": "420650395",
+      "seats": [
+        {
+          "seat": "Committeeperson",
+          "status": "filled",
+          "holder": "Eric C Story"
+        },
+        {
+          "seat": "Committeeperson",
+          "status": "filled",
+          "holder": "Jordan D White"
+        }
+      ]
+    },
+    {
+      "name": "Reynoldsville Borough",
+      "map_id": "420650475",
+      "seats": [
+        {
+          "seat": "Committeeperson",
+          "status": "filled",
+          "holder": "Zach Garman"
+        },
+        {
+          "seat": "Committeeperson",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Ringgold Township",
+      "map_id": "420650510",
+      "seats": [
+        {
+          "seat": "Committeeperson",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committeeperson",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Rose Township",
+      "map_id": "420650525",
+      "seats": [
+        {
+          "seat": "Committeeperson",
+          "status": "filled",
+          "holder": "Karen McNutt"
+        },
+        {
+          "seat": "Committeeperson",
+          "status": "filled",
+          "holder": "Myron McNutt"
+        }
+      ]
+    },
+    {
+      "name": "Snyder Township",
+      "map_id": "420650540",
+      "seats": [
+        {
+          "seat": "Committeeperson",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committeeperson",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Summerville Borough",
+      "map_id": "420650550",
+      "seats": [
+        {
+          "seat": "Committeeperson",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committeeperson",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Sykesville Borough",
+      "map_id": "420650565",
+      "seats": [
+        {
+          "seat": "Committeeperson",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committeeperson",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Timblin Borough",
+      "map_id": "420650580",
+      "seats": [
+        {
+          "seat": "Committeeperson",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committeeperson",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Union Township",
+      "map_id": "420650590",
+      "seats": [
+        {
+          "seat": "Committeeperson",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committeeperson",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Warsaw Township",
+      "map_id": "420650605",
+      "seats": [
+        {
+          "seat": "Committeeperson",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committeeperson",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Washington Township",
+      "map_id": "420650620",
+      "seats": [
+        {
+          "seat": "Committeeperson",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committeeperson",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Winslow Township",
+      "map_id": "420650655",
+      "seats": [
+        {
+          "seat": "Committeeperson",
+          "status": "filled",
+          "holder": "Ronald P Hannah"
+        },
+        {
+          "seat": "Committeeperson",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Worthville Borough",
+      "map_id": "420650690",
+      "seats": [
+        {
+          "seat": "Committeeperson",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committeeperson",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Young Township",
+      "map_id": "420650700",
+      "seats": [
+        {
+          "seat": "Committeeperson",
+          "status": "filled",
+          "holder": "Ron Walker"
+        },
+        {
+          "seat": "Committeeperson",
+          "status": "filled",
+          "holder": "Rose Handyside"
+        }
+      ]
+    }
+  ],
+  "totals": {
+    "precincts": 37,
+    "seats": 74,
+    "filled": 17,
+    "empty": 2,
+    "empty_no_filer": 0,
+    "unknown": 55
+  },
+  "notes": "Jefferson County Republican committee seats were last on the ballot in the April 23, 2024 primary as 'Republican Committeeperson (4 Yr) - <precinct>', vote for 2 per precinct; the May 19, 2026 primary results contain no Republican county committee contests. A seat is 'filled' when a printed ballot candidate received votes, 'empty' when no candidate ran and no write-in votes were cast, and 'unknown' when write-in votes were cast, since the report does not show whether a write-in winner qualified or accepted. The 2024 report has 37 precincts; by 2026 the county reported 38 precincts and renamed Brookville and Punxsutawney districts (e.g. 'Brookville Borough 1') and added a 'Falls Creek Borough 2', so these 2024 names may not match current precinct names. Appointments or vacancies since 2024 are not reflected. Holder names come from the official results export: on each seat already counted as filled, the winning ballot candidate as printed (named write-ins are never used)."
+}

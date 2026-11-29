@@ -1,0 +1,793 @@
+{
+  "county": "Newport County",
+  "checked_at": "2026-11-28",
+  "method": "election_results",
+  "election": "September 9, 2026 Rhode Island statewide primary",
+  "as_of": "2026-09-09",
+  "seats_per_precinct": null,
+  "sources": [
+    {
+      "url": "https://vote.sos.ri.gov/Forms/elections/Reports/Candidates.xlsx",
+      "title": "Rhode Island Secretary of State 2026 candidates workbook, last modified July 30, 2026: 37 qualified Little Compton Republican Town Committee candidates marked W.P=Yes and On P.B=No; checked November 28, 2026",
+      "type": "candidate_results_export",
+      "as_of": "2026-07-30",
+      "sha256": "a843550e1d5130bb8298ec6d226f57d63008f3b77d1500750397456a0e445b80"
+    },
+    {
+      "url": "https://webserver.rilegislature.gov/Statutes/TITLE17/17-15/17-15-11.htm",
+      "title": "R.I. Gen. Laws § 17-15-11: uncontested party committee candidates are declared elected without being printed on the primary ballot",
+      "type": "rules",
+      "as_of": "2026-11-28"
+    },
+    {
+      "url": "https://lcrigop.org/candidates/michael-rocha",
+      "title": "Little Compton Republican 2026 Michael Rocha candidate page; corroborating party context only (the SOS workbook lists two distinct Michael W. Rocha candidates)",
+      "type": "context",
+      "as_of": "2026-11-28"
+    },
+    {
+      "url": "https://www.ri.gov/towns/view/little_compton/",
+      "title": "Rhode Island government town directory places Little Compton in Newport County",
+      "type": "directory",
+      "as_of": "2026-11-28"
+    },
+    {
+      "url": "https://vote.sos.ri.gov/Forms/Elections/Guides/2026RunforOffice.pdf",
+      "title": "Rhode Island Department of State 2026 Run for Office Guide, page 15: party-office candidates are automatically elected when qualified candidates do not exceed seats",
+      "type": "rules",
+      "as_of": "2026-11-28"
+    },
+    {
+      "url": "https://webserver.rilegislature.gov/Statutes/TITLE42/42-3/42-3-1.htm",
+      "title": "R.I. Gen. Laws § 42-3-1: Newport County municipalities",
+      "type": "county_mapping",
+      "as_of": "2026-11-28"
+    }
+  ],
+  "precincts": [
+    {
+      "name": "Jamestown Republican Town Committee",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "ANITA F GIRARD",
+          "source_url": "https://vote.sos.ri.gov/Forms/elections/Reports/Candidates.xlsx",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "ANTHONY J ANTINE",
+          "source_url": "https://vote.sos.ri.gov/Forms/elections/Reports/Candidates.xlsx",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "ANTONIO GIARRUSSO",
+          "source_url": "https://vote.sos.ri.gov/Forms/elections/Reports/Candidates.xlsx",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "BLAKE A DICKINSON",
+          "source_url": "https://vote.sos.ri.gov/Forms/elections/Reports/Candidates.xlsx",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "HUGH A MURPHY JR",
+          "source_url": "https://vote.sos.ri.gov/Forms/elections/Reports/Candidates.xlsx",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "JANET L GIARRUSSO",
+          "source_url": "https://vote.sos.ri.gov/Forms/elections/Reports/Candidates.xlsx",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "JENNIFER THRAN",
+          "source_url": "https://vote.sos.ri.gov/Forms/elections/Reports/Candidates.xlsx",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "LINDA J JAMISON",
+          "source_url": "https://vote.sos.ri.gov/Forms/elections/Reports/Candidates.xlsx",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "MARY LOUISE T SANBORN",
+          "source_url": "https://vote.sos.ri.gov/Forms/elections/Reports/Candidates.xlsx",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "MICHELE ANDREANNA PICKERING",
+          "source_url": "https://vote.sos.ri.gov/Forms/elections/Reports/Candidates.xlsx",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "RITA ANTINE",
+          "source_url": "https://vote.sos.ri.gov/Forms/elections/Reports/Candidates.xlsx",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "THOMAS A RACZELOWSKI",
+          "source_url": "https://vote.sos.ri.gov/Forms/elections/Reports/Candidates.xlsx",
+          "source_checked_at": "2026-11-28"
+        }
+      ]
+    },
+    {
+      "name": "Little Compton Republican Town Committee",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "DAVID ARTHUR BEAUCHEMIN",
+          "source_url": "https://vote.sos.ri.gov/Forms/elections/Reports/Candidates.xlsx",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "MICHAEL J BUGARA",
+          "source_url": "https://vote.sos.ri.gov/Forms/elections/Reports/Candidates.xlsx",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "JODIE CATHERINE CAMIRAND",
+          "source_url": "https://vote.sos.ri.gov/Forms/elections/Reports/Candidates.xlsx",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "HEATHER J COOK",
+          "source_url": "https://vote.sos.ri.gov/Forms/elections/Reports/Candidates.xlsx",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "GEORGE M CROWELL",
+          "source_url": "https://vote.sos.ri.gov/Forms/elections/Reports/Candidates.xlsx",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "EDWARD DICKINSON DUFFIELD II",
+          "source_url": "https://vote.sos.ri.gov/Forms/elections/Reports/Candidates.xlsx",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "CAROLYN FARIA",
+          "source_url": "https://vote.sos.ri.gov/Forms/elections/Reports/Candidates.xlsx",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "CINDY A GIFFORD",
+          "source_url": "https://vote.sos.ri.gov/Forms/elections/Reports/Candidates.xlsx",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "KEVIN G GIFFORD",
+          "source_url": "https://vote.sos.ri.gov/Forms/elections/Reports/Candidates.xlsx",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "PAUL J GOLEMBESKE",
+          "source_url": "https://vote.sos.ri.gov/Forms/elections/Reports/Candidates.xlsx",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "PATRICE OMALLEY HAGAN",
+          "source_url": "https://vote.sos.ri.gov/Forms/elections/Reports/Candidates.xlsx",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "LEONARD MARK HALZEL",
+          "source_url": "https://vote.sos.ri.gov/Forms/elections/Reports/Candidates.xlsx",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "DALE MARIE HARRISON",
+          "source_url": "https://vote.sos.ri.gov/Forms/elections/Reports/Candidates.xlsx",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "NANCY JORDAN",
+          "source_url": "https://vote.sos.ri.gov/Forms/elections/Reports/Candidates.xlsx",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "SCOTT W LEWIS",
+          "source_url": "https://vote.sos.ri.gov/Forms/elections/Reports/Candidates.xlsx",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "SALVATORE A MARINOSCI",
+          "source_url": "https://vote.sos.ri.gov/Forms/elections/Reports/Candidates.xlsx",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "GARY S MATARONAS",
+          "source_url": "https://vote.sos.ri.gov/Forms/elections/Reports/Candidates.xlsx",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "KRISTEN L MONIZ",
+          "source_url": "https://vote.sos.ri.gov/Forms/elections/Reports/Candidates.xlsx",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "CAROLYN J MONTGOMERY",
+          "source_url": "https://vote.sos.ri.gov/Forms/elections/Reports/Candidates.xlsx",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "MARSHA JEAN MUSHEN",
+          "source_url": "https://vote.sos.ri.gov/Forms/elections/Reports/Candidates.xlsx",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "ROBERT L MUSHEN",
+          "source_url": "https://vote.sos.ri.gov/Forms/elections/Reports/Candidates.xlsx",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "BRANDON E PINEO",
+          "source_url": "https://vote.sos.ri.gov/Forms/elections/Reports/Candidates.xlsx",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "EMERY GORDON PINEO III",
+          "source_url": "https://vote.sos.ri.gov/Forms/elections/Reports/Candidates.xlsx",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "LINDSEY IRENE PINEO",
+          "source_url": "https://vote.sos.ri.gov/Forms/elections/Reports/Candidates.xlsx",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "MAUREEN R REGO",
+          "source_url": "https://vote.sos.ri.gov/Forms/elections/Reports/Candidates.xlsx",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "BARBARA A ROCHA",
+          "source_url": "https://vote.sos.ri.gov/Forms/elections/Reports/Candidates.xlsx",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "MICHAEL W ROCHA",
+          "source_url": "https://vote.sos.ri.gov/Forms/elections/Reports/Candidates.xlsx",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "MICHAEL W ROCHA II",
+          "source_url": "https://vote.sos.ri.gov/Forms/elections/Reports/Candidates.xlsx",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "ARA SADANIANTZ",
+          "source_url": "https://vote.sos.ri.gov/Forms/elections/Reports/Candidates.xlsx",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "KRISTEN J SIRAVO",
+          "source_url": "https://vote.sos.ri.gov/Forms/elections/Reports/Candidates.xlsx",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "BRIAN KENNETH SNOW",
+          "source_url": "https://vote.sos.ri.gov/Forms/elections/Reports/Candidates.xlsx",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "COREY SODERLUND",
+          "source_url": "https://vote.sos.ri.gov/Forms/elections/Reports/Candidates.xlsx",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "MARILYN J TURCOTTE",
+          "source_url": "https://vote.sos.ri.gov/Forms/elections/Reports/Candidates.xlsx",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "LAURA J WALKER",
+          "source_url": "https://vote.sos.ri.gov/Forms/elections/Reports/Candidates.xlsx",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "CAROLINE WILKIE WORDELL",
+          "source_url": "https://vote.sos.ri.gov/Forms/elections/Reports/Candidates.xlsx",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "NOREEN A WORDELL",
+          "source_url": "https://vote.sos.ri.gov/Forms/elections/Reports/Candidates.xlsx",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "ROGER PIERCE WORDELL",
+          "source_url": "https://vote.sos.ri.gov/Forms/elections/Reports/Candidates.xlsx",
+          "source_checked_at": "2026-11-28"
+        }
+      ]
+    },
+    {
+      "name": "Middletown Republican Town Committee",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "ANTONE C VIVEIROS",
+          "source_url": "https://vote.sos.ri.gov/Forms/elections/Reports/Candidates.xlsx",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "DANA J GELB",
+          "source_url": "https://vote.sos.ri.gov/Forms/elections/Reports/Candidates.xlsx",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "FRANCIS STEPHEN GIUNTA",
+          "source_url": "https://vote.sos.ri.gov/Forms/elections/Reports/Candidates.xlsx",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "KAREN ELIZABETH BIASTRE",
+          "source_url": "https://vote.sos.ri.gov/Forms/elections/Reports/Candidates.xlsx",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "MICHAEL WILLIAM FLYNN",
+          "source_url": "https://vote.sos.ri.gov/Forms/elections/Reports/Candidates.xlsx",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "PAUL E MANKOFSKY",
+          "source_url": "https://vote.sos.ri.gov/Forms/elections/Reports/Candidates.xlsx",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "VALARIE ANN GELB",
+          "source_url": "https://vote.sos.ri.gov/Forms/elections/Reports/Candidates.xlsx",
+          "source_checked_at": "2026-11-28"
+        }
+      ]
+    },
+    {
+      "name": "Newport Ward 1 Republican Ward Committee",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "CONNER J HOURIHAN",
+          "source_url": "https://vote.sos.ri.gov/Forms/elections/Reports/Candidates.xlsx",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "NANCY A RENNELL",
+          "source_url": "https://vote.sos.ri.gov/Forms/elections/Reports/Candidates.xlsx",
+          "source_checked_at": "2026-11-28"
+        }
+      ]
+    },
+    {
+      "name": "Newport Ward 2 Republican Ward Committee",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "DAVID A QUIROA",
+          "source_url": "https://vote.sos.ri.gov/Forms/elections/Reports/Candidates.xlsx",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "DAVID MONTERO",
+          "source_url": "https://vote.sos.ri.gov/Forms/elections/Reports/Candidates.xlsx",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "JAMES T MULLOWNEY JR",
+          "source_url": "https://vote.sos.ri.gov/Forms/elections/Reports/Candidates.xlsx",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "JANET CREAMER GIROUARD",
+          "source_url": "https://vote.sos.ri.gov/Forms/elections/Reports/Candidates.xlsx",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "LAWRENCE ANDREW GIROUARD",
+          "source_url": "https://vote.sos.ri.gov/Forms/elections/Reports/Candidates.xlsx",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "MARY ANN MARIN",
+          "source_url": "https://vote.sos.ri.gov/Forms/elections/Reports/Candidates.xlsx",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "TARA A HIGGINS",
+          "source_url": "https://vote.sos.ri.gov/Forms/elections/Reports/Candidates.xlsx",
+          "source_checked_at": "2026-11-28"
+        }
+      ]
+    },
+    {
+      "name": "Newport Ward 3 Republican Ward Committee",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "ANN GAIL CAMERON",
+          "source_url": "https://vote.sos.ri.gov/Forms/elections/Reports/Candidates.xlsx",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "DANIELLE T BOLENDER",
+          "source_url": "https://vote.sos.ri.gov/Forms/elections/Reports/Candidates.xlsx",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "LORETTA M BURKE",
+          "source_url": "https://vote.sos.ri.gov/Forms/elections/Reports/Candidates.xlsx",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "MICHAEL WARREN SMITH",
+          "source_url": "https://vote.sos.ri.gov/Forms/elections/Reports/Candidates.xlsx",
+          "source_checked_at": "2026-11-28"
+        }
+      ]
+    },
+    {
+      "name": "Portsmouth Republican Town Committee",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "BRUCE E FAMIGLIETTI",
+          "source_url": "https://vote.sos.ri.gov/Forms/elections/Reports/Candidates.xlsx",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "CAROL A KAISER",
+          "source_url": "https://vote.sos.ri.gov/Forms/elections/Reports/Candidates.xlsx",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "CONRAD JAMES DONAHUE",
+          "source_url": "https://vote.sos.ri.gov/Forms/elections/Reports/Candidates.xlsx",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "DAVID G REISE",
+          "source_url": "https://vote.sos.ri.gov/Forms/elections/Reports/Candidates.xlsx",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "DONNA JEAN BERNIER",
+          "source_url": "https://vote.sos.ri.gov/Forms/elections/Reports/Candidates.xlsx",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "ELLEN C VADNEY",
+          "source_url": "https://vote.sos.ri.gov/Forms/elections/Reports/Candidates.xlsx",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "FRANK J RATTAY",
+          "source_url": "https://vote.sos.ri.gov/Forms/elections/Reports/Candidates.xlsx",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "JEFFREY L RICHARD",
+          "source_url": "https://vote.sos.ri.gov/Forms/elections/Reports/Candidates.xlsx",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "JOSEPH ANTHONY FORGIONE",
+          "source_url": "https://vote.sos.ri.gov/Forms/elections/Reports/Candidates.xlsx",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "KEITH E HAMILTON",
+          "source_url": "https://vote.sos.ri.gov/Forms/elections/Reports/Candidates.xlsx",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "LAWRENCE J FITZMORRIS",
+          "source_url": "https://vote.sos.ri.gov/Forms/elections/Reports/Candidates.xlsx",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "MARGARET M RATTAY",
+          "source_url": "https://vote.sos.ri.gov/Forms/elections/Reports/Candidates.xlsx",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "PAUL FRANCIS KESSON",
+          "source_url": "https://vote.sos.ri.gov/Forms/elections/Reports/Candidates.xlsx",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "RACHEL LONG WHITMARSH",
+          "source_url": "https://vote.sos.ri.gov/Forms/elections/Reports/Candidates.xlsx",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "SHARLENE M PATTON",
+          "source_url": "https://vote.sos.ri.gov/Forms/elections/Reports/Candidates.xlsx",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "STEPHEN E LARSON",
+          "source_url": "https://vote.sos.ri.gov/Forms/elections/Reports/Candidates.xlsx",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "THEODORE T CZECH",
+          "source_url": "https://vote.sos.ri.gov/Forms/elections/Reports/Candidates.xlsx",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "THOMAS JOHN KAISER",
+          "source_url": "https://vote.sos.ri.gov/Forms/elections/Reports/Candidates.xlsx",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "THOMAS RICHARD VADNEY",
+          "source_url": "https://vote.sos.ri.gov/Forms/elections/Reports/Candidates.xlsx",
+          "source_checked_at": "2026-11-28"
+        }
+      ]
+    },
+    {
+      "name": "Tiverton Republican Town Committee",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "ALLYN EDWARD MEYERS",
+          "source_url": "https://vote.sos.ri.gov/Forms/elections/Reports/Candidates.xlsx",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "CHRISTOPHER M BORDEN",
+          "source_url": "https://vote.sos.ri.gov/Forms/elections/Reports/Candidates.xlsx",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "CYNTHIA M ISHERWOOD",
+          "source_url": "https://vote.sos.ri.gov/Forms/elections/Reports/Candidates.xlsx",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "GARY R LAMOTHE",
+          "source_url": "https://vote.sos.ri.gov/Forms/elections/Reports/Candidates.xlsx",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "JOHN CHELO",
+          "source_url": "https://vote.sos.ri.gov/Forms/elections/Reports/Candidates.xlsx",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "JOHN H MORAN",
+          "source_url": "https://vote.sos.ri.gov/Forms/elections/Reports/Candidates.xlsx",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "JUDITH A JONES",
+          "source_url": "https://vote.sos.ri.gov/Forms/elections/Reports/Candidates.xlsx",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "KIM MARIE KOLODZI",
+          "source_url": "https://vote.sos.ri.gov/Forms/elections/Reports/Candidates.xlsx",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "LORI MEYERS",
+          "source_url": "https://vote.sos.ri.gov/Forms/elections/Reports/Candidates.xlsx",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "NANCY DRIGGS",
+          "source_url": "https://vote.sos.ri.gov/Forms/elections/Reports/Candidates.xlsx",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "ROBERT COULTER",
+          "source_url": "https://vote.sos.ri.gov/Forms/elections/Reports/Candidates.xlsx",
+          "source_checked_at": "2026-11-28"
+        }
+      ]
+    }
+  ],
+  "totals": {
+    "precincts": 8,
+    "seats": 99,
+    "filled": 99,
+    "empty": 0,
+    "empty_no_filer": 0,
+    "unknown": 0
+  },
+  "coverage": "partial",
+  "coverage_note": "The SOS workbook identifies 37 qualified Little Compton Republican Town Committee candidates marked as primary winners; § 17-15-11 declares uncontested committee candidates elected without a primary ballot. This is election-winner coverage, not a verified current roster or authorized seat/vacancy count. Other Newport County committees are represented where the official workbook identifies qualified candidates; their full capacities remain unverified. 62 additional September 2026 automatically elected members are identified in 7 town/ward lists. Authorized capacities, unlisted municipalities, and subsequent membership changes are unverified; no vacancy is inferred.",
+  "notes": "All 37 workbook rows have QBP=Yes, ON P.B=No, W.P=Yes, and distinct voter IDs. Names are transcribed; voter IDs and contact details are omitted. The workbook was last modified July 30, 2026; the election is dated September 9, 2026. Current membership, subsequent appointments, and vacancies remain unverified. The party page does not establish an additional seat. The pinned July 30 SOS workbook has QBP=Yes, On P.B=No, W.P blank for these named local party-office candidates. R.I. Gen. Laws § 17-15-11 and the 2026 Department of State candidate guide establish automatic election in an uncontested race. This is a September election snapshot, not a later clerk membership roster."
+}

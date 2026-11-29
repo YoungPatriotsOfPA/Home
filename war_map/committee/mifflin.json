@@ -1,0 +1,734 @@
+{
+  "county": "Mifflin",
+  "checked_at": "2026-11-28",
+  "method": "election_results",
+  "election": "May 19, 2026 General Primary",
+  "as_of": "2026-06-04",
+  "seats_per_precinct": null,
+  "sources": [
+    {
+      "url": "https://www.mifflincountypa.gov/getmedia/1c448b72-97ad-43ff-8e51-973cc96ef3bf/2026-Primary-Election-Official-Results",
+      "title": "Mifflin County 2026 Primary Election Official Results (Summary Results Report, OFFICIAL RESULTS, 06/04/2026)",
+      "type": "results",
+      "as_of": "2026-06-04",
+      "sha256": "50f47e73f24c6b400573f2c485e4e3447b6a25807f77e1ebe61bee2aaa41a230"
+    },
+    {
+      "url": "https://mifflincountypa.gov/getmedia/ff97709d-d0c7-4f12-8c7e-c7bac9a2eb9a/2024-Primary-Official-Election-Results",
+      "title": "Mifflin County 2024 Primary Official Election Results (earlier Republican committee contest, for context only)",
+      "type": "results",
+      "as_of": "2024-05-15"
+    }
+  ],
+  "precincts": [
+    {
+      "name": "ARMAGH TOWNSHIP-EAST",
+      "map_id": "42087-Armagh Township East",
+      "seats": [
+        {
+          "seat": "Member 1",
+          "status": "filled",
+          "holder": "David R Ranger",
+          "source_url": "https://www.mifflincountypa.gov/getmedia/1c448b72-97ad-43ff-8e51-973cc96ef3bf/2026-Primary-Election-Official-Results",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Member 2",
+          "status": "filled",
+          "holder": "Bessie B Ranger",
+          "source_url": "https://www.mifflincountypa.gov/getmedia/1c448b72-97ad-43ff-8e51-973cc96ef3bf/2026-Primary-Election-Official-Results",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Member 3",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "ARMAGH TOWNSHIP-WEST",
+      "map_id": "42087-Armagh Township West",
+      "seats": [
+        {
+          "seat": "Member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member 2",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member 3",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member 4",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member 5",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member 6",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "BRATTON TOWNSHIP",
+      "map_id": "42087-Bratton Township",
+      "seats": [
+        {
+          "seat": "Member 1",
+          "status": "filled",
+          "holder": "Connie Peachey",
+          "source_url": "https://www.mifflincountypa.gov/getmedia/1c448b72-97ad-43ff-8e51-973cc96ef3bf/2026-Primary-Election-Official-Results",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Member 2",
+          "status": "filled",
+          "holder": "Christopher F Simone",
+          "source_url": "https://www.mifflincountypa.gov/getmedia/1c448b72-97ad-43ff-8e51-973cc96ef3bf/2026-Primary-Election-Official-Results",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Member 3",
+          "status": "filled",
+          "holder": "Dylan Mccartle",
+          "source_url": "https://www.mifflincountypa.gov/getmedia/1c448b72-97ad-43ff-8e51-973cc96ef3bf/2026-Primary-Election-Official-Results",
+          "source_checked_at": "2026-11-28"
+        }
+      ]
+    },
+    {
+      "name": "BROWN TOWNSHIP-BIG VALLEY/REEDSVILLE",
+      "map_id": "42087-Brown Township Reedsville/BV",
+      "seats": [
+        {
+          "seat": "Member 1",
+          "status": "filled",
+          "holder": "Jamie D Fultz",
+          "source_url": "https://www.mifflincountypa.gov/getmedia/1c448b72-97ad-43ff-8e51-973cc96ef3bf/2026-Primary-Election-Official-Results",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Member 2",
+          "status": "filled",
+          "holder": "Connie M Fultz",
+          "source_url": "https://www.mifflincountypa.gov/getmedia/1c448b72-97ad-43ff-8e51-973cc96ef3bf/2026-Primary-Election-Official-Results",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Member 3",
+          "status": "filled",
+          "holder": "Chelsea S Fultz",
+          "source_url": "https://www.mifflincountypa.gov/getmedia/1c448b72-97ad-43ff-8e51-973cc96ef3bf/2026-Primary-Election-Official-Results",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Member 4",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "BROWN TOWNSHIP-CHURCH HILL",
+      "map_id": "42087-Brown Township Church Hill",
+      "seats": [
+        {
+          "seat": "Member 1",
+          "status": "filled",
+          "holder": "Rufus S Peachey",
+          "source_url": "https://www.mifflincountypa.gov/getmedia/1c448b72-97ad-43ff-8e51-973cc96ef3bf/2026-Primary-Election-Official-Results",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Member 2",
+          "status": "filled",
+          "holder": "Lydia A Peachey",
+          "source_url": "https://www.mifflincountypa.gov/getmedia/1c448b72-97ad-43ff-8e51-973cc96ef3bf/2026-Primary-Election-Official-Results",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Member 3",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member 4",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member 5",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "BURNHAM BOROUGH",
+      "map_id": "42087-Burnham Borough",
+      "seats": [
+        {
+          "seat": "Member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member 2",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member 3",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member 4",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member 5",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "DECATUR TOWNSHIP-EAST",
+      "map_id": "42087-Decatur Township East",
+      "seats": [
+        {
+          "seat": "Member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member 2",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member 3",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member 4",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "DECATUR TOWNSHIP-WEST",
+      "map_id": "42087-Decatur Township West",
+      "seats": [
+        {
+          "seat": "Member 1",
+          "status": "filled",
+          "holder": "Ralph Aitkin",
+          "source_url": "https://www.mifflincountypa.gov/getmedia/1c448b72-97ad-43ff-8e51-973cc96ef3bf/2026-Primary-Election-Official-Results",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Member 2",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member 3",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member 4",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member 5",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "DERRY TOWNSHIP-EAST",
+      "map_id": "42087-Derry Township East",
+      "seats": [
+        {
+          "seat": "Member 1",
+          "status": "filled",
+          "holder": "Frank N Eward Sr",
+          "source_url": "https://www.mifflincountypa.gov/getmedia/1c448b72-97ad-43ff-8e51-973cc96ef3bf/2026-Primary-Election-Official-Results",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Member 2",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member 3",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member 4",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member 5",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "DERRY TOWNSHIP-NORTH",
+      "map_id": "42087-Derry Township North",
+      "seats": [
+        {
+          "seat": "Member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member 2",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member 3",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member 4",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member 5",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "DERRY TOWNSHIP-SOUTH",
+      "map_id": "42087-Derry Township South",
+      "seats": [
+        {
+          "seat": "Member 1",
+          "status": "filled",
+          "holder": "Jonathan Watson",
+          "source_url": "https://www.mifflincountypa.gov/getmedia/1c448b72-97ad-43ff-8e51-973cc96ef3bf/2026-Primary-Election-Official-Results",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Member 2",
+          "status": "filled",
+          "holder": "Steven E Bender",
+          "source_url": "https://www.mifflincountypa.gov/getmedia/1c448b72-97ad-43ff-8e51-973cc96ef3bf/2026-Primary-Election-Official-Results",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Member 3",
+          "status": "filled",
+          "holder": "Connie E Watson",
+          "source_url": "https://www.mifflincountypa.gov/getmedia/1c448b72-97ad-43ff-8e51-973cc96ef3bf/2026-Primary-Election-Official-Results",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Member 4",
+          "status": "filled",
+          "holder": "Jacquelyn L Pennebaker",
+          "source_url": "https://www.mifflincountypa.gov/getmedia/1c448b72-97ad-43ff-8e51-973cc96ef3bf/2026-Primary-Election-Official-Results",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Member 5",
+          "status": "filled",
+          "holder": "Michelle Stuter",
+          "source_url": "https://www.mifflincountypa.gov/getmedia/1c448b72-97ad-43ff-8e51-973cc96ef3bf/2026-Primary-Election-Official-Results",
+          "source_checked_at": "2026-11-28"
+        }
+      ]
+    },
+    {
+      "name": "DERRY TOWNSHIP-WEST",
+      "map_id": "42087-Derry Township West",
+      "seats": [
+        {
+          "seat": "Member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member 2",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member 3",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "GRANVILLE TOWNSHIP-EAST",
+      "map_id": "42087-Granville Township East",
+      "seats": [
+        {
+          "seat": "Member 1",
+          "status": "filled",
+          "holder": "John R Breneman Jr",
+          "source_url": "https://www.mifflincountypa.gov/getmedia/1c448b72-97ad-43ff-8e51-973cc96ef3bf/2026-Primary-Election-Official-Results",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Member 2",
+          "status": "filled",
+          "holder": "Mark S Hill",
+          "source_url": "https://www.mifflincountypa.gov/getmedia/1c448b72-97ad-43ff-8e51-973cc96ef3bf/2026-Primary-Election-Official-Results",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Member 3",
+          "status": "filled",
+          "holder": "James Smith Sr",
+          "source_url": "https://www.mifflincountypa.gov/getmedia/1c448b72-97ad-43ff-8e51-973cc96ef3bf/2026-Primary-Election-Official-Results",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Member 4",
+          "status": "filled",
+          "holder": "Sonja Smith",
+          "source_url": "https://www.mifflincountypa.gov/getmedia/1c448b72-97ad-43ff-8e51-973cc96ef3bf/2026-Primary-Election-Official-Results",
+          "source_checked_at": "2026-11-28"
+        }
+      ]
+    },
+    {
+      "name": "GRANVILLE TOWNSHIP-WEST",
+      "map_id": "42087-Granville Township West",
+      "seats": [
+        {
+          "seat": "Member 1",
+          "status": "filled",
+          "holder": "Mark R Baker",
+          "source_url": "https://www.mifflincountypa.gov/getmedia/1c448b72-97ad-43ff-8e51-973cc96ef3bf/2026-Primary-Election-Official-Results",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Member 2",
+          "status": "filled",
+          "holder": "Lisa R Heckman",
+          "source_url": "https://www.mifflincountypa.gov/getmedia/1c448b72-97ad-43ff-8e51-973cc96ef3bf/2026-Primary-Election-Official-Results",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Member 3",
+          "status": "filled",
+          "holder": "Helen E Kirk",
+          "source_url": "https://www.mifflincountypa.gov/getmedia/1c448b72-97ad-43ff-8e51-973cc96ef3bf/2026-Primary-Election-Official-Results",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Member 4",
+          "status": "filled",
+          "holder": "Karen Shalato",
+          "source_url": "https://www.mifflincountypa.gov/getmedia/1c448b72-97ad-43ff-8e51-973cc96ef3bf/2026-Primary-Election-Official-Results",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Member 5",
+          "status": "filled",
+          "holder": "Zeb Harshbarger",
+          "source_url": "https://www.mifflincountypa.gov/getmedia/1c448b72-97ad-43ff-8e51-973cc96ef3bf/2026-Primary-Election-Official-Results",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Member 6",
+          "status": "filled",
+          "holder": "Bonnie J Wood",
+          "source_url": "https://www.mifflincountypa.gov/getmedia/1c448b72-97ad-43ff-8e51-973cc96ef3bf/2026-Primary-Election-Official-Results",
+          "source_checked_at": "2026-11-28"
+        }
+      ]
+    },
+    {
+      "name": "JUNIATA TERRACE BOROUGH",
+      "map_id": "42087-Juniata Terrace Borough",
+      "seats": [
+        {
+          "seat": "Member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member 2",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member 3",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "KISTLER BOROUGH",
+      "map_id": "42087-Kistler Borough",
+      "seats": [
+        {
+          "seat": "Member 1",
+          "status": "empty"
+        },
+        {
+          "seat": "Member 2",
+          "status": "empty"
+        },
+        {
+          "seat": "Member 3",
+          "status": "empty"
+        }
+      ]
+    },
+    {
+      "name": "LEWISTOWN BOROUGH-WEST",
+      "map_id": "42087-Lewistown West",
+      "seats": [
+        {
+          "seat": "Member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member 2",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member 3",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "LEWISTOWN BOROUGH-CENTRAL",
+      "map_id": "42087-Lewistown Central",
+      "seats": [
+        {
+          "seat": "Member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member 2",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member 3",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "LEWISTOWN BOROUGH-NORTH",
+      "map_id": "42087-Lewistown North",
+      "seats": [
+        {
+          "seat": "Member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member 2",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member 3",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member 4",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "LEWISTOWN BOROUGH-SOUTH",
+      "map_id": "42087-Lewistown South",
+      "seats": [
+        {
+          "seat": "Member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member 2",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member 3",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member 4",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "MCVEYTOWN BOROUGH",
+      "map_id": "42087-McVeytown Borough",
+      "seats": [
+        {
+          "seat": "Member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member 2",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member 3",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "MENNO TOWNSHIP",
+      "map_id": "42087-Menno Township",
+      "seats": [
+        {
+          "seat": "Member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member 2",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member 3",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "NEWTON HAMILTON BOROUGH",
+      "map_id": "42087-Newton Hamilton Borough",
+      "seats": [
+        {
+          "seat": "Member 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member 2",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member 3",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "OLIVER TOWNSHIP",
+      "map_id": "42087-Oliver Township",
+      "seats": [
+        {
+          "seat": "Member 1",
+          "status": "filled",
+          "holder": "Juanita Byler",
+          "source_url": "https://www.mifflincountypa.gov/getmedia/1c448b72-97ad-43ff-8e51-973cc96ef3bf/2026-Primary-Election-Official-Results",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Member 2",
+          "status": "filled",
+          "holder": "Mason R Gearhart",
+          "source_url": "https://www.mifflincountypa.gov/getmedia/1c448b72-97ad-43ff-8e51-973cc96ef3bf/2026-Primary-Election-Official-Results",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Member 3",
+          "status": "filled",
+          "holder": "Robert Haubrick",
+          "source_url": "https://www.mifflincountypa.gov/getmedia/1c448b72-97ad-43ff-8e51-973cc96ef3bf/2026-Primary-Election-Official-Results",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Member 4",
+          "status": "filled",
+          "holder": "Andrea Haubrick",
+          "source_url": "https://www.mifflincountypa.gov/getmedia/1c448b72-97ad-43ff-8e51-973cc96ef3bf/2026-Primary-Election-Official-Results",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Member 5",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "UNION TOWNSHIP",
+      "map_id": "42087-Union Township",
+      "seats": [
+        {
+          "seat": "Member 1",
+          "status": "filled",
+          "holder": "Mary L Smith",
+          "source_url": "https://www.mifflincountypa.gov/getmedia/1c448b72-97ad-43ff-8e51-973cc96ef3bf/2026-Primary-Election-Official-Results",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Member 2",
+          "status": "filled",
+          "holder": "Martin J Smith",
+          "source_url": "https://www.mifflincountypa.gov/getmedia/1c448b72-97ad-43ff-8e51-973cc96ef3bf/2026-Primary-Election-Official-Results",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Member 3",
+          "status": "filled",
+          "holder": "Don W Wright",
+          "source_url": "https://www.mifflincountypa.gov/getmedia/1c448b72-97ad-43ff-8e51-973cc96ef3bf/2026-Primary-Election-Official-Results",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Member 4",
+          "status": "filled",
+          "holder": "Jean V Wright",
+          "source_url": "https://www.mifflincountypa.gov/getmedia/1c448b72-97ad-43ff-8e51-973cc96ef3bf/2026-Primary-Election-Official-Results",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Member 5",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member 6",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "WAYNE TOWNSHIP",
+      "map_id": "42087-Wayne Township",
+      "seats": [
+        {
+          "seat": "Member 1",
+          "status": "filled",
+          "holder": "Duane Gearhart",
+          "source_url": "https://www.mifflincountypa.gov/getmedia/1c448b72-97ad-43ff-8e51-973cc96ef3bf/2026-Primary-Election-Official-Results",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Member 2",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member 3",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member 4",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member 5",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member 6",
+          "status": "unknown"
+        }
+      ]
+    }
+  ],
+  "totals": {
+    "precincts": 26,
+    "seats": 109,
+    "filled": 36,
+    "empty": 3,
+    "empty_no_filer": 0,
+    "unknown": 70
+  },
+  "notes": "Mifflin County's 2026 official results include a 'REP REPRESENTATIVE OF THE REPUBLICAN PRECINCT COMMITTEE <precinct>' contest in all 26 precincts, with 3 to 6 seats each (109 total), so seats_per_precinct is null and seats are labelled Member 1..N. Republican committee contests also appeared on the 2024 primary ballot, which suggests 2-year terms; the 2026 results are the most recent. Seats are filled in order of votes: a ballot candidate with votes = filled; a place held by a named write-in = unknown (Burnham Borough; named write-in winners stay unknown because acceptance isn't public); a tie across the cutoff = unknown; leftover seats = unknown if write-in votes were cast, empty if none. Write-in lines labelled Scattered or Blank count as unnamed write-ins. The county site returned intermittent TLS certificate errors to automated downloads, but the file was fetched successfully. Appointments since the primary are not captured. The 36 filled ballot-winner seats are named from the pinned June 4, 2026 official summary; this election result does not verify present-day occupancy."
+}

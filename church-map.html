@@ -1,0 +1,791 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<link rel="icon" type="image/x-icon" href="favicon.ico?v=20261128-logo">
+<link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32.png?v=20261128-logo">
+<link rel="icon" type="image/png" sizes="16x16" href="assets/favicon-16.png?v=20261128-logo">
+<link rel="apple-touch-icon" sizes="180x180" href="assets/favicon-180.png?v=20261128-logo">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Churches in Pennsylvania | Young Patriots of Pennsylvania</title>
+<meta name="description" content="Browse Pennsylvania by county and township to find congregations, their addresses, denominations and websites.">
+<link rel="stylesheet" href="theme.css">
+<style>
+  .church-head {background:var(--navy);border-bottom:4px solid var(--gold);color:#fff}
+  .church-head .wrap {max-width:var(--wrap);margin:auto;padding:.85rem 5%;display:flex;flex-wrap:wrap;align-items:center;gap:1rem 1.6rem}
+  .church-head .brand {display:flex;align-items:center;gap:.65rem;color:#fff;text-decoration:none;font:700 .82rem/1.15 var(--font-body);letter-spacing:.06em}
+  .church-head .brand img {width:2.35rem;height:2.35rem;border-radius:50%}
+  .church-head nav {display:flex;flex-wrap:wrap;gap:.35rem 1.2rem;margin-left:auto}
+  .church-head nav a {color:#fff;text-decoration:none;font-size:.95rem;padding:.35rem 0;border-bottom:2px solid transparent}
+  .church-head nav a:hover,.church-head nav a[aria-current=page] {border-color:var(--gold-bright)}
+  .hero {max-width:var(--wrap);margin:auto;padding:clamp(1.6rem,4vw,3rem) 5% 1rem}
+  .hero h1 {font-size:clamp(2.1rem,4.6vw,3.4rem);margin-bottom:.4rem}
+  .hero .lede {max-width:52rem;font-size:1.15rem}
+  .hero .stats {display:flex;flex-wrap:wrap;gap:.6rem 2rem;margin-top:1.1rem;color:#fff;font-size:.95rem}
+  .hero .stats strong {font-family:var(--font-heading);font-size:1.5rem;margin-right:.25rem;color:var(--gold-bright)}
+  .explorer {max-width:var(--wrap);margin:1.4rem auto 0;padding:0 5%;display:grid;grid-template-columns:minmax(0,2.25fr) minmax(15rem,.75fr);gap:1.2rem;align-items:start}
+  .map-card,.county-card,.directory,.sources {background:#fff;border:1px solid var(--line);border-radius:var(--radius);box-shadow:0 1px 2px rgba(1,21,55,.05)}
+  .map-card {padding:1rem 1rem 1.1rem}
+  .map-top {display:flex;flex-wrap:wrap;align-items:center;gap:.5rem 1rem;margin-bottom:.5rem}
+  .map-top h2 {margin:0;font-size:1.25rem}
+  .map-top .map-actions {margin-left:auto;display:flex;flex-wrap:wrap;gap:.5rem}
+  #map-size {display:none}
+  button,.button {font:600 .92rem var(--font-body);border-radius:.4rem;border:1px solid #c9d2da;background:#fff;color:var(--navy);padding:.45rem .8rem;cursor:pointer}
+  button:hover {border-color:var(--gold);background:var(--parchment)}
+  button:focus-visible,.button:focus-visible,input:focus-visible,select:focus-visible,a:focus-visible,.county:focus-visible {outline:3px solid #9e640e;outline-offset:2px}
+  .map-wrap {position:relative;background:#eef3f5;border-radius:.4rem;overflow:hidden}
+  .map-wrap.is-enlarged {overflow-x:auto}
+  .map-wrap.is-enlarged #map svg {width:760px;max-width:none;max-height:none}
+  #map svg {display:block;width:100%;height:auto;max-height:34rem;transition:none}
+  #map .county {fill:#dbe6ec;stroke:#526b7b;stroke-width:1.4;stroke-linejoin:round;vector-effect:non-scaling-stroke;cursor:pointer;transition:fill .15s}
+  #map .county:hover {fill:#b9cbd8}
+  #map .county.is-selected {fill:#c9963f;stroke:#694415;stroke-width:2}
+  #map .county-count {fill:#102a43;stroke:#fff;stroke-width:3;stroke-linejoin:round;paint-order:stroke fill;font-family:var(--font-body);font-weight:800;text-anchor:middle;dominant-baseline:middle;pointer-events:none;user-select:none}
+  #map .muni {fill:transparent;stroke:#76511f;stroke-width:1.1;stroke-dasharray:2 1.5;vector-effect:non-scaling-stroke;cursor:pointer}
+  #map .muni:hover {fill:rgba(201,150,63,.18)}
+  #map .muni.is-active {fill:rgba(51,116,153,.38);stroke:#153e58;stroke-width:2}
+  #map .pin circle {fill:#012150;stroke:#fff;stroke-width:1.5;vector-effect:non-scaling-stroke;cursor:pointer}
+  #map .pin.has-site circle {fill:#9d0617}
+  #map .pin.dim {opacity:.22}
+  #map .pin:hover circle {stroke:#f0d7a0;stroke-width:2.5}
+  .map-legend {display:flex;flex-wrap:wrap;gap:.3rem 1rem;margin:.6rem 0 0;padding:0;list-style:none;font-size:.82rem;color:var(--body-ink)}
+  .map-legend li {display:flex;align-items:center;gap:.35rem}
+  .swatch {width:.85rem;height:.85rem;border-radius:50%;display:inline-block;background:var(--navy);border:1px solid #fff;box-shadow:0 0 0 1px #b9cbd8}
+  .swatch.site {background:var(--flag)}
+  .swatch.county {border-radius:2px;background:#dbe6ec;border:1px solid #526b7b;box-shadow:none}
+  .map-note {margin:.7rem 0 0;font-size:.82rem;color:#59697a}
+  .county-card {padding:1rem}
+  .county-card h2 {font-size:1.2rem;margin-bottom:.6rem}
+  .county-card .county-intro {font-size:.85rem;color:#536577;margin:.15rem 0 .65rem}
+  .county-card label {display:block;font-weight:600;font-size:.9rem;color:var(--navy);margin-bottom:.25rem}
+  .county-card input,.directory input,.directory select {width:100%;font:inherit;font-size:.95rem;padding:.5rem .6rem;border:1px solid #c9d2da;border-radius:.35rem;background:#fff;color:var(--ink)}
+  .county-list {list-style:none;margin:.65rem 0 0;padding:0;max-height:31rem;overflow:auto}
+  .county-list button {display:flex;justify-content:space-between;align-items:baseline;gap:.5rem;width:100%;text-align:left;border:0;border-bottom:1px solid var(--line);border-radius:0;background:none;padding:.45rem .3rem;font-weight:500}
+  .county-list button:hover {background:var(--parchment)}
+  .county-list button[aria-pressed=true] {background:var(--parchment);box-shadow:inset 3px 0 var(--gold);font-weight:700}
+  .county-list .num {color:#455d70;font-size:.83rem;font-variant-numeric:tabular-nums;white-space:nowrap}
+  .county-list .num strong {font-size:1rem;color:var(--navy)}
+  .county-list .none {color:#8a96a2;font-size:.82rem}
+  .directory {max-width:var(--wrap);margin:1.3rem auto 0;padding:clamp(1rem,3vw,1.6rem)}
+  .county-head {display:flex;flex-wrap:wrap;align-items:baseline;gap:.4rem 1rem;border-bottom:2px solid var(--gold);padding-bottom:.6rem;margin-bottom:1rem}
+  .county-head h2 {margin:0;font-size:clamp(1.5rem,3vw,2.1rem)}
+  .county-head .count {color:#59697a;font-size:.95rem}
+  .county-head button {margin-left:auto}
+  .controls {display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:.7rem 1rem;margin-bottom:.8rem}
+  .controls label {display:block;font-weight:600;font-size:.88rem;color:var(--navy);margin-bottom:.25rem}
+  .chip-row {display:flex;flex-wrap:wrap;gap:.35rem;margin:.2rem 0 1rem}
+  .chip-row button {padding:.3rem .6rem;font-size:.82rem;border-radius:999px;font-weight:500}
+  .chip-row button[aria-pressed=true] {background:var(--navy);color:#fff;border-color:var(--navy)}
+  .status {color:#59697a;font-weight:600;margin:.4rem 0 1rem;font-variant-numeric:tabular-nums}
+  .places {display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,20rem),1fr));gap:.9rem}
+  .church {border:1px solid var(--line);border-left:4px solid var(--navy);border-radius:.45rem;padding:.9rem 1rem;display:flex;flex-direction:column;gap:.35rem;background:var(--cream)}
+  .church.has-site {border-left-color:var(--flag)}
+  .church h3 {margin:0;font-size:1.2rem;line-height:1.2}
+  .church .tags {display:flex;flex-wrap:wrap;gap:.3rem;font-size:.76rem;color:var(--navy)}
+  .church .tags span {background:#e7edf1;border-radius:999px;padding:.1rem .5rem}
+  .church p {margin:.15rem 0;font-size:.92rem}
+  .church .where {color:#43566a}
+  .church .founding {color:#354c62;font-size:.88rem}
+  .church .unverified {color:#687784;font-size:.84rem}
+  .church.is-focused {outline:3px solid var(--gold);outline-offset:2px}
+  .church .when {color:#5d4210;background:#fbf3e2;border-radius:.3rem;padding:.3rem .45rem}
+  .church .why {color:#59697a;font-size:.86rem}
+  .church .links {display:flex;flex-wrap:wrap;gap:.35rem .7rem;margin-top:auto;padding-top:.4rem;font-size:.9rem}
+  .church .links a {font-weight:600;color:#7d0412}
+  .church .links a.osm {color:#3c5a72;font-weight:500}
+  .church .links a[target=_blank]::after {content:" ↗";font-size:.85em}
+  .sources {max-width:var(--wrap);margin:1.3rem auto 2.5rem;padding:1.2rem clamp(1rem,3vw,1.6rem);font-size:.9rem;color:#43566a}
+  .sources h2 {font-size:1.15rem;margin-bottom:.4rem}
+  .sources p {margin:.4rem 0}
+  .empty {padding:1.2rem;border:1px dashed #c9d2da;border-radius:.45rem;color:#59697a;grid-column:1/-1}
+  .load-more {grid-column:1/-1;justify-self:start}
+  .visually-hidden {position:absolute!important;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+  @media(max-width:820px){.explorer{grid-template-columns:minmax(0,1fr)}.county-list{max-height:16rem}.controls{grid-template-columns:minmax(0,1fr)}#map-size{display:block}}
+  @media print{.explorer,.county-head button,.chip-row,.controls{display:none}.church{break-inside:avoid}}
+</style>
+</head>
+<body>
+<a class="skip-link" href="#directory">Skip to the church directory</a>
+<header class="church-head">
+  <div class="wrap">
+    <a class="brand" href="index.html"><img src="assets/pa-badge.png" alt=""><span>YOUNG PATRIOTS<br>OF PENNSYLVANIA</span></a>
+    <nav aria-label="Main navigation">
+      <a href="index.html">County atlas</a>
+      <a href="war_map/">War Map</a>
+      <a href="church-map.html" aria-current="page">Churches</a>
+      <a href="education.html">Education</a>
+      <a href="churches.html">Visitor guide</a>
+    </nav>
+  </div>
+</header>
+<main>
+  <section class="hero">
+    <h1>Churches across Pennsylvania</h1>
+    <p class="lede">Explore the state map, choose a county, then narrow by township, borough or city. Select a pin to open its congregation card with denomination, founding year when verified, website and photo links.</p>
+    <p class="stats" id="stats" aria-live="polite"><span>Loading the directory…</span></p>
+  </section>
+
+  <section class="explorer" aria-label="County and township map">
+    <div class="map-card">
+      <div class="map-top">
+        <h2>Pennsylvania map</h2>
+        <div class="map-actions">
+          <button type="button" id="map-size" aria-pressed="false">Enlarge map</button>
+          <button type="button" id="reset-map" hidden>Statewide view</button>
+        </div>
+      </div>
+      <div class="map-wrap"><div id="map" role="region" aria-label="Pennsylvania counties with mapped church totals"><p style="padding:1rem">Loading county boundaries…</p></div></div>
+      <ul class="map-legend">
+        <li><span class="swatch county"></span>County</li>
+        <li><strong>123</strong> Number of mapped churches in a county</li>
+        <li><span class="swatch"></span>Congregation, no website listed</li>
+        <li><span class="swatch site"></span>Congregation with a website</li>
+        <li><span class="swatch" style="background:transparent;border:1px dashed #76511f"></span>Township line</li>
+      </ul>
+      <p class="map-note" id="map-status" role="status">Numbers on the map show mapped churches in each county. Choose a county to see its townships and churches.</p>
+      <p class="map-note" id="map-pan-hint" hidden>Swipe the enlarged map left or right to see every county.</p>
+    </div>
+
+    <aside class="county-card" aria-label="County list">
+      <h2>Churches by county</h2>
+      <p class="county-intro">All 67 county totals are listed here before you choose one. Counts are from the OpenStreetMap extract dated <span id="county-count-date">—</span>.</p>
+      <label for="county-search">Find a county</label>
+      <input id="county-search" type="search" placeholder="County, township, borough or ZIP" autocomplete="off">
+      <ul class="county-list" id="county-list" aria-label="Pennsylvania counties"></ul>
+    </aside>
+  </section>
+
+  <section class="directory" id="directory" aria-labelledby="county-title">
+    <div class="county-head">
+      <h2 id="county-title" tabindex="-1">Choose a county</h2>
+      <span class="count" id="county-count"></span>
+      <button type="button" id="back-map" hidden>Back to the state map</button>
+    </div>
+    <div class="controls">
+      <div>
+        <label for="township-select">Township, borough or city</label>
+        <select id="township-select" disabled><option value="">All municipalities</option></select>
+      </div>
+      <div>
+        <label for="church-search">Search this county</label>
+        <input id="church-search" type="search" placeholder="Church name, town, ZIP or denomination" autocomplete="off" disabled>
+      </div>
+      <div>
+        <label for="sort-select">Sort churches by</label>
+        <select id="sort-select" disabled>
+          <option value="location">Municipality, then name</option>
+          <option value="type">Church type (denomination)</option>
+        </select>
+      </div>
+    </div>
+    <div class="chip-row" id="township-chips" aria-label="Quick township filters"></div>
+    <p class="status" id="result-status" role="status">Select a county on the map or in the list to begin.</p>
+    <div class="places" id="results"></div>
+  </section>
+
+  <section class="sources" aria-label="Sources and limits">
+    <h2>Sources and limits</h2>
+    <p>Congregation records come from <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener noreferrer">OpenStreetMap contributors</a>, which publishes this data under the Open Database License. The directory includes Christian tagged places of worship and clearly church named records without a religion tag. It was compiled from an OpenStreetMap extract on <span id="generated">the date shown below</span>. County and township outlines come from <a href="https://gis.penndot.pa.gov/gis/rest/services/opendata/municipalboundaries/MapServer/0" target="_blank" rel="noopener noreferrer">PennDOT municipal boundaries</a> and are used for navigation.</p>
+    <p>OpenStreetMap is a volunteer map, not a church register. Some congregations are missing, and details can change. Founding years appear only when linked to a congregation source and a checked date; otherwise they remain unverified. Photo search links may show unrelated results. Check the congregation’s own website or call before visiting. These links are a directory, not an endorsement.</p>
+    <p>Looking for a short, hand-checked visitor guide? See <a href="churches.html">Churches and Sunday worship in Pennsylvania</a>.</p>
+  </section>
+</main>
+<footer style="background:var(--navy-deep);color:#e8edf3;padding:1.2rem 5%;font-size:.88rem">
+  <p style="max-width:var(--wrap);margin:auto">Young Patriots of Pennsylvania · Independent, open source project. Confirm time-sensitive information with the congregation.</p>
+</footer>
+
+<script>
+(() => {
+  "use strict";
+  const $ = (selector) => document.querySelector(selector);
+  const mapBox = $("#map");
+  const mapWrap = $(".map-wrap");
+  const mapSize = $("#map-size");
+  const countyList = $("#county-list");
+  const countySearch = $("#county-search");
+  const townshipSelect = $("#township-select");
+  const townshipChips = $("#township-chips");
+  const churchSearch = $("#church-search");
+  const sortSelect = $("#sort-select");
+  const results = $("#results");
+  const status = $("#result-status");
+  const mapStatus = $("#map-status");
+  const countyTitle = $("#county-title");
+  const countyCount = $("#county-count");
+  const resetMap = $("#reset-map");
+  const backMap = $("#back-map");
+  const STATE_VIEW = "0 0 1000 595";
+
+  let index = null;
+  let verifiedDetails = {};
+  let svg = null;
+  let countyPaths = new Map();
+  let countyCountGroup = null;
+  let selectedCounty = null;
+  let countyRecords = [];
+  let selectedTownship = "";
+  let projection = null;
+  let pinsGroup = null;
+  let muniGroup = null;
+  let loadToken = 0;
+  let visibleCount = 60;
+
+  const esc = (value) => String(value == null ? "" : value)
+    .replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;")
+    .replace(/"/g, "&quot;").replace(/'/g, "&#39;");
+
+  function project(lon, lat) {
+    if (!projection) return null;
+    const [a, b, c] = projection.x;
+    const [d, e, f] = projection.y;
+    return [a * lon + b * lat + c, d * lon + e * lat + f];
+  }
+
+  function setStatus(message) {
+    status.textContent = message;
+  }
+
+  function renderStats() {
+    const withSite = typeof index.totalWithWebsite === "number" ? index.totalWithWebsite : null;
+    $("#stats").innerHTML = `<span><strong>${index.total.toLocaleString()}</strong> congregations</span>`
+      + `<span><strong>67</strong> counties</span>`
+      + `<span><strong>${index.counties.reduce((sum, c) => sum + c.municipalities.length, 0).toLocaleString()}</strong> municipalities indexed</span>`
+      + (withSite === null ? "" : `<span><strong>${withSite.toLocaleString()}</strong> with a website in OpenStreetMap</span>`);
+    $("#generated").textContent = index.generated;
+    $("#county-count-date").textContent = index.generated;
+  }
+
+  function renderCountyList(filter = "") {
+    const raw = filter.trim();
+    const term = raw.toLowerCase();
+    const items = [];
+    if (!term) {
+      for (const county of index.counties) {
+        items.push({ county: county.name, label: county.name, count: county.count });
+      }
+    } else {
+      const zip = index.zips && index.zips[raw];
+      if (zip) {
+        items.push({ county: zip[0], township: zip[1], label: `ZIP ${raw}`, meta: `${zip[1]}, ${zip[0]} County` });
+      }
+      for (const county of index.counties) {
+        if (county.name.toLowerCase().includes(term)) {
+          items.push({ county: county.name, label: county.name, count: county.count });
+          continue;
+        }
+        for (const municipality of county.municipalities) {
+          if (!municipality.count) continue;
+          if (municipality.name.toLowerCase().includes(term)) {
+            items.push({ county: county.name, township: municipality.name, label: municipality.name, meta: `${county.name} County` });
+          }
+        }
+      }
+    }
+    countyList.replaceChildren();
+    if (!items.length) {
+      const li = document.createElement("li");
+      li.className = "none";
+      li.textContent = "No county, township or ZIP matches that search.";
+      countyList.append(li);
+      return;
+    }
+    for (const item of items) {
+      const li = document.createElement("li");
+      const button = document.createElement("button");
+      button.type = "button";
+      button.dataset.county = item.county;
+      button.setAttribute("aria-pressed", String(!item.township && item.county === selectedCounty && !selectedTownship));
+      const label = document.createElement("span");
+      label.textContent = item.label;
+      const num = document.createElement("span");
+      num.className = "num";
+      if (typeof item.count === "number") {
+        const count = document.createElement("strong");
+        count.textContent = item.count.toLocaleString();
+        num.append(count, document.createTextNode(` ${item.count === 1 ? "church" : "churches"}`));
+      } else {
+        num.textContent = item.meta;
+      }
+      button.append(label, num);
+      button.addEventListener("click", async () => {
+        await selectCounty(item.county, true);
+        if (item.township) setTownship(item.township, true);
+      });
+      li.append(button);
+      countyList.append(li);
+    }
+  }
+
+  function municipalityOptions() {
+    const county = index.counties.find((item) => item.name === selectedCounty);
+    const municipalities = county ? county.municipalities : [];
+    townshipSelect.replaceChildren(new Option("All municipalities", ""));
+    for (const municipality of municipalities) {
+      townshipSelect.append(new Option(`${municipality.name} (${municipality.count})`, municipality.name));
+    }
+    townshipSelect.disabled = false;
+    townshipChips.replaceChildren();
+    const all = document.createElement("button");
+    all.type = "button";
+    all.dataset.township = "";
+    all.textContent = "All";
+    all.setAttribute("aria-pressed", "true");
+    all.addEventListener("click", () => setTownship("", true));
+    townshipChips.append(all);
+    const withChurches = municipalities.filter((item) => item.count > 0);
+    for (const municipality of withChurches.slice(0, 12)) {
+      const chip = document.createElement("button");
+      chip.type = "button";
+      chip.dataset.township = municipality.name;
+      chip.textContent = `${municipality.name} · ${municipality.count}`;
+      chip.setAttribute("aria-pressed", "false");
+      chip.addEventListener("click", () => setTownship(municipality.name, true));
+      townshipChips.append(chip);
+    }
+  }
+
+  function setTownship(name, showMap = false) {
+    selectedTownship = name || "";
+    visibleCount = 60;
+    townshipSelect.value = selectedTownship;
+    for (const chip of townshipChips.querySelectorAll("button[data-township]")) {
+      chip.setAttribute("aria-pressed", String(chip.dataset.township === selectedTownship));
+    }
+    for (const path of mapBox.querySelectorAll("path.muni")) {
+      path.classList.toggle("is-active", path.dataset.name === selectedTownship);
+    }
+    setMapSize(false);
+    const zoomed = selectedTownship && zoomToTownship(selectedTownship);
+    if (!zoomed) zoomToCounty();
+    resetMap.textContent = selectedTownship ? "County view" : "Statewide view";
+    mapStatus.textContent = selectedTownship
+      ? `${selectedTownship} in ${selectedCounty} County is selected. ${zoomed ? "Map zoomed to its boundary." : "Boundary unavailable; showing the county."}`
+      : `${selectedCounty} County view. Choose a township on the map or in the list.`;
+    renderResults();
+    updateUrl();
+    if (showMap) $(".map-card").scrollIntoView({
+      block: "start",
+      behavior: window.matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth"
+    });
+  }
+
+  function matches(church, term) {
+    if (!term) return true;
+    const haystack = [
+      church.name, church.municipality, church.city, church.zip,
+      church.denomination, church.religion, church.street, church.operator
+    ].filter(Boolean).join(" ").toLowerCase();
+    return haystack.includes(term);
+  }
+
+  function renderResults() {
+    if (!selectedCounty) return;
+    const term = churchSearch.value.trim().toLowerCase();
+    const shown = countyRecords.filter((church) =>
+      (!selectedTownship || church.municipality === selectedTownship) && matches(church, term)
+    );
+    if (sortSelect.value === "type") {
+      shown.sort((a, b) => {
+        const aType = (a.denomination || "").trim();
+        const bType = (b.denomination || "").trim();
+        if (!aType && bType) return 1;
+        if (aType && !bType) return -1;
+        return aType.localeCompare(bType, undefined, {sensitivity: "base"})
+          || a.name.localeCompare(b.name, undefined, {sensitivity: "base"});
+      });
+    }
+    results.replaceChildren();
+    const where = selectedTownship || `${selectedCounty} County`;
+    status.textContent = `${shown.length.toLocaleString()} ${shown.length === 1 ? "congregation" : "congregations"} in ${where}`
+      + (term ? ` matching “${churchSearch.value.trim()}”` : "")
+      + (sortSelect.value === "type" ? " · sorted by church type" : "")
+      + (shown.length > visibleCount ? ` · showing first ${visibleCount.toLocaleString()}` : "");
+    if (!shown.length) {
+      const empty = document.createElement("p");
+      empty.className = "empty";
+      empty.textContent = countyRecords.length
+        ? "No congregation matches these filters. Try another township or clear the search."
+        : "No congregations are listed in OpenStreetMap for this county yet. Try a neighboring county or the hand-checked visitor guide.";
+      results.append(empty);
+    } else {
+      const fragment = document.createDocumentFragment();
+      for (const church of shown.slice(0, visibleCount)) fragment.append(churchCard(church));
+      results.append(fragment);
+      if (shown.length > visibleCount) {
+        const more = document.createElement("button");
+        more.type = "button";
+        more.className = "load-more";
+        more.textContent = `Show ${Math.min(60, shown.length - visibleCount)} more congregations`;
+        more.addEventListener("click", () => {
+          visibleCount += 60;
+          renderResults();
+        });
+        results.append(more);
+      }
+    }
+    updatePinHighlight(term);
+  }
+
+  function churchCard(church) {
+    const article = document.createElement("article");
+    article.className = "church" + (church.website ? " has-site" : "");
+    article.id = `church-${church.id}`;
+    article.innerHTML = `
+      <h3>${esc(church.name)}</h3>
+      <div class="tags">${[church.denomination || "Denomination not listed", church.religion].filter(Boolean).map((tag) => `<span>${esc(tag)}</span>`).join("")}</div>
+      <p class="where">${[church.street, church.city || church.municipality].filter(Boolean).map(esc).join(", ")}${church.zip ? " " + esc(church.zip) : ""}</p>
+      ${church.foundingYear
+        ? `<p class="founding">Congregation founded in <strong>${esc(church.foundingYear)}</strong> · <a href="${esc(church.foundingSource)}" target="_blank" rel="noopener noreferrer">Source</a> · checked ${esc(church.checked)}</p>`
+        : `<p class="unverified">Founding year not verified</p>`}
+      ${church.serviceTimes ? `<p class="when"><strong>Service times:</strong> ${esc(church.serviceTimes)}</p>` : ""}
+      ${church.phone ? `<p class="why">Phone: <a href="tel:${esc(church.phone.replace(/[^0-9+]/g, ""))}">${esc(church.phone)}</a></p>` : ""}
+      ${church.description ? `<p class="why">${esc(church.description)}</p>` : ""}
+      <p class="links">
+        ${church.website
+          ? `<a href="${esc(church.website)}" target="_blank" rel="noopener noreferrer">Visit the church website</a>`
+          : `<a href="https://duckduckgo.com/?q=${encodeURIComponent(church.name + " " + (church.city || church.municipality) + " Pennsylvania church")}" target="_blank" rel="noopener noreferrer">Search for a website</a>`}
+        <a class="osm" href="https://www.openstreetmap.org/directions?to=${church.lat}%2C${church.lon}" target="_blank" rel="noopener noreferrer">Directions</a>
+        ${church.photoGallery
+          ? `<a class="osm" href="${esc(church.photoGallery)}" target="_blank" rel="noopener noreferrer">View photos</a>`
+          : `<a class="osm" href="https://commons.wikimedia.org/wiki/Special:MediaSearch?type=image&search=${encodeURIComponent(church.name + " " + (church.city || church.municipality) + " Pennsylvania")}" target="_blank" rel="noopener noreferrer">Search for photos</a>`}
+        <a class="osm" href="${esc(church.osm)}" target="_blank" rel="noopener noreferrer">View on OpenStreetMap</a>
+      </p>`;
+    return article;
+  }
+
+  function updatePinHighlight(term) {
+    if (!pinsGroup) return;
+    for (const pin of pinsGroup.querySelectorAll("a.pin")) {
+      const church = countyRecords.find((item) => item.id === pin.dataset.id);
+      const visible = church && (!selectedTownship || church.municipality === selectedTownship) && matches(church, term);
+      pin.classList.toggle("dim", !visible);
+    }
+  }
+
+  function drawTownships(geojson) {
+    if (!svg) return;
+    muniGroup?.remove();
+    muniGroup = document.createElementNS("http://www.w3.org/2000/svg", "g");
+    muniGroup.setAttribute("aria-hidden", "true");
+    for (const feature of geojson.features || []) {
+      const name = feature.properties?.name;
+      if (!name || !feature.geometry) continue;
+      const polys = feature.geometry.type === "Polygon"
+        ? [feature.geometry.coordinates]
+        : feature.geometry.coordinates;
+      const d = [];
+      for (const poly of polys) {
+        for (const ring of poly) {
+          ring.forEach(([lon, lat], i) => {
+            const point = project(lon, lat);
+            if (!point) return;
+            d.push(`${i ? "L" : "M"}${point[0].toFixed(1)},${point[1].toFixed(1)}`);
+          });
+          d.push("Z");
+        }
+      }
+      if (!d.length) continue;
+      const path = document.createElementNS("http://www.w3.org/2000/svg", "path");
+      path.setAttribute("d", d.join(" "));
+      path.setAttribute("class", "muni");
+      path.dataset.name = name;
+      const title = document.createElementNS("http://www.w3.org/2000/svg", "title");
+      title.textContent = name;
+      path.append(title);
+      path.addEventListener("click", (event) => {
+        event.stopPropagation();
+        setTownship(name);
+      });
+      muniGroup.append(path);
+    }
+    svg.append(muniGroup);
+  }
+
+  function drawPins() {
+    if (!svg) return;
+    pinsGroup?.remove();
+    pinsGroup = document.createElementNS("http://www.w3.org/2000/svg", "g");
+    pinsGroup.setAttribute("class", "pins");
+    const view = (svg.getAttribute("viewBox") || STATE_VIEW).split(/\s+/).map(Number);
+    const radius = Math.max(1.3, Math.min(6, view[2] / 95));
+    for (const church of countyRecords) {
+      if (!Number.isFinite(church.x) || !Number.isFinite(church.y)) continue;
+      const link = document.createElementNS("http://www.w3.org/2000/svg", "a");
+      link.setAttribute("class", "pin" + (church.website ? " has-site" : ""));
+      link.setAttribute("href", `#church-${church.id}`);
+      link.dataset.id = church.id;
+      const circle = document.createElementNS("http://www.w3.org/2000/svg", "circle");
+      circle.setAttribute("cx", church.x);
+      circle.setAttribute("cy", church.y);
+      circle.setAttribute("r", radius);
+      const title = document.createElementNS("http://www.w3.org/2000/svg", "title");
+      title.textContent = `${church.name}${church.denomination ? " · " + church.denomination : ""} — show details`;
+      link.append(circle, title);
+      link.addEventListener("click", (event) => {
+        event.preventDefault();
+        if (selectedTownship && church.municipality !== selectedTownship) setTownship("");
+        if (!document.getElementById(`church-${church.id}`)) {
+          churchSearch.value = church.name;
+          visibleCount = 60;
+          renderResults();
+        }
+        let card = document.getElementById(`church-${church.id}`);
+        if (!card) {
+          visibleCount = countyRecords.length;
+          renderResults();
+          card = document.getElementById(`church-${church.id}`);
+        }
+        if (!card) return;
+        results.querySelectorAll(".is-focused").forEach((item) => item.classList.remove("is-focused"));
+        card.classList.add("is-focused");
+        card.setAttribute("tabindex", "-1");
+        card.scrollIntoView({block: "center", behavior: window.matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth"});
+        card.focus({preventScroll: true});
+      });
+      pinsGroup.append(link);
+    }
+    svg.append(pinsGroup);
+    updatePinHighlight(churchSearch.value.trim().toLowerCase());
+  }
+
+  function zoomToCounty() {
+    if (!svg || !selectedCounty) return;
+    const path = countyPaths.get(selectedCounty);
+    if (!path) return;
+    const bbox = path.getBBox();
+    const pad = Math.max(bbox.width, bbox.height) * 0.12 + 2;
+    svg.setAttribute("viewBox", `${bbox.x - pad} ${bbox.y - pad} ${bbox.width + pad * 2} ${bbox.height + pad * 2}`);
+    if (muniGroup) muniGroup.style.display = "";
+    if (countyCountGroup) countyCountGroup.style.display = "none";
+    resizePins();
+    resetMap.hidden = false;
+    backMap.hidden = false;
+  }
+
+  function zoomToTownship(name) {
+    if (!svg || !muniGroup) return false;
+    muniGroup.style.display = "";
+    const path = [...muniGroup.querySelectorAll("path.muni")].find((item) => item.dataset.name === name);
+    if (!path) return false;
+    const box = path.getBBox();
+    if (!box.width || !box.height) return false;
+    const pad = Math.max(1, Math.max(box.width, box.height) * .18);
+    const width = Math.max(8, box.width + pad * 2);
+    const height = Math.max(8, box.height + pad * 2);
+    svg.setAttribute("viewBox", `${box.x + box.width / 2 - width / 2} ${box.y + box.height / 2 - height / 2} ${width} ${height}`);
+    resizePins();
+    return true;
+  }
+
+  function resizePins() {
+    if (!svg || !pinsGroup) return;
+    const width = Number((svg.getAttribute("viewBox") || STATE_VIEW).split(/\s+/)[2]);
+    const radius = Math.max(.1, Math.min(6, width / 100));
+    for (const circle of pinsGroup.querySelectorAll("circle")) circle.setAttribute("r", radius);
+  }
+
+  function resetView() {
+    if (svg) svg.setAttribute("viewBox", STATE_VIEW);
+    if (countyCountGroup) countyCountGroup.style.display = "";
+    resetMap.hidden = true;
+    backMap.hidden = true;
+    if (muniGroup) muniGroup.style.display = "none";
+    drawPins();
+    if (selectedCounty) mapStatus.textContent = `${selectedCounty} County is selected. Choose a township in the list or on the map.`;
+  }
+
+  async function loadCountyData(county) {
+    const response = await fetch(`church-map/data/${county.slug}.json`, {cache: "no-store"});
+    if (!response.ok) throw new Error(`Could not load ${county.name} County`);
+    return response.json();
+  }
+
+  async function loadTownships(county) {
+    try {
+      const response = await fetch(`war_map/municipalities/${county.slug}.geojson`, {cache: "no-store"});
+      if (!response.ok) return;
+      drawTownships(await response.json());
+    } catch (error) {
+      /* Township outlines are optional; the list still works. */
+    }
+  }
+
+  async function selectCounty(name, scroll = false) {
+    const county = index.counties.find((item) => item.name === name);
+    if (!county) return;
+    selectedCounty = name;
+    selectedTownship = "";
+    resetMap.textContent = "Statewide view";
+    visibleCount = 60;
+    const token = ++loadToken;
+    for (const [countyName, path] of countyPaths) {
+      path.classList.toggle("is-selected", countyName === name);
+    }
+    renderCountyList(countySearch.value);
+    countyTitle.textContent = `${county.name} County`;
+    countyCount.textContent = `${county.count} congregations in the directory`;
+    townshipSelect.disabled = true;
+    churchSearch.disabled = false;
+    sortSelect.disabled = false;
+    churchSearch.value = "";
+    setStatus("Loading congregations…");
+    results.replaceChildren();
+    muniGroup?.remove();
+    muniGroup = null;
+    pinsGroup?.remove();
+    pinsGroup = null;
+    mapStatus.textContent = `Loading ${county.name} County townships…`;
+    setMapSize(false);
+    zoomToCounty();
+    updateUrl();
+    if (scroll) {
+      const reduce = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+      $("#directory").scrollIntoView({ behavior: reduce ? "auto" : "smooth", block: "start" });
+    }
+    try {
+      const [records] = await Promise.all([loadCountyData(county), loadTownships(county)]);
+      if (token !== loadToken) return;
+      countyRecords = records.map((record) => ({...record, ...(verifiedDetails[record.id] || {})}));
+      municipalityOptions();
+      drawPins();
+      renderResults();
+      mapStatus.textContent = `${county.name} County: ${records.length} mapped congregations across ${county.municipalities.filter((m) => m.count).length} municipalities.`;
+    } catch (error) {
+      if (token !== loadToken) return;
+      countyRecords = [];
+      setStatus(`The ${county.name} County directory could not be loaded. Try again or open the statewide visitor guide.`);
+      mapStatus.textContent = "County data did not load.";
+    }
+    countyTitle.focus({ preventScroll: true });
+  }
+
+  function updateUrl() {
+    const params = new URLSearchParams(location.search);
+    if (selectedCounty) params.set("county", selectedCounty); else params.delete("county");
+    if (selectedTownship) params.set("township", selectedTownship); else params.delete("township");
+    const query = params.toString();
+    history.replaceState(null, "", `${location.pathname}${query ? "?" + query : ""}${location.hash}`);
+  }
+
+  function drawCountyCounts() {
+    countyCountGroup?.remove();
+    countyCountGroup = document.createElementNS("http://www.w3.org/2000/svg", "g");
+    countyCountGroup.setAttribute("aria-hidden", "true");
+    for (const county of index.counties) {
+      const path = countyPaths.get(county.name);
+      if (!path) continue;
+      const box = path.getBBox();
+      const middle = [box.x + box.width / 2, box.y + box.height / 2];
+      let point = middle;
+      if (typeof path.isPointInFill === "function" && typeof DOMPoint !== "undefined") {
+        const offsets = [0, -.12, .12, -.25, .25, -.38, .38];
+        for (const dy of offsets) {
+          for (const dx of offsets) {
+            const candidate = [middle[0] + dx * box.width, middle[1] + dy * box.height];
+            if (path.isPointInFill(new DOMPoint(...candidate))) {
+              point = candidate;
+              break;
+            }
+          }
+          if (point !== middle) break;
+        }
+      }
+      const label = document.createElementNS("http://www.w3.org/2000/svg", "text");
+      const digits = county.count.toLocaleString().length;
+      const size = Math.max(9, Math.min(19, box.width / (digits * .64 + .8), box.height * .55));
+      label.setAttribute("class", "county-count");
+      label.setAttribute("data-county", county.name);
+      label.setAttribute("x", point[0].toFixed(1));
+      label.setAttribute("y", point[1].toFixed(1));
+      label.setAttribute("font-size", size.toFixed(1));
+      label.textContent = county.count.toLocaleString();
+      countyCountGroup.append(label);
+    }
+    svg.append(countyCountGroup);
+  }
+
+  function setMapSize(enlarged) {
+    mapWrap.classList.toggle("is-enlarged", enlarged);
+    mapSize.setAttribute("aria-pressed", String(enlarged));
+    mapSize.textContent = enlarged ? "Fit map to screen" : "Enlarge map";
+    $("#map-pan-hint").hidden = !enlarged;
+    if (!enlarged) mapWrap.scrollLeft = 0;
+  }
+
+  async function initMap() {
+    const response = await fetch("county-map.svg", {cache: "no-store"});
+    if (!response.ok) throw new Error("County map unavailable");
+    const text = await response.text();
+    const parsed = new DOMParser().parseFromString(text, "image/svg+xml");
+    const root = parsed.documentElement;
+    root.setAttribute("viewBox", STATE_VIEW);
+    root.setAttribute("aria-label", "Pennsylvania county map with church totals. Choose a county to see its churches.");
+    mapBox.replaceChildren(document.importNode(root, true));
+    svg = mapBox.querySelector("svg");
+    for (const path of svg.querySelectorAll("path[data-county]")) {
+      const name = path.dataset.county;
+      countyPaths.set(name, path);
+      path.classList.add("county");
+      path.setAttribute("tabindex", "0");
+      path.setAttribute("role", "button");
+      const county = index.counties.find((item) => item.name === name);
+      path.setAttribute("aria-label", `${county ? county.count.toLocaleString() : 0} mapped churches in ${name} County. Show details`);
+      const title = document.createElementNS("http://www.w3.org/2000/svg", "title");
+      title.textContent = `${name} County — ${county ? county.count : 0} mapped congregations`;
+      path.append(title);
+      path.addEventListener("click", () => selectCounty(name, true));
+      path.addEventListener("keydown", (event) => {
+        if (event.key !== "Enter" && event.key !== " ") return;
+        event.preventDefault();
+        selectCounty(name, true);
+      });
+    }
+    drawCountyCounts();
+  }
+
+  async function init() {
+    try {
+      const [response, detailsResponse] = await Promise.all([
+        fetch("church-map/data/index.json", {cache: "no-store"}),
+        fetch("church-map/data/verified-details.json", {cache: "no-store"})
+      ]);
+      if (!response.ok) throw new Error("Directory index unavailable");
+      index = await response.json();
+      if (detailsResponse.ok) verifiedDetails = await detailsResponse.json();
+      projection = index.projection;
+      renderStats();
+      renderCountyList();
+      await initMap();
+      const params = new URLSearchParams(location.search);
+      const county = params.get("county");
+      const matched = index.counties.find((item) => item.name.toLowerCase() === (county || "").toLowerCase());
+      if (matched) {
+        await selectCounty(matched.name);
+        const township = params.get("township");
+        if (township) setTownship(township);
+      }
+    } catch (error) {
+      mapBox.textContent = "The map could not be loaded.";
+      countyList.innerHTML = '<li class="none">The county list could not be loaded. Check the connection and reload.</li>';
+      setStatus("The church directory could not be loaded. See the visitor guide or try again.");
+      $("#stats").textContent = "Directory unavailable.";
+    }
+  }
+
+  countySearch.addEventListener("input", () => renderCountyList(countySearch.value));
+  churchSearch.addEventListener("input", () => { visibleCount = 60; renderResults(); });
+  sortSelect.addEventListener("change", () => { visibleCount = 60; renderResults(); });
+  townshipSelect.addEventListener("change", () => setTownship(townshipSelect.value, true));
+  resetMap.addEventListener("click", () => selectedTownship ? setTownship("", true) : resetView());
+  mapSize.addEventListener("click", () => setMapSize(!mapWrap.classList.contains("is-enlarged")));
+  backMap.addEventListener("click", () => {
+    if (selectedTownship) setTownship("");
+    resetView();
+    $("#directory").scrollIntoView({ block: "start" });
+  });
+
+  init();
+})();
+</script>
+</body>
+</html>

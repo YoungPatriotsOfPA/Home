@@ -1,0 +1,997 @@
+{
+  "county": "Armstrong",
+  "checked_at": "2026-11-28",
+  "method": "election_results",
+  "election": "May 19, 2026 General Primary",
+  "as_of": "2026-06-08",
+  "seats_per_precinct": 2,
+  "sources": [
+    {
+      "url": "https://www.co.armstrong.pa.us/index.php/county-government-m/elections-voters-registration-m/past-election-results-m-evr?catid=12&id=350%3Aelection-results-official-may-2026-a&layout=edit&view=article",
+      "title": "Armstrong County Official Results, General Primary May 2026: links to each of the 62 precinct reports",
+      "type": "results",
+      "as_of": "2026-06-08"
+    },
+    {
+      "url": "https://www.co.armstrong.pa.us/images/resources/pastelectionresults/2026/2026may/official/totals.pdf",
+      "title": "Armstrong County 2026 Official Total Precinct Results, generated June 8, 2026",
+      "type": "results",
+      "as_of": "2026-06-08"
+    }
+  ],
+  "precincts": [
+    {
+      "name": "Apollo Borough",
+      "map_id": "420050015",
+      "seats": [
+        {
+          "seat": "Committeeperson 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committeeperson 2",
+          "status": "unknown"
+        }
+      ],
+      "source_url": "https://www.co.armstrong.pa.us/images/resources/pastelectionresults/2026/2026may/official/1.pdf"
+    },
+    {
+      "name": "Applewold Borough",
+      "map_id": "420050030",
+      "seats": [
+        {
+          "seat": "Committeeperson 1",
+          "status": "filled",
+          "holder": "WENDY J BUZARD"
+        },
+        {
+          "seat": "Committeeperson 2",
+          "status": "filled",
+          "holder": "JOHN BUZARD"
+        }
+      ],
+      "source_url": "https://www.co.armstrong.pa.us/images/resources/pastelectionresults/2026/2026may/official/2.pdf"
+    },
+    {
+      "name": "Atwood Borough",
+      "map_id": "420050040",
+      "seats": [
+        {
+          "seat": "Committeeperson 1",
+          "status": "empty"
+        },
+        {
+          "seat": "Committeeperson 2",
+          "status": "empty"
+        }
+      ],
+      "source_url": "https://www.co.armstrong.pa.us/images/resources/pastelectionresults/2026/2026may/official/3.pdf"
+    },
+    {
+      "name": "Bethel Township",
+      "map_id": "420050050",
+      "seats": [
+        {
+          "seat": "Committeeperson 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committeeperson 2",
+          "status": "unknown"
+        }
+      ],
+      "source_url": "https://www.co.armstrong.pa.us/images/resources/pastelectionresults/2026/2026may/official/4.pdf"
+    },
+    {
+      "name": "Boggs Township",
+      "map_id": "420050060",
+      "seats": [
+        {
+          "seat": "Committeeperson 1",
+          "status": "filled",
+          "holder": "DANIEL J LYNCH"
+        },
+        {
+          "seat": "Committeeperson 2",
+          "status": "filled",
+          "holder": "ANITA M LYNCH"
+        }
+      ],
+      "source_url": "https://www.co.armstrong.pa.us/images/resources/pastelectionresults/2026/2026may/official/5.pdf"
+    },
+    {
+      "name": "Bradys Bend Township",
+      "map_id": "420050075",
+      "seats": [
+        {
+          "seat": "Committeeperson 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committeeperson 2",
+          "status": "unknown"
+        }
+      ],
+      "source_url": "https://www.co.armstrong.pa.us/images/resources/pastelectionresults/2026/2026may/official/6.pdf"
+    },
+    {
+      "name": "Burrell Township",
+      "map_id": "420050090",
+      "seats": [
+        {
+          "seat": "Committeeperson 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committeeperson 2",
+          "status": "unknown"
+        }
+      ],
+      "source_url": "https://www.co.armstrong.pa.us/images/resources/pastelectionresults/2026/2026may/official/7.pdf"
+    },
+    {
+      "name": "Cadogan Township",
+      "map_id": "420050100",
+      "seats": [
+        {
+          "seat": "Committeeperson 1",
+          "status": "empty"
+        },
+        {
+          "seat": "Committeeperson 2",
+          "status": "empty"
+        }
+      ],
+      "source_url": "https://www.co.armstrong.pa.us/images/resources/pastelectionresults/2026/2026may/official/8.pdf"
+    },
+    {
+      "name": "Cowanshannock Township - East",
+      "map_id": "420050112",
+      "seats": [
+        {
+          "seat": "Committeeperson 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committeeperson 2",
+          "status": "unknown"
+        }
+      ],
+      "source_url": "https://www.co.armstrong.pa.us/images/resources/pastelectionresults/2026/2026may/official/9.pdf"
+    },
+    {
+      "name": "Cowanshannock Township - West",
+      "map_id": "420050130",
+      "seats": [
+        {
+          "seat": "Committeeperson 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committeeperson 2",
+          "status": "unknown"
+        }
+      ],
+      "source_url": "https://www.co.armstrong.pa.us/images/resources/pastelectionresults/2026/2026may/official/10.pdf"
+    },
+    {
+      "name": "Dayton Borough",
+      "map_id": "420050140",
+      "seats": [
+        {
+          "seat": "Committeeperson 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committeeperson 2",
+          "status": "unknown"
+        }
+      ],
+      "source_url": "https://www.co.armstrong.pa.us/images/resources/pastelectionresults/2026/2026may/official/11.pdf"
+    },
+    {
+      "name": "East Franklin Township - North",
+      "map_id": "420050160",
+      "seats": [
+        {
+          "seat": "Committeeperson 1",
+          "status": "filled",
+          "holder": "KAREN LEE BORDICK"
+        },
+        {
+          "seat": "Committeeperson 2",
+          "status": "filled",
+          "holder": "LAWRENCE E BORDICK"
+        }
+      ],
+      "source_url": "https://www.co.armstrong.pa.us/images/resources/pastelectionresults/2026/2026may/official/12.pdf"
+    },
+    {
+      "name": "East Franklin Township - East",
+      "map_id": "420050150",
+      "seats": [
+        {
+          "seat": "Committeeperson 1",
+          "status": "filled",
+          "holder": "KYLE MARKWARDT"
+        },
+        {
+          "seat": "Committeeperson 2",
+          "status": "unknown"
+        }
+      ],
+      "source_url": "https://www.co.armstrong.pa.us/images/resources/pastelectionresults/2026/2026may/official/13.pdf"
+    },
+    {
+      "name": "East Franklin Township - West",
+      "map_id": "420050170",
+      "seats": [
+        {
+          "seat": "Committeeperson 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committeeperson 2",
+          "status": "unknown"
+        }
+      ],
+      "source_url": "https://www.co.armstrong.pa.us/images/resources/pastelectionresults/2026/2026may/official/14.pdf"
+    },
+    {
+      "name": "Elderton Borough",
+      "map_id": "420050180",
+      "seats": [
+        {
+          "seat": "Committeeperson 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committeeperson 2",
+          "status": "unknown"
+        }
+      ],
+      "source_url": "https://www.co.armstrong.pa.us/images/resources/pastelectionresults/2026/2026may/official/15.pdf"
+    },
+    {
+      "name": "Ford City Borough - 1",
+      "map_id": "420050192",
+      "seats": [
+        {
+          "seat": "Committeeperson 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committeeperson 2",
+          "status": "unknown"
+        }
+      ],
+      "source_url": "https://www.co.armstrong.pa.us/images/resources/pastelectionresults/2026/2026may/official/16.pdf"
+    },
+    {
+      "name": "Ford City Borough - 2",
+      "map_id": "420050202",
+      "seats": [
+        {
+          "seat": "Committeeperson 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committeeperson 2",
+          "status": "unknown"
+        }
+      ],
+      "source_url": "https://www.co.armstrong.pa.us/images/resources/pastelectionresults/2026/2026may/official/17.pdf"
+    },
+    {
+      "name": "Ford Cliff Borough",
+      "map_id": "420050230",
+      "seats": [
+        {
+          "seat": "Committeeperson 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committeeperson 2",
+          "status": "unknown"
+        }
+      ],
+      "source_url": "https://www.co.armstrong.pa.us/images/resources/pastelectionresults/2026/2026may/official/18.pdf"
+    },
+    {
+      "name": "Freeport Borough",
+      "map_id": "420050242",
+      "seats": [
+        {
+          "seat": "Committeeperson 1",
+          "status": "filled",
+          "holder": "JOHN MAZUROWSKI"
+        },
+        {
+          "seat": "Committeeperson 2",
+          "status": "unknown"
+        }
+      ],
+      "source_url": "https://www.co.armstrong.pa.us/images/resources/pastelectionresults/2026/2026may/official/19.pdf"
+    },
+    {
+      "name": "Gilpin Township - #1",
+      "map_id": "420050265",
+      "seats": [
+        {
+          "seat": "Committeeperson 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committeeperson 2",
+          "status": "unknown"
+        }
+      ],
+      "source_url": "https://www.co.armstrong.pa.us/images/resources/pastelectionresults/2026/2026may/official/20.pdf"
+    },
+    {
+      "name": "Gilpin Township - #2",
+      "seats": [
+        {
+          "seat": "Committeeperson 1",
+          "status": "filled",
+          "holder": "ANTHONY SHEA"
+        },
+        {
+          "seat": "Committeeperson 2",
+          "status": "unknown"
+        }
+      ],
+      "source_url": "https://www.co.armstrong.pa.us/images/resources/pastelectionresults/2026/2026may/official/21.pdf"
+    },
+    {
+      "name": "Hovey Township",
+      "map_id": "420050290",
+      "seats": [
+        {
+          "seat": "Committeeperson 1",
+          "status": "empty"
+        },
+        {
+          "seat": "Committeeperson 2",
+          "status": "empty"
+        }
+      ],
+      "source_url": "https://www.co.armstrong.pa.us/images/resources/pastelectionresults/2026/2026may/official/22.pdf"
+    },
+    {
+      "name": "Kiskiminetas Township - Horrell",
+      "map_id": "420050300",
+      "seats": [
+        {
+          "seat": "Committeeperson 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committeeperson 2",
+          "status": "unknown"
+        }
+      ],
+      "source_url": "https://www.co.armstrong.pa.us/images/resources/pastelectionresults/2026/2026may/official/23.pdf"
+    },
+    {
+      "name": "Kiskiminetas Township - OHN",
+      "seats": [
+        {
+          "seat": "Committeeperson 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committeeperson 2",
+          "status": "unknown"
+        }
+      ],
+      "source_url": "https://www.co.armstrong.pa.us/images/resources/pastelectionresults/2026/2026may/official/24.pdf"
+    },
+    {
+      "name": "Kiskiminetas Township - OHS",
+      "seats": [
+        {
+          "seat": "Committeeperson 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committeeperson 2",
+          "status": "unknown"
+        }
+      ],
+      "source_url": "https://www.co.armstrong.pa.us/images/resources/pastelectionresults/2026/2026may/official/25.pdf"
+    },
+    {
+      "name": "Kiskiminetas Township - Spring Church",
+      "map_id": "420050330",
+      "seats": [
+        {
+          "seat": "Committeeperson 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committeeperson 2",
+          "status": "unknown"
+        }
+      ],
+      "source_url": "https://www.co.armstrong.pa.us/images/resources/pastelectionresults/2026/2026may/official/26.pdf"
+    },
+    {
+      "name": "Kittanning Borough - 1st Ward",
+      "map_id": "420050350",
+      "seats": [
+        {
+          "seat": "Committeeperson 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committeeperson 2",
+          "status": "unknown"
+        }
+      ],
+      "source_url": "https://www.co.armstrong.pa.us/images/resources/pastelectionresults/2026/2026may/official/27.pdf"
+    },
+    {
+      "name": "Kittanning Borough - 2nd Ward",
+      "map_id": "420050360",
+      "seats": [
+        {
+          "seat": "Committeeperson 1",
+          "status": "filled",
+          "holder": "CHRISTOPHER R SCHIANO"
+        },
+        {
+          "seat": "Committeeperson 2",
+          "status": "empty"
+        }
+      ],
+      "source_url": "https://www.co.armstrong.pa.us/images/resources/pastelectionresults/2026/2026may/official/28.pdf"
+    },
+    {
+      "name": "Kittanning Borough - 3rd Ward",
+      "map_id": "420050370",
+      "seats": [
+        {
+          "seat": "Committeeperson 1",
+          "status": "filled",
+          "holder": "WILBUR STITT"
+        },
+        {
+          "seat": "Committeeperson 2",
+          "status": "unknown"
+        }
+      ],
+      "source_url": "https://www.co.armstrong.pa.us/images/resources/pastelectionresults/2026/2026may/official/29.pdf"
+    },
+    {
+      "name": "Kittanning Borough - 4th Ward",
+      "map_id": "420050380",
+      "seats": [
+        {
+          "seat": "Committeeperson 1",
+          "status": "filled",
+          "holder": "RICHARD (DICKIE) MYERS"
+        },
+        {
+          "seat": "Committeeperson 2",
+          "status": "unknown"
+        }
+      ],
+      "source_url": "https://www.co.armstrong.pa.us/images/resources/pastelectionresults/2026/2026may/official/30.pdf"
+    },
+    {
+      "name": "Kittanning Township",
+      "map_id": "420050340",
+      "seats": [
+        {
+          "seat": "Committeeperson 1",
+          "status": "filled",
+          "holder": "DARLENE SMAIL"
+        },
+        {
+          "seat": "Committeeperson 2",
+          "status": "filled",
+          "holder": "BRADLEY SMAIL"
+        }
+      ],
+      "source_url": "https://www.co.armstrong.pa.us/images/resources/pastelectionresults/2026/2026may/official/31.pdf"
+    },
+    {
+      "name": "Leechburg Borough",
+      "map_id": "420050392",
+      "seats": [
+        {
+          "seat": "Committeeperson 1",
+          "status": "filled",
+          "holder": "BARBARA A JONES"
+        },
+        {
+          "seat": "Committeeperson 2",
+          "status": "filled",
+          "holder": "JOSEPH JOHN CHIUSANO"
+        }
+      ],
+      "source_url": "https://www.co.armstrong.pa.us/images/resources/pastelectionresults/2026/2026may/official/32.pdf"
+    },
+    {
+      "name": "Madison Township",
+      "map_id": "420050410",
+      "seats": [
+        {
+          "seat": "Committeeperson 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committeeperson 2",
+          "status": "unknown"
+        }
+      ],
+      "source_url": "https://www.co.armstrong.pa.us/images/resources/pastelectionresults/2026/2026may/official/33.pdf"
+    },
+    {
+      "name": "Mahoning Township",
+      "map_id": "420050425",
+      "seats": [
+        {
+          "seat": "Committeeperson 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committeeperson 2",
+          "status": "unknown"
+        }
+      ],
+      "source_url": "https://www.co.armstrong.pa.us/images/resources/pastelectionresults/2026/2026may/official/34.pdf"
+    },
+    {
+      "name": "Manor Township - North",
+      "map_id": "420050440",
+      "seats": [
+        {
+          "seat": "Committeeperson 1",
+          "status": "filled",
+          "holder": "LORI A HIRST"
+        },
+        {
+          "seat": "Committeeperson 2",
+          "status": "unknown"
+        }
+      ],
+      "source_url": "https://www.co.armstrong.pa.us/images/resources/pastelectionresults/2026/2026may/official/35.pdf"
+    },
+    {
+      "name": "Manor Township - South #1",
+      "map_id": "420050450",
+      "seats": [
+        {
+          "seat": "Committeeperson 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committeeperson 2",
+          "status": "unknown"
+        }
+      ],
+      "source_url": "https://www.co.armstrong.pa.us/images/resources/pastelectionresults/2026/2026may/official/36.pdf"
+    },
+    {
+      "name": "Manor Township - South #2",
+      "map_id": "420050460",
+      "seats": [
+        {
+          "seat": "Committeeperson 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committeeperson 2",
+          "status": "unknown"
+        }
+      ],
+      "source_url": "https://www.co.armstrong.pa.us/images/resources/pastelectionresults/2026/2026may/official/37.pdf"
+    },
+    {
+      "name": "Manorville Borough",
+      "map_id": "420050470",
+      "seats": [
+        {
+          "seat": "Committeeperson 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committeeperson 2",
+          "status": "unknown"
+        }
+      ],
+      "source_url": "https://www.co.armstrong.pa.us/images/resources/pastelectionresults/2026/2026may/official/38.pdf"
+    },
+    {
+      "name": "North Apollo Borough",
+      "map_id": "420050480",
+      "seats": [
+        {
+          "seat": "Committeeperson 1",
+          "status": "filled",
+          "holder": "WENDY BAKER"
+        },
+        {
+          "seat": "Committeeperson 2",
+          "status": "filled",
+          "holder": "ROCCO ALI"
+        }
+      ],
+      "source_url": "https://www.co.armstrong.pa.us/images/resources/pastelectionresults/2026/2026may/official/39.pdf"
+    },
+    {
+      "name": "North Buffalo Township - East",
+      "map_id": "420050490",
+      "seats": [
+        {
+          "seat": "Committeeperson 1",
+          "status": "filled",
+          "holder": "MICHELLE KANE"
+        },
+        {
+          "seat": "Committeeperson 2",
+          "status": "unknown"
+        }
+      ],
+      "source_url": "https://www.co.armstrong.pa.us/images/resources/pastelectionresults/2026/2026may/official/40.pdf"
+    },
+    {
+      "name": "North Buffalo Township - West",
+      "map_id": "420050500",
+      "seats": [
+        {
+          "seat": "Committeeperson 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committeeperson 2",
+          "status": "unknown"
+        }
+      ],
+      "source_url": "https://www.co.armstrong.pa.us/images/resources/pastelectionresults/2026/2026may/official/41.pdf"
+    },
+    {
+      "name": "Parker City - #1",
+      "map_id": "420050510",
+      "seats": [
+        {
+          "seat": "Committeeperson 1",
+          "status": "empty"
+        },
+        {
+          "seat": "Committeeperson 2",
+          "status": "empty"
+        }
+      ],
+      "source_url": "https://www.co.armstrong.pa.us/images/resources/pastelectionresults/2026/2026may/official/42.pdf"
+    },
+    {
+      "name": "Parker City - #2",
+      "map_id": "420050520",
+      "seats": [
+        {
+          "seat": "Committeeperson 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committeeperson 2",
+          "status": "unknown"
+        }
+      ],
+      "source_url": "https://www.co.armstrong.pa.us/images/resources/pastelectionresults/2026/2026may/official/43.pdf"
+    },
+    {
+      "name": "Parks Township - Kepple Hill",
+      "map_id": "420050532",
+      "seats": [
+        {
+          "seat": "Committeeperson 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committeeperson 2",
+          "status": "unknown"
+        }
+      ],
+      "source_url": "https://www.co.armstrong.pa.us/images/resources/pastelectionresults/2026/2026may/official/44.pdf"
+    },
+    {
+      "name": "Parks Township - West",
+      "map_id": "420050550",
+      "seats": [
+        {
+          "seat": "Committeeperson 1",
+          "status": "filled",
+          "holder": "GLENDA D GIVENS"
+        },
+        {
+          "seat": "Committeeperson 2",
+          "status": "unknown"
+        }
+      ],
+      "source_url": "https://www.co.armstrong.pa.us/images/resources/pastelectionresults/2026/2026may/official/45.pdf"
+    },
+    {
+      "name": "Perry Township",
+      "map_id": "420050560",
+      "seats": [
+        {
+          "seat": "Committeeperson 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committeeperson 2",
+          "status": "unknown"
+        }
+      ],
+      "source_url": "https://www.co.armstrong.pa.us/images/resources/pastelectionresults/2026/2026may/official/46.pdf"
+    },
+    {
+      "name": "Pine Township",
+      "map_id": "420050570",
+      "seats": [
+        {
+          "seat": "Committeeperson 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committeeperson 2",
+          "status": "unknown"
+        }
+      ],
+      "source_url": "https://www.co.armstrong.pa.us/images/resources/pastelectionresults/2026/2026may/official/47.pdf"
+    },
+    {
+      "name": "Plumcreek Township",
+      "map_id": "420050580",
+      "seats": [
+        {
+          "seat": "Committeeperson 1",
+          "status": "filled",
+          "holder": "CHRISTINE VAN HORN"
+        },
+        {
+          "seat": "Committeeperson 2",
+          "status": "filled",
+          "holder": "DORSEY C VAN HORN"
+        }
+      ],
+      "source_url": "https://www.co.armstrong.pa.us/images/resources/pastelectionresults/2026/2026may/official/48.pdf"
+    },
+    {
+      "name": "Rayburn Township",
+      "map_id": "420050590",
+      "seats": [
+        {
+          "seat": "Committeeperson 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committeeperson 2",
+          "status": "unknown"
+        }
+      ],
+      "source_url": "https://www.co.armstrong.pa.us/images/resources/pastelectionresults/2026/2026may/official/49.pdf"
+    },
+    {
+      "name": "Redbank Township",
+      "map_id": "420050605",
+      "seats": [
+        {
+          "seat": "Committeeperson 1",
+          "status": "filled",
+          "holder": "LAUREL HOFFMAN"
+        },
+        {
+          "seat": "Committeeperson 2",
+          "status": "unknown"
+        }
+      ],
+      "source_url": "https://www.co.armstrong.pa.us/images/resources/pastelectionresults/2026/2026may/official/50.pdf"
+    },
+    {
+      "name": "Rural Valley Borough",
+      "map_id": "420050620",
+      "seats": [
+        {
+          "seat": "Committeeperson 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committeeperson 2",
+          "status": "unknown"
+        }
+      ],
+      "source_url": "https://www.co.armstrong.pa.us/images/resources/pastelectionresults/2026/2026may/official/51.pdf"
+    },
+    {
+      "name": "South Bend Township",
+      "map_id": "420050630",
+      "seats": [
+        {
+          "seat": "Committeeperson 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committeeperson 2",
+          "status": "unknown"
+        }
+      ],
+      "source_url": "https://www.co.armstrong.pa.us/images/resources/pastelectionresults/2026/2026may/official/52.pdf"
+    },
+    {
+      "name": "South Bethlehem Borough",
+      "map_id": "420050640",
+      "seats": [
+        {
+          "seat": "Committeeperson 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committeeperson 2",
+          "status": "unknown"
+        }
+      ],
+      "source_url": "https://www.co.armstrong.pa.us/images/resources/pastelectionresults/2026/2026may/official/53.pdf"
+    },
+    {
+      "name": "South Buffalo Township - East",
+      "map_id": "420050650",
+      "seats": [
+        {
+          "seat": "Committeeperson 1",
+          "status": "filled",
+          "holder": "DONALD L MILLER JR"
+        },
+        {
+          "seat": "Committeeperson 2",
+          "status": "filled",
+          "holder": "JEAN A MILLER"
+        }
+      ],
+      "source_url": "https://www.co.armstrong.pa.us/images/resources/pastelectionresults/2026/2026may/official/54.pdf"
+    },
+    {
+      "name": "South Buffalo Township - West",
+      "map_id": "420050660",
+      "seats": [
+        {
+          "seat": "Committeeperson 1",
+          "status": "filled",
+          "holder": "RUTH ANN WARD"
+        },
+        {
+          "seat": "Committeeperson 2",
+          "status": "unknown"
+        }
+      ],
+      "source_url": "https://www.co.armstrong.pa.us/images/resources/pastelectionresults/2026/2026may/official/55.pdf"
+    },
+    {
+      "name": "Sugarcreek Township",
+      "map_id": "420050670",
+      "seats": [
+        {
+          "seat": "Committeeperson 1",
+          "status": "filled",
+          "holder": "ROBERT CRAWFORD"
+        },
+        {
+          "seat": "Committeeperson 2",
+          "status": "filled",
+          "holder": "SONJA CRAWFORD"
+        }
+      ],
+      "source_url": "https://www.co.armstrong.pa.us/images/resources/pastelectionresults/2026/2026may/official/56.pdf"
+    },
+    {
+      "name": "Valley Township",
+      "map_id": "420050680",
+      "seats": [
+        {
+          "seat": "Committeeperson 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committeeperson 2",
+          "status": "unknown"
+        }
+      ],
+      "source_url": "https://www.co.armstrong.pa.us/images/resources/pastelectionresults/2026/2026may/official/57.pdf"
+    },
+    {
+      "name": "Washington Township",
+      "map_id": "420050695",
+      "seats": [
+        {
+          "seat": "Committeeperson 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committeeperson 2",
+          "status": "unknown"
+        }
+      ],
+      "source_url": "https://www.co.armstrong.pa.us/images/resources/pastelectionresults/2026/2026may/official/58.pdf"
+    },
+    {
+      "name": "Wayne Township",
+      "map_id": "420050710",
+      "seats": [
+        {
+          "seat": "Committeeperson 1",
+          "status": "filled",
+          "holder": "TERRY A RUPP"
+        },
+        {
+          "seat": "Committeeperson 2",
+          "status": "filled",
+          "holder": "BEVERLY RUPP"
+        }
+      ],
+      "source_url": "https://www.co.armstrong.pa.us/images/resources/pastelectionresults/2026/2026may/official/59.pdf"
+    },
+    {
+      "name": "West Franklin Township",
+      "map_id": "420050720",
+      "seats": [
+        {
+          "seat": "Committeeperson 1",
+          "status": "filled",
+          "holder": "SUSAN E BOWSER"
+        },
+        {
+          "seat": "Committeeperson 2",
+          "status": "filled",
+          "holder": "JACK BOWSER"
+        }
+      ],
+      "source_url": "https://www.co.armstrong.pa.us/images/resources/pastelectionresults/2026/2026may/official/60.pdf"
+    },
+    {
+      "name": "West Kittanning Borough",
+      "map_id": "420050730",
+      "seats": [
+        {
+          "seat": "Committeeperson 1",
+          "status": "filled",
+          "holder": "AMANDA C HILES"
+        },
+        {
+          "seat": "Committeeperson 2",
+          "status": "filled",
+          "holder": "DAVID HILES"
+        }
+      ],
+      "source_url": "https://www.co.armstrong.pa.us/images/resources/pastelectionresults/2026/2026may/official/61.pdf"
+    },
+    {
+      "name": "Worthington Borough",
+      "map_id": "420050740",
+      "seats": [
+        {
+          "seat": "Committeeperson 1",
+          "status": "filled",
+          "holder": "BRIAN REESMAN"
+        },
+        {
+          "seat": "Committeeperson 2",
+          "status": "filled",
+          "holder": "KIRSTINE REESMAN"
+        }
+      ],
+      "source_url": "https://www.co.armstrong.pa.us/images/resources/pastelectionresults/2026/2026may/official/62.pdf"
+    }
+  ],
+  "totals": {
+    "precincts": 62,
+    "seats": 124,
+    "filled": 37,
+    "empty": 9,
+    "empty_no_filer": 0,
+    "unknown": 78
+  },
+  "notes": "Statuses come from the county's 62 official precinct reports for the May 19, 2026 primary, generated June 8. Each Republican Committeeperson contest elects two. A positive-vote ballot candidate is counted filled only when their tally exceeds every possible individual write-in (bounded by the sum of all write-in votes) and all ballot candidates outside the top two. A seat is empty only when no ballot candidate or write-in vote appears; other seats remain unknown because the official reports do not identify accepted write-in winners. Names on filled seats are on-ballot names exactly as printed. This records election outcomes, not later resignations or appointments."
+}

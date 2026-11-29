@@ -1,0 +1,128 @@
+{
+ "county": "Rhea County",
+ "checked_at": "2026-11-28",
+ "method": "roster",
+ "as_of": "2026-11-28",
+ "sources": [
+  {
+   "url": "https://tngop.org/find-your-county-gop",
+   "title": "Tennessee Republican Party county GOP directory, Rhea County entry (checked 2026-11-28)",
+   "type": "source_directory",
+   "as_of": "2026-11-28",
+   "sha256": "b58b5a980f9915214b87d4ec5473f40fa0e238ee74a9abb4af350d5459e401b1"
+  },
+  {
+   "url": "https://tngop.org/tngop-bylaws-",
+   "title": "Tennessee Republican Party bylaws, Article VIII: county executive committee structure",
+   "type": "rules",
+   "as_of": "2026-11-28"
+  },
+  {
+   "url": "https://rheagop.org/executive-committee/",
+   "title": "Rhea County Republican Party Executive Committee page; five named officers, undated page checked November 28, 2026",
+   "type": "roster",
+   "as_of": "2026-11-28",
+   "checked_at": "2026-11-28"
+  },
+  {
+   "url": "https://rheagop.org/wp-content/uploads/2022/09/BYLAWS_JULY2021.pdf",
+   "title": "Rhea County Republican Party bylaws, July 2021, Article II section 2: five core officers are voting Executive Committee members",
+   "type": "rules",
+   "as_of": "2021-07",
+   "checked_at": "2026-11-28"
+  },
+  {
+   "url": "https://tngop.org/state-executive-committee",
+   "title": "Tennessee Republican Party current State Executive Committee roster, District 1 John Stanbery and Emily Beaty",
+   "type": "roster",
+   "as_of": "2026-11-28",
+   "checked_at": "2026-11-28"
+  },
+  {
+   "url": "https://comptroller.tn.gov/content/dam/cot/pa/documents/district-maps/tn-senate-districts/StateSenate1.pdf",
+   "title": "Tennessee Comptroller official Senate District 1 map includes all of Rhea County",
+   "type": "district_allocation",
+   "as_of": "2022-02-06",
+   "checked_at": "2026-11-28"
+  }
+ ],
+ "precincts": [
+  {
+   "name": "County Executive Committee officers on party page",
+   "seats": [
+    {
+     "seat": "Chairperson",
+     "status": "filled",
+     "holder": "Ted Engel",
+     "source_url": "https://rheagop.org/executive-committee/",
+     "source_checked_at": "2026-11-28"
+    },
+    {
+     "seat": "Vice Chairperson",
+     "status": "filled",
+     "holder": "Bonnie Doss",
+     "source_url": "https://rheagop.org/executive-committee/",
+     "source_checked_at": "2026-11-28"
+    },
+    {
+     "seat": "Secretary",
+     "status": "filled",
+     "holder": "Charles Riggs",
+     "source_url": "https://rheagop.org/executive-committee/",
+     "source_checked_at": "2026-11-28"
+    },
+    {
+     "seat": "Treasurer",
+     "status": "filled",
+     "holder": "Marvin Kenner, Jr.",
+     "source_url": "https://rheagop.org/executive-committee/",
+     "source_checked_at": "2026-11-28"
+    },
+    {
+     "seat": "Vice Treasurer",
+     "status": "filled",
+     "holder": "Jennifer Keener",
+     "source_url": "https://rheagop.org/executive-committee/",
+     "source_checked_at": "2026-11-28"
+    },
+    {
+     "seat": "Immediate Past Chair",
+     "status": "unknown",
+     "source_url": "https://rheagop.org/wp-content/uploads/2022/09/BYLAWS_JULY2021.pdf",
+     "source_checked_at": "2026-11-28"
+    }
+   ]
+  },
+  {
+   "name": "State Executive Committee District 1 representatives",
+   "seats": [
+    {
+     "seat": "District 1 State Executive Committeeman",
+     "status": "filled",
+     "holder": "John Stanbery",
+     "source_url": "https://tngop.org/state-executive-committee",
+     "source_checked_at": "2026-11-28"
+    },
+    {
+     "seat": "District 1 State Executive Committeewoman",
+     "status": "filled",
+     "holder": "Emily Beaty",
+     "source_url": "https://tngop.org/state-executive-committee",
+     "source_checked_at": "2026-11-28"
+    }
+   ]
+  }
+ ],
+ "totals": {
+  "precincts": 2,
+  "seats": 8,
+  "filled": 7,
+  "empty": 0,
+  "empty_no_filer": 0,
+  "unknown": 1
+ },
+ "coverage": "partial",
+ "coverage_note": "The county party Executive Committee page lists five named officers. The state party names two District 1 SEC representatives, and the official Senate district map includes all of Rhea County; the county bylaws include SEC representatives as voting CEC members. The county officer page is undated. The immediate past chair seat is listed with unknown occupancy. Conditional auxiliary representatives, any additional county-bylaw seats, and vacancies remain unverified.",
+ "notes": "The five named officers appear on the Rhea County Republican Party Executive Committee page checked November 28, 2026. The July 2021 county bylaws identify these five offices as voting Executive Committee members, but no current approved bylaw edition or full roster was verified. The party page is undated; occupancy is a lower-bound observation and should be rechecked. The state party roster checked November 28, 2026 names both District 1 SEC representatives. The official district map places all Rhea County in District 1, and the county bylaws make SEC representatives voting county committee members. The immediate past chair role is allocated from the July 2021 county bylaws, but its occupant and current eligibility were not verified. The party page spells the treasurer surname \"Kenner\"; older county-party material spells it \"Keener\", so the holder string reproduces the checked page without resolving the discrepancy.",
+ "election": null
+}

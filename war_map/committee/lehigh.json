@@ -1,0 +1,2350 @@
+{
+  "county": "Lehigh",
+  "checked_at": "2026-11-28",
+  "method": "election_results",
+  "election": "May 19, 2026 General Primary",
+  "as_of": "2026-06-08",
+  "sources": [
+    {
+      "url": "https://www.livevoterturnout.com/ENR/lehighpaenr/12/en/Index_12.html",
+      "title": "County of Lehigh Election Night Results, 2026 Primary, labeled 'Official Election Results' (website updated 6/8/2026); lists only contests with filed candidates",
+      "type": "results",
+      "as_of": "2026-06-08"
+    },
+    {
+      "url": "https://www.lehighcounty.org/Portals/0/PDF/Voter/Election%20Results/ResultsSummary060126a.pdf",
+      "title": "Lehigh County Summary Results Report by precinct, General Primary May 19, 2026 (labeled UNOFFICIAL, generated 06/02/2026), used for contests without filed candidates and write-in totals",
+      "type": "results",
+      "as_of": "2026-06-02"
+    },
+    {
+      "url": "https://www.lehighcounty.org/Departments/Voter-Registration/Election-Results",
+      "title": "Lehigh County Voter Registration: Election Results index",
+      "type": "results",
+      "as_of": "2026-11-24"
+    },
+    {
+      "url": "https://www.lehighcounty.org/Portals/0/PDF/Voter/Election%20Results/ResultsSummary060126a.pdf",
+      "title": "County PDF used for holder names (report header says UNOFFICIAL RESULTS)",
+      "type": "results",
+      "as_of": "2026-06-08",
+      "sha256": "00886325e4492cd33fccd8d676074ce6fb21ade14735cc91b83ac5be9905dcf4"
+    },
+    {
+      "url": "https://lehighgop.com/become-a-committee-member/",
+      "title": "Lehigh County Republican Committee: two members elected per precinct in midterm primaries",
+      "type": "party_rules",
+      "as_of": "2026-11-28"
+    },
+    {
+      "url": "https://www.lehighcounty.org/Portals/0/PDF/Voter/ElectionBoard/FinalCertificationMeeting_June2026.pdf",
+      "title": "Lehigh County Election Board June 8, 2026 final certification meeting agenda; lists a casting of lots for Republican County Committee Lower Macungie 3, but no winner",
+      "type": "notice",
+      "as_of": "2026-06-08"
+    }
+  ],
+  "precincts": [
+    {
+      "name": "Allentown 1st Ward",
+      "map_id": "42077-Allentown 1st Ward",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Allentown 2nd Ward",
+      "map_id": "42077-Allentown 2nd Ward",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Allentown 3rd Ward",
+      "map_id": "42077-Allentown 3rd Ward",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Allentown 4th Ward",
+      "map_id": "42077-Allentown 4th Ward",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Allentown 5th Ward",
+      "map_id": "42077-Allentown 5th Ward",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "JONATHAN MCQUAY"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Allentown 6th Ward 1st Dist",
+      "map_id": "42077-Allentown 6th Ward 1st Dist",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Allentown 6th Ward 2nd Dist",
+      "map_id": "42077-Allentown 6th Ward 2nd Dist",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Allentown 7th Ward",
+      "map_id": "42077-Allentown 7th Ward",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Allentown 8th Ward 1st Dist",
+      "map_id": "42077-Allentown 8th Ward 1st Dist",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Allentown 8th Ward 2nd Dist",
+      "map_id": "42077-Allentown 8th Ward 2nd Dist",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Allentown 8th Ward 3rd Dist",
+      "map_id": "42077-Allentown 8th Ward 3rd Dist",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Allentown 8th Ward 4th Dist",
+      "map_id": "42077-Allentown 8th Ward 4th Dist",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Allentown 8th Ward 5th Dist",
+      "map_id": "42077-Allentown 8th Ward 5th Dist",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Allentown 8th Ward 6th Dist",
+      "map_id": "42077-Allentown 8th Ward 6th Dist",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Allentown 8th Ward 7th Dist",
+      "map_id": "42077-Allentown 8th Ward 7th Dist",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Allentown 9th Ward",
+      "map_id": "42077-Allentown 9th Ward",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "JOSEPH P MAHER"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Allentown 10th Ward 1st Dist",
+      "map_id": "42077-Allentown 10th Ward 1st Dist",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Allentown 10th Ward 3rd Dist",
+      "map_id": "42077-Allentown 10th Ward 3rd Dist",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Allentown 10th Ward 4th Dist",
+      "map_id": "42077-Allentown 10th Ward 4th Dist",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Allentown 11th Ward 1st Dist",
+      "map_id": "42077-Allentown 11th Ward 1st Dist",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Allentown 11th Ward 2nd Dist",
+      "map_id": "42077-Allentown 11th Ward 2nd Dist",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Allentown 11th Ward 3rd Dist",
+      "map_id": "42077-Allentown 11th Ward 3rd Dist",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "SCOTT ARMSTRONG"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Allentown 11th Ward 4th Dist",
+      "map_id": "42077-Allentown 11th Ward 4th Dist",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Allentown 11th Ward 5th Dist",
+      "map_id": "42077-Allentown 11th Ward 5th Dist",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "JOE FACCHIANO"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Allentown 11th Ward 6th Dist",
+      "map_id": "42077-Allentown 11th Ward 6th Dist",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "TOM HOUCK"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Allentown 11th Ward 7th Dist",
+      "map_id": "42077-Allentown 11th Ward 7th Dist",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Allentown 12th Ward 1st Dist",
+      "map_id": "42077-Allentown 12th Ward 1st Dist",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Allentown 12th Ward 2nd Dist",
+      "map_id": "42077-Allentown 12th Ward 2nd Dist",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Allentown 12th Ward 3rd Dist",
+      "map_id": "42077-Allentown 12th Ward 3rd Dist",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Allentown 12th Ward 4th Dist",
+      "map_id": "42077-Allentown 12th Ward 4th Dist",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Allentown 12th Ward 5th Dist",
+      "map_id": "42077-Allentown 12th Ward 5th Dist",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Allentown 13th Ward 1st Dist",
+      "map_id": "42077-Allentown 13th Ward 1st Dist",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Allentown 13th Ward 2nd Dist",
+      "map_id": "42077-Allentown 13th Ward 2nd Dist",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Allentown 13th Ward 3rd Dist",
+      "map_id": "42077-Allentown 13th Ward 3rd Dist",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "EDWARD E HARTMAN JR"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Allentown 13th Ward 4th Dist",
+      "map_id": "42077-Allentown 13th Ward 4th Dist",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Allentown 14th Ward 1st Dist",
+      "map_id": "42077-Allentown 14th Ward 1st Dist",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Allentown 14th Ward 2nd Dist",
+      "map_id": "42077-Allentown 14th Ward 2nd Dist",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Allentown 15th Ward 1st Dist",
+      "map_id": "42077-Allentown 15th Ward 1st Dist",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "ROBERT E SMITH JR"
+        },
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "EVA L SMITH"
+        }
+      ]
+    },
+    {
+      "name": "Allentown 15th Ward 2nd Dist",
+      "map_id": "42077-Allentown 15th Ward 2nd Dist",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Allentown 15th Ward 3rd Dist",
+      "map_id": "42077-Allentown 15th Ward 3rd Dist",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Allentown 15th Ward 4th Dist",
+      "map_id": "42077-Allentown 15th Ward 4th Dist",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Allentown 16th Ward 1st Dist",
+      "map_id": "42077-Allentown 16th Ward 1st Dist",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Allentown 16th Ward 2nd Dist",
+      "map_id": "42077-Allentown 16th Ward 2nd Dist",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Allentown 17th Ward 1st Dist",
+      "map_id": "42077-Allentown 17th Ward 1st Dist",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Allentown 17th Ward 2nd Dist",
+      "map_id": "42077-Allentown 17th Ward 2nd Dist",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Allentown 17th Ward 3rd Dist",
+      "map_id": "42077-Allentown 17th Ward 3rd Dist",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "DIANNE L MICHELS"
+        },
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "ISABEL SUZANNE DURAN"
+        }
+      ]
+    },
+    {
+      "name": "Allentown 17th Ward 4th Dist",
+      "map_id": "42077-Allentown 17th Ward 4th Dist",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "MIKE WELSH"
+        },
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "BETH SPERO"
+        }
+      ]
+    },
+    {
+      "name": "Allentown 18th Ward 1st Dist",
+      "map_id": "42077-Allentown 18th Ward 1st Dist",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Allentown 18th Ward 2nd Dist",
+      "map_id": "42077-Allentown 18th Ward 2nd Dist",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Allentown 19th Ward 1st Dist",
+      "map_id": "42077-Allentown 19th Ward 1st Dist",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Allentown 19th Ward 2nd Dist",
+      "map_id": "42077-Allentown 19th Ward 2nd Dist",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Allentown 19th Ward 3rd Dist",
+      "map_id": "42077-Allentown 19th Ward 3rd Dist",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Allentown 19th Ward 4th Dist",
+      "map_id": "42077-Allentown 19th Ward 4th Dist",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Allentown 19th Ward 5th Dist",
+      "map_id": "42077-Allentown 19th Ward 5th Dist",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Allentown 19th Ward 6th Dist",
+      "map_id": "42077-Allentown 19th Ward 6th Dist",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Bethlehem 10th Ward",
+      "map_id": "42077-Bethlehem 10th Ward",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "ANN CASE"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Bethlehem 11th Ward",
+      "map_id": "42077-Bethlehem 11th Ward",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "MICHAEL O'HARE"
+        },
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "ANNAMARIE SNOW"
+        }
+      ]
+    },
+    {
+      "name": "Bethlehem 12th Ward 1st Dist",
+      "map_id": "42077-Bethlehem 12th Ward 1st Dist",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Bethlehem 12th Ward 2nd Dist",
+      "map_id": "42077-Bethlehem 12th Ward 2nd Dist",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "NOURHAN SHARIF"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Bethlehem 13th Ward 1st Dist",
+      "map_id": "42077-Bethlehem 13th Ward 1st Dist",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Bethlehem 13th Ward 2nd Dist",
+      "map_id": "42077-Bethlehem 13th Ward 2nd Dist",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "JACQUELINE RIVERA"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Bethlehem 13th Ward 3rd Dist",
+      "map_id": "42077-Bethlehem 13th Ward 3rd Dist",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Bethlehem 13th Ward 4th Dist",
+      "map_id": "42077-Bethlehem 13th Ward 4th Dist",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Bethlehem 13th Ward 5th Dist",
+      "map_id": "42077-Bethlehem 13th Ward 5th Dist",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Bethlehem 13th Ward 6th Dist",
+      "map_id": "42077-Bethlehem 13th Ward 6th Dist",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Bethlehem 13th Ward 7th Dist",
+      "map_id": "42077-Bethlehem 13th Ward 7th Dist",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Bethlehem 13th Ward 8th Dist",
+      "map_id": "42077-Bethlehem 13th Ward 8th Dist",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Alburtis",
+      "map_id": "42077-Alburtis",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "JEANNETTE WROBEL"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Catasauqua 1st District",
+      "map_id": "42077-Catasauqua 1st Dist",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Catasauqua 2nd District",
+      "map_id": "42077-Catasauqua 2nd Dist",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Catasauqua 3rd District",
+      "map_id": "42077-Catasauqua 3rd Dist",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Coopersburg",
+      "map_id": "42077-Coopersburg",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Coplay 1st District",
+      "map_id": "42077-Coplay 1st Dist",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Coplay 2nd District",
+      "map_id": "42077-Coplay 2nd Dist",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Emmaus 1st District",
+      "map_id": "42077-Emmaus 1st Dist",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Emmaus 2nd District",
+      "map_id": "42077-Emmaus 2nd Dist",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "DEBRA R HOFFMAN"
+        },
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "RANDALL KNEEDLER"
+        }
+      ]
+    },
+    {
+      "name": "Emmaus 3rd District",
+      "map_id": "42077-Emmaus 3rd Dist",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "JOHN F BELIN JR"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Emmaus 4th District",
+      "map_id": "42077-Emmaus 4th Dist",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Emmaus 5th District",
+      "map_id": "42077-Emmaus 5th Dist",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Emmaus 6th District",
+      "map_id": "42077-Emmaus 6th Dist",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Fountain Hill 1st District",
+      "map_id": "42077-Fountain Hill 1st Dist",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "ROBERT W BIRK"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Fountain Hill 2nd District",
+      "map_id": "42077-Fountain Hill 2nd Dist",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Fountain Hill 3rd District",
+      "map_id": "42077-Fountain Hill 3rd Dist",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Macungie",
+      "map_id": "42077-Macungie",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "BILL REISS"
+        },
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "MEGAN SELL"
+        }
+      ]
+    },
+    {
+      "name": "Slatington 1st District",
+      "map_id": "42077-Slatington 1st Dist",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Slatington 2nd District",
+      "map_id": "42077-Slatington 2nd Dist",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "ZACHARI HALKIAS"
+        },
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "BARBARA HALKIAS"
+        }
+      ]
+    },
+    {
+      "name": "Slatington 3rd District",
+      "map_id": "42077-Slatington 3rd Dist",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Hanover",
+      "map_id": "42077-Hanover",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Heidelberg",
+      "map_id": "42077-Heidelberg",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "TEENA BAILEY"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Lower Macungie 1st District",
+      "map_id": "42077-Lower Macungie 1st Dist",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Lower Macungie 2nd District",
+      "map_id": "42077-Lower Macungie 2nd Dist",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Lower Macungie 3rd District",
+      "map_id": "42077-Lower Macungie 3rd Dist",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "CAROLE BANKO"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Lower Macungie 4th District",
+      "map_id": "42077-Lower Macungie 4th Dist",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "ARLENE DABROW"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Lower Macungie 5th District",
+      "map_id": "42077-Lower Macungie 5th Dist",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Lower Macungie 6th District",
+      "map_id": "42077-Lower Macungie 6th Dist",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "JOHN HINKLE"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Lower Macungie 7th District",
+      "map_id": "42077-Lower Macungie 7th Dist",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Lower Macungie 8th District",
+      "map_id": "42077-Lower Macungie 8th Dist",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Lower Macungie 9th District",
+      "map_id": "42077-Lower Macungie 9th Dist",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "MATTHEW S GUGLIELMELLO"
+        },
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "MATTHEW MAZZETTI"
+        }
+      ]
+    },
+    {
+      "name": "Lower Macungie 10th District",
+      "map_id": "42077-Lower Macungie 10th Dist",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "CHRISTOPHER J SPEDALIERE"
+        },
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "FRANK DUMBLETON"
+        }
+      ]
+    },
+    {
+      "name": "Lower Milford",
+      "map_id": "42077-Lower Milford",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "ARLAND SCHANTZ"
+        },
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "LANCE M TITTLE"
+        }
+      ]
+    },
+    {
+      "name": "Lowhill",
+      "map_id": "42077-Lowhill",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "CLAIRE F KUKIELKA"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Lynn New Tripoli",
+      "map_id": "42077-Lynn New Tripoli Dist",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "LESLIE SCHOENIGER"
+        },
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "JOHN STEVEN SCHOENIGER"
+        }
+      ]
+    },
+    {
+      "name": "Lynn Lynnville",
+      "map_id": "42077-Lynn Lynnville Dist",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "PERRY LONG"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Lynn Jacksonville",
+      "map_id": "42077-Lynn Jacksonville Dist",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "North Whitehall 1st District",
+      "map_id": "42077-North Whitehall 1st Dist",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "HANNAH DOURIS"
+        },
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "SHAWN R BORGER"
+        }
+      ]
+    },
+    {
+      "name": "North Whitehall 2nd District",
+      "map_id": "42077-North Whitehall 2nd Dist",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "DAVID HANUSCHAK"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "North Whitehall 3rd District",
+      "map_id": "42077-North Whitehall 3rd Dist",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "North Whitehall 4th District",
+      "map_id": "42077-North Whitehall 4th Dist",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "JEFFREY BARBER"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "North Whitehall 5th District",
+      "map_id": "42077-North Whitehall 5th Dist",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "LINDA J SWANKOSKI"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "North Whitehall 6th District",
+      "map_id": "42077-North Whitehall 6th Dist",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Salisbury 1st Ward",
+      "map_id": "42077-Salisbury 1st Ward",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Salisbury 2nd Ward",
+      "map_id": "42077-Salisbury 2nd Ward",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Salisbury 3rd Ward 1st Dist",
+      "map_id": "42077-Salisbury 3rd Ward 1st Dist",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "JOSEPH GAITHER"
+        },
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "LEORA GAITHER"
+        }
+      ]
+    },
+    {
+      "name": "Salisbury 3rd Ward 2nd Dist",
+      "map_id": "42077-Salisbury 3rd Ward 2nd Dist",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Salisbury 4th Ward 1st Dist",
+      "map_id": "42077-Salisbury 4th Ward 1st Dist",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "CAROL M RIEDER"
+        },
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "RICHARD CARROLL"
+        }
+      ]
+    },
+    {
+      "name": "Salisbury 4th Ward 2nd Dist",
+      "map_id": "42077-Salisbury 4th Ward 2nd Dist",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Salisbury 5th Ward 1st Dist",
+      "map_id": "42077-Salisbury 5th Ward 1st Dist",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Salisbury 5th Ward 2nd Dist",
+      "map_id": "42077-Salisbury 5th Ward 2nd Dist",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "DENNIS ENGLE"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "South Whitehall 1st District",
+      "map_id": "42077-South Whitehall 1st Dist",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "BETH FINCH"
+        },
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "GEORGE RIVERA"
+        }
+      ]
+    },
+    {
+      "name": "South Whitehall 2nd District",
+      "map_id": "42077-South Whitehall 2nd Dist",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "South Whitehall 3rd District",
+      "map_id": "42077-South Whitehall 3rd Dist",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "South Whitehall 4th District",
+      "map_id": "42077-South Whitehall 4th Dist",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "South Whitehall 5th District",
+      "map_id": "42077-South Whitehall 5th Dist",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "MATT MULQUEEN"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "South Whitehall 6th District",
+      "map_id": "42077-South Whitehall 6th Dist",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "JEFF KELLY"
+        },
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "JACOB ROTH"
+        }
+      ]
+    },
+    {
+      "name": "South Whitehall 7th District",
+      "map_id": "42077-South Whitehall 7th Dist",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "JIM VINUP"
+        },
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "MARIE E VINUP"
+        }
+      ]
+    },
+    {
+      "name": "South Whitehall 8th District",
+      "map_id": "42077-South Whitehall 8th Dist",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "HELEN PAPATHANASIOU"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Upper Macungie 1st District",
+      "map_id": "42077-Upper Macungie 1st Dist",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Upper Macungie 2nd District",
+      "map_id": "42077-Upper Macungie 2nd Dist",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Upper Macungie 3rd District",
+      "map_id": "42077-Upper Macungie 3rd Dist",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "BERNADETTE COMFORT"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Upper Macungie 4th District",
+      "map_id": "42077-Upper Macungie 4th Dist",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "GREG WHEELER"
+        },
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "MARGARET R LEISTER"
+        }
+      ]
+    },
+    {
+      "name": "Upper Macungie 5th District",
+      "map_id": "42077-Upper Macungie 5th Dist",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Upper Macungie 6th District",
+      "map_id": "42077-Upper Macungie 6th Dist",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Upper Macungie 7th District",
+      "map_id": "42077-Upper Macungie 7th Dist",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Upper Macungie 8th District",
+      "map_id": "42077-Upper Macungie 8th Dist",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "DUSTIN GROW"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Upper Milford East",
+      "map_id": "42077-Upper Milford Eastern Dist",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "WAYNE KING"
+        },
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "BARBARA TANTAROS"
+        }
+      ]
+    },
+    {
+      "name": "Upper Milford West",
+      "map_id": "42077-Upper Milford Western Dist",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "SUSAN J KARPER"
+        },
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "ALICIA DUPLOOY"
+        }
+      ]
+    },
+    {
+      "name": "Upper Saucon 1st District",
+      "map_id": "42077-Upper Saucon 1st Dist",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Upper Saucon 2nd District",
+      "map_id": "42077-Upper Saucon 2nd Dist",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "MARIA AULT"
+        },
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "PAULETTE BARTOLACCI"
+        }
+      ]
+    },
+    {
+      "name": "Upper Saucon 3rd District",
+      "map_id": "42077-Upper Saucon 3rd Dist",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Upper Saucon 4th District",
+      "map_id": "42077-Upper Saucon 4th Dist",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Upper Saucon 5th District",
+      "map_id": "42077-Upper Saucon 5th Dist",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "ANDRES WELLER"
+        },
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "EMMA WELLER"
+        }
+      ]
+    },
+    {
+      "name": "Upper Saucon 6th District",
+      "map_id": "42077-Upper Saucon 6th Dist",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Washington East",
+      "map_id": "42077-Washington Eastern Dist",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Washington South",
+      "map_id": "42077-Washington Southern Dist",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "LAUREN GANSER"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Washington West",
+      "map_id": "42077-Washington Western Dist",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Weisenberg",
+      "map_id": "42077-Weisenberg",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "MICHELLE J WEAVER"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Whitehall 1st District",
+      "map_id": "42077-Whitehall 1st Dist",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "JOHN SEDOVY"
+        },
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "CHARLOTTE SCHALL"
+        }
+      ]
+    },
+    {
+      "name": "Whitehall 2nd District",
+      "map_id": "42077-Whitehall 2nd Dist",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Whitehall 3rd District",
+      "map_id": "42077-Whitehall 3rd Dist",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "RON CLEVER"
+        },
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "ERICA SHULL"
+        }
+      ]
+    },
+    {
+      "name": "Whitehall 4th District",
+      "map_id": "42077-Whitehall 4th Dist",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Whitehall 5th District",
+      "map_id": "42077-Whitehall 5th Dist",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Whitehall 6th District",
+      "map_id": "42077-Whitehall 6th Dist",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Whitehall 7th District",
+      "map_id": "42077-Whitehall 7th Dist",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "KRISTIE TERTEL"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Whitehall 8th District",
+      "map_id": "42077-Whitehall 8th Dist",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "ELIZABETH FOX"
+        },
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "ALETA M ZIMMERMAN"
+        }
+      ]
+    },
+    {
+      "name": "Whitehall 9th District",
+      "map_id": "42077-Whitehall 9th Dist",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "ANTONIO PINEDA"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Whitehall 10th District",
+      "map_id": "42077-Whitehall 10th Dist",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Whitehall 11th District",
+      "map_id": "42077-Whitehall 11th Dist",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "ROBERT FALKENSTEIN"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Whitehall 12th District",
+      "map_id": "42077-Whitehall 12th Dist",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    }
+  ],
+  "totals": {
+    "precincts": 158,
+    "seats": 316,
+    "filled": 81,
+    "empty": 0,
+    "empty_no_filer": 0,
+    "unknown": 235
+  },
+  "notes": "Each of 158 precincts has one 'REP Member of the County Committee' contest, vote for 2; seats are labeled 'Member'. Filed-candidate vote counts in the precinct PDF (marked unofficial, 06/02/2026) match the county's official results site (6/8/2026) in all 56 contests with filed candidates; unresolved write-in-only and zero-vote seats are shown only in the unofficial PDF, because the official site omits write-ins and contests without filed candidates. Status rules: filed candidate inside the top N with votes = filled (unknown on a boundary tie or if write-ins exceeded a lone candidate); open seats are unknown when any write-in votes were cast (the PDF mostly reports them as 'Scattered') and unknown when none were in the unofficial PDF, because the official site omits those contests. Appointments after the primary are not reflected. Holder names are the winning ballot candidates corroborated by the county’s official results site; named write-ins are not used. The 9 zero-vote unopposed seats formerly counted empty are now unknown pending a certified result or current roster. The Hanover contest is Vote For 2 in the county 2026 precinct report; both positions are retained as unknown because write-in totals do not identify certified winners or current occupants. The Election Board's June 8 final-certification agenda lists a casting of lots for the tied second position in Lower Macungie 3, but the public agenda does not identify the winner; that position remains unknown. The county Republican committee membership page, checked November 28, 2026, specifies a two-year election cycle in even-year primaries and permits appointments between elections. That rule supports a projected 2028 regular committee election but does not verify any later appointment or vacancy."
+}

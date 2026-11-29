@@ -1,0 +1,409 @@
+{
+ "state": "NJ",
+ "checked_at": "2026-11-28",
+ "structure": {
+  "summary": "County committee: one male and one female member for each county-certified unit of representation, elected at the primary for the general election. County bylaws set the unit boundaries and election interval.",
+  "source": "https://nj.gov/state/dos-statutes-elections-19-01-09.shtml",
+  "source_title": "N.J.S.A. 19:5-3",
+  "seat_data_source": "County clerk primary results"
+ },
+ "totals": {
+  "seats": 12466,
+  "precincts": 5990,
+  "filled": 5069,
+  "empty": 1710,
+  "empty_no_filer": 1375,
+  "unknown": 4312
+ },
+ "notes": "State totals include only counties with a complete seat list. Counties with no inventory or partial lists are excluded. Election outcomes may not reflect later appointments. Seat status follows war_map/committee/README.md.",
+ "counties": [
+  {
+   "slug": "atlantic-county",
+   "name": "Atlantic County",
+   "method": "election_results",
+   "election": "June 2, 2026 Primary Election",
+   "as_of": "2026-07-20",
+   "checked_at": "2026-11-27",
+   "totals": {
+    "precincts": 24,
+    "seats": 290,
+    "filled": 248,
+    "empty": 0,
+    "empty_no_filer": 41,
+    "unknown": 1
+   },
+   "coverage": "full",
+   "coverage_note": null
+  },
+  {
+   "slug": "bergen-county",
+   "name": "Bergen County",
+   "method": "seat_allocation",
+   "election": "June 2, 2026 Primary Election",
+   "as_of": "2026-06-02",
+   "checked_at": "2026-11-28",
+   "totals": {
+    "precincts": 563,
+    "seats": 1126,
+    "filled": 12,
+    "empty": 0,
+    "empty_no_filer": 527,
+    "unknown": 587
+   },
+   "coverage": "full",
+   "coverage_note": null
+  },
+  {
+   "slug": "burlington-county",
+   "name": "Burlington County",
+   "method": "election_results",
+   "election": "June 4, 2024 Primary Election",
+   "as_of": "2024-06-19",
+   "checked_at": "2026-11-27",
+   "totals": {
+    "precincts": 366,
+    "seats": 732,
+    "filled": 282,
+    "empty": 222,
+    "empty_no_filer": 0,
+    "unknown": 228
+   },
+   "coverage": "full",
+   "coverage_note": null
+  },
+  {
+   "slug": "camden-county",
+   "name": "Camden County",
+   "method": "election_results",
+   "election": "June 2, 2026 Primary Election",
+   "as_of": "2026-06-11",
+   "checked_at": "2026-11-27",
+   "totals": {
+    "precincts": 36,
+    "seats": 316,
+    "filled": 206,
+    "empty": 10,
+    "empty_no_filer": 0,
+    "unknown": 100
+   },
+   "coverage": "full",
+   "coverage_note": null
+  },
+  {
+   "slug": "cape-may-county",
+   "name": "Cape May County",
+   "method": "roster",
+   "election": "June 4, 2024 Primary Election",
+   "as_of": "2026-06-26",
+   "checked_at": "2026-11-28",
+   "totals": {
+    "precincts": 127,
+    "seats": 254,
+    "filled": 216,
+    "empty": 0,
+    "empty_no_filer": 0,
+    "unknown": 38
+   },
+   "coverage": "full",
+   "coverage_note": "The 2024\u20132028 term has 127 election-year committee units with two positions each. The June 26, 2026 election-board roster names 216 members in 117 units; 38 occupants remain unknown. A 2026 polling-place notice changes one Lower Township district label, but the current committee roster retains the 2024 label. Unit labels refer to the 2024 committee election; the 2026 polling change does not establish an additional midterm committee seat.",
+   "verified_leadership": [
+    {
+     "role": "Cape May County GOP Chair",
+     "name": "Michael Donohue",
+     "source_url": "https://www.njgop.org/leadership/counties/",
+     "checked_at": "2026-11-28"
+    }
+   ]
+  },
+  {
+   "slug": "cumberland-county",
+   "name": "Cumberland County",
+   "method": "election_results",
+   "election": "June 2, 2026 Primary Election",
+   "as_of": "2026-06-10",
+   "checked_at": "2026-11-28",
+   "totals": {
+    "precincts": 92,
+    "seats": 184,
+    "filled": 53,
+    "empty": 67,
+    "empty_no_filer": 0,
+    "unknown": 64
+   },
+   "coverage": "full",
+   "coverage_note": "The county clerk labels its 2026 two-column summary OFFICIAL RESULTS and prints all 92 Republican county committee contests, each Vote For 2. Named ballot candidates with an unambiguous winning vote total are filled; seats with no positive write-in votes are empty at the June 10 report date. Other seats remain unknown pending accepted write-in or later roster evidence."
+  },
+  {
+   "slug": "essex-county",
+   "name": "Essex County",
+   "method": "election_results",
+   "election": "June 4, 2024 Primary Election",
+   "as_of": "2024-06-17",
+   "checked_at": "2026-11-28",
+   "totals": {
+    "precincts": 575,
+    "seats": 1150,
+    "filled": 153,
+    "empty": 0,
+    "empty_no_filer": 0,
+    "unknown": 997
+   },
+   "coverage": "full",
+   "coverage_note": null
+  },
+  {
+   "slug": "gloucester-county",
+   "name": "Gloucester County",
+   "method": "election_results",
+   "election": "June 10, 2025 Primary Election",
+   "as_of": "2025-06-10",
+   "checked_at": "2026-11-28",
+   "totals": {
+    "precincts": 229,
+    "seats": 458,
+    "filled": 126,
+    "empty": 0,
+    "empty_no_filer": 205,
+    "unknown": 127
+   },
+   "coverage": "full",
+   "coverage_note": "The official 2025 candidate list covers all 229 Gloucester election districts (confirmed by the state district count), each with two Republican County Committee positions. It prints NO PETITION FILED in 205 ballot positions; the other 253 positions remain unknown pending certified winners/current party roster."
+  },
+  {
+   "slug": "hudson-county",
+   "name": "Hudson County",
+   "method": "candidate_listing",
+   "election": "June 10, 2025 Primary Election",
+   "as_of": "2025-05-01",
+   "checked_at": "2026-11-27",
+   "totals": {
+    "precincts": 467,
+    "seats": 934,
+    "filled": 0,
+    "empty": 0,
+    "empty_no_filer": 602,
+    "unknown": 332
+   },
+   "coverage": "full",
+   "coverage_note": null
+  },
+  {
+   "slug": "hunterdon-county",
+   "name": "Hunterdon County",
+   "method": "roster",
+   "election": "June 2, 2026 Primary Election",
+   "as_of": "2026-08-24",
+   "checked_at": "2026-11-28",
+   "totals": {
+    "precincts": 117,
+    "seats": 234,
+    "filled": 169,
+    "empty": 0,
+    "empty_no_filer": 0,
+    "unknown": 65
+   },
+   "coverage": "full",
+   "coverage_note": "All 117 districts and 234 ballot positions are represented from the county notice and candidate listing. 53 positions printed NO PETITION FILED; the other 181 remain unknown because this candidate list does not establish certified winners or current appointments."
+  },
+  {
+   "slug": "mercer-county",
+   "name": "Mercer County",
+   "method": "roster",
+   "election": "June 4, 2024 Primary Election",
+   "as_of": "2026-10-23",
+   "checked_at": "2026-11-28",
+   "totals": {
+    "precincts": 249,
+    "seats": 498,
+    "filled": 227,
+    "empty": 0,
+    "empty_no_filer": 0,
+    "unknown": 271
+   },
+   "coverage": "full",
+   "coverage_note": "The dated county clerk roster lists two positions in each of 249 districts. Only named entries are filled; blank rows remain unknown."
+  },
+  {
+   "slug": "middlesex-county",
+   "name": "Middlesex County",
+   "method": "election_results",
+   "election": "June 2, 2026 Primary Election",
+   "as_of": "2026-11-27",
+   "checked_at": "2026-11-27",
+   "totals": {
+    "precincts": 618,
+    "seats": 1236,
+    "filled": 194,
+    "empty": 474,
+    "empty_no_filer": 0,
+    "unknown": 568
+   },
+   "coverage": "full",
+   "coverage_note": null
+  },
+  {
+   "slug": "monmouth-county",
+   "name": "Monmouth County",
+   "method": "election_results",
+   "election": "June 2, 2026 Primary Election",
+   "as_of": "2026-06-12",
+   "checked_at": "2026-11-27",
+   "totals": {
+    "precincts": 485,
+    "seats": 970,
+    "filled": 295,
+    "empty": 112,
+    "empty_no_filer": 0,
+    "unknown": 563
+   },
+   "coverage": "full",
+   "coverage_note": null
+  },
+  {
+   "slug": "morris-county",
+   "name": "Morris County",
+   "method": "roster",
+   "election": null,
+   "as_of": "2026-10-08",
+   "checked_at": "2026-11-28",
+   "totals": {
+    "precincts": 396,
+    "seats": 792,
+    "filled": 564,
+    "empty": 0,
+    "empty_no_filer": 0,
+    "unknown": 228
+   },
+   "coverage": "full",
+   "coverage_note": "The October 8, 2026 County Clerk roster lists all 396 Republican committee election districts and reports 564 active members. Two positions are counted per district under party bylaws. The other 228 positions remain unknown because zero/one-member district subtotals do not explicitly certify vacancies or rule out later appointments."
+  },
+  {
+   "slug": "ocean-county",
+   "name": "Ocean County",
+   "method": "roster",
+   "election": "June 2, 2026 Primary Election (2026-2030 committee term)",
+   "as_of": "2026-10-02",
+   "checked_at": "2026-11-27",
+   "totals": {
+    "precincts": 418,
+    "seats": 836,
+    "filled": 661,
+    "empty": 175,
+    "empty_no_filer": 0,
+    "unknown": 0
+   },
+   "coverage": "full",
+   "coverage_note": null
+  },
+  {
+   "slug": "passaic-county",
+   "name": "Passaic County",
+   "method": "roster",
+   "election": "June 10, 2025 Primary Election",
+   "as_of": "2025-06-10",
+   "checked_at": "2026-11-27",
+   "totals": {
+    "precincts": 279,
+    "seats": 558,
+    "filled": 421,
+    "empty": 136,
+    "empty_no_filer": 0,
+    "unknown": 1
+   },
+   "coverage": "full",
+   "coverage_note": null
+  },
+  {
+   "slug": "salem-county",
+   "name": "Salem County",
+   "method": "roster",
+   "election": null,
+   "as_of": "2026-09-23",
+   "checked_at": "2026-11-28",
+   "totals": {
+    "precincts": 43,
+    "seats": 86,
+    "filled": 65,
+    "empty": 0,
+    "empty_no_filer": 0,
+    "unknown": 21
+   },
+   "coverage": "full",
+   "coverage_note": "The county clerk September 23 roster lists all 43 Republican committee districts, including zero-member districts, and reports 65 members. Two positions per district are mapped. The 21 unlisted positions remain unknown because the roster does not explicitly certify vacancies or rule out later appointments."
+  },
+  {
+   "slug": "somerset-county",
+   "name": "Somerset County",
+   "method": "roster",
+   "election": null,
+   "as_of": "2026-11-20",
+   "checked_at": "2026-11-28",
+   "totals": {
+    "precincts": 267,
+    "seats": 534,
+    "filled": 416,
+    "empty": 0,
+    "empty_no_filer": 0,
+    "unknown": 118
+   },
+   "coverage": "full",
+   "coverage_note": "The November 20, 2026 roster prints two rows for each of 267 districts. It names 416 district members. The 118 blank roster rows remain unknown because the roster does not explicitly certify vacancies or rule out later appointments."
+  },
+  {
+   "slug": "sussex-county",
+   "name": "Sussex County",
+   "method": "roster",
+   "election": "June 10, 2025 Primary Election",
+   "as_of": "2026-05-18",
+   "checked_at": "2026-11-27",
+   "totals": {
+    "precincts": 119,
+    "seats": 238,
+    "filled": 170,
+    "empty": 68,
+    "empty_no_filer": 0,
+    "unknown": 0
+   },
+   "coverage": "full",
+   "coverage_note": null
+  },
+  {
+   "slug": "union-county",
+   "name": "Union County",
+   "method": "roster",
+   "election": "June 2, 2026 Primary Election",
+   "as_of": "2026-06-26",
+   "checked_at": "2026-11-28",
+   "totals": {
+    "precincts": 434,
+    "seats": 868,
+    "filled": 443,
+    "empty": 422,
+    "empty_no_filer": 0,
+    "unknown": 3
+   },
+   "coverage": "full",
+   "coverage_note": "The June 26 county-clerk roster covers 432 of the 434 districts in the certified 2026 primary inventory. Roselle Park Ward 2 has two conflicting district numbers between sources, so those four seats retain their primary-result statuses. One Elizabeth roster row has no second member or VACANT marker and remains unknown. Later appointments and resignations are unverified."
+  },
+  {
+   "slug": "warren-county",
+   "name": "Warren County",
+   "method": "roster",
+   "election": "2025\u20132026 county committee term",
+   "as_of": "2025-09-29",
+   "checked_at": "2026-11-27",
+   "totals": {
+    "precincts": 86,
+    "seats": 172,
+    "filled": 148,
+    "empty": 24,
+    "empty_no_filer": 0,
+    "unknown": 0
+   },
+   "coverage": "full",
+   "coverage_note": null
+  }
+ ],
+ "counties_total": 21,
+ "counties_counted": 21
+}

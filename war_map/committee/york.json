@@ -1,0 +1,2427 @@
+{
+  "county": "York",
+  "checked_at": "2026-11-28",
+  "method": "election_results",
+  "election": "May 19, 2026 General Primary",
+  "as_of": "2026-06-11",
+  "seats_per_precinct": 2,
+  "sources": [
+    {
+      "url": "https://results.enr.clarityelections.com/PA/York/126283/",
+      "title": "York County 2026 General Primary results (Clarity Elections, linked from the county's Previous Election Results page); precinct detail XML last updated 6/11/2026",
+      "type": "results",
+      "as_of": "2026-06-11"
+    },
+    {
+      "url": "https://results.enr.clarityelections.com/PA/York/126283/375422/reports/detailxml.zip",
+      "title": "York County 2026 General Primary detailed results XML (all contests, by precinct)",
+      "type": "results",
+      "as_of": "2026-06-11",
+      "sha256": "87581d813c250255f65590a5397e455e3438d223fd80b20d2560811edb5b72fc"
+    },
+    {
+      "url": "https://yorkcountypa.gov/978/Previous-Election-Results",
+      "title": "York County Previous Election Results page (links to the Clarity results)",
+      "type": "results",
+      "as_of": "2026-11-24"
+    },
+    {
+      "url": "https://results.enr.clarityelections.com/PA/York/126283/375422/reports/summary.zip",
+      "title": "Summary CSV export of the official results, used for holder names (summary.zip, generated 2026-06-11)",
+      "type": "results",
+      "as_of": "2026-06-11",
+      "sha256": "c57413f65d8e4c3f6175104d4417c033680fa404b2d8102011da8256bb8a5d3e"
+    },
+    {
+      "url": "https://yorkpagop.org/officers-officials",
+      "title": "York County Republican Committee 2026 officers and executive committee; no precinct assignments or full committee roster (reviewed 2026-11-28)",
+      "type": "source_directory",
+      "as_of": "2026-11-28"
+    },
+    {
+      "url": "https://yorkcountypa.gov/DocumentCenter/View/9263/5-29-26-BOE-Minutes-Initial-Cert?bidId=",
+      "title": "York County Board of Elections May 29, 2026 minutes: initial certification and write-in name cumulation discussion",
+      "type": "results",
+      "as_of": "2026-05-29"
+    },
+    {
+      "url": "https://yorkcountypa.gov/DocumentCenter/View/9265/6-5-26-BOE-Minutes-11-am---Final-Certification?bidId=",
+      "title": "York County Board of Elections June 5, 2026 minutes: final certification of May 19 primary",
+      "type": "results",
+      "as_of": "2026-06-05",
+      "sha256": "1e2dcfce0bb97604c705535b0045dcd085c62e5e952cac6fa58932dd1a790e0c"
+    },
+    {
+      "url": "https://yorkcountypa.gov/DocumentCenter/View/8786/5-29-26-BOE-Tie-Breaker-Agenda---Combined?bidId=",
+      "title": "York County Board of Elections 2026 primary tie-breaker agenda; no Republican committee contest listed",
+      "type": "results",
+      "as_of": "2026-05-29"
+    }
+  ],
+  "precincts": [
+    {
+      "name": "Carroll Township",
+      "map_id": "421330010",
+      "seats": [
+        {
+          "seat": "Committeeperson 1",
+          "status": "filled",
+          "holder": "STEPHANIE COXON"
+        },
+        {
+          "seat": "Committeeperson 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Chanceford Township 1",
+      "map_id": "421330020",
+      "seats": [
+        {
+          "seat": "Committeeperson 1",
+          "status": "filled",
+          "holder": "SCOTT MERRICK"
+        },
+        {
+          "seat": "Committeeperson 2",
+          "status": "filled",
+          "holder": "CINDY MERRICK"
+        }
+      ]
+    },
+    {
+      "name": "Chanceford Township 2",
+      "map_id": "421330030",
+      "seats": [
+        {
+          "seat": "Committeeperson 1",
+          "status": "filled",
+          "holder": "CARMINE W. PANTANO"
+        },
+        {
+          "seat": "Committeeperson 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Chanceford Township 3",
+      "map_id": "421330040",
+      "seats": [
+        {
+          "seat": "Committeeperson 1",
+          "status": "filled",
+          "holder": "ROBERT CONRAD"
+        },
+        {
+          "seat": "Committeeperson 2",
+          "status": "filled",
+          "holder": "JANN CONRAD"
+        }
+      ]
+    },
+    {
+      "name": "Codorus Township 1",
+      "map_id": "421330050",
+      "seats": [
+        {
+          "seat": "Committeeperson 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committeeperson 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Codorus Township 2",
+      "map_id": "421330060",
+      "seats": [
+        {
+          "seat": "Committeeperson 1",
+          "status": "filled",
+          "holder": "JOSHUA MARTIN"
+        },
+        {
+          "seat": "Committeeperson 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Codorus Township 3",
+      "map_id": "421330070",
+      "seats": [
+        {
+          "seat": "Committeeperson 1",
+          "status": "filled",
+          "holder": "MINDY VANCE BOUMAN"
+        },
+        {
+          "seat": "Committeeperson 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Conewago Township 1",
+      "map_id": "421330080",
+      "seats": [
+        {
+          "seat": "Committeeperson 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committeeperson 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Conewago Township 2",
+      "map_id": "421330090",
+      "seats": [
+        {
+          "seat": "Committeeperson 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committeeperson 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Dover Township 1",
+      "map_id": "421330155",
+      "seats": [
+        {
+          "seat": "Committeeperson 1",
+          "status": "filled",
+          "holder": "DEBORAH WHITE"
+        },
+        {
+          "seat": "Committeeperson 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Dover Township 2",
+      "map_id": "421330160",
+      "seats": [
+        {
+          "seat": "Committeeperson 1",
+          "status": "filled",
+          "holder": "ANGIE KLINE"
+        },
+        {
+          "seat": "Committeeperson 2",
+          "status": "filled",
+          "holder": "BOB KLINE"
+        }
+      ]
+    },
+    {
+      "name": "Dover Township 3",
+      "map_id": "421330170",
+      "seats": [
+        {
+          "seat": "Committeeperson 1",
+          "status": "filled",
+          "holder": "GINA MYERS"
+        },
+        {
+          "seat": "Committeeperson 2",
+          "status": "filled",
+          "holder": "ISAAC HARLACHER"
+        }
+      ]
+    },
+    {
+      "name": "Dover Township 4",
+      "map_id": "421330175",
+      "seats": [
+        {
+          "seat": "Committeeperson 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committeeperson 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "East Hopewell Township",
+      "map_id": "421330190",
+      "seats": [
+        {
+          "seat": "Committeeperson 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committeeperson 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "East Manchester Township",
+      "map_id": "421330200",
+      "seats": [
+        {
+          "seat": "Committeeperson 1",
+          "status": "filled",
+          "holder": "LYNN FREEZE"
+        },
+        {
+          "seat": "Committeeperson 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Fairview Township 1",
+      "map_id": "421330220",
+      "seats": [
+        {
+          "seat": "Committeeperson 1",
+          "status": "filled",
+          "holder": "JENNIFER SHADE"
+        },
+        {
+          "seat": "Committeeperson 2",
+          "status": "filled",
+          "holder": "DAVID BRINTON"
+        }
+      ]
+    },
+    {
+      "name": "Fairview Township 2",
+      "map_id": "421330235",
+      "seats": [
+        {
+          "seat": "Committeeperson 1",
+          "status": "filled",
+          "holder": "PATRICK A. BASOM"
+        },
+        {
+          "seat": "Committeeperson 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Fairview Township 3",
+      "map_id": "421330240",
+      "seats": [
+        {
+          "seat": "Committeeperson 1",
+          "status": "filled",
+          "holder": "LINDA MYERS DREI"
+        },
+        {
+          "seat": "Committeeperson 2",
+          "status": "filled",
+          "holder": "RUSSELL BROWN"
+        }
+      ]
+    },
+    {
+      "name": "Fairview Township 4",
+      "map_id": "421330245",
+      "seats": [
+        {
+          "seat": "Committeeperson 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committeeperson 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Fawn Township",
+      "map_id": "421330250",
+      "seats": [
+        {
+          "seat": "Committeeperson 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committeeperson 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Franklin Township",
+      "map_id": "421330280",
+      "seats": [
+        {
+          "seat": "Committeeperson 1",
+          "status": "filled",
+          "holder": "STEVE BECKER"
+        },
+        {
+          "seat": "Committeeperson 2",
+          "status": "filled",
+          "holder": "STUART KECKLER"
+        }
+      ]
+    },
+    {
+      "name": "Heidelberg Township",
+      "map_id": "421330380",
+      "seats": [
+        {
+          "seat": "Committeeperson 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committeeperson 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Hellam Township 1",
+      "map_id": "421330390",
+      "seats": [
+        {
+          "seat": "Committeeperson 1",
+          "status": "filled",
+          "holder": "CHRISTOPHER ALTLAND"
+        },
+        {
+          "seat": "Committeeperson 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Hellam Township 2",
+      "map_id": "421330400",
+      "seats": [
+        {
+          "seat": "Committeeperson 1",
+          "status": "filled",
+          "holder": "LAURA J. SHUE"
+        },
+        {
+          "seat": "Committeeperson 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Hopewell Township",
+      "map_id": "421330410",
+      "seats": [
+        {
+          "seat": "Committeeperson 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committeeperson 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Jackson Township 1",
+      "map_id": "421330420",
+      "seats": [
+        {
+          "seat": "Committeeperson 1",
+          "status": "filled",
+          "holder": "BETTY MANNO"
+        },
+        {
+          "seat": "Committeeperson 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Jackson Township 2",
+      "map_id": "421330430",
+      "seats": [
+        {
+          "seat": "Committeeperson 1",
+          "status": "filled",
+          "holder": "CHRISTINE HARLACHER"
+        },
+        {
+          "seat": "Committeeperson 2",
+          "status": "filled",
+          "holder": "SHANE HARLACHER"
+        }
+      ]
+    },
+    {
+      "name": "Lower Chanceford Township 1",
+      "map_id": "421330480",
+      "seats": [
+        {
+          "seat": "Committeeperson 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committeeperson 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Lower Chanceford Township 2",
+      "map_id": "421330490",
+      "seats": [
+        {
+          "seat": "Committeeperson 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committeeperson 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Lower Windsor Township 1",
+      "map_id": "421330500",
+      "seats": [
+        {
+          "seat": "Committeeperson 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committeeperson 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Lower Windsor Township 2",
+      "map_id": "421330510",
+      "seats": [
+        {
+          "seat": "Committeeperson 1",
+          "status": "filled",
+          "holder": "RONALD N. COHEN"
+        },
+        {
+          "seat": "Committeeperson 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Lower Windsor Township 3",
+      "map_id": "421330520",
+      "seats": [
+        {
+          "seat": "Committeeperson 1",
+          "status": "filled",
+          "holder": "SALLY A. SAMSON"
+        },
+        {
+          "seat": "Committeeperson 2",
+          "status": "filled",
+          "holder": "CLAIRE LANOUE"
+        }
+      ]
+    },
+    {
+      "name": "Manchester Township 1",
+      "map_id": "421330531",
+      "seats": [
+        {
+          "seat": "Committeeperson 1",
+          "status": "filled",
+          "holder": "JOSHUA SLOAT"
+        },
+        {
+          "seat": "Committeeperson 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Manchester Township 2",
+      "map_id": "421330533",
+      "seats": [
+        {
+          "seat": "Committeeperson 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committeeperson 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Manchester Township 3",
+      "map_id": "421330536",
+      "seats": [
+        {
+          "seat": "Committeeperson 1",
+          "status": "filled",
+          "holder": "FAITH CASALE"
+        },
+        {
+          "seat": "Committeeperson 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Manchester Township 4",
+      "map_id": "421330539",
+      "seats": [
+        {
+          "seat": "Committeeperson 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committeeperson 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Manchester Township 5",
+      "map_id": "421330541",
+      "seats": [
+        {
+          "seat": "Committeeperson 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committeeperson 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Manchester Township 6",
+      "map_id": "421330543",
+      "seats": [
+        {
+          "seat": "Committeeperson 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committeeperson 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Manchester Township 7",
+      "map_id": "421330546",
+      "seats": [
+        {
+          "seat": "Committeeperson 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committeeperson 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Manheim Township",
+      "map_id": "421330560",
+      "seats": [
+        {
+          "seat": "Committeeperson 1",
+          "status": "filled",
+          "holder": "STEVEN CARR"
+        },
+        {
+          "seat": "Committeeperson 2",
+          "status": "filled",
+          "holder": "KARA E. WRIGHT"
+        }
+      ]
+    },
+    {
+      "name": "Monaghan Township",
+      "map_id": "421330570",
+      "seats": [
+        {
+          "seat": "Committeeperson 1",
+          "status": "filled",
+          "holder": "LYNNWOOD NESTER"
+        },
+        {
+          "seat": "Committeeperson 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Newberry Township 1",
+      "map_id": "421330610",
+      "seats": [
+        {
+          "seat": "Committeeperson 1",
+          "status": "filled",
+          "holder": "MYSTERY WINTERMYER"
+        },
+        {
+          "seat": "Committeeperson 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Newberry Township 2",
+      "map_id": "421330620",
+      "seats": [
+        {
+          "seat": "Committeeperson 1",
+          "status": "filled",
+          "holder": "AMANDA KLINEFELTER"
+        },
+        {
+          "seat": "Committeeperson 2",
+          "status": "filled",
+          "holder": "MARCIA HANSEN"
+        }
+      ]
+    },
+    {
+      "name": "Newberry Township 3",
+      "map_id": "421330630",
+      "seats": [
+        {
+          "seat": "Committeeperson 1",
+          "status": "filled",
+          "holder": "TONY MILLER"
+        },
+        {
+          "seat": "Committeeperson 2",
+          "status": "filled",
+          "holder": "KENNETH MENUT"
+        }
+      ]
+    },
+    {
+      "name": "North Codorus Township 1",
+      "map_id": "421330640",
+      "seats": [
+        {
+          "seat": "Committeeperson 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committeeperson 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "North Codorus Township 2",
+      "map_id": "421330650",
+      "seats": [
+        {
+          "seat": "Committeeperson 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committeeperson 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "North Hopewell Township",
+      "map_id": "421330660",
+      "seats": [
+        {
+          "seat": "Committeeperson 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committeeperson 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Paradise Township",
+      "map_id": "421330690",
+      "seats": [
+        {
+          "seat": "Committeeperson 1",
+          "status": "filled",
+          "holder": "SUSAN PARENTE"
+        },
+        {
+          "seat": "Committeeperson 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Peach Bottom Township",
+      "map_id": "421330700",
+      "seats": [
+        {
+          "seat": "Committeeperson 1",
+          "status": "filled",
+          "holder": "ANDREA D. BRITTON"
+        },
+        {
+          "seat": "Committeeperson 2",
+          "status": "filled",
+          "holder": "RICHARD ISAAC"
+        }
+      ]
+    },
+    {
+      "name": "Penn Township 1",
+      "map_id": "421330707",
+      "seats": [
+        {
+          "seat": "Committeeperson 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committeeperson 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Penn Township 2",
+      "map_id": "421330714",
+      "seats": [
+        {
+          "seat": "Committeeperson 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committeeperson 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Penn Township 3",
+      "map_id": "421330721",
+      "seats": [
+        {
+          "seat": "Committeeperson 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committeeperson 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Penn Township 4",
+      "map_id": "421330728",
+      "seats": [
+        {
+          "seat": "Committeeperson 1",
+          "status": "filled",
+          "holder": "CHRISTOPHER M. SMITH"
+        },
+        {
+          "seat": "Committeeperson 2",
+          "status": "filled",
+          "holder": "TERRY L. MILLER"
+        }
+      ]
+    },
+    {
+      "name": "Shrewsbury Township 1",
+      "map_id": "421330780",
+      "seats": [
+        {
+          "seat": "Committeeperson 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committeeperson 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Shrewsbury Township 2",
+      "map_id": "421330790",
+      "seats": [
+        {
+          "seat": "Committeeperson 1",
+          "status": "filled",
+          "holder": "JIM FITZGERALD"
+        },
+        {
+          "seat": "Committeeperson 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Springettsbury Township 1",
+      "map_id": "421330870",
+      "seats": [
+        {
+          "seat": "Committeeperson 1",
+          "status": "filled",
+          "holder": "KEITH WIRE, JR."
+        },
+        {
+          "seat": "Committeeperson 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Springettsbury Township 2",
+      "map_id": "421330880",
+      "seats": [
+        {
+          "seat": "Committeeperson 1",
+          "status": "filled",
+          "holder": "REBECCA REAM WEIGLE"
+        },
+        {
+          "seat": "Committeeperson 2",
+          "status": "filled",
+          "holder": "CLAIR E. WEIGLE, III"
+        }
+      ]
+    },
+    {
+      "name": "Springettsbury Township 3",
+      "map_id": "421330890",
+      "seats": [
+        {
+          "seat": "Committeeperson 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committeeperson 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Springettsbury Township 4",
+      "map_id": "421330900",
+      "seats": [
+        {
+          "seat": "Committeeperson 1",
+          "status": "filled",
+          "holder": "MICHAEL PARK"
+        },
+        {
+          "seat": "Committeeperson 2",
+          "status": "filled",
+          "holder": "MARK DIETRICH"
+        }
+      ]
+    },
+    {
+      "name": "Springettsbury Township 5",
+      "map_id": "421330910",
+      "seats": [
+        {
+          "seat": "Committeeperson 1",
+          "status": "filled",
+          "holder": "MICHAEL F. WIRZ"
+        },
+        {
+          "seat": "Committeeperson 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Springettsbury Township 6",
+      "map_id": "421330920",
+      "seats": [
+        {
+          "seat": "Committeeperson 1",
+          "status": "filled",
+          "holder": "AARON HILL"
+        },
+        {
+          "seat": "Committeeperson 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Springettsbury Township 7",
+      "map_id": "421330930",
+      "seats": [
+        {
+          "seat": "Committeeperson 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committeeperson 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Springettsbury Township 8",
+      "map_id": "421330940",
+      "seats": [
+        {
+          "seat": "Committeeperson 1",
+          "status": "filled",
+          "holder": "IRMGARD V. DICK"
+        },
+        {
+          "seat": "Committeeperson 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Springfield Township",
+      "map_id": "421330950",
+      "seats": [
+        {
+          "seat": "Committeeperson 1",
+          "status": "filled",
+          "holder": "CARROLL P. TIGNALL, JR."
+        },
+        {
+          "seat": "Committeeperson 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Spring Garden Township 1",
+      "map_id": "421330810",
+      "seats": [
+        {
+          "seat": "Committeeperson 1",
+          "status": "filled",
+          "holder": "JEAN A. LEHMAN"
+        },
+        {
+          "seat": "Committeeperson 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Spring Garden Township 2",
+      "map_id": "421330820",
+      "seats": [
+        {
+          "seat": "Committeeperson 1",
+          "status": "filled",
+          "holder": "PENELOPE WOOD"
+        },
+        {
+          "seat": "Committeeperson 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Spring Garden Township 3",
+      "map_id": "421330830",
+      "seats": [
+        {
+          "seat": "Committeeperson 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committeeperson 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Spring Garden Township 4",
+      "map_id": "421330840",
+      "seats": [
+        {
+          "seat": "Committeeperson 1",
+          "status": "filled",
+          "holder": "JAKE TAYLOR"
+        },
+        {
+          "seat": "Committeeperson 2",
+          "status": "filled",
+          "holder": "DOUGLAS GEORGE"
+        }
+      ]
+    },
+    {
+      "name": "Spring Garden Township 5",
+      "map_id": "421330850",
+      "seats": [
+        {
+          "seat": "Committeeperson 1",
+          "status": "filled",
+          "holder": "MARK STEVEN PLATTS"
+        },
+        {
+          "seat": "Committeeperson 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Warrington Township",
+      "map_id": "421330970",
+      "seats": [
+        {
+          "seat": "Committeeperson 1",
+          "status": "filled",
+          "holder": "JOHN B. DOCKERY"
+        },
+        {
+          "seat": "Committeeperson 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Washington Township",
+      "map_id": "421330980",
+      "seats": [
+        {
+          "seat": "Committeeperson 1",
+          "status": "filled",
+          "holder": "WENDY HARLACHER"
+        },
+        {
+          "seat": "Committeeperson 2",
+          "status": "filled",
+          "holder": "ETHAN HARLACHER"
+        }
+      ]
+    },
+    {
+      "name": "West Manchester Township 1",
+      "map_id": "421331000",
+      "seats": [
+        {
+          "seat": "Committeeperson 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committeeperson 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "West Manchester Township 2",
+      "map_id": "421331010",
+      "seats": [
+        {
+          "seat": "Committeeperson 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committeeperson 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "West Manchester Township 3",
+      "map_id": "421331020",
+      "seats": [
+        {
+          "seat": "Committeeperson 1",
+          "status": "filled",
+          "holder": "BARBARA I. KNOX"
+        },
+        {
+          "seat": "Committeeperson 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "West Manchester Township 4",
+      "map_id": "421331030",
+      "seats": [
+        {
+          "seat": "Committeeperson 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committeeperson 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "West Manchester Township 5",
+      "map_id": "421331040",
+      "seats": [
+        {
+          "seat": "Committeeperson 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committeeperson 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "West Manheim Township 1",
+      "map_id": "421331054",
+      "seats": [
+        {
+          "seat": "Committeeperson 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committeeperson 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "West Manheim Township 2",
+      "map_id": "421331058",
+      "seats": [
+        {
+          "seat": "Committeeperson 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committeeperson 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "West Manheim Township 3",
+      "map_id": "421331062",
+      "seats": [
+        {
+          "seat": "Committeeperson 1",
+          "status": "filled",
+          "holder": "MEGAN SHOEMAKER"
+        },
+        {
+          "seat": "Committeeperson 2",
+          "status": "filled",
+          "holder": "SYLVIA A. SHOEMAKER"
+        }
+      ]
+    },
+    {
+      "name": "Windsor Township 1",
+      "map_id": "421331100",
+      "seats": [
+        {
+          "seat": "Committeeperson 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committeeperson 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Windsor Township 2",
+      "map_id": "421331110",
+      "seats": [
+        {
+          "seat": "Committeeperson 1",
+          "status": "filled",
+          "holder": "WENDY FINK"
+        },
+        {
+          "seat": "Committeeperson 2",
+          "status": "filled",
+          "holder": "KATHY GILBERT"
+        }
+      ]
+    },
+    {
+      "name": "Windsor Township 3",
+      "map_id": "421331120",
+      "seats": [
+        {
+          "seat": "Committeeperson 1",
+          "status": "filled",
+          "holder": "MICHELLE WILT"
+        },
+        {
+          "seat": "Committeeperson 2",
+          "status": "filled",
+          "holder": "CALVIN WILT"
+        }
+      ]
+    },
+    {
+      "name": "Windsor Township 4",
+      "map_id": "421331130",
+      "seats": [
+        {
+          "seat": "Committeeperson 1",
+          "status": "filled",
+          "holder": "JULIE WHEELER"
+        },
+        {
+          "seat": "Committeeperson 2",
+          "status": "filled",
+          "holder": "DALE HILGARTNER CIRILLO"
+        }
+      ]
+    },
+    {
+      "name": "York Township 1-1",
+      "map_id": "421331383",
+      "seats": [
+        {
+          "seat": "Committeeperson 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committeeperson 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "York Township 1-2",
+      "map_id": "421331386",
+      "seats": [
+        {
+          "seat": "Committeeperson 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committeeperson 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "York Township 1-3",
+      "map_id": "421331389",
+      "seats": [
+        {
+          "seat": "Committeeperson 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committeeperson 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "York Township 2-1",
+      "map_id": "421331393",
+      "seats": [
+        {
+          "seat": "Committeeperson 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committeeperson 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "York Township 2-2",
+      "map_id": "421331396",
+      "seats": [
+        {
+          "seat": "Committeeperson 1",
+          "status": "filled",
+          "holder": "CHRISTINE D'ORSIE"
+        },
+        {
+          "seat": "Committeeperson 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "York Township 2-3",
+      "map_id": "421331399",
+      "seats": [
+        {
+          "seat": "Committeeperson 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committeeperson 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "York Township 3-1",
+      "map_id": "421331403",
+      "seats": [
+        {
+          "seat": "Committeeperson 1",
+          "status": "filled",
+          "holder": "THERESE LAUCKS"
+        },
+        {
+          "seat": "Committeeperson 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "York Township 3-2",
+      "map_id": "421331406",
+      "seats": [
+        {
+          "seat": "Committeeperson 1",
+          "status": "filled",
+          "holder": "EDWARD R. LECATES"
+        },
+        {
+          "seat": "Committeeperson 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "York Township 3-3",
+      "map_id": "421331409",
+      "seats": [
+        {
+          "seat": "Committeeperson 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committeeperson 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "York Township 4-1",
+      "map_id": "421331413",
+      "seats": [
+        {
+          "seat": "Committeeperson 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committeeperson 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "York Township 4-2",
+      "map_id": "421331416",
+      "seats": [
+        {
+          "seat": "Committeeperson 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committeeperson 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "York Township 4-3",
+      "map_id": "421331419",
+      "seats": [
+        {
+          "seat": "Committeeperson 1",
+          "status": "filled",
+          "holder": "VICKIE L. SHIELDS"
+        },
+        {
+          "seat": "Committeeperson 2",
+          "status": "filled",
+          "holder": "NICHOLAS SHIELDS"
+        }
+      ]
+    },
+    {
+      "name": "York Township 5-1",
+      "map_id": "421331423",
+      "seats": [
+        {
+          "seat": "Committeeperson 1",
+          "status": "filled",
+          "holder": "JAMES R. PHIPPS"
+        },
+        {
+          "seat": "Committeeperson 2",
+          "status": "filled",
+          "holder": "MARY S. PHIPPS"
+        }
+      ]
+    },
+    {
+      "name": "York Township 5-2",
+      "map_id": "421331426",
+      "seats": [
+        {
+          "seat": "Committeeperson 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committeeperson 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "York Township 5-3",
+      "map_id": "421331427",
+      "seats": [
+        {
+          "seat": "Committeeperson 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committeeperson 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Cross Roads Borough",
+      "map_id": "421330100",
+      "seats": [
+        {
+          "seat": "Committeeperson 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committeeperson 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Dallastown Borough 1",
+      "map_id": "421330110",
+      "seats": [
+        {
+          "seat": "Committeeperson 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committeeperson 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Dallastown Borough 2",
+      "map_id": "421330120",
+      "seats": [
+        {
+          "seat": "Committeeperson 1",
+          "status": "filled",
+          "holder": "TOM METZ"
+        },
+        {
+          "seat": "Committeeperson 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Delta Borough",
+      "map_id": "421330130",
+      "seats": [
+        {
+          "seat": "Committeeperson 1",
+          "status": "filled",
+          "holder": "CHARLES PUGH, JR."
+        },
+        {
+          "seat": "Committeeperson 2",
+          "status": "filled",
+          "holder": "LEANN PUGH"
+        }
+      ]
+    },
+    {
+      "name": "Dillsburg Borough",
+      "map_id": "421330140",
+      "seats": [
+        {
+          "seat": "Committeeperson 1",
+          "status": "filled",
+          "holder": "HOLLY KELLEY"
+        },
+        {
+          "seat": "Committeeperson 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Dover Borough",
+      "map_id": "421330180",
+      "seats": [
+        {
+          "seat": "Committeeperson 1",
+          "status": "filled",
+          "holder": "CONNIE BARRETT"
+        },
+        {
+          "seat": "Committeeperson 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "East Prospect Borough",
+      "map_id": "421330210",
+      "seats": [
+        {
+          "seat": "Committeeperson 1",
+          "status": "filled",
+          "holder": "GABRIELLE SPISAK"
+        },
+        {
+          "seat": "Committeeperson 2",
+          "status": "filled",
+          "holder": "ANDREW SPISAK"
+        }
+      ]
+    },
+    {
+      "name": "Fawn Grove Borough",
+      "map_id": "421330260",
+      "seats": [
+        {
+          "seat": "Committeeperson 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committeeperson 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Felton Borough",
+      "map_id": "421330270",
+      "seats": [
+        {
+          "seat": "Committeeperson 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committeeperson 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Franklintown Borough",
+      "map_id": "421330290",
+      "seats": [
+        {
+          "seat": "Committeeperson 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committeeperson 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Glen Rock Borough",
+      "map_id": "421330300",
+      "seats": [
+        {
+          "seat": "Committeeperson 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committeeperson 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Goldsboro Borough",
+      "map_id": "421330310",
+      "seats": [
+        {
+          "seat": "Committeeperson 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committeeperson 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Hallam Borough",
+      "map_id": "421330320",
+      "seats": [
+        {
+          "seat": "Committeeperson 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committeeperson 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Hanover Borough 1",
+      "map_id": "421330330",
+      "seats": [
+        {
+          "seat": "Committeeperson 1",
+          "status": "filled",
+          "holder": "BRIAN LOUIS FUENTES"
+        },
+        {
+          "seat": "Committeeperson 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Hanover Borough 2",
+      "map_id": "421330340",
+      "seats": [
+        {
+          "seat": "Committeeperson 1",
+          "status": "filled",
+          "holder": "SUEANN WHITMAN"
+        },
+        {
+          "seat": "Committeeperson 2",
+          "status": "filled",
+          "holder": "BRAD SCOTT"
+        }
+      ]
+    },
+    {
+      "name": "Hanover Borough 3",
+      "map_id": "421330350",
+      "seats": [
+        {
+          "seat": "Committeeperson 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committeeperson 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Hanover Borough 4",
+      "map_id": "421330360",
+      "seats": [
+        {
+          "seat": "Committeeperson 1",
+          "status": "filled",
+          "holder": "JANE R. KLUNK"
+        },
+        {
+          "seat": "Committeeperson 2",
+          "status": "filled",
+          "holder": "DELORES SHUFF"
+        }
+      ]
+    },
+    {
+      "name": "Hanover Borough 5",
+      "map_id": "421330370",
+      "seats": [
+        {
+          "seat": "Committeeperson 1",
+          "status": "filled",
+          "holder": "EDWARD LOOKENBILL"
+        },
+        {
+          "seat": "Committeeperson 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Jacobus Borough",
+      "map_id": "421330440",
+      "seats": [
+        {
+          "seat": "Committeeperson 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committeeperson 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Jefferson Borough",
+      "map_id": "421330450",
+      "seats": [
+        {
+          "seat": "Committeeperson 1",
+          "status": "filled",
+          "holder": "JUDITH A. HAHN"
+        },
+        {
+          "seat": "Committeeperson 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Lewisberry Borough",
+      "map_id": "421330460",
+      "seats": [
+        {
+          "seat": "Committeeperson 1",
+          "status": "filled",
+          "holder": "MAUREEN A. BEREZNAK"
+        },
+        {
+          "seat": "Committeeperson 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Loganville Borough",
+      "map_id": "421330470",
+      "seats": [
+        {
+          "seat": "Committeeperson 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committeeperson 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Manchester Borough",
+      "map_id": "421330550",
+      "seats": [
+        {
+          "seat": "Committeeperson 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committeeperson 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Mount Wolf Borough",
+      "map_id": "421330580",
+      "seats": [
+        {
+          "seat": "Committeeperson 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committeeperson 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "New Freedom Borough",
+      "map_id": "421330590",
+      "seats": [
+        {
+          "seat": "Committeeperson 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committeeperson 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "New Salem Borough",
+      "map_id": "421330600",
+      "seats": [
+        {
+          "seat": "Committeeperson 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committeeperson 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "North York Borough",
+      "map_id": "421330675",
+      "seats": [
+        {
+          "seat": "Committeeperson 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committeeperson 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Railroad Borough",
+      "map_id": "421330730",
+      "seats": [
+        {
+          "seat": "Committeeperson 1",
+          "status": "empty"
+        },
+        {
+          "seat": "Committeeperson 2",
+          "status": "empty"
+        }
+      ]
+    },
+    {
+      "name": "Red Lion Borough 1",
+      "map_id": "421330740",
+      "seats": [
+        {
+          "seat": "Committeeperson 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committeeperson 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Red Lion Borough 2",
+      "map_id": "421330750",
+      "seats": [
+        {
+          "seat": "Committeeperson 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committeeperson 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Red Lion Borough 3",
+      "map_id": "421330760",
+      "seats": [
+        {
+          "seat": "Committeeperson 1",
+          "status": "filled",
+          "holder": "ERIC F. HAYWOOD"
+        },
+        {
+          "seat": "Committeeperson 2",
+          "status": "filled",
+          "holder": "DONNA W. HAYWOOD"
+        }
+      ]
+    },
+    {
+      "name": "Seven Valleys Borough",
+      "map_id": "421330770",
+      "seats": [
+        {
+          "seat": "Committeeperson 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committeeperson 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Shrewsbury Borough",
+      "map_id": "421330800",
+      "seats": [
+        {
+          "seat": "Committeeperson 1",
+          "status": "filled",
+          "holder": "TERRENCE O'BRIEN"
+        },
+        {
+          "seat": "Committeeperson 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Spring Grove Borough",
+      "map_id": "421330860",
+      "seats": [
+        {
+          "seat": "Committeeperson 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committeeperson 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Stewartstown Borough",
+      "map_id": "421330960",
+      "seats": [
+        {
+          "seat": "Committeeperson 1",
+          "status": "filled",
+          "holder": "KIMBERLY SCOTT-CARL"
+        },
+        {
+          "seat": "Committeeperson 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Wellsville Borough",
+      "map_id": "421330990",
+      "seats": [
+        {
+          "seat": "Committeeperson 1",
+          "status": "empty"
+        },
+        {
+          "seat": "Committeeperson 2",
+          "status": "empty"
+        }
+      ]
+    },
+    {
+      "name": "West York Borough 1",
+      "map_id": "421331065",
+      "seats": [
+        {
+          "seat": "Committeeperson 1",
+          "status": "filled",
+          "holder": "THERESA WEYMAN"
+        },
+        {
+          "seat": "Committeeperson 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "West York Borough 2",
+      "map_id": "421331075",
+      "seats": [
+        {
+          "seat": "Committeeperson 1",
+          "status": "filled",
+          "holder": "BRIAN T. WILSON"
+        },
+        {
+          "seat": "Committeeperson 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Windsor Borough",
+      "map_id": "421331140",
+      "seats": [
+        {
+          "seat": "Committeeperson 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committeeperson 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Winterstown Borough",
+      "map_id": "421331150",
+      "seats": [
+        {
+          "seat": "Committeeperson 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committeeperson 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Wrightsville Borough 1",
+      "map_id": "421331160",
+      "seats": [
+        {
+          "seat": "Committeeperson 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committeeperson 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Wrightsville Borough 2",
+      "map_id": "421331170",
+      "seats": [
+        {
+          "seat": "Committeeperson 1",
+          "status": "filled",
+          "holder": "ERIC J. WHITE"
+        },
+        {
+          "seat": "Committeeperson 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Wrightsville Borough 3",
+      "map_id": "421331180",
+      "seats": [
+        {
+          "seat": "Committeeperson 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committeeperson 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Yoe Borough",
+      "map_id": "421331190",
+      "seats": [
+        {
+          "seat": "Committeeperson 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committeeperson 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Yorkana Borough",
+      "map_id": "421331440",
+      "seats": [
+        {
+          "seat": "Committeeperson 1",
+          "status": "empty"
+        },
+        {
+          "seat": "Committeeperson 2",
+          "status": "empty"
+        }
+      ]
+    },
+    {
+      "name": "York Haven Borough",
+      "map_id": "421331430",
+      "seats": [
+        {
+          "seat": "Committeeperson 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committeeperson 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "York City 1",
+      "map_id": "421331200",
+      "seats": [
+        {
+          "seat": "Committeeperson 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committeeperson 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "York City 5",
+      "map_id": "421331210",
+      "seats": [
+        {
+          "seat": "Committeeperson 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committeeperson 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "York City 6",
+      "map_id": "421331220",
+      "seats": [
+        {
+          "seat": "Committeeperson 1",
+          "status": "empty"
+        },
+        {
+          "seat": "Committeeperson 2",
+          "status": "empty"
+        }
+      ]
+    },
+    {
+      "name": "York City 7",
+      "map_id": "421331230",
+      "seats": [
+        {
+          "seat": "Committeeperson 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committeeperson 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "York City 8",
+      "map_id": "421331240",
+      "seats": [
+        {
+          "seat": "Committeeperson 1",
+          "status": "empty"
+        },
+        {
+          "seat": "Committeeperson 2",
+          "status": "empty"
+        }
+      ]
+    },
+    {
+      "name": "York City 9-1",
+      "map_id": "421331250",
+      "seats": [
+        {
+          "seat": "Committeeperson 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committeeperson 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "York City 9-2",
+      "map_id": "421331260",
+      "seats": [
+        {
+          "seat": "Committeeperson 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committeeperson 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "York City 11",
+      "map_id": "421331275",
+      "seats": [
+        {
+          "seat": "Committeeperson 1",
+          "status": "empty"
+        },
+        {
+          "seat": "Committeeperson 2",
+          "status": "empty"
+        }
+      ]
+    },
+    {
+      "name": "York City 12-1",
+      "map_id": "421331290",
+      "seats": [
+        {
+          "seat": "Committeeperson 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committeeperson 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "York City 12-2",
+      "map_id": "421331300",
+      "seats": [
+        {
+          "seat": "Committeeperson 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committeeperson 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "York City 12-3",
+      "map_id": "421331310",
+      "seats": [
+        {
+          "seat": "Committeeperson 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committeeperson 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "York City 12-4",
+      "map_id": "421331320",
+      "seats": [
+        {
+          "seat": "Committeeperson 1",
+          "status": "empty"
+        },
+        {
+          "seat": "Committeeperson 2",
+          "status": "empty"
+        }
+      ]
+    },
+    {
+      "name": "York City 13",
+      "map_id": "421331330",
+      "seats": [
+        {
+          "seat": "Committeeperson 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committeeperson 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "York City 14-1",
+      "map_id": "421331340",
+      "seats": [
+        {
+          "seat": "Committeeperson 1",
+          "status": "empty"
+        },
+        {
+          "seat": "Committeeperson 2",
+          "status": "empty"
+        }
+      ]
+    },
+    {
+      "name": "York City 14-2",
+      "map_id": "421331350",
+      "seats": [
+        {
+          "seat": "Committeeperson 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committeeperson 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "York City 14-3",
+      "map_id": "421331360",
+      "seats": [
+        {
+          "seat": "Committeeperson 1",
+          "status": "unknown"
+        },
+        {
+          "seat": "Committeeperson 2",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "York City 15",
+      "map_id": "421331370",
+      "seats": [
+        {
+          "seat": "Committeeperson 1",
+          "status": "filled",
+          "holder": "HEATHER LEIENDECKER"
+        },
+        {
+          "seat": "Committeeperson 2",
+          "status": "unknown"
+        }
+      ]
+    }
+  ],
+  "totals": {
+    "precincts": 161,
+    "seats": 322,
+    "filled": 101,
+    "empty": 16,
+    "empty_no_filer": 0,
+    "unknown": 205
+  },
+  "notes": "York County Republican committee is elected in gubernatorial-year primaries: each of 161 precincts has a '<precinct> Republican Committeeperson 4 Year Term' contest, vote for 2, so seats are labelled Committeeperson 1-2. The results list named write-in recipients separately from ballot candidates (ballot candidates carry a party code). Each precinct's 2 seats were filled in order of votes: a ballot candidate with votes in the top 2 = filled; a top-2 place held by a named write-in = unknown (named write-in winners stay unknown because acceptance isn't public); a tie across the cutoff = unknown; leftover seats = unknown if any write-in votes were cast, else empty. Many unknown seats are 2-way or multi-way ties among write-ins with 1 vote each. York County's Board of Elections finalized certification on June 5, 2026; the county-linked Clarity detail XML is dated June 11, but it does not identify accepted write-in committee winners or subsequent membership. The county's published tie-breaker agenda lists no Republican committee contest, so it cannot resolve the Republican write-in seats. The May 29 board minutes discuss a party-specific ten-vote rule for cumulating spellings of write-in names, not a verified threshold for declaring committee vacancies. Precinct names are taken from the contest titles with the office text removed. Appointments since the primary are not captured. Holder names come from the Summary CSV export: on each seat already counted as filled, the winning ballot candidate as printed (named write-ins are never used)."
+}

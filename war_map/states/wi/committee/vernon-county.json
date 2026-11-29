@@ -1,0 +1,43 @@
+{
+  "county": "Vernon County",
+  "checked_at": "2026-11-28",
+  "method": "roster",
+  "election": "2025-2027 county party executive committee term",
+  "as_of": "2026-11-28",
+  "seats_per_precinct": null,
+  "sources": [
+    {
+      "url": "https://vernoncountygop.com/admin",
+      "title": "Vernon County Republican Party administration and organization, 2025-2027 officers and executive committee",
+      "type": "roster",
+      "as_of": "2026-11-28"
+    }
+  ],
+  "precincts": [
+    {
+      "name": "County party executive committee (documented members)",
+      "seats": [
+        {"seat": "Chair", "status": "filled"},
+        {"seat": "Vice Chair", "status": "filled"},
+        {"seat": "Secretary", "status": "filled"},
+        {"seat": "Treasurer", "status": "filled"},
+        {"seat": "Listed Executive Committee Member 1", "status": "filled"},
+        {"seat": "Listed Executive Committee Member 2", "status": "filled"},
+        {"seat": "Listed Executive Committee Member 3", "status": "filled"},
+        {"seat": "Listed Executive Committee Member 4", "status": "filled"},
+        {"seat": "Listed Executive Committee Member 5", "status": "filled"},
+        {"seat": "Listed Executive Committee Member 6", "status": "filled"},
+        {"seat": "Listed Executive Committee Member 7", "status": "filled"},
+        {"seat": "Listed Executive Committee Member 8", "status": "filled"},
+        {"seat": "Listed Executive Committee Member 9", "status": "filled"},
+        {"seat": "Listed Executive Committee Member 10", "status": "filled"},
+        {"seat": "Listed Executive Committee Member 11", "status": "filled"},
+        {"seat": "Listed Executive Committee Member 12", "status": "filled"}
+      ]
+    }
+  ],
+  "totals": {"precincts": 1, "seats": 16, "filled": 16, "empty": 0, "empty_no_filer": 0, "unknown": 0},
+  "coverage": "partial",
+  "coverage_note": "The party page names four elected officers and 15 current executive committee members for the 2025-2027 term. Three officers also appear in the executive member list, leaving 16 distinct listed people. These are documented leadership members only; additional ex-officio roles, statutory election-district committee seats, and vacancy status are unverified.",
+  "notes": "The 16 distinct named people establish a lower bound on filled leadership positions at the checked date, not a full county committee seat inventory. No names or personal contact details are stored. The party page says five at-large executive members are elected, but does not identify which listed people hold those seats; do not infer five separate additional positions."
+}

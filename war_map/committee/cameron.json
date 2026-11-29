@@ -1,0 +1,141 @@
+{
+  "county": "Cameron",
+  "checked_at": "2026-11-28",
+  "method": "election_results",
+  "election": "May 19, 2026 General Primary (unofficial results)",
+  "as_of": "2026-05-19",
+  "seats_per_precinct": 1,
+  "sources": [
+    {
+      "url": "https://www.cameroncountypa.com/2026%20Primary%20Unofficial%20Results%20Precinct%20Summary.pdf",
+      "title": "Cameron County 2026 Primary Unofficial Results Precinct Summary (Electionware, 05/19/2026 9:13 PM)",
+      "type": "results",
+      "as_of": "2026-05-19"
+    },
+    {
+      "url": "https://www.cameroncountypa.com/2026Primary_UnofficialResults.pdf",
+      "title": "Cameron County 2026 Primary Unofficial Results, scanned summary (05/19/2026 9:27 PM, posted 6/3/2026); same committee figures",
+      "type": "results",
+      "as_of": "2026-05-19"
+    },
+    {
+      "url": "https://www.cameroncountypa.com/OFFICIAL%20RESULTS%20PRIMARY%20SUMMARY.pdf",
+      "title": "Cameron County Official Results, Primary Election May 17, 2022 (prior 'Republican Committee Person' contests, for comparison)",
+      "type": "results",
+      "as_of": "2022-05-20"
+    },
+    {
+      "url": "https://www.cameroncountypa.com/resident/elections/official_canvass_results.php",
+      "title": "Cameron County official canvass results page (no certified 2026 primary committee results posted as checked 2026-11-28)",
+      "type": "results",
+      "as_of": "2026-11-28"
+    }
+  ],
+  "precincts": [
+    {
+      "name": "Driftwood Borough",
+      "map_id": "420230010",
+      "seats": [
+        {
+          "seat": "Committee Chairperson",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "East Shippen Township",
+      "seats": [
+        {
+          "seat": "Committee Chairperson",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "East Ward Emporium Borough",
+      "map_id": "420230020",
+      "seats": [
+        {
+          "seat": "Committee Chairperson",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Gibson Township",
+      "map_id": "420230050",
+      "seats": [
+        {
+          "seat": "Committee Chairperson",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Grove Township",
+      "map_id": "420230060",
+      "seats": [
+        {
+          "seat": "Committee Chairperson",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Lumber Township",
+      "map_id": "420230070",
+      "seats": [
+        {
+          "seat": "Committee Chairperson",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Middle Ward Emporium Borough",
+      "seats": [
+        {
+          "seat": "Committee Chairperson",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Portage Township",
+      "map_id": "420230080",
+      "seats": [
+        {
+          "seat": "Committee Chairperson",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "West Shippen Township",
+      "seats": [
+        {
+          "seat": "Committee Chairperson",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "West Ward Emporium Borough",
+      "seats": [
+        {
+          "seat": "Committee Chairperson",
+          "status": "unknown"
+        }
+      ]
+    }
+  ],
+  "totals": {
+    "precincts": 10,
+    "seats": 10,
+    "filled": 0,
+    "empty": 0,
+    "empty_no_filer": 0,
+    "unknown": 10
+  },
+  "notes": "The 2026 Republican ballot printed one Committee Chairperson contest per precinct (10 precincts, vote for 1). The county's available 2026 precinct report is explicitly UNOFFICIAL and the official canvass page has no certified 2026 primary committee results as checked November 28, 2026. All ten seats therefore remain unknown pending certification or a current party roster; unofficial zero-vote totals are not treated as verified vacancies. The 2022 official report listed Republican Committee Person contests, but does not establish 2026 occupancy."
+}

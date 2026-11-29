@@ -1,0 +1,1362 @@
+{
+  "county": "Lebanon",
+  "checked_at": "2026-11-28",
+  "method": "election_results",
+  "election": "April 23, 2024 Presidential Primary",
+  "as_of": "2026-11-28",
+  "seats_per_precinct": 3,
+  "sources": [
+    {
+      "url": "https://www.lebanoncountypa.gov/getmedia/e9cee5d6-e6e1-4548-87fe-3d4c532e06ac/Official-Primary-Precicint-Summary-Report-v-5.pdf",
+      "title": "Lebanon County 2024 Presidential Primary, Precinct Summary Results Report (Official Results, generated 05/02/2024)",
+      "type": "results",
+      "as_of": "2024-05-02"
+    },
+    {
+      "url": "https://www.lebanoncountypa.gov/getmedia/45bfdd50-c238-42f7-a25f-dd413f5786eb/2024-Lebanon-Primary-Tie-Breaker-Results.xlsx",
+      "title": "Lebanon County 2024 Primary Tie Breaker Results (drawing of lots)",
+      "type": "results",
+      "as_of": "2024-05-02"
+    },
+    {
+      "url": "https://www.lebanoncountypa.gov/getmedia/84cb982f-c59b-4257-a300-2198a95628f2/Precinct_Summary_Report_4.pdf",
+      "title": "Lebanon County 2026 Primary Precinct Summary Report (no Republican county committee contest; only Democratic county committee was elected in 2026)",
+      "type": "results",
+      "as_of": "2026-05-27"
+    },
+    {
+      "url": "https://www.lebanoncountypa.gov/getmedia/e9cee5d6-e6e1-4548-87fe-3d4c532e06ac/Official-Primary-Precicint-Summary-Report-v-5.pdf",
+      "title": "Official results export, used for holder names (results.pdf)",
+      "type": "results",
+      "as_of": "2024-05-02",
+      "sha256": "8df1fb9475d2c7678300d961307bae878ce0b76145d26a75f80b8dfc120c0fa2"
+    },
+    {
+      "url": "https://www.lebanoncountygop.org/lcrc-members-by-laws/",
+      "title": "Lebanon County Republican Committee public member roster, undated page checked November 28, 2026",
+      "type": "roster",
+      "as_of": "2026-11-28"
+    },
+    {
+      "url": "https://www.lebanoncountygop.org/wp-content/uploads/2021/10/2015LCRC-By-Laws.pdf",
+      "title": "Lebanon County Republican Committee bylaws amended October 28, 2015, Article I sections 1–3: three members per district, four-year election cycle beginning 2020, and appointment to fill vacancies; posted on county party site and checked November 28, 2026",
+      "type": "party_rules",
+      "as_of": "2015-10-28"
+    }
+  ],
+  "precincts": [
+    {
+      "name": "Lebanon 1st Ward East",
+      "map_id": "420750130",
+      "seats": [
+        {
+          "seat": "Member 1",
+          "status": "filled",
+          "holder": "EDWARD W LYNCH, JR"
+        },
+        {
+          "seat": "Member 2",
+          "status": "filled",
+          "holder": "MAXWELL AMERMAN"
+        },
+        {
+          "seat": "Member 3",
+          "status": "filled",
+          "holder": "ERIC SEVCO"
+        }
+      ]
+    },
+    {
+      "name": "Lebanon 1st Ward Middle",
+      "map_id": "420750140",
+      "seats": [
+        {
+          "seat": "Member 1",
+          "status": "filled",
+          "holder": "MIKE KUHN"
+        },
+        {
+          "seat": "Member 2",
+          "status": "filled",
+          "holder": "YVONNE M KUHN"
+        },
+        {
+          "seat": "Member 3",
+          "status": "filled",
+          "holder": "DANIEL BOST"
+        }
+      ]
+    },
+    {
+      "name": "Lebanon 1st Ward West",
+      "map_id": "420750150",
+      "seats": [
+        {
+          "seat": "Member 1",
+          "status": "filled",
+          "holder": "SCOTT BARRY"
+        },
+        {
+          "seat": "Member 2",
+          "status": "filled",
+          "holder": "LINDA CAHILL"
+        },
+        {
+          "seat": "Member 3",
+          "status": "filled",
+          "holder": "TOM CAHILL"
+        }
+      ]
+    },
+    {
+      "name": "Lebanon 2nd Ward East",
+      "map_id": "420750160",
+      "seats": [
+        {
+          "seat": "Member 1",
+          "status": "filled",
+          "holder": "BRIAN MARTIN"
+        },
+        {
+          "seat": "Member 2",
+          "status": "filled",
+          "holder": "MELISSA LONG"
+        },
+        {
+          "seat": "Member 3",
+          "status": "filled",
+          "holder": "LONNIE LONG"
+        }
+      ]
+    },
+    {
+      "name": "Lebanon 2nd Ward West",
+      "map_id": "420750170",
+      "seats": [
+        {
+          "seat": "Member 1",
+          "status": "filled",
+          "holder": "LORA LEBO"
+        },
+        {
+          "seat": "Member 2",
+          "status": "filled",
+          "holder": "SARAH STAGER"
+        },
+        {
+          "seat": "Member 3",
+          "status": "filled",
+          "holder": "STEVEN LEIBIG"
+        }
+      ]
+    },
+    {
+      "name": "Lebanon 3rd Ward",
+      "map_id": "420750180",
+      "seats": [
+        {
+          "seat": "Member 1",
+          "status": "filled",
+          "holder": "Jessica L. Fox",
+          "source_url": "https://www.lebanoncountygop.org/lcrc-members-by-laws/",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Member 2",
+          "status": "filled",
+          "holder": "Ryan J. Fraytic",
+          "source_url": "https://www.lebanoncountygop.org/lcrc-members-by-laws/",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Member 3",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Lebanon 4th Ward",
+      "map_id": "420750190",
+      "seats": [
+        {
+          "seat": "Member 1",
+          "status": "filled",
+          "holder": "SHARON CURTIER"
+        },
+        {
+          "seat": "Member 2",
+          "status": "filled"
+        },
+        {
+          "seat": "Member 3",
+          "status": "filled"
+        }
+      ]
+    },
+    {
+      "name": "Lebanon 5th Ward East",
+      "map_id": "420750200",
+      "seats": [
+        {
+          "seat": "Member 1",
+          "status": "filled",
+          "holder": "Ian Firestine",
+          "source_url": "https://www.lebanoncountygop.org/lcrc-members-by-laws/",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Member 2",
+          "status": "filled",
+          "holder": "Robert Firestine",
+          "source_url": "https://www.lebanoncountygop.org/lcrc-members-by-laws/",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Member 3",
+          "status": "filled",
+          "holder": "Frank A. Nye",
+          "source_url": "https://www.lebanoncountygop.org/lcrc-members-by-laws/",
+          "source_checked_at": "2026-11-28"
+        }
+      ]
+    },
+    {
+      "name": "Lebanon 5th Ward Middle",
+      "map_id": "420750210",
+      "seats": [
+        {
+          "seat": "Member 1",
+          "status": "filled",
+          "holder": "TYLER DUVALL"
+        },
+        {
+          "seat": "Member 2",
+          "status": "filled",
+          "holder": "ANGELINA MARKO"
+        },
+        {
+          "seat": "Member 3",
+          "status": "filled",
+          "holder": "George Shaak, Jr.",
+          "source_url": "https://www.lebanoncountygop.org/lcrc-members-by-laws/",
+          "source_checked_at": "2026-11-28"
+        }
+      ]
+    },
+    {
+      "name": "Lebanon 5th Ward West",
+      "map_id": "420750220",
+      "seats": [
+        {
+          "seat": "Member 1",
+          "status": "filled",
+          "holder": "MARION BLEISTINE"
+        },
+        {
+          "seat": "Member 2",
+          "status": "filled",
+          "holder": "DOROTHY KELLER"
+        },
+        {
+          "seat": "Member 3",
+          "status": "filled",
+          "holder": "CARLOS PICHARDO"
+        }
+      ]
+    },
+    {
+      "name": "Lebanon 6th Ward",
+      "map_id": "420750230",
+      "seats": [
+        {
+          "seat": "Member 1",
+          "status": "empty"
+        },
+        {
+          "seat": "Member 2",
+          "status": "empty"
+        },
+        {
+          "seat": "Member 3",
+          "status": "empty"
+        }
+      ]
+    },
+    {
+      "name": "Lebanon 7th Ward",
+      "map_id": "420750240",
+      "seats": [
+        {
+          "seat": "Member 1",
+          "status": "filled",
+          "holder": "ED MATTHEWS"
+        },
+        {
+          "seat": "Member 2",
+          "status": "filled",
+          "holder": "SCOTT ROUSH"
+        },
+        {
+          "seat": "Member 3",
+          "status": "filled",
+          "holder": "Michael R. Ceresini",
+          "source_url": "https://www.lebanoncountygop.org/lcrc-members-by-laws/",
+          "source_checked_at": "2026-11-28"
+        }
+      ]
+    },
+    {
+      "name": "Lebanon 8th Ward",
+      "map_id": "420750250",
+      "seats": [
+        {
+          "seat": "Member 1",
+          "status": "filled",
+          "holder": "PIER HESS GRAF"
+        },
+        {
+          "seat": "Member 2",
+          "status": "filled",
+          "holder": "GEORGE POTASH"
+        },
+        {
+          "seat": "Member 3",
+          "status": "filled",
+          "holder": "DENISE POTASH"
+        }
+      ]
+    },
+    {
+      "name": "Lebanon 9th Ward",
+      "map_id": "420750260",
+      "seats": [
+        {
+          "seat": "Member 1",
+          "status": "filled",
+          "holder": "JON SHUEY"
+        },
+        {
+          "seat": "Member 2",
+          "status": "filled",
+          "holder": "Charles Lichtman",
+          "source_url": "https://www.lebanoncountygop.org/lcrc-members-by-laws/",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Member 3",
+          "status": "filled",
+          "holder": "Paul H. Sweinhart",
+          "source_url": "https://www.lebanoncountygop.org/lcrc-members-by-laws/",
+          "source_checked_at": "2026-11-28"
+        }
+      ]
+    },
+    {
+      "name": "Lebanon 10th Ward",
+      "map_id": "420750270",
+      "seats": [
+        {
+          "seat": "Member 1",
+          "status": "filled",
+          "holder": "ROBERT MAURER"
+        },
+        {
+          "seat": "Member 2",
+          "status": "filled",
+          "holder": "WILLIAM P ECKENROTH"
+        },
+        {
+          "seat": "Member 3",
+          "status": "filled",
+          "holder": "ANGELA LEAH REINHART"
+        }
+      ]
+    },
+    {
+      "name": "Cleona",
+      "map_id": "420750050",
+      "seats": [
+        {
+          "seat": "Member 1",
+          "status": "filled",
+          "holder": "LARRY P MINNICH"
+        },
+        {
+          "seat": "Member 2",
+          "status": "filled",
+          "holder": "MICHELLE WHITMAN"
+        },
+        {
+          "seat": "Member 3",
+          "status": "filled",
+          "holder": "MICHAEL DAVID MUMMA"
+        }
+      ]
+    },
+    {
+      "name": "Cornwall North",
+      "map_id": "420750062",
+      "seats": [
+        {
+          "seat": "Member 1",
+          "status": "filled",
+          "holder": "RUTH ANN SCHLEGEL"
+        },
+        {
+          "seat": "Member 2",
+          "status": "filled",
+          "holder": "PETER ZUG"
+        },
+        {
+          "seat": "Member 3",
+          "status": "filled",
+          "holder": "MARK THOMAS"
+        }
+      ]
+    },
+    {
+      "name": "Cornwall South",
+      "map_id": "420750064",
+      "seats": [
+        {
+          "seat": "Member 1",
+          "status": "filled",
+          "holder": "ARTHUR CARPENTER"
+        },
+        {
+          "seat": "Member 2",
+          "status": "filled",
+          "holder": "Bryan Pilkington",
+          "source_url": "https://www.lebanoncountygop.org/lcrc-members-by-laws/",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Member 3",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Jonestown",
+      "map_id": "420750120",
+      "seats": [
+        {
+          "seat": "Member 1",
+          "status": "filled",
+          "holder": "JUSTIN SHUEY"
+        },
+        {
+          "seat": "Member 2",
+          "status": "filled",
+          "holder": "JOSEPH QUAIROLI"
+        },
+        {
+          "seat": "Member 3",
+          "status": "filled",
+          "holder": "DONNETTE QUAIROLI"
+        }
+      ]
+    },
+    {
+      "name": "Mount Gretna",
+      "map_id": "420750290",
+      "seats": [
+        {
+          "seat": "Member 1",
+          "status": "empty"
+        },
+        {
+          "seat": "Member 2",
+          "status": "empty"
+        },
+        {
+          "seat": "Member 3",
+          "status": "empty"
+        }
+      ]
+    },
+    {
+      "name": "Myerstown North",
+      "map_id": "420750300",
+      "seats": [
+        {
+          "seat": "Member 1",
+          "status": "filled",
+          "holder": "COREY LEEDOM"
+        },
+        {
+          "seat": "Member 2",
+          "status": "filled",
+          "holder": "Ronda L. Lucas",
+          "source_url": "https://www.lebanoncountygop.org/lcrc-members-by-laws/",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Member 3",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Myerstown South",
+      "map_id": "420750310",
+      "seats": [
+        {
+          "seat": "Member 1",
+          "status": "filled",
+          "holder": "BRYAN BOWMAN"
+        },
+        {
+          "seat": "Member 2",
+          "status": "filled",
+          "holder": "MARGARET BOWMAN"
+        },
+        {
+          "seat": "Member 3",
+          "status": "filled",
+          "holder": "DAMIAN FISHER"
+        }
+      ]
+    },
+    {
+      "name": "Palmyra East",
+      "map_id": "420750400",
+      "seats": [
+        {
+          "seat": "Member 1",
+          "status": "filled",
+          "holder": "Denver Wilson",
+          "source_url": "https://www.lebanoncountygop.org/lcrc-members-by-laws/",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Member 2",
+          "status": "filled",
+          "holder": "Shawn Witmer",
+          "source_url": "https://www.lebanoncountygop.org/lcrc-members-by-laws/",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Member 3",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Palmyra North",
+      "map_id": "420750410",
+      "seats": [
+        {
+          "seat": "Member 1",
+          "status": "filled",
+          "holder": "MARCUS RIDDELL"
+        },
+        {
+          "seat": "Member 2",
+          "status": "filled",
+          "holder": "ANTHONY M CATALANI II"
+        },
+        {
+          "seat": "Member 3",
+          "status": "filled",
+          "holder": "KRISTIN D CATALANI"
+        }
+      ]
+    },
+    {
+      "name": "Palmyra West",
+      "map_id": "420750420",
+      "seats": [
+        {
+          "seat": "Member 1",
+          "status": "filled",
+          "holder": "BRIAN CRAIG"
+        },
+        {
+          "seat": "Member 2",
+          "status": "filled",
+          "holder": "Aaron Bechtel",
+          "source_url": "https://www.lebanoncountygop.org/lcrc-members-by-laws/",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Member 3",
+          "status": "filled",
+          "holder": "John Brettler",
+          "source_url": "https://www.lebanoncountygop.org/lcrc-members-by-laws/",
+          "source_checked_at": "2026-11-28"
+        }
+      ]
+    },
+    {
+      "name": "Richland",
+      "map_id": "420750430",
+      "seats": [
+        {
+          "seat": "Member 1",
+          "status": "filled",
+          "holder": "KELLY BRICKER"
+        },
+        {
+          "seat": "Member 2",
+          "status": "filled",
+          "holder": "STEPHEN KIEFER"
+        },
+        {
+          "seat": "Member 3",
+          "status": "filled",
+          "holder": "Shirley Landes",
+          "source_url": "https://www.lebanoncountygop.org/lcrc-members-by-laws/",
+          "source_checked_at": "2026-11-28"
+        }
+      ]
+    },
+    {
+      "name": "Annville East",
+      "map_id": "420750010",
+      "seats": [
+        {
+          "seat": "Member 1",
+          "status": "filled",
+          "holder": "TONY FINKLE"
+        },
+        {
+          "seat": "Member 2",
+          "status": "filled",
+          "holder": "JOHN MCNAMARA"
+        },
+        {
+          "seat": "Member 3",
+          "status": "filled",
+          "holder": "PAUL SAVINI"
+        }
+      ]
+    },
+    {
+      "name": "Annville West",
+      "map_id": "420750020",
+      "seats": [
+        {
+          "seat": "Member 1",
+          "status": "filled",
+          "holder": "RUSS DIAMOND"
+        },
+        {
+          "seat": "Member 2",
+          "status": "filled",
+          "holder": "MARK KAYLOR"
+        },
+        {
+          "seat": "Member 3",
+          "status": "filled",
+          "holder": "BETH DIAMOND"
+        }
+      ]
+    },
+    {
+      "name": "Bethel Fredericksburg",
+      "map_id": "420750030",
+      "seats": [
+        {
+          "seat": "Member 1",
+          "status": "filled",
+          "holder": "DAVID SHAFFER"
+        },
+        {
+          "seat": "Member 2",
+          "status": "filled",
+          "holder": "JASON EISENHAUER"
+        },
+        {
+          "seat": "Member 3",
+          "status": "filled",
+          "holder": "SALLY THOMPSON"
+        }
+      ]
+    },
+    {
+      "name": "Bethel Mount Zion",
+      "map_id": "420750040",
+      "seats": [
+        {
+          "seat": "Member 1",
+          "status": "filled",
+          "holder": "RUSSELL S WOLFE, JR"
+        },
+        {
+          "seat": "Member 2",
+          "status": "filled",
+          "holder": "DORINDA BLATT"
+        },
+        {
+          "seat": "Member 3",
+          "status": "filled",
+          "holder": "Wesley Harding",
+          "source_url": "https://www.lebanoncountygop.org/lcrc-members-by-laws/",
+          "source_checked_at": "2026-11-28"
+        }
+      ]
+    },
+    {
+      "name": "East Hanover",
+      "map_id": "420750070",
+      "seats": [
+        {
+          "seat": "Member 1",
+          "status": "filled",
+          "holder": "GREG CLINGER"
+        },
+        {
+          "seat": "Member 2",
+          "status": "filled",
+          "holder": "TRAVIS STAUFFER"
+        },
+        {
+          "seat": "Member 3",
+          "status": "filled",
+          "holder": "CHRISTY CLINGER"
+        }
+      ]
+    },
+    {
+      "name": "Heidelberg Kleinfeltersville",
+      "map_id": "420750080",
+      "seats": [
+        {
+          "seat": "Member 1",
+          "status": "filled",
+          "holder": "TOM FERRARI"
+        },
+        {
+          "seat": "Member 2",
+          "status": "filled",
+          "holder": "DENNIS E FOLTZ"
+        },
+        {
+          "seat": "Member 3",
+          "status": "filled",
+          "holder": "SHAWN Y GERHARDT-KREISER"
+        }
+      ]
+    },
+    {
+      "name": "Heidelberg Schaefferstown",
+      "map_id": "420750090",
+      "seats": [
+        {
+          "seat": "Member 1",
+          "status": "filled",
+          "holder": "CHRISTOPHER L BARRY"
+        },
+        {
+          "seat": "Member 2",
+          "status": "filled",
+          "holder": "PENNY BARRY"
+        },
+        {
+          "seat": "Member 3",
+          "status": "filled",
+          "holder": "JOHN DARIN BARRY"
+        }
+      ]
+    },
+    {
+      "name": "Jackson East",
+      "map_id": "420750100",
+      "seats": [
+        {
+          "seat": "Member 1",
+          "status": "filled",
+          "holder": "Joe Gresh",
+          "source_url": "https://www.lebanoncountygop.org/lcrc-members-by-laws/",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Member 2",
+          "status": "filled",
+          "holder": "Thomas B. Morrissey",
+          "source_url": "https://www.lebanoncountygop.org/lcrc-members-by-laws/",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Member 3",
+          "status": "filled",
+          "holder": "Barb Seifert",
+          "source_url": "https://www.lebanoncountygop.org/lcrc-members-by-laws/",
+          "source_checked_at": "2026-11-28"
+        }
+      ]
+    },
+    {
+      "name": "Jackson North",
+      "map_id": "420750112",
+      "seats": [
+        {
+          "seat": "Member 1",
+          "status": "filled",
+          "holder": "RACHEL MOYER"
+        },
+        {
+          "seat": "Member 2",
+          "status": "filled",
+          "holder": "TIM KNIGHT"
+        },
+        {
+          "seat": "Member 3",
+          "status": "filled",
+          "holder": "MICHELLE L GUNDRUM"
+        }
+      ]
+    },
+    {
+      "name": "Jackson West",
+      "map_id": "420750108",
+      "seats": [
+        {
+          "seat": "Member 1",
+          "status": "filled",
+          "holder": "RAY ONDRUSEK"
+        },
+        {
+          "seat": "Member 2",
+          "status": "filled",
+          "holder": "BRIAN ZIEGLER"
+        },
+        {
+          "seat": "Member 3",
+          "status": "filled",
+          "holder": "TANYA ZIEGLER"
+        }
+      ]
+    },
+    {
+      "name": "Millcreek",
+      "map_id": "420750280",
+      "seats": [
+        {
+          "seat": "Member 1",
+          "status": "filled",
+          "holder": "BONNIE KANTNER"
+        },
+        {
+          "seat": "Member 2",
+          "status": "filled",
+          "holder": "JACK KEENER"
+        },
+        {
+          "seat": "Member 3",
+          "status": "filled",
+          "holder": "VANESSA P BUZEY"
+        }
+      ]
+    },
+    {
+      "name": "North Annville",
+      "map_id": "420750320",
+      "seats": [
+        {
+          "seat": "Member 1",
+          "status": "filled",
+          "holder": "CHARLES GREENAWALT"
+        },
+        {
+          "seat": "Member 2",
+          "status": "filled",
+          "holder": "Cindy Eby",
+          "source_url": "https://www.lebanoncountygop.org/lcrc-members-by-laws/",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Member 3",
+          "status": "filled",
+          "holder": "Doug Eby",
+          "source_url": "https://www.lebanoncountygop.org/lcrc-members-by-laws/",
+          "source_checked_at": "2026-11-28"
+        }
+      ]
+    },
+    {
+      "name": "North Cornwall North",
+      "map_id": "420750332",
+      "seats": [
+        {
+          "seat": "Member 1",
+          "status": "filled",
+          "holder": "LINDA M JACKSON"
+        },
+        {
+          "seat": "Member 2",
+          "status": "filled",
+          "holder": "NATHAN VOGEL"
+        },
+        {
+          "seat": "Member 3",
+          "status": "filled",
+          "holder": "ERIC WALTER"
+        }
+      ]
+    },
+    {
+      "name": "North Cornwall South",
+      "map_id": "420750340",
+      "seats": [
+        {
+          "seat": "Member 1",
+          "status": "filled",
+          "holder": "HORACE M EHRGOOD"
+        },
+        {
+          "seat": "Member 2",
+          "status": "filled",
+          "holder": "PETER EHRGOOD"
+        },
+        {
+          "seat": "Member 3",
+          "status": "filled",
+          "holder": "TRACIE CLEMENS"
+        }
+      ]
+    },
+    {
+      "name": "North Cornwall West",
+      "map_id": "420750334",
+      "seats": [
+        {
+          "seat": "Member 1",
+          "status": "filled",
+          "holder": "MICHAEL WAHMANN"
+        },
+        {
+          "seat": "Member 2",
+          "status": "filled",
+          "holder": "TRAVIS STEINER"
+        },
+        {
+          "seat": "Member 3",
+          "status": "filled",
+          "holder": "EDWARD W DANNELS"
+        }
+      ]
+    },
+    {
+      "name": "North Lebanon East",
+      "map_id": "420750350",
+      "seats": [
+        {
+          "seat": "Member 1",
+          "status": "filled",
+          "holder": "DALE C COLEMAN"
+        },
+        {
+          "seat": "Member 2",
+          "status": "filled",
+          "holder": "ARDEN A SNOOK, SR"
+        },
+        {
+          "seat": "Member 3",
+          "status": "filled",
+          "holder": "BARBARA A PLATT"
+        }
+      ]
+    },
+    {
+      "name": "North Lebanon Middle",
+      "map_id": "420750360",
+      "seats": [
+        {
+          "seat": "Member 1",
+          "status": "filled",
+          "holder": "JASON KOEHLER"
+        },
+        {
+          "seat": "Member 2",
+          "status": "filled",
+          "holder": "ROBERT M METTLEY"
+        },
+        {
+          "seat": "Member 3",
+          "status": "filled",
+          "holder": "JEREMY STONE"
+        }
+      ]
+    },
+    {
+      "name": "North Lebanon West",
+      "map_id": "420750370",
+      "seats": [
+        {
+          "seat": "Member 1",
+          "status": "filled",
+          "holder": "STEVEN MICHAEL WOLFE"
+        },
+        {
+          "seat": "Member 2",
+          "status": "filled",
+          "holder": "MIKE LONG"
+        },
+        {
+          "seat": "Member 3",
+          "status": "filled",
+          "holder": "ALEX GAMBLE"
+        }
+      ]
+    },
+    {
+      "name": "North Londonderry East",
+      "map_id": "420750375",
+      "seats": [
+        {
+          "seat": "Member 1",
+          "status": "filled",
+          "holder": "CASEY LONG"
+        },
+        {
+          "seat": "Member 2",
+          "status": "filled",
+          "holder": "SANDY PUSHNIK"
+        },
+        {
+          "seat": "Member 3",
+          "status": "filled",
+          "holder": "KODY SITCH"
+        }
+      ]
+    },
+    {
+      "name": "North Londonderry North",
+      "map_id": "420750380",
+      "seats": [
+        {
+          "seat": "Member 1",
+          "status": "filled",
+          "holder": "JAKE FELKER"
+        },
+        {
+          "seat": "Member 2",
+          "status": "filled",
+          "holder": "Amanda Felker",
+          "source_url": "https://www.lebanoncountygop.org/lcrc-members-by-laws/",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Member 3",
+          "status": "filled",
+          "holder": "Christopher C. Kimmell",
+          "source_url": "https://www.lebanoncountygop.org/lcrc-members-by-laws/",
+          "source_checked_at": "2026-11-28"
+        }
+      ]
+    },
+    {
+      "name": "North Londonderry West",
+      "map_id": "420750391",
+      "seats": [
+        {
+          "seat": "Member 1",
+          "status": "filled",
+          "holder": "NATE TULLI"
+        },
+        {
+          "seat": "Member 2",
+          "status": "filled",
+          "holder": "JESSICA MINTONYE"
+        },
+        {
+          "seat": "Member 3",
+          "status": "filled",
+          "holder": "Seth Steinmetz",
+          "source_url": "https://www.lebanoncountygop.org/lcrc-members-by-laws/",
+          "source_checked_at": "2026-11-28"
+        }
+      ]
+    },
+    {
+      "name": "South Annville",
+      "map_id": "420750440",
+      "seats": [
+        {
+          "seat": "Member 1",
+          "status": "filled",
+          "holder": "WILLIAM L DOUGHERTY"
+        },
+        {
+          "seat": "Member 2",
+          "status": "filled",
+          "holder": "HARRY L FIES"
+        },
+        {
+          "seat": "Member 3",
+          "status": "filled",
+          "holder": "DEREK M SPEECE"
+        }
+      ]
+    },
+    {
+      "name": "South Lebanon North",
+      "map_id": "420750450",
+      "seats": [
+        {
+          "seat": "Member 1",
+          "status": "filled",
+          "holder": "BRYAN GATES"
+        },
+        {
+          "seat": "Member 2",
+          "status": "filled",
+          "holder": "JEFFRIE C MARLEY, JR"
+        },
+        {
+          "seat": "Member 3",
+          "status": "filled",
+          "holder": "JOSE KUILIAN"
+        }
+      ]
+    },
+    {
+      "name": "South Lebanon South",
+      "map_id": "420750460",
+      "seats": [
+        {
+          "seat": "Member 1",
+          "status": "filled",
+          "holder": "IAN M EHRGOOD"
+        },
+        {
+          "seat": "Member 2",
+          "status": "filled",
+          "holder": "JOEL W ZUG"
+        },
+        {
+          "seat": "Member 3",
+          "status": "filled",
+          "holder": "BELINDA SPICER"
+        }
+      ]
+    },
+    {
+      "name": "South Lebanon West",
+      "map_id": "420750470",
+      "seats": [
+        {
+          "seat": "Member 1",
+          "status": "filled",
+          "holder": "DORIS SHYDA"
+        },
+        {
+          "seat": "Member 2",
+          "status": "filled",
+          "holder": "THOMAS R BECHTOLD"
+        },
+        {
+          "seat": "Member 3",
+          "status": "filled",
+          "holder": "MAUREEN D GALLO"
+        }
+      ]
+    },
+    {
+      "name": "South Londonderry Middle",
+      "map_id": "420750492",
+      "seats": [
+        {
+          "seat": "Member 1",
+          "status": "filled",
+          "holder": "DAWN BLAUCH"
+        },
+        {
+          "seat": "Member 2",
+          "status": "filled",
+          "holder": "BARB SMITH"
+        },
+        {
+          "seat": "Member 3",
+          "status": "filled",
+          "holder": "KERMIT BELL"
+        }
+      ]
+    },
+    {
+      "name": "South Londonderry North",
+      "map_id": "420750488",
+      "seats": [
+        {
+          "seat": "Member 1",
+          "status": "filled",
+          "holder": "FAITH BUCKS"
+        },
+        {
+          "seat": "Member 2",
+          "status": "filled",
+          "holder": "ANTHONY H DOWNEY, JR"
+        },
+        {
+          "seat": "Member 3",
+          "status": "filled",
+          "holder": "WILLIAM J BOVA"
+        }
+      ]
+    },
+    {
+      "name": "South Londonderry South",
+      "map_id": "420750494",
+      "seats": [
+        {
+          "seat": "Member 1",
+          "status": "filled",
+          "holder": "PATRICA S KLINE"
+        },
+        {
+          "seat": "Member 2",
+          "status": "filled",
+          "holder": "DIANA LYNN ORLEY"
+        },
+        {
+          "seat": "Member 3",
+          "status": "filled",
+          "holder": "SHANE ARRIGONI"
+        }
+      ]
+    },
+    {
+      "name": "Swatara North",
+      "map_id": "420750502",
+      "seats": [
+        {
+          "seat": "Member 1",
+          "status": "filled",
+          "holder": "JEFFREY LUTZ"
+        },
+        {
+          "seat": "Member 2",
+          "status": "filled",
+          "holder": "FAITH LUTZ"
+        },
+        {
+          "seat": "Member 3",
+          "status": "filled",
+          "holder": "ALEXIS WILLIARD LECHLEITNER"
+        }
+      ]
+    },
+    {
+      "name": "Swatara South",
+      "map_id": "420750504",
+      "seats": [
+        {
+          "seat": "Member 1",
+          "status": "filled",
+          "holder": "BILL BERING, JR"
+        },
+        {
+          "seat": "Member 2",
+          "status": "filled",
+          "holder": "JENNIFER ALBRIGHT"
+        },
+        {
+          "seat": "Member 3",
+          "status": "filled",
+          "holder": "PATRICIA GAHRES"
+        }
+      ]
+    },
+    {
+      "name": "Union Green Point",
+      "map_id": "420750510",
+      "seats": [
+        {
+          "seat": "Member 1",
+          "status": "filled",
+          "holder": "SALLIE A NEUIN"
+        },
+        {
+          "seat": "Member 2",
+          "status": "filled",
+          "holder": "SHANE FELTY"
+        },
+        {
+          "seat": "Member 3",
+          "status": "filled",
+          "holder": "COLE FELTY"
+        }
+      ]
+    },
+    {
+      "name": "Union Lickdale",
+      "map_id": "420750520",
+      "seats": [
+        {
+          "seat": "Member 1",
+          "status": "filled",
+          "holder": "JIM BERNHEISEL"
+        },
+        {
+          "seat": "Member 2",
+          "status": "filled",
+          "holder": "DONNA BERNHEISEL"
+        },
+        {
+          "seat": "Member 3",
+          "status": "filled",
+          "holder": "CHARLES T JONES"
+        }
+      ]
+    },
+    {
+      "name": "West Cornwall",
+      "map_id": "420750530",
+      "seats": [
+        {
+          "seat": "Member 1",
+          "status": "filled",
+          "holder": "JEFFREY STECKBECK"
+        },
+        {
+          "seat": "Member 2",
+          "status": "filled",
+          "holder": "RODNEY HEISEY"
+        },
+        {
+          "seat": "Member 3",
+          "status": "filled",
+          "holder": "Dennis Tulli",
+          "source_url": "https://www.lebanoncountygop.org/lcrc-members-by-laws/",
+          "source_checked_at": "2026-11-28"
+        }
+      ]
+    },
+    {
+      "name": "West Lebanon",
+      "map_id": "420750540",
+      "seats": [
+        {
+          "seat": "Member 1",
+          "status": "filled",
+          "holder": "PAUL J MATTERS, JR"
+        },
+        {
+          "seat": "Member 2",
+          "status": "filled",
+          "holder": "Luann Horn",
+          "source_url": "https://www.lebanoncountygop.org/lcrc-members-by-laws/",
+          "source_checked_at": "2026-11-28"
+        },
+        {
+          "seat": "Member 3",
+          "status": "filled",
+          "holder": "Sally Ann Templin",
+          "source_url": "https://www.lebanoncountygop.org/lcrc-members-by-laws/",
+          "source_checked_at": "2026-11-28"
+        }
+      ]
+    }
+  ],
+  "totals": {
+    "precincts": 60,
+    "seats": 180,
+    "filled": 170,
+    "empty": 6,
+    "empty_no_filer": 0,
+    "unknown": 4
+  },
+  "notes": "Lebanon County Republicans elect county committee members in presidential-year primaries (the 2026 primary had a Democratic county committee contest but no Republican one). Each of the 60 precincts elects 3 members (MEMBER OF REPUBLICAN COUNTY COMMITTEE, vote for 3), so seats are labelled Member 1-3. filled = one of the top-3 ballot candidates who received votes. unknown = a seat with no ballot candidate where write-in votes were cast; this includes seats a named write-in may have won, which stay unknown. empty = no ballot candidate and no write-in votes. Lebanon 5th Ward East had a tie between two ballot candidates for the third seat; the county's tie-breaker sheet records it was settled by drawing lots, so that seat is counted filled. Other entries on that sheet are write-in ties and were not used. Appointments and vacancies since April 2024 are not captured. Holder names come from the official results export: on each seat already counted as filled, the winning ballot candidate as printed (named write-ins are never used). The Lebanon County Republican Committee public roster was checked November 28, 2026, but the page does not state its publication or update date. For precincts where it lists more named members than the 2024 ballot-result file had marked filled, the additional seats are counted filled; names are not assigned to generic Member 1-3 slots. Entries with fewer than three listed members are not treated as certified vacancies. Older holder names in this file come from 2024 election results and may not match the later roster. Additional filled seats are named from the undated public party roster checked November 28, 2026, only where precinct counts and existing election winner names reconcile. The website does not give an update date; it does not establish when a person joined or left."
+}

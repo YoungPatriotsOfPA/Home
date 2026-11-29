@@ -1,0 +1,110 @@
+{
+ "county": "Garrett County",
+ "checked_at": "2026-11-28",
+ "method": "roster",
+ "election": "June 23, 2026 Gubernatorial Primary Election",
+ "as_of": "2026-11-24",
+ "seats_per_precinct": null,
+ "sources": [
+  {
+   "url": "https://elections.maryland.gov/elections/2026/primary_results/gen_results_2026_by_county_12.html",
+   "title": "Maryland State Board of Elections: Official 2026 Gubernatorial Primary Election Results for Garrett County",
+   "type": "results",
+   "as_of": "2026-07-23"
+  },
+  {
+   "url": "https://www.msa.maryland.gov/msa/mdmanual/40party/html/repl.html",
+   "title": "Maryland State Archives, Maryland Manual On-Line: Republican local central committee members and vacancies (site footer dated November 24, 2026)",
+   "type": "roster",
+   "as_of": "2026-11-24"
+  }
+ ],
+ "precincts": [
+  {
+   "name": "Countywide",
+   "seats": [
+    {
+     "seat": "Member 1",
+     "status": "filled",
+     "holder": "Isaac S. Browning",
+     "source_url": "https://www.msa.maryland.gov/msa/mdmanual/40party/html/repl.html",
+     "source_checked_at": "2026-11-28"
+    },
+    {
+     "seat": "Member 2",
+     "status": "filled",
+     "holder": "Wendell R. Beitzel",
+     "source_url": "https://www.msa.maryland.gov/msa/mdmanual/40party/html/repl.html",
+     "source_checked_at": "2026-11-28"
+    },
+    {
+     "seat": "Member 3",
+     "status": "filled",
+     "holder": "William Bishoff",
+     "source_url": "https://www.msa.maryland.gov/msa/mdmanual/40party/html/repl.html",
+     "source_checked_at": "2026-11-28"
+    },
+    {
+     "seat": "Member 4",
+     "status": "filled",
+     "holder": "Justin H. Conner",
+     "source_url": "https://www.msa.maryland.gov/msa/mdmanual/40party/html/repl.html",
+     "source_checked_at": "2026-11-28"
+    },
+    {
+     "seat": "Member 5",
+     "status": "filled",
+     "holder": "Patricia (Patty) Hammond",
+     "source_url": "https://www.msa.maryland.gov/msa/mdmanual/40party/html/repl.html",
+     "source_checked_at": "2026-11-28"
+    },
+    {
+     "seat": "Member 6",
+     "status": "filled",
+     "holder": "Rebecca C. (Becky) Heath",
+     "source_url": "https://www.msa.maryland.gov/msa/mdmanual/40party/html/repl.html",
+     "source_checked_at": "2026-11-28"
+    },
+    {
+     "seat": "Member 7",
+     "status": "filled",
+     "holder": "Lisa Michael Herman",
+     "source_url": "https://www.msa.maryland.gov/msa/mdmanual/40party/html/repl.html",
+     "source_checked_at": "2026-11-28"
+    },
+    {
+     "seat": "Member 8",
+     "status": "filled",
+     "holder": "Thomas P. Sheahen",
+     "source_url": "https://www.msa.maryland.gov/msa/mdmanual/40party/html/repl.html",
+     "source_checked_at": "2026-11-28"
+    },
+    {
+     "seat": "Member 9",
+     "status": "empty",
+     "source_url": "https://www.msa.maryland.gov/msa/mdmanual/40party/html/repl.html",
+     "source_checked_at": "2026-11-28"
+    }
+   ]
+  }
+ ],
+ "totals": {
+  "precincts": 1,
+  "seats": 9,
+  "filled": 8,
+  "empty": 1,
+  "empty_no_filer": 0,
+  "unknown": 0
+ },
+ "coverage": "full",
+ "coverage_note": "Full elected-seat allocation with named members and explicitly listed vacancies from the Maryland State Archives roster, checked 2026-11-28. Later membership changes are not verified.",
+ "notes": "Maryland State Board of Elections 2026 primary results establish the elected-seat allocation. The Maryland State Archives local Republican central committee page lists members, district assignments where applicable, and explicit vacancies; checked 2026-11-28. Only named members are counted as filled and only explicit vacancies as empty. The named chair is leadership, not an added seat. Listed units are central committee constituencies, not presidential-map precincts.",
+ "verified_leadership": [
+  {
+   "role": "Chair",
+   "name": "Isaac S. Browning",
+   "source_url": "https://www.msa.maryland.gov/msa/mdmanual/40party/html/repl.html",
+   "checked_at": "2026-11-28"
+  }
+ ]
+}

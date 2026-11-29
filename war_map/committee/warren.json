@@ -1,0 +1,516 @@
+{
+  "county": "Warren",
+  "checked_at": "2026-11-24",
+  "method": "election_results",
+  "election": "May 19, 2026 General Primary",
+  "as_of": "2026-06-08",
+  "seats_per_precinct": 2,
+  "sources": [
+    {
+      "url": "https://warrencountypa.gov/DocumentCenter/View/3832/Official-Results-2026-General-Primary",
+      "title": "Warren County Official Results, 2026 General Primary (Election Summary Report, 6/8/2026)",
+      "type": "results",
+      "as_of": "2026-06-08"
+    },
+    {
+      "url": "https://warrencountypa.gov/1192",
+      "title": "Warren County elections page listing official 2026 primary results",
+      "type": "results",
+      "as_of": "2026-11-24"
+    },
+    {
+      "url": "https://warrencountypa.gov/DocumentCenter/View/3832/Official-Results-2026-General-Primary",
+      "title": "Official results export, used for holder names (results.pdf)",
+      "type": "results",
+      "as_of": "2026-06-08",
+      "sha256": "77cb932eedc53c5f6a81be042ceb76d578dd84bcc60e52674c3a1dd1c527354b"
+    }
+  ],
+  "precincts": [
+    {
+      "name": "Warren Central",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "WILL CHAMPLIN"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Warren North",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Warren South",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Warren East",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "JOSEPH MCCLELLAN"
+        },
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "JEFFREY ESCHBORN"
+        }
+      ]
+    },
+    {
+      "name": "Warren West",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "JOHN G WORTMAN"
+        },
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "WILLIAM BUSSOLETTI"
+        }
+      ]
+    },
+    {
+      "name": "Warren Southeast",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "JARED VILLELLA"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Bear Lake Boro",
+      "map_id": "421230010",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "empty"
+        },
+        {
+          "seat": "Member",
+          "status": "empty"
+        }
+      ]
+    },
+    {
+      "name": "Clarendon Boro",
+      "map_id": "421230040",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Sugar Grove Boro",
+      "map_id": "421230290",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Tidioute Boro",
+      "map_id": "421230300",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Youngsville Boro",
+      "map_id": "421230420",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Brokenstraw Twp",
+      "map_id": "421230020",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "JOSEPH PERRIN"
+        },
+        {
+          "seat": "Member",
+          "status": "empty"
+        }
+      ]
+    },
+    {
+      "name": "Cherry Grove Twp",
+      "map_id": "421230030",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "LOU ANDERSON-NORDIN"
+        },
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "MICHAEL JONES"
+        }
+      ]
+    },
+    {
+      "name": "Columbus Twp",
+      "map_id": "421230050",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "KATHERINE KEMP JENSEN"
+        },
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "CASSANDRA GONZALES"
+        }
+      ]
+    },
+    {
+      "name": "Conewango #1 Twp",
+      "map_id": "421230060",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Conewango #2 Twp",
+      "map_id": "421230070",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "KATHY L RAPP"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Deerfield Twp",
+      "map_id": "421230080",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Eldred Twp",
+      "map_id": "421230090",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Elk Twp",
+      "map_id": "421230100",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Farmington Twp",
+      "map_id": "421230110",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Freehold Twp",
+      "map_id": "421230125",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "JUDY BAKER"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Glade Twp",
+      "map_id": "421230140",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "ASH KHARE"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Limestone Twp",
+      "map_id": "421230150",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "SHAUNA YEAGER"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Mead Twp",
+      "map_id": "421230165",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "JACOB FANKHOUSER"
+        },
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "NORMA M BANKOSKE"
+        }
+      ]
+    },
+    {
+      "name": "Pine Grove Twp",
+      "map_id": "421230181",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "DALE T HONHART"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Pittsfield Twp",
+      "map_id": "421230195",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Pleasant Twp",
+      "map_id": "421230220",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "BRIAN K ZEYBEL"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Sheffield Twp",
+      "map_id": "421230231",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "filled",
+          "holder": "JOANNE CULBERTSON"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Southwest Twp",
+      "map_id": "421230250",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "empty"
+        },
+        {
+          "seat": "Member",
+          "status": "empty"
+        }
+      ]
+    },
+    {
+      "name": "Spring Creek Twp",
+      "map_id": "421230260",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Sugar Grove Twp",
+      "map_id": "421230255",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "empty"
+        },
+        {
+          "seat": "Member",
+          "status": "empty"
+        }
+      ]
+    },
+    {
+      "name": "Triumph Twp",
+      "map_id": "421230310",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Watson Twp",
+      "map_id": "421230410",
+      "seats": [
+        {
+          "seat": "Member",
+          "status": "unknown"
+        },
+        {
+          "seat": "Member",
+          "status": "unknown"
+        }
+      ]
+    }
+  ],
+  "totals": {
+    "precincts": 33,
+    "seats": 66,
+    "filled": 20,
+    "empty": 7,
+    "empty_no_filer": 0,
+    "unknown": 39
+  },
+  "notes": "Each Warren precinct had one contest, 'Member of Warren County Republican Committee <precinct>', vote for 2 (no gender split). A seat is 'filled' when a printed ballot candidate received votes, 'empty' when no candidate ran and zero write-in votes were cast, and 'unknown' when write-in votes were cast, since the report does not show whether a write-in winner qualified or accepted. The separate precinct-level PDF (DocumentCenter/View/3836, about 55 MB) was not needed because the summary already reports each precinct's committee contest. Appointments after the primary are not reflected. Holder names come from the official results export: on each seat already counted as filled, the winning ballot candidate as printed (named write-ins are never used)."
+}

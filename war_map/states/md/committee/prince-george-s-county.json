@@ -1,0 +1,200 @@
+{
+ "county": "Prince George's County",
+ "checked_at": "2026-11-28",
+ "method": "roster",
+ "election": "June 23, 2026 Gubernatorial Primary Election",
+ "as_of": "2026-11-24",
+ "seats_per_precinct": null,
+ "sources": [
+  {
+   "url": "https://elections.maryland.gov/elections/2026/primary_results/gen_results_2026_by_county_17.html",
+   "title": "Maryland State Board of Elections: Official 2026 Gubernatorial Primary Election Results for Prince George's County",
+   "type": "results",
+   "as_of": "2026-07-23"
+  },
+  {
+   "url": "https://www.msa.maryland.gov/msa/mdmanual/40party/html/repl.html",
+   "title": "Maryland State Archives: Republican local central committees",
+   "type": "roster",
+   "as_of": "2026-11-24"
+  },
+  {
+   "url": "https://mgaleg.maryland.gov/2026RS/Statute_Web/gel/4-203.pdf",
+   "title": "Maryland Election Law §4-203(g)(1): Prince George's Republican committee generally two members from each of eight legislative districts, with at-large candidacies for historically vacant seats; checked November 28, 2026",
+   "type": "rules",
+   "as_of": "2026-11-28"
+  },
+  {
+   "url": "https://www.rccpgc.org/about",
+   "title": "Prince George’s County Republican Central Committee About page: committee is composed of sixteen members; checked November 28, 2026",
+   "type": "seat_allocation",
+   "as_of": "2026-11-28"
+  },
+  {
+   "url": "https://www.princegeorgescountymd.gov/boards-commissions/board-elections/candidate-filing",
+   "title": "Prince George’s County Board of Elections 2026 candidate filing page: Republican Central Committee filings in Districts 21, 22, 23, 24, 25, 26, 27 and 47",
+   "type": "district_allocation",
+   "as_of": "2026-11-28"
+  },
+  {
+   "url": "https://www.rccpgc.org/central-committee",
+   "title": "County Republican committee page announces vacancies in Districts 21, 24, 25 and 27 without precise counts; checked November 28, 2026",
+   "type": "roster_context",
+   "as_of": "2026-11-28"
+  }
+ ],
+ "precincts": [
+  {
+   "name": "District 21",
+   "seats": [
+    {
+     "seat": "Member 1",
+     "status": "unknown"
+    },
+    {
+     "seat": "Member 2",
+     "status": "unknown"
+    }
+   ]
+  },
+  {
+   "name": "District 22",
+   "seats": [
+    {
+     "seat": "Member 1",
+     "status": "filled",
+     "holder": "Michael Adam",
+     "source_url": "https://www.msa.maryland.gov/msa/mdmanual/40party/html/repl.html",
+     "source_checked_at": "2026-11-28"
+    },
+    {
+     "seat": "Member 2",
+     "status": "filled",
+     "holder": "Alexander H. Rauda",
+     "source_url": "https://www.msa.maryland.gov/msa/mdmanual/40party/html/repl.html",
+     "source_checked_at": "2026-11-28"
+    }
+   ]
+  },
+  {
+   "name": "District 23",
+   "seats": [
+    {
+     "seat": "Member 1",
+     "status": "filled",
+     "holder": "Jesse A. Peed",
+     "source_url": "https://www.msa.maryland.gov/msa/mdmanual/40party/html/repl.html",
+     "source_checked_at": "2026-11-28"
+    },
+    {
+     "seat": "Member 2",
+     "status": "filled",
+     "holder": "Kimberly Simmons Robinson",
+     "source_url": "https://www.msa.maryland.gov/msa/mdmanual/40party/html/repl.html",
+     "source_checked_at": "2026-11-28"
+    }
+   ]
+  },
+  {
+   "name": "District 24",
+   "seats": [
+    {
+     "seat": "Member 1",
+     "status": "filled",
+     "holder": "T. E. Wills",
+     "source_url": "https://www.msa.maryland.gov/msa/mdmanual/40party/html/repl.html",
+     "source_checked_at": "2026-11-28"
+    },
+    {
+     "seat": "Member 2",
+     "status": "empty",
+     "source_url": "https://www.msa.maryland.gov/msa/mdmanual/40party/html/repl.html",
+     "source_checked_at": "2026-11-28"
+    }
+   ]
+  },
+  {
+   "name": "District 25",
+   "seats": [
+    {
+     "seat": "Member 1",
+     "status": "unknown"
+    },
+    {
+     "seat": "Member 2",
+     "status": "unknown"
+    }
+   ]
+  },
+  {
+   "name": "District 26",
+   "seats": [
+    {
+     "seat": "Member 1",
+     "status": "filled",
+     "holder": "JoAnn Y. Fisher, Ph.D",
+     "source_url": "https://www.msa.maryland.gov/msa/mdmanual/40party/html/repl.html",
+     "source_checked_at": "2026-11-28"
+    },
+    {
+     "seat": "Member 2",
+     "status": "filled",
+     "holder": "Daniel (Ike) Puzon",
+     "source_url": "https://www.msa.maryland.gov/msa/mdmanual/40party/html/repl.html",
+     "source_checked_at": "2026-11-28"
+    }
+   ]
+  },
+  {
+   "name": "District 27",
+   "seats": [
+    {
+     "seat": "Member 1",
+     "status": "unknown"
+    },
+    {
+     "seat": "Member 2",
+     "status": "unknown"
+    }
+   ]
+  },
+  {
+   "name": "District 47",
+   "seats": [
+    {
+     "seat": "Member 1",
+     "status": "filled",
+     "holder": "Joshua M. Knaak",
+     "source_url": "https://www.msa.maryland.gov/msa/mdmanual/40party/html/repl.html",
+     "source_checked_at": "2026-11-28"
+    },
+    {
+     "seat": "Member 2",
+     "status": "filled",
+     "holder": "Fred M. Price, Jr",
+     "source_url": "https://www.msa.maryland.gov/msa/mdmanual/40party/html/repl.html",
+     "source_checked_at": "2026-11-28"
+    }
+   ]
+  }
+ ],
+ "totals": {
+  "precincts": 8,
+  "seats": 16,
+  "filled": 9,
+  "empty": 1,
+  "empty_no_filer": 0,
+  "unknown": 6
+ },
+ "coverage": "full",
+ "coverage_note": "Full 16-seat county-party allocation across eight legislative districts. The State Archives names nine members and explicitly marks one District 24 vacancy; six positions in Districts 21, 25 and 27 have unknown occupancy. The party announces vacancies in those three districts without counts, so their individual seat statuses are not inferred.",
+ "notes": "Maryland Election Law §4-203(g)(1) calls for two Republican central committee members from each of eight county legislative districts to the extent practicable and allows at-large candidacies to fill historically vacant seats. The county party states that its committee is composed of 16 members, and the county Board of Elections lists the eight Republican central committee filing districts for 2026: 21, 22, 23, 24, 25, 26, 27 and 47. This establishes a complete 16-position inventory; at-large candidacies would fill positions within that capacity rather than add positions. The State Archives roster, checked November 28, 2026, names nine members in five districts and explicitly labels one District 24 vacancy. The county party separately announces vacancies in Districts 21, 24, 25 and 27, without specifying how many in the three previously unlisted districts. Their six positions are therefore unknown individually, not asserted vacant. Only the Archives explicit District 24 vacancy is counted empty at its source date. The named chair is leadership, not an added seat. Listed units are central committee constituencies, not presidential-map precincts. Appointments or later changes remain unverified.",
+ "verified_leadership": [
+  {
+   "role": "Chair",
+   "name": "Jesse A. Peed",
+   "source_url": "https://www.msa.maryland.gov/msa/mdmanual/40party/html/repl.html",
+   "checked_at": "2026-11-28"
+  }
+ ]
+}
