@@ -248,11 +248,6 @@ async function init() {
     if (roster.house_source && roster.senate_source) {
       source.append(link('Official House roster', roster.house_source), ' · ',
         link('Official Senate roster', roster.senate_source), '.');
-      for (const vacancy of roster.vacancies || []) {
-        const chamber = chamberNames[vacancy.chamber] || vacancy.chamber;
-        source.append(' ', link(chamber + ' District ' + vacancy.district, vacancy.source_url),
-          ' was listed as vacant.');
-      }
     } else {
       source.append(link(code === 'NJ' ? 'New Jersey Legislature roster' : 'Open States legislator data', roster.source), '. ');
       if (code !== 'NJ') source.append('Open States supplies the base roster and listed account links. Use the official legislature for current seats and district boundaries.');
@@ -260,6 +255,12 @@ async function init() {
         source.append(' Senate seats checked ' + dateLabel(roster.senate_checked_at) + ' against the ',
           link('certified election results', roster.senate_source), '.');
       }
+    }
+    for (const vacancy of roster.vacancies || []) {
+      const chamber = chamberNames[vacancy.chamber] || vacancy.chamber;
+      const checked = vacancy.checked_at || roster.checked_at;
+      source.append(' ', link(chamber + ' District ' + vacancy.district, vacancy.source_url),
+        ' was vacant when checked ' + dateLabel(checked) + '.');
     }
     if (code === 'OH') source.append(' The official Senate directory showed District 13 vacant when checked Nov 28, 2026.');
     const links = node('ul');
