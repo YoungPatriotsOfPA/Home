@@ -144,12 +144,18 @@ function renderVotes(state) {
     return;
   }
   target.append(node('p', 'Selected roll calls checked ' + dateLabel(data.checked) + '. Open the official record for the full vote details.'));
+  if (data.voteNote) target.append(node('p', data.voteNote));
   const cards = node('div', null, 'state-record-grid');
   const people = new Map(data.people.map(person => [person.id, person]));
   for (const vote of data.votes) {
     const card = node('article', node('h3', vote.title));
     card.append(node('p', (chamberNames[vote.chamber] || vote.chamber) + ' · ' + dateLabel(vote.date)), link('Read official roll call', vote.source_url || vote.url));
     if (vote.bill_url || vote.source_url) card.append(' · ', link('Read bill', vote.bill_url || vote.url));
+    const tallies = Object.entries(vote.official_counts || {})
+      .filter(([, count]) => Number.isInteger(count) && count >= 0);
+    if (tallies.length) {
+      card.append(node('p', tallies.map(([choice, count]) => choice + ' ' + count).join(' · ')));
+    }
     const list = node('ul', null, 'state-choice-list');
     for (const [id, choice] of Object.entries(vote.choices || {})) {
       const person = people.get(id);
@@ -207,6 +213,7 @@ async function init() {
     data.historicalPeople = records?.historical_people || {};
     data.checked = records?.checked_at;
     data.billNote = records?.bill_note;
+    data.voteNote = records?.vote_note;
     data.sources = records?.sources || [];
     data.accounts = data.people.flatMap(person => (person.x || []).map(account => {
       const activity = snapshot?.accounts[account.handle.toLowerCase()];
