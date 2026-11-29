@@ -7,8 +7,8 @@
   <title>Who Represents the USA? | Young Patriots of Pennsylvania</title>
   <link rel="icon" href="assets/favicon-32.png">
   <link rel="stylesheet" href="theme.css">
-  <link rel="stylesheet" href="legislators-us.css">
-  <script src="legislators-us.js" defer></script>
+  <link rel="stylesheet" href="legislators-us.css?v=20261129-map">
+  <script src="legislators-us.js?v=20261129-map" defer></script>
 </head>
 <body class="us-atlas">
   <a class="skip-link" href="#main">Skip to main content</a>
@@ -36,10 +36,20 @@
           </label>
           </div>
         </div>
-        <div class="us-map">
-          <svg id="state-map" viewBox="-65 5 1030 610" role="group" aria-label="Interactive map of all 50 states"></svg>
+        <div class="us-map-views" role="group" aria-label="Map coverage view">
+          <button type="button" data-map-view="x" aria-pressed="true" disabled>X coverage</button>
+          <button type="button" data-map-view="records" aria-pressed="false" disabled>Bills and roll calls</button>
         </div>
-        <div class="us-legend" aria-label="Map legend"><span><i></i>State explorer</span><span><i></i>Bills and roll calls</span><span><i></i>Selected state</span></div>
+        <div class="us-map">
+          <svg id="state-map" data-view="x" viewBox="-65 5 1030 610" role="group" aria-label="Interactive map of all 50 states"></svg>
+        </div>
+        <div class="us-legend" id="legend-x" aria-label="X coverage legend">
+          <span><i></i>No sourced handles yet</span><span><i class="x-listed"></i>Handles sourced</span>
+          <span><i class="x-observed"></i>Recent posts observed</span><span><i class="x-verified"></i>Verified 30-day counts</span>
+        </div>
+        <div class="us-legend" id="legend-records" aria-label="Legislative records legend" hidden>
+          <span><i></i>Directory only</span><span><i class="records"></i>Bills and roll calls</span>
+        </div>
       </div>
       <section id="state-details" class="us-details" aria-labelledby="state-title">
         <p class="us-status" id="state-coverage">Full explorer</p>

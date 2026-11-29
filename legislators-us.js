@@ -6,6 +6,7 @@ const title = document.querySelector('#state-title');
 const coverage = document.querySelector('#state-coverage');
 const resources = document.querySelector('#state-resources');
 const announcement = document.querySelector('#state-announcement');
+const viewButtons = [...document.querySelectorAll('[data-map-view]')];
 
 const explorers = {
   PA: {
@@ -64,15 +65,15 @@ function svgElement(tag, attrs) {
   return node;
 }
 
-function stateURL(code) {
-  return '?state=' + code.toLowerCase();
+function stateURL(code, view) {
+  return '?state=' + code.toLowerCase() + (view === 'records' ? '&view=records' : '');
 }
 
 async function init() {
   try {
     const [response, coverageIndex] = await Promise.all([
       fetch('us-states.json'),
-      fetch('state-directory/coverage.json')
+      fetch('state-directory/coverage.json?v=20261129-map', { cache: 'no-cache' })
         .then(result => result.ok ? result.json() : {})
         .catch(() => ({})),
     ]);
@@ -91,6 +92,22 @@ async function init() {
     }
     const shapes = new Map();
     let current = '';
+    let view = 'x';
+
+    function showView(next) {
+      view = next === 'records' ? 'records' : 'x';
+      map.dataset.view = view;
+      for (const button of viewButtons) {
+        button.setAttribute('aria-pressed', String(button.dataset.mapView === view));
+      }
+      document.querySelector('#legend-x').hidden = view !== 'x';
+      document.querySelector('#legend-records').hidden = view !== 'records';
+      for (const [code, shape] of shapes) shape.setAttribute('href', stateURL(code, view));
+    }
+
+    function viewFromURL() {
+      return new URLSearchParams(location.search).get('view');
+    }
 
     function selectedFromURL() {
       const code = new URLSearchParams(location.search).get('state')?.toUpperCase();
@@ -119,7 +136,7 @@ async function init() {
       current = state.code;
       if (navigate) {
         search.value = '';
-        if (location.search !== stateURL(current)) history.pushState(null, '', stateURL(current));
+        if (location.search !== stateURL(current, view)) history.pushState(null, '', stateURL(current, view));
       }
       updateOptions();
       title.textContent = state.name;
@@ -160,17 +177,20 @@ async function init() {
     }
 
     for (const state of states) {
-      const anchor = svgElement('a', {
-        href: stateURL(state.code),
-        'aria-label': state.name,
-      });
+      const stats = coverageIndex[state.code];
+      const hasRecords = Boolean(explorers[state.code] || (stats?.bills && stats?.votes));
+      const xCoverage = stats?.xVerified ? 'verified' : stats?.xObserved ? 'observed' : stats?.xMembers ? 'listed' : 'none';
+      const details = stats
+        ? state.name + ' · ' + stats.xMembers + ' of ' + stats.lawmakers + ' with sourced X handles'
+          + (hasRecords ? ' · Bills and roll calls' : '')
+        : state.name;
+      const anchor = svgElement('a', { href: stateURL(state.code), 'aria-label': details });
       anchor.dataset.state = state.code;
+      anchor.dataset.records = String(hasRecords);
+      anchor.dataset.xCoverage = xCoverage;
       const tooltip = svgElement('title', {});
-      tooltip.textContent = state.name;
-      anchor.append(tooltip, svgElement('path', {
-        d: state.path,
-        class: (explorers[state.code] || (coverageIndex[state.code]?.bills && coverageIndex[state.code]?.votes)) ? 'state-shape full' : 'state-shape',
-      }));
+      tooltip.textContent = details;
+      anchor.append(tooltip, svgElement('path', { d: state.path, class: 'state-shape' }));
       if (state.label) {
         const label = svgElement('text', { x: state.label[0], y: state.label[1], 'aria-hidden': 'true' });
         label.textContent = state.code;
@@ -197,7 +217,19 @@ async function init() {
     select.addEventListener('change', () => {
       if (byCode.has(select.value)) showState(byCode.get(select.value), true);
     });
-    window.addEventListener('popstate', () => showState(selectedFromURL()));
+    for (const button of viewButtons) {
+      button.disabled = false;
+      button.addEventListener('click', () => {
+        if (button.dataset.mapView === view) return;
+        showView(button.dataset.mapView);
+        history.pushState(null, '', stateURL(current, view));
+      });
+    }
+    window.addEventListener('popstate', () => {
+      showView(viewFromURL());
+      showState(selectedFromURL());
+    });
+    showView(viewFromURL());
     showState(selectedFromURL());
   } catch {
     select.replaceChildren(new Option('State list unavailable', ''));
