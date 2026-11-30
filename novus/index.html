@@ -22,6 +22,12 @@
     .novus-hero{background:linear-gradient(110deg,#011537f2,#012150df 58%,#012150aa),url('../assets/pa-autumn-banner.jpg') center/cover;color:#fff;padding:clamp(3.5rem,9vw,7rem) 0}
     .novus-hero h1{color:#fff;font-size:clamp(3rem,7vw,5.7rem);max-width:13ch;margin:.2rem 0 1rem}
     .novus-hero p{max-width:44rem;font-size:clamp(1.15rem,2vw,1.4rem);color:#f7f0e2}
+    .novus-hero-layout{display:grid;grid-template-columns:minmax(0,1fr) minmax(15rem,21rem);align-items:center;gap:clamp(1.5rem,5vw,4rem)}
+    .novus-badge{margin:0;text-align:center}
+    .novus-badge img{display:block;width:100%;height:auto;box-shadow:0 12px 35px #00112b77}
+    .novus-badge figcaption{display:flex;justify-content:center;gap:.6rem;flex-wrap:wrap;margin-top:.8rem;font-size:.9rem}
+    .novus-badge a,.novus-badge button{border:1px solid var(--gold-bright);border-radius:.35rem;padding:.35rem .6rem;background:transparent;color:#fff;text-decoration:none;font:inherit;cursor:pointer}
+    .novus-badge a:hover,.novus-badge button:hover{background:#ffffff26}
     .novus-eyebrow,.novus-label{font-size:.82rem;font-weight:700;letter-spacing:.15em;text-transform:uppercase}
     .novus-eyebrow{color:var(--gold-bright)}
     .novus-label{color:var(--gold-ink)}
@@ -57,7 +63,7 @@
     .novus-sources li{margin:.4rem 0}
     .novus-footer{background:var(--navy);color:#fff;padding:1.5rem 0}
     .novus-footer a{color:var(--gold-bright)}
-    @media(max-width:680px){.novus-grid{grid-template-columns:1fr}.novus-bar{align-items:flex-start;flex-direction:column}}
+    @media(max-width:680px){.novus-grid,.novus-hero-layout{grid-template-columns:1fr}.novus-bar{align-items:flex-start;flex-direction:column}.novus-badge{width:min(100%,19rem);margin-inline:auto}}
   </style>
 </head>
 <body>
@@ -69,11 +75,12 @@
     </div>
   </header>
   <main id="main">
-    <div class="novus-hero"><div class="novus-wrap">
-      <div class="novus-eyebrow">A purpose for local renewal</div>
+    <div class="novus-hero"><div class="novus-wrap novus-hero-layout">
+      <div><div class="novus-eyebrow">A purpose for local renewal</div>
       <h1>Novus Ordo Seclorum</h1>
       <p>A new order of the ages. Recover the founding habit of self-government: study the record, form a conscience, build a community, and take responsibility for the seats where decisions are made.</p>
-      <div class="novus-jump" aria-label="On this page"><a href="#why">Why</a><a href="#what">What</a><a href="#who">Who</a><a href="#how">How</a></div>
+      <div class="novus-jump" aria-label="On this page"><a href="#why">Why</a><a href="#what">What</a><a href="#who">Who</a><a href="#how">How</a></div></div>
+      <figure class="novus-badge"><img src="../assets/novus-badge.png" width="1200" height="1200" alt="Navy and gold Novus Ordo Seclorum stamp with the Latin pledge"><figcaption><a href="../assets/novus-badge.png" download="novus-ordo-seclorum-badge.png">Download PNG for X</a><button id="copy-badge" type="button" hidden>Copy image</button></figcaption></figure>
     </div></div>
     <div class="novus-intro"><div class="novus-wrap">
       <blockquote lang="la">E Pluribus Unum <span lang="en">— Out of many, one.</span></blockquote>
@@ -135,5 +142,22 @@
     </div></section>
   </main>
   <footer class="novus-footer"><div class="novus-wrap"><a href="../">Young Patriots of Pennsylvania</a> · <a href="../war_map/">County and district records</a></div></footer>
+  <script>
+    const copyBadge = document.getElementById('copy-badge');
+    if (navigator.clipboard?.write && window.ClipboardItem) {
+      copyBadge.hidden = false;
+      copyBadge.addEventListener('click', async () => {
+        try {
+          const response = await fetch('../assets/novus-badge.png');
+          if (!response.ok) throw new Error('Badge unavailable');
+          const blob = await response.blob();
+          await navigator.clipboard.write([new ClipboardItem({ 'image/png': blob })]);
+          copyBadge.textContent = 'Image copied';
+        } catch {
+          copyBadge.textContent = 'Use Download PNG';
+        }
+      });
+    }
+  </script>
 </body>
 </html>
