@@ -1,0 +1,139 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Novus Ordo Seclorum: the purpose, principles, people, and district strategy behind a renewal of local self-government.">
+  <title>Novus Ordo Seclorum | Young Patriots of Pennsylvania</title>
+  <link rel="icon" type="image/x-icon" href="../favicon.ico?v=20261128-logo">
+  <link rel="icon" type="image/png" sizes="32x32" href="../assets/favicon-32.png?v=20261128-logo">
+  <link rel="icon" type="image/png" sizes="16x16" href="../assets/favicon-16.png?v=20261128-logo">
+  <link rel="apple-touch-icon" sizes="180x180" href="../assets/favicon-180.png?v=20261128-logo">
+  <link rel="stylesheet" href="../theme.css">
+  <style>
+    .novus-header{background:var(--navy);border-bottom:4px solid var(--gold);color:#fff}
+    .novus-bar,.novus-wrap{width:min(100% - 2rem,70rem);margin-inline:auto}
+    .novus-bar{display:flex;align-items:center;justify-content:space-between;gap:1rem;flex-wrap:wrap;padding:1rem 0}
+    .novus-brand{display:flex;align-items:center;gap:.7rem;color:#fff;text-decoration:none;font-weight:700;line-height:1.15}
+    .novus-brand img{width:2.8rem;height:2.8rem;border-radius:50%;object-fit:cover}
+    .novus-nav{display:flex;gap:.25rem 1rem;flex-wrap:wrap}
+    .novus-nav a{color:#fff;text-decoration:none;font-size:.95rem}
+    .novus-nav a:hover{text-decoration:underline}
+    .novus-hero{background:linear-gradient(110deg,#011537f2,#012150df 58%,#012150aa),url('../assets/pa-autumn-banner.jpg') center/cover;color:#fff;padding:clamp(3.5rem,9vw,7rem) 0}
+    .novus-hero h1{color:#fff;font-size:clamp(3rem,7vw,5.7rem);max-width:13ch;margin:.2rem 0 1rem}
+    .novus-hero p{max-width:44rem;font-size:clamp(1.15rem,2vw,1.4rem);color:#f7f0e2}
+    .novus-eyebrow,.novus-label{font-size:.82rem;font-weight:700;letter-spacing:.15em;text-transform:uppercase}
+    .novus-eyebrow{color:var(--gold-bright)}
+    .novus-label{color:var(--gold-ink)}
+    .novus-jump{display:flex;gap:.6rem;flex-wrap:wrap;margin-top:1.8rem}
+    .novus-jump a{color:#fff;border:1px solid #e9d8b1;border-radius:.35rem;padding:.45rem .85rem;text-decoration:none;font-weight:700}
+    .novus-jump a:hover{background:#ffffff26}
+    .novus-intro{background:var(--parchment);border-bottom:1px solid var(--rule)}
+    .novus-intro .novus-wrap{padding-block:2rem}
+    .novus-intro blockquote{margin:0;font:700 clamp(1.25rem,2.5vw,1.75rem)/1.35 var(--font-heading);color:var(--navy)}
+    .novus-intro p{margin:.7rem 0 0;max-width:50rem}
+    .novus-pledge{margin-top:1.6rem;padding:1.3rem 1.5rem;background:#fff;border-left:4px solid var(--gold);max-width:54rem}
+    .novus-pledge h2{font-size:1.4rem;margin:0 0 .65rem}
+    .novus-pledge .latin{font:700 clamp(1.2rem,2.3vw,1.55rem)/1.35 var(--font-heading);color:var(--navy)}
+    .novus-pledge p:last-child{margin-bottom:0}
+    .novus-section{padding:clamp(2.8rem,6vw,5rem) 0;border-bottom:1px solid var(--line);scroll-margin-top:1rem}
+    .novus-section h2{font-size:clamp(2rem,4vw,3rem)}
+    .novus-section .lead{font-size:1.22rem;max-width:48rem;color:var(--ink)}
+    .novus-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1rem;margin-top:1.8rem}
+    .novus-card{background:#fff;border:1px solid var(--line);border-top:3px solid var(--gold);border-radius:.4rem;padding:1.35rem}
+    .novus-card h3{margin:0 0 .45rem}
+    .novus-card p{margin:0}
+    .novus-list{padding-left:1.25rem;max-width:51rem}
+    .novus-list li{margin:.7rem 0}
+    .novus-callout{padding:1.5rem;background:var(--parchment);border-left:4px solid var(--gold);max-width:53rem}
+    .novus-callout p:last-child{margin-bottom:0}
+    .novus-steps{list-style:none;padding:0;counter-reset:step;display:grid;gap:.85rem;max-width:54rem}
+    .novus-steps li{counter-increment:step;display:grid;grid-template-columns:2.5rem 1fr;gap:.9rem;align-items:start;padding:1rem;background:#fff;border:1px solid var(--line);border-radius:.4rem}
+    .novus-steps li::before{content:counter(step,decimal-leading-zero);color:var(--flag);font-weight:700;font-family:var(--font-heading);font-size:1.25rem}
+    .novus-steps strong{display:block;color:var(--navy)}
+    .novus-links{display:flex;gap:.7rem;flex-wrap:wrap;margin-top:1.5rem}
+    .novus-links a{display:inline-block;padding:.55rem .8rem;border:1px solid var(--gold);border-radius:.35rem;text-decoration:none;font-weight:700}
+    .novus-sources{font-size:.92rem;color:var(--body-ink)}
+    .novus-sources li{margin:.4rem 0}
+    .novus-footer{background:var(--navy);color:#fff;padding:1.5rem 0}
+    .novus-footer a{color:var(--gold-bright)}
+    @media(max-width:680px){.novus-grid{grid-template-columns:1fr}.novus-bar{align-items:flex-start;flex-direction:column}}
+  </style>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+  <header class="novus-header">
+    <div class="novus-bar">
+      <a class="novus-brand" href="../"><img src="../assets/pa-badge.png" alt=""><span>Young Patriots<br>of Pennsylvania</span></a>
+      <nav class="novus-nav" aria-label="Main navigation"><a href="../">County atlas</a><a href="../war_map/">War Map</a><a href="../education.html">Education</a><a href="#why">Why</a><a href="#what">What</a><a href="#who">Who</a><a href="#how">How</a><a href="structure/">Structure</a></nav>
+    </div>
+  </header>
+  <main id="main">
+    <div class="novus-hero"><div class="novus-wrap">
+      <div class="novus-eyebrow">A purpose for local renewal</div>
+      <h1>Novus Ordo Seclorum</h1>
+      <p>A new order of the ages. Recover the founding habit of self-government: study the record, form a conscience, build a community, and take responsibility for the seats where decisions are made.</p>
+      <div class="novus-jump" aria-label="On this page"><a href="#why">Why</a><a href="#what">What</a><a href="#who">Who</a><a href="#how">How</a></div>
+    </div></div>
+    <div class="novus-intro"><div class="novus-wrap">
+      <blockquote lang="la">E Pluribus Unum <span lang="en">— Out of many, one.</span></blockquote>
+      <p>The first Great Seal committee, Benjamin Franklin, John Adams, and Thomas Jefferson, proposed a design that included this motto. It survived into the seal adopted in 1782. <a href="#sources">Read the historical source</a>.</p>
+      <div class="novus-pledge" aria-labelledby="pledge-title">
+        <h2 id="pledge-title">Our pledge</h2>
+        <p class="latin" lang="la">Christo Deo nostro fideles, libertatem custodimus, familias tuemur, proximis servimus, rem publicam posteris tradimus.</p>
+        <p>Faithful to Christ our God, we guard liberty, protect families, serve our neighbors, and hand the republic on to those who follow us.</p>
+      </div>
+    </div></div>
+
+    <section class="novus-section" id="why"><div class="novus-wrap">
+      <div class="novus-label">01 / Why</div>
+      <h2>Liberty needs people who will practice it.</h2>
+      <p class="lead">We believe America is an unfinished effort to live under the providence of Christ our God while protecting the freedom and duties of neighbors with different convictions.</p>
+      <p>Our language of Rome is a call to recover civic ambition, not a claim to empire. A republic loses its stature when its people stop learning, building, serving, and governing. Our duty is to begin again where we live.</p>
+      <div class="novus-grid">
+        <div class="novus-card"><h3>What we see</h3><p>The 2024 election offered a chance to confront what we call an invasion at the border and to ask who controls the institutions of daily life. “Invasion” is our political description of a border policy failure; it is not a judgment about every person who migrates.</p></div>
+        <div class="novus-card"><h3>What we refuse to accept</h3><p>We question the morality of compulsory taxes, redistribution, fiat money, and a cost of living that can make two incomes feel compulsory for a household. We also question schooling that weakens family authority. These are convictions to argue for openly, with evidence where claims can be measured.</p></div>
+      </div>
+    </div></section>
+
+    <section class="novus-section" id="what"><div class="novus-wrap">
+      <div class="novus-label">02 / What</div>
+      <h2>A liturgy of liberty.</h2>
+      <p class="lead">By “liturgy” we mean repeated civic practices: read, discuss, decide, serve, and return to the record. We want to make those practices teachable and local.</p>
+      <div class="novus-grid">
+        <div class="novus-card"><h3>Virtues of liberty</h3><p>Conscience, self-command, truthfulness, courage, stewardship, and neighborly duty make freedom durable. The word <em>no</em> matters: citizens need room to refuse coercion, reject a bad bargain, and set limits on power.</p></div>
+        <div class="novus-card"><h3>Family and community</h3><p>Families and communities should be able to feed, protect, and educate their children, with clear information about what children receive and learn. Local responsibility should be real, visible, and answerable to parents.</p></div>
+        <div class="novus-card"><h3>Integrated learning</h3><p>Study Scripture, history, law, economics, science, and practical work together. We favor this whole-picture approach over teaching every subject in isolation, and we will test educational claims against outcomes rather than assume them.</p></div>
+        <div class="novus-card"><h3>State-specific materials</h3><p>The common reading path can include founding documents and the Geneva Bible as a historical and religious text. State editions should add their own constitutions, civic structure, local history, and current primary records.</p></div>
+      </div>
+    </div></section>
+
+    <section class="novus-section" id="who"><div class="novus-wrap">
+      <div class="novus-label">03 / Who</div>
+      <h2>Many people, one shared work.</h2>
+      <p class="lead">Parents, students, workers, teachers, pastors, neighbors, and first-time volunteers each bring knowledge the others lack. Patriotism grows when people can see a useful place for themselves.</p>
+      <div class="novus-callout"><p>Our Christian account of purpose is stated plainly. Civic participation is open to neighbors who do not share that faith. The common work is honest study, peaceful persuasion, service, and accountable self-government.</p></div>
+    </div></section>
+
+    <section class="novus-section" id="how"><div class="novus-wrap">
+      <div class="novus-label">04 / How</div>
+      <h2>Build from the district outward.</h2>
+      <p class="lead">A district strategy turns conviction into patient, lawful participation in the offices and committees that shape public life.</p>
+      <ol class="novus-steps">
+        <li><span><strong>Find your district and its seats.</strong> Use the county and legislative maps to identify the jurisdictions and public offices that represent you. Verify current vacancies and filing rules with the responsible election office.</span></li>
+        <li><span><strong>Learn the record together.</strong> Read budgets, agendas, laws, school materials, and election records. Mark what is verified, what is disputed, and what still needs a source.</span></li>
+        <li><span><strong>Meet, serve, and recruit.</strong> Host reading groups and neighbor conversations. Invite people into practical community work and public meetings.</span></li>
+        <li><span><strong>Step into responsibility.</strong> Help qualified residents seek committee, board, and elected seats through the ordinary public process; then report back on decisions and results.</span></li>
+      </ol>
+      <div class="novus-links"><a href="structure/">See the Structure plan</a><a href="../war_map/">Explore the War Map</a><a href="../education.html">Explore education materials</a><a href="../legislators.html">Find Pennsylvania legislators</a></div>
+    </div></section>
+
+    <section class="novus-section novus-sources" id="sources"><div class="novus-wrap">
+      <h2>Historical note</h2>
+      <p>The Great Seal history above was checked November 30, 2026. The pledge is original to this page. The political and moral positions here are the project’s views; they are not presented as findings from the linked historical sources.</p>
+      <ul><li><a href="https://www.archives.gov/milestone-documents/original-design-of-the-great-seal-of-the-united-states">National Archives, “Original Design of the Great Seal of the United States (1782)”</a></li><li><a href="https://diplomacy.state.gov/the-great-seal/">U.S. Department of State, “The Great Seal”</a></li></ul>
+    </div></section>
+  </main>
+  <footer class="novus-footer"><div class="novus-wrap"><a href="../">Young Patriots of Pennsylvania</a> · <a href="../war_map/">County and district records</a></div></footer>
+</body>
+</html>
