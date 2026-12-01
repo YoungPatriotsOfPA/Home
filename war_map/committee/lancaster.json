@@ -1,11 +1,24 @@
 {
   "county": "Lancaster",
-  "checked_at": "2026-11-28",
-  "method": "election_results",
+  "checked_at": "2026-12-01",
+  "method": "roster",
   "election": "May 19, 2026 General Primary",
-  "as_of": "2026-06-02",
+  "as_of": "2026-11-30",
   "seats_per_precinct": 2,
   "sources": [
+    {
+      "url": "https://lancasterrepublicans.com/rclc-committee-members/",
+      "title": "Republican Committee of Lancaster County member roster, page updated November 30, 2026",
+      "type": "roster",
+      "as_of": "2026-11-30"
+    },
+    {
+      "url": "https://lancasterrepublicans.com/wp-json/wp/v2/pages/6695?_fields=date,modified,modified_gmt,link,content",
+      "title": "Public roster page and November 30 modification timestamp",
+      "type": "roster",
+      "as_of": "2026-11-30",
+      "sha256": "fefabf105b3dd272b728d4b2c70ccb52e37bc8d7f4f4b03cd3234357d32f1c7c"
+    },
     {
       "url": "https://electionresults.lancastercountypa.gov/cdn/results/01000000-0c90-bed5-2b89-08dc580b8c0e/Detailed%20Results_2b17c9e4-4bdc-46c9-8fac-fd472d371665.PDF",
       "title": "Lancaster County 2026 Primary Election, Detailed Results Report (Precinct/District Results), official",
@@ -66,11 +79,15 @@
       "seats": [
         {
           "seat": "Committeeman",
-          "status": "empty"
+          "status": "empty",
+          "source_url": "https://lancasterrepublicans.com/rclc-committee-members/",
+          "source_checked_at": "2026-12-01"
         },
         {
           "seat": "Committeewoman",
-          "status": "empty"
+          "status": "empty",
+          "source_url": "https://lancasterrepublicans.com/rclc-committee-members/",
+          "source_checked_at": "2026-12-01"
         }
       ]
     },
@@ -80,12 +97,16 @@
       "seats": [
         {
           "seat": "Committeeman",
-          "status": "empty"
+          "status": "empty",
+          "source_url": "https://lancasterrepublicans.com/rclc-committee-members/",
+          "source_checked_at": "2026-12-01"
         },
         {
           "seat": "Committeewoman",
           "status": "filled",
-          "holder": "Kimberly A Rankin"
+          "holder": "Kimberly Rankin",
+          "source_url": "https://lancasterrepublicans.com/rclc-committee-members/",
+          "source_checked_at": "2026-12-01"
         }
       ]
     },
@@ -95,11 +116,15 @@
       "seats": [
         {
           "seat": "Committeeman",
-          "status": "empty"
+          "status": "empty",
+          "source_url": "https://lancasterrepublicans.com/rclc-committee-members/",
+          "source_checked_at": "2026-12-01"
         },
         {
           "seat": "Committeewoman",
-          "status": "empty"
+          "status": "empty",
+          "source_url": "https://lancasterrepublicans.com/rclc-committee-members/",
+          "source_checked_at": "2026-12-01"
         }
       ]
     },
@@ -109,11 +134,15 @@
       "seats": [
         {
           "seat": "Committeeman",
-          "status": "empty"
+          "status": "empty",
+          "source_url": "https://lancasterrepublicans.com/rclc-committee-members/",
+          "source_checked_at": "2026-12-01"
         },
         {
           "seat": "Committeewoman",
-          "status": "empty"
+          "status": "empty",
+          "source_url": "https://lancasterrepublicans.com/rclc-committee-members/",
+          "source_checked_at": "2026-12-01"
         }
       ]
     },
@@ -123,11 +152,15 @@
       "seats": [
         {
           "seat": "Committeeman",
-          "status": "empty"
+          "status": "empty",
+          "source_url": "https://lancasterrepublicans.com/rclc-committee-members/",
+          "source_checked_at": "2026-12-01"
         },
         {
           "seat": "Committeewoman",
-          "status": "empty"
+          "status": "empty",
+          "source_url": "https://lancasterrepublicans.com/rclc-committee-members/",
+          "source_checked_at": "2026-12-01"
         }
       ]
     },
@@ -137,11 +170,15 @@
       "seats": [
         {
           "seat": "Committeeman",
-          "status": "empty"
+          "status": "empty",
+          "source_url": "https://lancasterrepublicans.com/rclc-committee-members/",
+          "source_checked_at": "2026-12-01"
         },
         {
           "seat": "Committeewoman",
-          "status": "empty"
+          "status": "empty",
+          "source_url": "https://lancasterrepublicans.com/rclc-committee-members/",
+          "source_checked_at": "2026-12-01"
         }
       ]
     },
@@ -151,11 +188,15 @@
       "seats": [
         {
           "seat": "Committeeman",
-          "status": "empty"
+          "status": "empty",
+          "source_url": "https://lancasterrepublicans.com/rclc-committee-members/",
+          "source_checked_at": "2026-12-01"
         },
         {
           "seat": "Committeewoman",
-          "status": "empty"
+          "status": "empty",
+          "source_url": "https://lancasterrepublicans.com/rclc-committee-members/",
+          "source_checked_at": "2026-12-01"
         }
       ]
     },
@@ -165,11 +206,15 @@
       "seats": [
         {
           "seat": "Committeeman",
-          "status": "empty"
+          "status": "empty",
+          "source_url": "https://lancasterrepublicans.com/rclc-committee-members/",
+          "source_checked_at": "2026-12-01"
         },
         {
           "seat": "Committeewoman",
-          "status": "empty"
+          "status": "empty",
+          "source_url": "https://lancasterrepublicans.com/rclc-committee-members/",
+          "source_checked_at": "2026-12-01"
         }
       ]
     },
@@ -179,11 +224,15 @@
       "seats": [
         {
           "seat": "Committeeman",
-          "status": "empty"
+          "status": "empty",
+          "source_url": "https://lancasterrepublicans.com/rclc-committee-members/",
+          "source_checked_at": "2026-12-01"
         },
         {
           "seat": "Committeewoman",
-          "status": "empty"
+          "status": "empty",
+          "source_url": "https://lancasterrepublicans.com/rclc-committee-members/",
+          "source_checked_at": "2026-12-01"
         }
       ]
     },
@@ -194,11 +243,15 @@
         {
           "seat": "Committeeman",
           "status": "filled",
-          "holder": "John E Barley"
+          "holder": "John Barley",
+          "source_url": "https://lancasterrepublicans.com/rclc-committee-members/",
+          "source_checked_at": "2026-12-01"
         },
         {
           "seat": "Committeewoman",
-          "status": "empty"
+          "status": "empty",
+          "source_url": "https://lancasterrepublicans.com/rclc-committee-members/",
+          "source_checked_at": "2026-12-01"
         }
       ]
     },
@@ -208,11 +261,15 @@
       "seats": [
         {
           "seat": "Committeeman",
-          "status": "empty"
+          "status": "empty",
+          "source_url": "https://lancasterrepublicans.com/rclc-committee-members/",
+          "source_checked_at": "2026-12-01"
         },
         {
           "seat": "Committeewoman",
-          "status": "empty"
+          "status": "empty",
+          "source_url": "https://lancasterrepublicans.com/rclc-committee-members/",
+          "source_checked_at": "2026-12-01"
         }
       ]
     },
@@ -223,11 +280,15 @@
         {
           "seat": "Committeeman",
           "status": "filled",
-          "holder": "Ted Darcus"
+          "holder": "Ted Darcus",
+          "source_url": "https://lancasterrepublicans.com/rclc-committee-members/",
+          "source_checked_at": "2026-12-01"
         },
         {
           "seat": "Committeewoman",
-          "status": "empty"
+          "status": "empty",
+          "source_url": "https://lancasterrepublicans.com/rclc-committee-members/",
+          "source_checked_at": "2026-12-01"
         }
       ]
     },
@@ -237,11 +298,15 @@
       "seats": [
         {
           "seat": "Committeeman",
-          "status": "empty"
+          "status": "empty",
+          "source_url": "https://lancasterrepublicans.com/rclc-committee-members/",
+          "source_checked_at": "2026-12-01"
         },
         {
           "seat": "Committeewoman",
-          "status": "empty"
+          "status": "empty",
+          "source_url": "https://lancasterrepublicans.com/rclc-committee-members/",
+          "source_checked_at": "2026-12-01"
         }
       ]
     },
@@ -251,11 +316,15 @@
       "seats": [
         {
           "seat": "Committeeman",
-          "status": "empty"
+          "status": "empty",
+          "source_url": "https://lancasterrepublicans.com/rclc-committee-members/",
+          "source_checked_at": "2026-12-01"
         },
         {
           "seat": "Committeewoman",
-          "status": "empty"
+          "status": "empty",
+          "source_url": "https://lancasterrepublicans.com/rclc-committee-members/",
+          "source_checked_at": "2026-12-01"
         }
       ]
     },
@@ -265,11 +334,15 @@
       "seats": [
         {
           "seat": "Committeeman",
-          "status": "empty"
+          "status": "empty",
+          "source_url": "https://lancasterrepublicans.com/rclc-committee-members/",
+          "source_checked_at": "2026-12-01"
         },
         {
           "seat": "Committeewoman",
-          "status": "empty"
+          "status": "empty",
+          "source_url": "https://lancasterrepublicans.com/rclc-committee-members/",
+          "source_checked_at": "2026-12-01"
         }
       ]
     },
@@ -279,12 +352,15 @@
       "seats": [
         {
           "seat": "Committeeman",
-          "status": "filled",
-          "holder": "Anthony C Panzino"
+          "status": "empty",
+          "source_url": "https://lancasterrepublicans.com/rclc-committee-members/",
+          "source_checked_at": "2026-12-01"
         },
         {
           "seat": "Committeewoman",
-          "status": "empty"
+          "status": "empty",
+          "source_url": "https://lancasterrepublicans.com/rclc-committee-members/",
+          "source_checked_at": "2026-12-01"
         }
       ]
     },
@@ -295,12 +371,16 @@
         {
           "seat": "Committeeman",
           "status": "filled",
-          "holder": "Lawrence Resh II"
+          "holder": "Lawrence Resh",
+          "source_url": "https://lancasterrepublicans.com/rclc-committee-members/",
+          "source_checked_at": "2026-12-01"
         },
         {
           "seat": "Committeewoman",
           "status": "filled",
-          "holder": "Kimberly Kauffman"
+          "holder": "Kimberly Kauffman",
+          "source_url": "https://lancasterrepublicans.com/rclc-committee-members/",
+          "source_checked_at": "2026-12-01"
         }
       ]
     },
@@ -310,11 +390,15 @@
       "seats": [
         {
           "seat": "Committeeman",
-          "status": "empty"
+          "status": "empty",
+          "source_url": "https://lancasterrepublicans.com/rclc-committee-members/",
+          "source_checked_at": "2026-12-01"
         },
         {
           "seat": "Committeewoman",
-          "status": "empty"
+          "status": "empty",
+          "source_url": "https://lancasterrepublicans.com/rclc-committee-members/",
+          "source_checked_at": "2026-12-01"
         }
       ]
     },
@@ -324,11 +408,15 @@
       "seats": [
         {
           "seat": "Committeeman",
-          "status": "empty"
+          "status": "empty",
+          "source_url": "https://lancasterrepublicans.com/rclc-committee-members/",
+          "source_checked_at": "2026-12-01"
         },
         {
           "seat": "Committeewoman",
-          "status": "empty"
+          "status": "empty",
+          "source_url": "https://lancasterrepublicans.com/rclc-committee-members/",
+          "source_checked_at": "2026-12-01"
         }
       ]
     },
@@ -338,11 +426,15 @@
       "seats": [
         {
           "seat": "Committeeman",
-          "status": "empty"
+          "status": "empty",
+          "source_url": "https://lancasterrepublicans.com/rclc-committee-members/",
+          "source_checked_at": "2026-12-01"
         },
         {
           "seat": "Committeewoman",
-          "status": "empty"
+          "status": "empty",
+          "source_url": "https://lancasterrepublicans.com/rclc-committee-members/",
+          "source_checked_at": "2026-12-01"
         }
       ]
     },
@@ -352,11 +444,15 @@
       "seats": [
         {
           "seat": "Committeeman",
-          "status": "empty"
+          "status": "empty",
+          "source_url": "https://lancasterrepublicans.com/rclc-committee-members/",
+          "source_checked_at": "2026-12-01"
         },
         {
           "seat": "Committeewoman",
-          "status": "empty"
+          "status": "empty",
+          "source_url": "https://lancasterrepublicans.com/rclc-committee-members/",
+          "source_checked_at": "2026-12-01"
         }
       ]
     },
@@ -366,11 +462,15 @@
       "seats": [
         {
           "seat": "Committeeman",
-          "status": "empty"
+          "status": "empty",
+          "source_url": "https://lancasterrepublicans.com/rclc-committee-members/",
+          "source_checked_at": "2026-12-01"
         },
         {
           "seat": "Committeewoman",
-          "status": "empty"
+          "status": "empty",
+          "source_url": "https://lancasterrepublicans.com/rclc-committee-members/",
+          "source_checked_at": "2026-12-01"
         }
       ]
     },
@@ -380,11 +480,15 @@
       "seats": [
         {
           "seat": "Committeeman",
-          "status": "empty"
+          "status": "empty",
+          "source_url": "https://lancasterrepublicans.com/rclc-committee-members/",
+          "source_checked_at": "2026-12-01"
         },
         {
           "seat": "Committeewoman",
-          "status": "empty"
+          "status": "empty",
+          "source_url": "https://lancasterrepublicans.com/rclc-committee-members/",
+          "source_checked_at": "2026-12-01"
         }
       ]
     },
@@ -395,11 +499,15 @@
         {
           "seat": "Committeeman",
           "status": "filled",
-          "holder": "Willie Borden Jr"
+          "holder": "Willie Borden",
+          "source_url": "https://lancasterrepublicans.com/rclc-committee-members/",
+          "source_checked_at": "2026-12-01"
         },
         {
           "seat": "Committeewoman",
-          "status": "empty"
+          "status": "empty",
+          "source_url": "https://lancasterrepublicans.com/rclc-committee-members/",
+          "source_checked_at": "2026-12-01"
         }
       ]
     },
@@ -408,11 +516,15 @@
       "seats": [
         {
           "seat": "Committeeman",
-          "status": "empty"
+          "status": "empty",
+          "source_url": "https://lancasterrepublicans.com/rclc-committee-members/",
+          "source_checked_at": "2026-12-01"
         },
         {
           "seat": "Committeewoman",
-          "status": "empty"
+          "status": "empty",
+          "source_url": "https://lancasterrepublicans.com/rclc-committee-members/",
+          "source_checked_at": "2026-12-01"
         }
       ]
     },
@@ -422,11 +534,15 @@
       "seats": [
         {
           "seat": "Committeeman",
-          "status": "empty"
+          "status": "empty",
+          "source_url": "https://lancasterrepublicans.com/rclc-committee-members/",
+          "source_checked_at": "2026-12-01"
         },
         {
           "seat": "Committeewoman",
-          "status": "empty"
+          "status": "empty",
+          "source_url": "https://lancasterrepublicans.com/rclc-committee-members/",
+          "source_checked_at": "2026-12-01"
         }
       ]
     },
@@ -436,11 +552,15 @@
       "seats": [
         {
           "seat": "Committeeman",
-          "status": "empty"
+          "status": "empty",
+          "source_url": "https://lancasterrepublicans.com/rclc-committee-members/",
+          "source_checked_at": "2026-12-01"
         },
         {
           "seat": "Committeewoman",
-          "status": "empty"
+          "status": "empty",
+          "source_url": "https://lancasterrepublicans.com/rclc-committee-members/",
+          "source_checked_at": "2026-12-01"
         }
       ]
     },
@@ -450,11 +570,15 @@
       "seats": [
         {
           "seat": "Committeeman",
-          "status": "empty"
+          "status": "empty",
+          "source_url": "https://lancasterrepublicans.com/rclc-committee-members/",
+          "source_checked_at": "2026-12-01"
         },
         {
           "seat": "Committeewoman",
-          "status": "empty"
+          "status": "empty",
+          "source_url": "https://lancasterrepublicans.com/rclc-committee-members/",
+          "source_checked_at": "2026-12-01"
         }
       ]
     },
@@ -465,11 +589,15 @@
         {
           "seat": "Committeeman",
           "status": "filled",
-          "holder": "Jonathan Mitchell"
+          "holder": "Jonathan Mitchell",
+          "source_url": "https://lancasterrepublicans.com/rclc-committee-members/",
+          "source_checked_at": "2026-12-01"
         },
         {
           "seat": "Committeewoman",
-          "status": "empty"
+          "status": "empty",
+          "source_url": "https://lancasterrepublicans.com/rclc-committee-members/",
+          "source_checked_at": "2026-12-01"
         }
       ]
     },
@@ -479,11 +607,15 @@
       "seats": [
         {
           "seat": "Committeeman",
-          "status": "empty"
+          "status": "empty",
+          "source_url": "https://lancasterrepublicans.com/rclc-committee-members/",
+          "source_checked_at": "2026-12-01"
         },
         {
           "seat": "Committeewoman",
-          "status": "empty"
+          "status": "empty",
+          "source_url": "https://lancasterrepublicans.com/rclc-committee-members/",
+          "source_checked_at": "2026-12-01"
         }
       ]
     },
@@ -493,11 +625,15 @@
       "seats": [
         {
           "seat": "Committeeman",
-          "status": "empty"
+          "status": "empty",
+          "source_url": "https://lancasterrepublicans.com/rclc-committee-members/",
+          "source_checked_at": "2026-12-01"
         },
         {
           "seat": "Committeewoman",
-          "status": "empty"
+          "status": "empty",
+          "source_url": "https://lancasterrepublicans.com/rclc-committee-members/",
+          "source_checked_at": "2026-12-01"
         }
       ]
     },
@@ -507,12 +643,16 @@
       "seats": [
         {
           "seat": "Committeeman",
-          "status": "empty"
+          "status": "empty",
+          "source_url": "https://lancasterrepublicans.com/rclc-committee-members/",
+          "source_checked_at": "2026-12-01"
         },
         {
           "seat": "Committeewoman",
           "status": "filled",
-          "holder": "Jami Rhynes"
+          "holder": "Jami Rhynes",
+          "source_url": "https://lancasterrepublicans.com/rclc-committee-members/",
+          "source_checked_at": "2026-12-01"
         }
       ]
     },
@@ -522,11 +662,15 @@
       "seats": [
         {
           "seat": "Committeeman",
-          "status": "empty"
+          "status": "empty",
+          "source_url": "https://lancasterrepublicans.com/rclc-committee-members/",
+          "source_checked_at": "2026-12-01"
         },
         {
           "seat": "Committeewoman",
-          "status": "empty"
+          "status": "empty",
+          "source_url": "https://lancasterrepublicans.com/rclc-committee-members/",
+          "source_checked_at": "2026-12-01"
         }
       ]
     },
@@ -537,11 +681,15 @@
         {
           "seat": "Committeeman",
           "status": "filled",
-          "holder": "Jacob Glensor"
+          "holder": "Jacob Glensor",
+          "source_url": "https://lancasterrepublicans.com/rclc-committee-members/",
+          "source_checked_at": "2026-12-01"
         },
         {
           "seat": "Committeewoman",
-          "status": "empty"
+          "status": "empty",
+          "source_url": "https://lancasterrepublicans.com/rclc-committee-members/",
+          "source_checked_at": "2026-12-01"
         }
       ]
     },
@@ -552,11 +700,15 @@
         {
           "seat": "Committeeman",
           "status": "filled",
-          "holder": "Christopher P Larsen"
+          "holder": "Chris Larsen",
+          "source_url": "https://lancasterrepublicans.com/rclc-committee-members/",
+          "source_checked_at": "2026-12-01"
         },
         {
           "seat": "Committeewoman",
-          "status": "empty"
+          "status": "empty",
+          "source_url": "https://lancasterrepublicans.com/rclc-committee-members/",
+          "source_checked_at": "2026-12-01"
         }
       ]
     },
@@ -566,11 +718,15 @@
       "seats": [
         {
           "seat": "Committeeman",
-          "status": "empty"
+          "status": "empty",
+          "source_url": "https://lancasterrepublicans.com/rclc-committee-members/",
+          "source_checked_at": "2026-12-01"
         },
         {
           "seat": "Committeewoman",
-          "status": "empty"
+          "status": "empty",
+          "source_url": "https://lancasterrepublicans.com/rclc-committee-members/",
+          "source_checked_at": "2026-12-01"
         }
       ]
     },
@@ -580,11 +736,15 @@
       "seats": [
         {
           "seat": "Committeeman",
-          "status": "empty"
+          "status": "empty",
+          "source_url": "https://lancasterrepublicans.com/rclc-committee-members/",
+          "source_checked_at": "2026-12-01"
         },
         {
           "seat": "Committeewoman",
-          "status": "empty"
+          "status": "empty",
+          "source_url": "https://lancasterrepublicans.com/rclc-committee-members/",
+          "source_checked_at": "2026-12-01"
         }
       ]
     },
@@ -594,11 +754,15 @@
       "seats": [
         {
           "seat": "Committeeman",
-          "status": "empty"
+          "status": "empty",
+          "source_url": "https://lancasterrepublicans.com/rclc-committee-members/",
+          "source_checked_at": "2026-12-01"
         },
         {
           "seat": "Committeewoman",
-          "status": "empty"
+          "status": "empty",
+          "source_url": "https://lancasterrepublicans.com/rclc-committee-members/",
+          "source_checked_at": "2026-12-01"
         }
       ]
     },
@@ -608,11 +772,15 @@
       "seats": [
         {
           "seat": "Committeeman",
-          "status": "empty"
+          "status": "empty",
+          "source_url": "https://lancasterrepublicans.com/rclc-committee-members/",
+          "source_checked_at": "2026-12-01"
         },
         {
           "seat": "Committeewoman",
-          "status": "empty"
+          "status": "empty",
+          "source_url": "https://lancasterrepublicans.com/rclc-committee-members/",
+          "source_checked_at": "2026-12-01"
         }
       ]
     },
@@ -623,12 +791,16 @@
         {
           "seat": "Committeeman",
           "status": "filled",
-          "holder": "Steven Davis"
+          "holder": "Steven Davis",
+          "source_url": "https://lancasterrepublicans.com/rclc-committee-members/",
+          "source_checked_at": "2026-12-01"
         },
         {
           "seat": "Committeewoman",
           "status": "filled",
-          "holder": "Cheryl L Davis"
+          "holder": "Cheryl Davis",
+          "source_url": "https://lancasterrepublicans.com/rclc-committee-members/",
+          "source_checked_at": "2026-12-01"
         }
       ]
     },
@@ -639,12 +811,16 @@
         {
           "seat": "Committeeman",
           "status": "filled",
-          "holder": "Ryan Cochran"
+          "holder": "Ryan Cochran",
+          "source_url": "https://lancasterrepublicans.com/rclc-committee-members/",
+          "source_checked_at": "2026-12-01"
         },
         {
           "seat": "Committeewoman",
           "status": "filled",
-          "holder": "Angie Lehman"
+          "holder": "Angie Lehman",
+          "source_url": "https://lancasterrepublicans.com/rclc-committee-members/",
+          "source_checked_at": "2026-12-01"
         }
       ]
     },
@@ -655,12 +831,16 @@
         {
           "seat": "Committeeman",
           "status": "filled",
-          "holder": "Glen G Beiler Jr"
+          "holder": "Glen Beiler, Jr.",
+          "source_url": "https://lancasterrepublicans.com/rclc-committee-members/",
+          "source_checked_at": "2026-12-01"
         },
         {
           "seat": "Committeewoman",
           "status": "filled",
-          "holder": "Hope W Stayer"
+          "holder": "Hope Stayer",
+          "source_url": "https://lancasterrepublicans.com/rclc-committee-members/",
+          "source_checked_at": "2026-12-01"
         }
       ]
     },
@@ -671,12 +851,16 @@
         {
           "seat": "Committeeman",
           "status": "filled",
-          "holder": "Robin Coffroth"
+          "holder": "Robin Coffroth",
+          "source_url": "https://lancasterrepublicans.com/rclc-committee-members/",
+          "source_checked_at": "2026-12-01"
         },
         {
           "seat": "Committeewoman",
           "status": "filled",
-          "holder": "Brenda Shock"
+          "holder": "Brenda Shock",
+          "source_url": "https://lancasterrepublicans.com/rclc-committee-members/",
+          "source_checked_at": "2026-12-01"
         }
       ]
     },
@@ -686,11 +870,15 @@
       "seats": [
         {
           "seat": "Committeeman",
-          "status": "empty"
+          "status": "empty",
+          "source_url": "https://lancasterrepublicans.com/rclc-committee-members/",
+          "source_checked_at": "2026-12-01"
         },
         {
           "seat": "Committeewoman",
-          "status": "empty"
+          "status": "empty",
+          "source_url": "https://lancasterrepublicans.com/rclc-committee-members/",
+          "source_checked_at": "2026-12-01"
         }
       ]
     },
@@ -700,11 +888,15 @@
       "seats": [
         {
           "seat": "Committeeman",
-          "status": "empty"
+          "status": "empty",
+          "source_url": "https://lancasterrepublicans.com/rclc-committee-members/",
+          "source_checked_at": "2026-12-01"
         },
         {
           "seat": "Committeewoman",
-          "status": "empty"
+          "status": "empty",
+          "source_url": "https://lancasterrepublicans.com/rclc-committee-members/",
+          "source_checked_at": "2026-12-01"
         }
       ]
     },
@@ -714,11 +906,15 @@
       "seats": [
         {
           "seat": "Committeeman",
-          "status": "empty"
+          "status": "empty",
+          "source_url": "https://lancasterrepublicans.com/rclc-committee-members/",
+          "source_checked_at": "2026-12-01"
         },
         {
           "seat": "Committeewoman",
-          "status": "empty"
+          "status": "empty",
+          "source_url": "https://lancasterrepublicans.com/rclc-committee-members/",
+          "source_checked_at": "2026-12-01"
         }
       ]
     },
@@ -728,11 +924,16 @@
       "seats": [
         {
           "seat": "Committeeman",
-          "status": "unknown"
+          "status": "filled",
+          "holder": "Leo Lutz",
+          "source_url": "https://lancasterrepublicans.com/rclc-committee-members/",
+          "source_checked_at": "2026-12-01"
         },
         {
           "seat": "Committeewoman",
-          "status": "unknown"
+          "status": "empty",
+          "source_url": "https://lancasterrepublicans.com/rclc-committee-members/",
+          "source_checked_at": "2026-12-01"
         }
       ]
     },
@@ -742,11 +943,15 @@
       "seats": [
         {
           "seat": "Committeeman",
-          "status": "unknown"
+          "status": "empty",
+          "source_url": "https://lancasterrepublicans.com/rclc-committee-members/",
+          "source_checked_at": "2026-12-01"
         },
         {
           "seat": "Committeewoman",
-          "status": "empty"
+          "status": "empty",
+          "source_url": "https://lancasterrepublicans.com/rclc-committee-members/",
+          "source_checked_at": "2026-12-01"
         }
       ]
     },
@@ -756,11 +961,15 @@
       "seats": [
         {
           "seat": "Committeeman",
-          "status": "empty"
+          "status": "empty",
+          "source_url": "https://lancasterrepublicans.com/rclc-committee-members/",
+          "source_checked_at": "2026-12-01"
         },
         {
           "seat": "Committeewoman",
-          "status": "empty"
+          "status": "empty",
+          "source_url": "https://lancasterrepublicans.com/rclc-committee-members/",
+          "source_checked_at": "2026-12-01"
         }
       ]
     },
@@ -771,12 +980,16 @@
         {
           "seat": "Committeeman",
           "status": "filled",
-          "holder": "Rodney Redcay"
+          "holder": "Rod Redcay",
+          "source_url": "https://lancasterrepublicans.com/rclc-committee-members/",
+          "source_checked_at": "2026-12-01"
         },
         {
           "seat": "Committeewoman",
           "status": "filled",
-          "holder": "Sunny Redcay"
+          "holder": "Sunny Redcay",
+          "source_url": "https://lancasterrepublicans.com/rclc-committee-members/",
+          "source_checked_at": "2026-12-01"
         }
       ]
     },
@@ -787,14 +1000,16 @@
         {
           "seat": "Committeeman",
           "status": "filled",
-          "holder": "Kevin Harley"
+          "holder": "Kevin Harley",
+          "source_url": "https://lancasterrepublicans.com/rclc-committee-members/",
+          "source_checked_at": "2026-12-01"
         },
         {
           "seat": "Committeewoman",
           "status": "filled",
-          "holder": "Christine R Kowalski",
-          "source_url": "https://electionresults.lancastercountypa.gov/cdn/results/01000000-0c90-bed5-2b89-08dc580b8c0e/Detailed%20Results_2b17c9e4-4bdc-46c9-8fac-fd472d371665.PDF",
-          "source_checked_at": "2026-11-28"
+          "holder": "Christine Kowalski",
+          "source_url": "https://lancasterrepublicans.com/rclc-committee-members/",
+          "source_checked_at": "2026-12-01"
         }
       ]
     },
@@ -805,11 +1020,15 @@
         {
           "seat": "Committeeman",
           "status": "filled",
-          "holder": "Travis S Anderson"
+          "holder": "Travis Anderson",
+          "source_url": "https://lancasterrepublicans.com/rclc-committee-members/",
+          "source_checked_at": "2026-12-01"
         },
         {
           "seat": "Committeewoman",
-          "status": "empty"
+          "status": "empty",
+          "source_url": "https://lancasterrepublicans.com/rclc-committee-members/",
+          "source_checked_at": "2026-12-01"
         }
       ]
     },
@@ -820,11 +1039,16 @@
         {
           "seat": "Committeeman",
           "status": "filled",
-          "holder": "Grant W Keener"
+          "holder": "Grant Keener",
+          "source_url": "https://lancasterrepublicans.com/rclc-committee-members/",
+          "source_checked_at": "2026-12-01"
         },
         {
           "seat": "Committeewoman",
-          "status": "unknown"
+          "status": "filled",
+          "holder": "Patricia Lee",
+          "source_url": "https://lancasterrepublicans.com/rclc-committee-members/",
+          "source_checked_at": "2026-12-01"
         }
       ]
     },
@@ -835,12 +1059,16 @@
         {
           "seat": "Committeeman",
           "status": "filled",
-          "holder": "Marlin Keller"
+          "holder": "Marlin Keller",
+          "source_url": "https://lancasterrepublicans.com/rclc-committee-members/",
+          "source_checked_at": "2026-12-01"
         },
         {
           "seat": "Committeewoman",
           "status": "filled",
-          "holder": "Carla Turner"
+          "holder": "Carla Turner",
+          "source_url": "https://lancasterrepublicans.com/rclc-committee-members/",
+          "source_checked_at": "2026-12-01"
         }
       ]
     },
@@ -851,12 +1079,16 @@
         {
           "seat": "Committeeman",
           "status": "filled",
-          "holder": "Miguel Cruz"
+          "holder": "Miguel Cruz",
+          "source_url": "https://lancasterrepublicans.com/rclc-committee-members/",
+          "source_checked_at": "2026-12-01"
         },
         {
           "seat": "Committeewoman",
           "status": "filled",
-          "holder": "Margaret Hayes"
+          "holder": "Margaret Hayes",
+          "source_url": "https://lancasterrepublicans.com/rclc-committee-members/",
+          "source_checked_at": "2026-12-01"
         }
       ]
     },
@@ -867,12 +1099,16 @@
         {
           "seat": "Committeeman",
           "status": "filled",
-          "holder": "Peter Ogilvie"
+          "holder": "Peter Ogilvie",
+          "source_url": "https://lancasterrepublicans.com/rclc-committee-members/",
+          "source_checked_at": "2026-12-01"
         },
         {
           "seat": "Committeewoman",
           "status": "filled",
-          "holder": "Sharon L Ogilvie"
+          "holder": "Sharon Ogilvie",
+          "source_url": "https://lancasterrepublicans.com/rclc-committee-members/",
+          "source_checked_at": "2026-12-01"
         }
       ]
     },
@@ -883,12 +1119,16 @@
         {
           "seat": "Committeeman",
           "status": "filled",
-          "holder": "Jeff Winterborne"
+          "holder": "Jeff Winterborne",
+          "source_url": "https://lancasterrepublicans.com/rclc-committee-members/",
+          "source_checked_at": "2026-12-01"
         },
         {
           "seat": "Committeewoman",
           "status": "filled",
-          "holder": "Emily Gallo"
+          "holder": "Emily Gallo",
+          "source_url": "https://lancasterrepublicans.com/rclc-committee-members/",
+          "source_checked_at": "2026-12-01"
         }
       ]
     },
@@ -899,12 +1139,16 @@
         {
           "seat": "Committeeman",
           "status": "filled",
-          "holder": "Jason Harvey"
+          "holder": "Jason Harvey",
+          "source_url": "https://lancasterrepublicans.com/rclc-committee-members/",
+          "source_checked_at": "2026-12-01"
         },
         {
           "seat": "Committeewoman",
           "status": "filled",
-          "holder": "Laura Harvey"
+          "holder": "Laura Harvey",
+          "source_url": "https://lancasterrepublicans.com/rclc-committee-members/",
+          "source_checked_at": "2026-12-01"
         }
       ]
     },
@@ -915,12 +1159,16 @@
         {
           "seat": "Committeeman",
           "status": "filled",
-          "holder": "William Ives"
+          "holder": "William Ives, M.D.",
+          "source_url": "https://lancasterrepublicans.com/rclc-committee-members/",
+          "source_checked_at": "2026-12-01"
         },
         {
           "seat": "Committeewoman",
           "status": "filled",
-          "holder": "Emily Carper"
+          "holder": "Emily Carper",
+          "source_url": "https://lancasterrepublicans.com/rclc-committee-members/",
+          "source_checked_at": "2026-12-01"
         }
       ]
     },
@@ -931,12 +1179,16 @@
         {
           "seat": "Committeeman",
           "status": "filled",
-          "holder": "Gregor Phillips"
+          "holder": "Gregor Phillips",
+          "source_url": "https://lancasterrepublicans.com/rclc-committee-members/",
+          "source_checked_at": "2026-12-01"
         },
         {
           "seat": "Committeewoman",
           "status": "filled",
-          "holder": "Amanda Sell"
+          "holder": "Amanda Sell",
+          "source_url": "https://lancasterrepublicans.com/rclc-committee-members/",
+          "source_checked_at": "2026-12-01"
         }
       ]
     },
@@ -946,12 +1198,16 @@
       "seats": [
         {
           "seat": "Committeeman",
-          "status": "unknown"
+          "status": "empty",
+          "source_url": "https://lancasterrepublicans.com/rclc-committee-members/",
+          "source_checked_at": "2026-12-01"
         },
         {
           "seat": "Committeewoman",
           "status": "filled",
-          "holder": "Lydia Kovalchuk"
+          "holder": "Lydia Kovalchuk",
+          "source_url": "https://lancasterrepublicans.com/rclc-committee-members/",
+          "source_checked_at": "2026-12-01"
         }
       ]
     },
@@ -962,11 +1218,15 @@
         {
           "seat": "Committeeman",
           "status": "filled",
-          "holder": "Steven B Heffner"
+          "holder": "Steven Heffner",
+          "source_url": "https://lancasterrepublicans.com/rclc-committee-members/",
+          "source_checked_at": "2026-12-01"
         },
         {
           "seat": "Committeewoman",
-          "status": "unknown"
+          "status": "empty",
+          "source_url": "https://lancasterrepublicans.com/rclc-committee-members/",
+          "source_checked_at": "2026-12-01"
         }
       ]
     },
@@ -976,11 +1236,15 @@
       "seats": [
         {
           "seat": "Committeeman",
-          "status": "empty"
+          "status": "empty",
+          "source_url": "https://lancasterrepublicans.com/rclc-committee-members/",
+          "source_checked_at": "2026-12-01"
         },
         {
           "seat": "Committeewoman",
-          "status": "empty"
+          "status": "empty",
+          "source_url": "https://lancasterrepublicans.com/rclc-committee-members/",
+          "source_checked_at": "2026-12-01"
         }
       ]
     },
@@ -991,11 +1255,15 @@
         {
           "seat": "Committeeman",
           "status": "filled",
-          "holder": "Michael Brown"
+          "holder": "Michael Brown",
+          "source_url": "https://lancasterrepublicans.com/rclc-committee-members/",
+          "source_checked_at": "2026-12-01"
         },
         {
           "seat": "Committeewoman",
-          "status": "empty"
+          "status": "empty",
+          "source_url": "https://lancasterrepublicans.com/rclc-committee-members/",
+          "source_checked_at": "2026-12-01"
         }
       ]
     },
@@ -1006,12 +1274,16 @@
         {
           "seat": "Committeeman",
           "status": "filled",
-          "holder": "Jason Haddad"
+          "holder": "Jason Haddad",
+          "source_url": "https://lancasterrepublicans.com/rclc-committee-members/",
+          "source_checked_at": "2026-12-01"
         },
         {
           "seat": "Committeewoman",
           "status": "filled",
-          "holder": "Gina Sanguinetti"
+          "holder": "Gina Sanguinetti",
+          "source_url": "https://lancasterrepublicans.com/rclc-committee-members/",
+          "source_checked_at": "2026-12-01"
         }
       ]
     },
@@ -1023,13 +1295,15 @@
           "seat": "Committeeman",
           "status": "filled",
           "holder": "Cody Hostetter",
-          "source_url": "https://www.warwick-republicans.com/about",
-          "source_checked_at": "2026-11-28"
+          "source_url": "https://lancasterrepublicans.com/rclc-committee-members/",
+          "source_checked_at": "2026-12-01"
         },
         {
           "seat": "Committeewoman",
           "status": "filled",
-          "holder": "Tannia Carpenter"
+          "holder": "Tannia Carpenter",
+          "source_url": "https://lancasterrepublicans.com/rclc-committee-members/",
+          "source_checked_at": "2026-12-01"
         }
       ]
     },
@@ -1041,12 +1315,14 @@
           "seat": "Committeeman",
           "status": "filled",
           "holder": "Roger Trump",
-          "source_url": "https://www.warwick-republicans.com/about",
-          "source_checked_at": "2026-11-28"
+          "source_url": "https://lancasterrepublicans.com/rclc-committee-members/",
+          "source_checked_at": "2026-12-01"
         },
         {
           "seat": "Committeewoman",
-          "status": "unknown"
+          "status": "empty",
+          "source_url": "https://lancasterrepublicans.com/rclc-committee-members/",
+          "source_checked_at": "2026-12-01"
         }
       ]
     },
@@ -1057,12 +1333,15 @@
         {
           "seat": "Committeeman",
           "status": "filled",
-          "holder": "Kurt C Strenck"
+          "holder": "Kurt Strenck",
+          "source_url": "https://lancasterrepublicans.com/rclc-committee-members/",
+          "source_checked_at": "2026-12-01"
         },
         {
           "seat": "Committeewoman",
-          "status": "filled",
-          "holder": "Kelly Anne Smith"
+          "status": "empty",
+          "source_url": "https://lancasterrepublicans.com/rclc-committee-members/",
+          "source_checked_at": "2026-12-01"
         }
       ]
     },
@@ -1073,12 +1352,16 @@
         {
           "seat": "Committeeman",
           "status": "filled",
-          "holder": "Brenden Wagner"
+          "holder": "Brenden Wagner",
+          "source_url": "https://lancasterrepublicans.com/rclc-committee-members/",
+          "source_checked_at": "2026-12-01"
         },
         {
           "seat": "Committeewoman",
           "status": "filled",
-          "holder": "Mindy Fee"
+          "holder": "Mindy Fee",
+          "source_url": "https://lancasterrepublicans.com/rclc-committee-members/",
+          "source_checked_at": "2026-12-01"
         }
       ]
     },
@@ -1089,12 +1372,16 @@
         {
           "seat": "Committeeman",
           "status": "filled",
-          "holder": "Andrew Dorman"
+          "holder": "Andrew Dorman",
+          "source_url": "https://lancasterrepublicans.com/rclc-committee-members/",
+          "source_checked_at": "2026-12-01"
         },
         {
           "seat": "Committeewoman",
           "status": "filled",
-          "holder": "Diane E Dorman"
+          "holder": "Diane Dorman",
+          "source_url": "https://lancasterrepublicans.com/rclc-committee-members/",
+          "source_checked_at": "2026-12-01"
         }
       ]
     },
@@ -1105,12 +1392,16 @@
         {
           "seat": "Committeeman",
           "status": "filled",
-          "holder": "Scott Nagle"
+          "holder": "Scott Nagle",
+          "source_url": "https://lancasterrepublicans.com/rclc-committee-members/",
+          "source_checked_at": "2026-12-01"
         },
         {
           "seat": "Committeewoman",
           "status": "filled",
-          "holder": "Margaret Schwenk"
+          "holder": "Margaret Schwenk",
+          "source_url": "https://lancasterrepublicans.com/rclc-committee-members/",
+          "source_checked_at": "2026-12-01"
         }
       ]
     },
@@ -1121,12 +1412,16 @@
         {
           "seat": "Committeeman",
           "status": "filled",
-          "holder": "Justin Hess"
+          "holder": "Justin Hess",
+          "source_url": "https://lancasterrepublicans.com/rclc-committee-members/",
+          "source_checked_at": "2026-12-01"
         },
         {
           "seat": "Committeewoman",
           "status": "filled",
-          "holder": "Erin M Snyder"
+          "holder": "Erin Snyder",
+          "source_url": "https://lancasterrepublicans.com/rclc-committee-members/",
+          "source_checked_at": "2026-12-01"
         }
       ]
     },
@@ -1137,12 +1432,16 @@
         {
           "seat": "Committeeman",
           "status": "filled",
-          "holder": "Edward Hersh"
+          "holder": "Edward Hersh",
+          "source_url": "https://lancasterrepublicans.com/rclc-committee-members/",
+          "source_checked_at": "2026-12-01"
         },
         {
           "seat": "Committeewoman",
           "status": "filled",
-          "holder": "Stephanie Hersh"
+          "holder": "Stephanie Hersh",
+          "source_url": "https://lancasterrepublicans.com/rclc-committee-members/",
+          "source_checked_at": "2026-12-01"
         }
       ]
     },
@@ -1153,12 +1452,16 @@
         {
           "seat": "Committeeman",
           "status": "filled",
-          "holder": "Jeffrey W Rambish"
+          "holder": "Jeff Rambish",
+          "source_url": "https://lancasterrepublicans.com/rclc-committee-members/",
+          "source_checked_at": "2026-12-01"
         },
         {
           "seat": "Committeewoman",
           "status": "filled",
-          "holder": "Dorothy L Imel"
+          "holder": "Dorothy Imel",
+          "source_url": "https://lancasterrepublicans.com/rclc-committee-members/",
+          "source_checked_at": "2026-12-01"
         }
       ]
     },
@@ -1169,12 +1472,16 @@
         {
           "seat": "Committeeman",
           "status": "filled",
-          "holder": "John Michener"
+          "holder": "John Michener",
+          "source_url": "https://lancasterrepublicans.com/rclc-committee-members/",
+          "source_checked_at": "2026-12-01"
         },
         {
           "seat": "Committeewoman",
           "status": "filled",
-          "holder": "Jill Hope"
+          "holder": "Jill Hope",
+          "source_url": "https://lancasterrepublicans.com/rclc-committee-members/",
+          "source_checked_at": "2026-12-01"
         }
       ]
     },
@@ -1184,11 +1491,15 @@
       "seats": [
         {
           "seat": "Committeeman",
-          "status": "empty"
+          "status": "empty",
+          "source_url": "https://lancasterrepublicans.com/rclc-committee-members/",
+          "source_checked_at": "2026-12-01"
         },
         {
           "seat": "Committeewoman",
-          "status": "empty"
+          "status": "empty",
+          "source_url": "https://lancasterrepublicans.com/rclc-committee-members/",
+          "source_checked_at": "2026-12-01"
         }
       ]
     },
@@ -1199,12 +1510,16 @@
         {
           "seat": "Committeeman",
           "status": "filled",
-          "holder": "Robin E Hess"
+          "holder": "Robin Hess",
+          "source_url": "https://lancasterrepublicans.com/rclc-committee-members/",
+          "source_checked_at": "2026-12-01"
         },
         {
           "seat": "Committeewoman",
           "status": "filled",
-          "holder": "Marilyn J Hess"
+          "holder": "Marilyn Hess",
+          "source_url": "https://lancasterrepublicans.com/rclc-committee-members/",
+          "source_checked_at": "2026-12-01"
         }
       ]
     },
@@ -1215,11 +1530,15 @@
         {
           "seat": "Committeeman",
           "status": "filled",
-          "holder": "James D Yoder"
+          "holder": "James Yoder",
+          "source_url": "https://lancasterrepublicans.com/rclc-committee-members/",
+          "source_checked_at": "2026-12-01"
         },
         {
           "seat": "Committeewoman",
-          "status": "unknown"
+          "status": "empty",
+          "source_url": "https://lancasterrepublicans.com/rclc-committee-members/",
+          "source_checked_at": "2026-12-01"
         }
       ]
     },
@@ -1230,12 +1549,16 @@
         {
           "seat": "Committeeman",
           "status": "filled",
-          "holder": "Barry E Mowrer"
+          "holder": "Preston Hunter",
+          "source_url": "https://lancasterrepublicans.com/rclc-committee-members/",
+          "source_checked_at": "2026-12-01"
         },
         {
           "seat": "Committeewoman",
           "status": "filled",
-          "holder": "Corinne Clark"
+          "holder": "Corinne Clark",
+          "source_url": "https://lancasterrepublicans.com/rclc-committee-members/",
+          "source_checked_at": "2026-12-01"
         }
       ]
     },
@@ -1246,11 +1569,15 @@
         {
           "seat": "Committeeman",
           "status": "filled",
-          "holder": "Todd Williams"
+          "holder": "Todd Williams",
+          "source_url": "https://lancasterrepublicans.com/rclc-committee-members/",
+          "source_checked_at": "2026-12-01"
         },
         {
           "seat": "Committeewoman",
-          "status": "empty"
+          "status": "empty",
+          "source_url": "https://lancasterrepublicans.com/rclc-committee-members/",
+          "source_checked_at": "2026-12-01"
         }
       ]
     },
@@ -1261,12 +1588,16 @@
         {
           "seat": "Committeeman",
           "status": "filled",
-          "holder": "Jason Kauffman"
+          "holder": "Jason Kauffman",
+          "source_url": "https://lancasterrepublicans.com/rclc-committee-members/",
+          "source_checked_at": "2026-12-01"
         },
         {
           "seat": "Committeewoman",
           "status": "filled",
-          "holder": "Heather Kauffman"
+          "holder": "Heather Kauffman",
+          "source_url": "https://lancasterrepublicans.com/rclc-committee-members/",
+          "source_checked_at": "2026-12-01"
         }
       ]
     },
@@ -1276,11 +1607,16 @@
       "seats": [
         {
           "seat": "Committeeman",
-          "status": "unknown"
+          "status": "filled",
+          "holder": "Harry Klinger",
+          "source_url": "https://lancasterrepublicans.com/rclc-committee-members/",
+          "source_checked_at": "2026-12-01"
         },
         {
           "seat": "Committeewoman",
-          "status": "unknown"
+          "status": "empty",
+          "source_url": "https://lancasterrepublicans.com/rclc-committee-members/",
+          "source_checked_at": "2026-12-01"
         }
       ]
     },
@@ -1291,11 +1627,16 @@
         {
           "seat": "Committeeman",
           "status": "filled",
-          "holder": "Branden Downing"
+          "holder": "Branden Downing",
+          "source_url": "https://lancasterrepublicans.com/rclc-committee-members/",
+          "source_checked_at": "2026-12-01"
         },
         {
           "seat": "Committeewoman",
-          "status": "unknown"
+          "status": "filled",
+          "holder": "Christina Speers",
+          "source_url": "https://lancasterrepublicans.com/rclc-committee-members/",
+          "source_checked_at": "2026-12-01"
         }
       ]
     },
@@ -1306,12 +1647,16 @@
         {
           "seat": "Committeeman",
           "status": "filled",
-          "holder": "John Riddell"
+          "holder": "John Riddell",
+          "source_url": "https://lancasterrepublicans.com/rclc-committee-members/",
+          "source_checked_at": "2026-12-01"
         },
         {
           "seat": "Committeewoman",
           "status": "filled",
-          "holder": "Kathy Sutherland"
+          "holder": "Kathy Sutherland",
+          "source_url": "https://lancasterrepublicans.com/rclc-committee-members/",
+          "source_checked_at": "2026-12-01"
         }
       ]
     },
@@ -1322,12 +1667,16 @@
         {
           "seat": "Committeeman",
           "status": "filled",
-          "holder": "David L Felpel"
+          "holder": "David Felpel",
+          "source_url": "https://lancasterrepublicans.com/rclc-committee-members/",
+          "source_checked_at": "2026-12-01"
         },
         {
           "seat": "Committeewoman",
           "status": "filled",
-          "holder": "Amy Keller"
+          "holder": "Amy Keller",
+          "source_url": "https://lancasterrepublicans.com/rclc-committee-members/",
+          "source_checked_at": "2026-12-01"
         }
       ]
     },
@@ -1338,12 +1687,16 @@
         {
           "seat": "Committeeman",
           "status": "filled",
-          "holder": "Michael Chance"
+          "holder": "Michael Chance",
+          "source_url": "https://lancasterrepublicans.com/rclc-committee-members/",
+          "source_checked_at": "2026-12-01"
         },
         {
           "seat": "Committeewoman",
           "status": "filled",
-          "holder": "Mary Beth Rohrer"
+          "holder": "Mary Beth Rohrer",
+          "source_url": "https://lancasterrepublicans.com/rclc-committee-members/",
+          "source_checked_at": "2026-12-01"
         }
       ]
     },
@@ -1354,11 +1707,16 @@
         {
           "seat": "Committeeman",
           "status": "filled",
-          "holder": "Joshua S Horst"
+          "holder": "Joshua Horst",
+          "source_url": "https://lancasterrepublicans.com/rclc-committee-members/",
+          "source_checked_at": "2026-12-01"
         },
         {
           "seat": "Committeewoman",
-          "status": "unknown"
+          "status": "filled",
+          "holder": "Kay Weaver",
+          "source_url": "https://lancasterrepublicans.com/rclc-committee-members/",
+          "source_checked_at": "2026-12-01"
         }
       ]
     },
@@ -1369,12 +1727,16 @@
         {
           "seat": "Committeeman",
           "status": "filled",
-          "holder": "Sam Fisher"
+          "holder": "Sam Fisher",
+          "source_url": "https://lancasterrepublicans.com/rclc-committee-members/",
+          "source_checked_at": "2026-12-01"
         },
         {
           "seat": "Committeewoman",
           "status": "filled",
-          "holder": "Miriam Fisher"
+          "holder": "Miriam Fisher",
+          "source_url": "https://lancasterrepublicans.com/rclc-committee-members/",
+          "source_checked_at": "2026-12-01"
         }
       ]
     },
@@ -1385,12 +1747,16 @@
         {
           "seat": "Committeeman",
           "status": "filled",
-          "holder": "Jeffrey Sauder"
+          "holder": "Jeff Sauder",
+          "source_url": "https://lancasterrepublicans.com/rclc-committee-members/",
+          "source_checked_at": "2026-12-01"
         },
         {
           "seat": "Committeewoman",
           "status": "filled",
-          "holder": "Heidi Sauder"
+          "holder": "Heidi Sauder",
+          "source_url": "https://lancasterrepublicans.com/rclc-committee-members/",
+          "source_checked_at": "2026-12-01"
         }
       ]
     },
@@ -1401,12 +1767,16 @@
         {
           "seat": "Committeeman",
           "status": "filled",
-          "holder": "Shawn Eberly"
+          "holder": "Shawn Eberly",
+          "source_url": "https://lancasterrepublicans.com/rclc-committee-members/",
+          "source_checked_at": "2026-12-01"
         },
         {
           "seat": "Committeewoman",
           "status": "filled",
-          "holder": "Priscilla Eberly"
+          "holder": "Priscilla Eberly",
+          "source_url": "https://lancasterrepublicans.com/rclc-committee-members/",
+          "source_checked_at": "2026-12-01"
         }
       ]
     },
@@ -1417,12 +1787,16 @@
         {
           "seat": "Committeeman",
           "status": "filled",
-          "holder": "Linford L Weaver"
+          "holder": "Linford Weaver",
+          "source_url": "https://lancasterrepublicans.com/rclc-committee-members/",
+          "source_checked_at": "2026-12-01"
         },
         {
           "seat": "Committeewoman",
           "status": "filled",
-          "holder": "Katie Walker"
+          "holder": "Katie Walker",
+          "source_url": "https://lancasterrepublicans.com/rclc-committee-members/",
+          "source_checked_at": "2026-12-01"
         }
       ]
     },
@@ -1433,12 +1807,16 @@
         {
           "seat": "Committeeman",
           "status": "filled",
-          "holder": "Paul E Breneman"
+          "holder": "Paul Breneman",
+          "source_url": "https://lancasterrepublicans.com/rclc-committee-members/",
+          "source_checked_at": "2026-12-01"
         },
         {
           "seat": "Committeewoman",
           "status": "filled",
-          "holder": "Janice R Breneman"
+          "holder": "Janice Breneman",
+          "source_url": "https://lancasterrepublicans.com/rclc-committee-members/",
+          "source_checked_at": "2026-12-01"
         }
       ]
     },
@@ -1449,12 +1827,16 @@
         {
           "seat": "Committeeman",
           "status": "filled",
-          "holder": "Tristan Hurst"
+          "holder": "Tristan Hurst",
+          "source_url": "https://lancasterrepublicans.com/rclc-committee-members/",
+          "source_checked_at": "2026-12-01"
         },
         {
           "seat": "Committeewoman",
           "status": "filled",
-          "holder": "Beverly Hoffman"
+          "holder": "Beverly Hoffman",
+          "source_url": "https://lancasterrepublicans.com/rclc-committee-members/",
+          "source_checked_at": "2026-12-01"
         }
       ]
     },
@@ -1465,12 +1847,16 @@
         {
           "seat": "Committeeman",
           "status": "filled",
-          "holder": "Donald Groff"
+          "holder": "Don Groff",
+          "source_url": "https://lancasterrepublicans.com/rclc-committee-members/",
+          "source_checked_at": "2026-12-01"
         },
         {
           "seat": "Committeewoman",
           "status": "filled",
-          "holder": "Randi Shober"
+          "holder": "Randi Shober",
+          "source_url": "https://lancasterrepublicans.com/rclc-committee-members/",
+          "source_checked_at": "2026-12-01"
         }
       ]
     },
@@ -1481,12 +1867,16 @@
         {
           "seat": "Committeeman",
           "status": "filled",
-          "holder": "JamesOwen Cutts"
+          "holder": "JamesOwen Cutts",
+          "source_url": "https://lancasterrepublicans.com/rclc-committee-members/",
+          "source_checked_at": "2026-12-01"
         },
         {
           "seat": "Committeewoman",
           "status": "filled",
-          "holder": "Desiree L Wagner"
+          "holder": "Desiree Wagner",
+          "source_url": "https://lancasterrepublicans.com/rclc-committee-members/",
+          "source_checked_at": "2026-12-01"
         }
       ]
     },
@@ -1497,12 +1887,16 @@
         {
           "seat": "Committeeman",
           "status": "filled",
-          "holder": "Steve Brubaker"
+          "holder": "Steve Brubaker",
+          "source_url": "https://lancasterrepublicans.com/rclc-committee-members/",
+          "source_checked_at": "2026-12-01"
         },
         {
           "seat": "Committeewoman",
           "status": "filled",
-          "holder": "Lorraine Kulp"
+          "holder": "Lorraine Kulp",
+          "source_url": "https://lancasterrepublicans.com/rclc-committee-members/",
+          "source_checked_at": "2026-12-01"
         }
       ]
     },
@@ -1513,12 +1907,16 @@
         {
           "seat": "Committeeman",
           "status": "filled",
-          "holder": "Ronald Forsyth"
+          "holder": "Ronald Forsyth",
+          "source_url": "https://lancasterrepublicans.com/rclc-committee-members/",
+          "source_checked_at": "2026-12-01"
         },
         {
           "seat": "Committeewoman",
           "status": "filled",
-          "holder": "Betty Weaver"
+          "holder": "Betty Weaver",
+          "source_url": "https://lancasterrepublicans.com/rclc-committee-members/",
+          "source_checked_at": "2026-12-01"
         }
       ]
     },
@@ -1529,12 +1927,16 @@
         {
           "seat": "Committeeman",
           "status": "filled",
-          "holder": "James Cage"
+          "holder": "James Cage",
+          "source_url": "https://lancasterrepublicans.com/rclc-committee-members/",
+          "source_checked_at": "2026-12-01"
         },
         {
           "seat": "Committeewoman",
           "status": "filled",
-          "holder": "Dawn Cage"
+          "holder": "Dawn Cage",
+          "source_url": "https://lancasterrepublicans.com/rclc-committee-members/",
+          "source_checked_at": "2026-12-01"
         }
       ]
     },
@@ -1545,12 +1947,16 @@
         {
           "seat": "Committeeman",
           "status": "filled",
-          "holder": "Brian L Weiland"
+          "holder": "Bryan Weiland",
+          "source_url": "https://lancasterrepublicans.com/rclc-committee-members/",
+          "source_checked_at": "2026-12-01"
         },
         {
           "seat": "Committeewoman",
           "status": "filled",
-          "holder": "Aubri Weiland"
+          "holder": "Aubri Weiland",
+          "source_url": "https://lancasterrepublicans.com/rclc-committee-members/",
+          "source_checked_at": "2026-12-01"
         }
       ]
     },
@@ -1561,12 +1967,16 @@
         {
           "seat": "Committeeman",
           "status": "filled",
-          "holder": "Scott Dombach"
+          "holder": "Scott Dombach",
+          "source_url": "https://lancasterrepublicans.com/rclc-committee-members/",
+          "source_checked_at": "2026-12-01"
         },
         {
           "seat": "Committeewoman",
           "status": "filled",
-          "holder": "Robin W Church"
+          "holder": "Robin Church",
+          "source_url": "https://lancasterrepublicans.com/rclc-committee-members/",
+          "source_checked_at": "2026-12-01"
         }
       ]
     },
@@ -1577,12 +1987,16 @@
         {
           "seat": "Committeeman",
           "status": "filled",
-          "holder": "Donald Connelly"
+          "holder": "Donald Connelly",
+          "source_url": "https://lancasterrepublicans.com/rclc-committee-members/",
+          "source_checked_at": "2026-12-01"
         },
         {
           "seat": "Committeewoman",
           "status": "filled",
-          "holder": "Christine Connelly"
+          "holder": "Christine Connelly",
+          "source_url": "https://lancasterrepublicans.com/rclc-committee-members/",
+          "source_checked_at": "2026-12-01"
         }
       ]
     },
@@ -1593,12 +2007,16 @@
         {
           "seat": "Committeeman",
           "status": "filled",
-          "holder": "Steve Mohr"
+          "holder": "Stephen Mohr",
+          "source_url": "https://lancasterrepublicans.com/rclc-committee-members/",
+          "source_checked_at": "2026-12-01"
         },
         {
           "seat": "Committeewoman",
           "status": "filled",
-          "holder": "Kelly Heisey"
+          "holder": "Kelly Heisey",
+          "source_url": "https://lancasterrepublicans.com/rclc-committee-members/",
+          "source_checked_at": "2026-12-01"
         }
       ]
     },
@@ -1609,12 +2027,16 @@
         {
           "seat": "Committeeman",
           "status": "filled",
-          "holder": "Darren R Miller"
+          "holder": "Darren Miller",
+          "source_url": "https://lancasterrepublicans.com/rclc-committee-members/",
+          "source_checked_at": "2026-12-01"
         },
         {
           "seat": "Committeewoman",
           "status": "filled",
-          "holder": "Sarah Slobozien"
+          "holder": "Sarah Slobozien",
+          "source_url": "https://lancasterrepublicans.com/rclc-committee-members/",
+          "source_checked_at": "2026-12-01"
         }
       ]
     },
@@ -1625,12 +2047,16 @@
         {
           "seat": "Committeeman",
           "status": "filled",
-          "holder": "Christopher Dorr"
+          "holder": "Christopher Dorr",
+          "source_url": "https://lancasterrepublicans.com/rclc-committee-members/",
+          "source_checked_at": "2026-12-01"
         },
         {
           "seat": "Committeewoman",
           "status": "filled",
-          "holder": "Lydia Dorr"
+          "holder": "Lydia Dorr",
+          "source_url": "https://lancasterrepublicans.com/rclc-committee-members/",
+          "source_checked_at": "2026-12-01"
         }
       ]
     },
@@ -1641,12 +2067,16 @@
         {
           "seat": "Committeeman",
           "status": "filled",
-          "holder": "Tom Jones"
+          "holder": "Tom Jones",
+          "source_url": "https://lancasterrepublicans.com/rclc-committee-members/",
+          "source_checked_at": "2026-12-01"
         },
         {
           "seat": "Committeewoman",
           "status": "filled",
-          "holder": "Rochelle Jones"
+          "holder": "Rochelle Jones",
+          "source_url": "https://lancasterrepublicans.com/rclc-committee-members/",
+          "source_checked_at": "2026-12-01"
         }
       ]
     },
@@ -1657,12 +2087,16 @@
         {
           "seat": "Committeeman",
           "status": "filled",
-          "holder": "Jon Brandt"
+          "holder": "Jon Brandt",
+          "source_url": "https://lancasterrepublicans.com/rclc-committee-members/",
+          "source_checked_at": "2026-12-01"
         },
         {
           "seat": "Committeewoman",
           "status": "filled",
-          "holder": "Ginger L Wayde"
+          "holder": "Ginger Wayde",
+          "source_url": "https://lancasterrepublicans.com/rclc-committee-members/",
+          "source_checked_at": "2026-12-01"
         }
       ]
     },
@@ -1673,12 +2107,16 @@
         {
           "seat": "Committeeman",
           "status": "filled",
-          "holder": "Dale Aungst"
+          "holder": "Dale Aungst",
+          "source_url": "https://lancasterrepublicans.com/rclc-committee-members/",
+          "source_checked_at": "2026-12-01"
         },
         {
           "seat": "Committeewoman",
           "status": "filled",
-          "holder": "Diana Focht"
+          "holder": "Diana Focht",
+          "source_url": "https://lancasterrepublicans.com/rclc-committee-members/",
+          "source_checked_at": "2026-12-01"
         }
       ]
     },
@@ -1689,12 +2127,16 @@
         {
           "seat": "Committeeman",
           "status": "filled",
-          "holder": "Daniel Slade"
+          "holder": "Daniel Slade",
+          "source_url": "https://lancasterrepublicans.com/rclc-committee-members/",
+          "source_checked_at": "2026-12-01"
         },
         {
           "seat": "Committeewoman",
           "status": "filled",
-          "holder": "Stephanie Slade"
+          "holder": "Stephanie Slade",
+          "source_url": "https://lancasterrepublicans.com/rclc-committee-members/",
+          "source_checked_at": "2026-12-01"
         }
       ]
     },
@@ -1704,13 +2146,15 @@
       "seats": [
         {
           "seat": "Committeeman",
-          "status": "filled",
-          "holder": "Don Lamb"
+          "status": "empty",
+          "source_url": "https://lancasterrepublicans.com/rclc-committee-members/",
+          "source_checked_at": "2026-12-01"
         },
         {
           "seat": "Committeewoman",
-          "status": "filled",
-          "holder": "Nanette Lamb"
+          "status": "empty",
+          "source_url": "https://lancasterrepublicans.com/rclc-committee-members/",
+          "source_checked_at": "2026-12-01"
         }
       ]
     },
@@ -1721,12 +2165,16 @@
         {
           "seat": "Committeeman",
           "status": "filled",
-          "holder": "Bryan D Cutler"
+          "holder": "Bryan Cutler",
+          "source_url": "https://lancasterrepublicans.com/rclc-committee-members/",
+          "source_checked_at": "2026-12-01"
         },
         {
           "seat": "Committeewoman",
           "status": "filled",
-          "holder": "Cheyanne M Cutler"
+          "holder": "Cheyanne Cutler",
+          "source_url": "https://lancasterrepublicans.com/rclc-committee-members/",
+          "source_checked_at": "2026-12-01"
         }
       ]
     },
@@ -1736,13 +2184,16 @@
       "seats": [
         {
           "seat": "Committeeman",
-          "status": "filled",
-          "holder": "Thomas J Whitehill"
+          "status": "empty",
+          "source_url": "https://lancasterrepublicans.com/rclc-committee-members/",
+          "source_checked_at": "2026-12-01"
         },
         {
           "seat": "Committeewoman",
           "status": "filled",
-          "holder": "Tara J Welch"
+          "holder": "Tara Welch",
+          "source_url": "https://lancasterrepublicans.com/rclc-committee-members/",
+          "source_checked_at": "2026-12-01"
         }
       ]
     },
@@ -1753,12 +2204,16 @@
         {
           "seat": "Committeeman",
           "status": "filled",
-          "holder": "Leon Hurst"
+          "holder": "Leon Hurst",
+          "source_url": "https://lancasterrepublicans.com/rclc-committee-members/",
+          "source_checked_at": "2026-12-01"
         },
         {
           "seat": "Committeewoman",
           "status": "filled",
-          "holder": "Diane Hurst"
+          "holder": "Diane Hurst",
+          "source_url": "https://lancasterrepublicans.com/rclc-committee-members/",
+          "source_checked_at": "2026-12-01"
         }
       ]
     },
@@ -1769,12 +2224,16 @@
         {
           "seat": "Committeeman",
           "status": "filled",
-          "holder": "Bob Winegardner"
+          "holder": "Robert Winegardner",
+          "source_url": "https://lancasterrepublicans.com/rclc-committee-members/",
+          "source_checked_at": "2026-12-01"
         },
         {
           "seat": "Committeewoman",
           "status": "filled",
-          "holder": "Valerie A Spelman"
+          "holder": "Valerie Spelman",
+          "source_url": "https://lancasterrepublicans.com/rclc-committee-members/",
+          "source_checked_at": "2026-12-01"
         }
       ]
     },
@@ -1785,12 +2244,16 @@
         {
           "seat": "Committeeman",
           "status": "filled",
-          "holder": "James Shirk"
+          "holder": "James Shirk",
+          "source_url": "https://lancasterrepublicans.com/rclc-committee-members/",
+          "source_checked_at": "2026-12-01"
         },
         {
           "seat": "Committeewoman",
           "status": "filled",
-          "holder": "Anita C Yoder"
+          "holder": "Anita Yoder",
+          "source_url": "https://lancasterrepublicans.com/rclc-committee-members/",
+          "source_checked_at": "2026-12-01"
         }
       ]
     },
@@ -1801,12 +2264,16 @@
         {
           "seat": "Committeeman",
           "status": "filled",
-          "holder": "Justin Sauder"
+          "holder": "Justin Sauder",
+          "source_url": "https://lancasterrepublicans.com/rclc-committee-members/",
+          "source_checked_at": "2026-12-01"
         },
         {
           "seat": "Committeewoman",
           "status": "filled",
-          "holder": "Karen Sauder"
+          "holder": "Karen Sauder",
+          "source_url": "https://lancasterrepublicans.com/rclc-committee-members/",
+          "source_checked_at": "2026-12-01"
         }
       ]
     },
@@ -1817,11 +2284,15 @@
         {
           "seat": "Committeeman",
           "status": "filled",
-          "holder": "Steven Schulz"
+          "holder": "Steven Schulz",
+          "source_url": "https://lancasterrepublicans.com/rclc-committee-members/",
+          "source_checked_at": "2026-12-01"
         },
         {
           "seat": "Committeewoman",
-          "status": "empty"
+          "status": "empty",
+          "source_url": "https://lancasterrepublicans.com/rclc-committee-members/",
+          "source_checked_at": "2026-12-01"
         }
       ]
     },
@@ -1832,12 +2303,16 @@
         {
           "seat": "Committeeman",
           "status": "filled",
-          "holder": "Michael T Greiner"
+          "holder": "Michael Greiner",
+          "source_url": "https://lancasterrepublicans.com/rclc-committee-members/",
+          "source_checked_at": "2026-12-01"
         },
         {
           "seat": "Committeewoman",
           "status": "filled",
-          "holder": "Natale Benigno"
+          "holder": "Natalie Benigno",
+          "source_url": "https://lancasterrepublicans.com/rclc-committee-members/",
+          "source_checked_at": "2026-12-01"
         }
       ]
     },
@@ -1847,12 +2322,15 @@
       "seats": [
         {
           "seat": "Committeeman",
-          "status": "filled",
-          "holder": "David Thornton"
+          "status": "empty",
+          "source_url": "https://lancasterrepublicans.com/rclc-committee-members/",
+          "source_checked_at": "2026-12-01"
         },
         {
           "seat": "Committeewoman",
-          "status": "empty"
+          "status": "empty",
+          "source_url": "https://lancasterrepublicans.com/rclc-committee-members/",
+          "source_checked_at": "2026-12-01"
         }
       ]
     },
@@ -1863,12 +2341,16 @@
         {
           "seat": "Committeeman",
           "status": "filled",
-          "holder": "Dustin Giffing"
+          "holder": "Dustin Giffing",
+          "source_url": "https://lancasterrepublicans.com/rclc-committee-members/",
+          "source_checked_at": "2026-12-01"
         },
         {
           "seat": "Committeewoman",
           "status": "filled",
-          "holder": "Christina Giffing"
+          "holder": "Christina Giffing",
+          "source_url": "https://lancasterrepublicans.com/rclc-committee-members/",
+          "source_checked_at": "2026-12-01"
         }
       ]
     },
@@ -1879,12 +2361,16 @@
         {
           "seat": "Committeeman",
           "status": "filled",
-          "holder": "Gary Shenk"
+          "holder": "Gary Shenk",
+          "source_url": "https://lancasterrepublicans.com/rclc-committee-members/",
+          "source_checked_at": "2026-12-01"
         },
         {
           "seat": "Committeewoman",
           "status": "filled",
-          "holder": "Theresa A Diehl"
+          "holder": "Theresa Diehl",
+          "source_url": "https://lancasterrepublicans.com/rclc-committee-members/",
+          "source_checked_at": "2026-12-01"
         }
       ]
     },
@@ -1895,11 +2381,15 @@
         {
           "seat": "Committeeman",
           "status": "filled",
-          "holder": "Shawn M Landis"
+          "holder": "Shawn Landis",
+          "source_url": "https://lancasterrepublicans.com/rclc-committee-members/",
+          "source_checked_at": "2026-12-01"
         },
         {
           "seat": "Committeewoman",
-          "status": "empty"
+          "status": "empty",
+          "source_url": "https://lancasterrepublicans.com/rclc-committee-members/",
+          "source_checked_at": "2026-12-01"
         }
       ]
     },
@@ -1910,12 +2400,16 @@
         {
           "seat": "Committeeman",
           "status": "filled",
-          "holder": "Rob Rohrbach"
+          "holder": "Robert Rohrbach",
+          "source_url": "https://lancasterrepublicans.com/rclc-committee-members/",
+          "source_checked_at": "2026-12-01"
         },
         {
           "seat": "Committeewoman",
           "status": "filled",
-          "holder": "Marjorie Hornberger"
+          "holder": "Marjorie Hornberger",
+          "source_url": "https://lancasterrepublicans.com/rclc-committee-members/",
+          "source_checked_at": "2026-12-01"
         }
       ]
     },
@@ -1926,12 +2420,16 @@
         {
           "seat": "Committeeman",
           "status": "filled",
-          "holder": "Jack F Peters"
+          "holder": "Jack Peters",
+          "source_url": "https://lancasterrepublicans.com/rclc-committee-members/",
+          "source_checked_at": "2026-12-01"
         },
         {
           "seat": "Committeewoman",
           "status": "filled",
-          "holder": "Brenda Peters"
+          "holder": "Brenda Peters",
+          "source_url": "https://lancasterrepublicans.com/rclc-committee-members/",
+          "source_checked_at": "2026-12-01"
         }
       ]
     },
@@ -1942,12 +2440,16 @@
         {
           "seat": "Committeeman",
           "status": "filled",
-          "holder": "Leon J Ressler"
+          "holder": "Leon Ressler",
+          "source_url": "https://lancasterrepublicans.com/rclc-committee-members/",
+          "source_checked_at": "2026-12-01"
         },
         {
           "seat": "Committeewoman",
           "status": "filled",
-          "holder": "Louann Ressler"
+          "holder": "Lou Ann Ressler",
+          "source_url": "https://lancasterrepublicans.com/rclc-committee-members/",
+          "source_checked_at": "2026-12-01"
         }
       ]
     },
@@ -1958,12 +2460,16 @@
         {
           "seat": "Committeeman",
           "status": "filled",
-          "holder": "Jason D Smith"
+          "holder": "Jason Smith",
+          "source_url": "https://lancasterrepublicans.com/rclc-committee-members/",
+          "source_checked_at": "2026-12-01"
         },
         {
           "seat": "Committeewoman",
           "status": "filled",
-          "holder": "Jennifer Poletti"
+          "holder": "Jennifer Poletti",
+          "source_url": "https://lancasterrepublicans.com/rclc-committee-members/",
+          "source_checked_at": "2026-12-01"
         }
       ]
     },
@@ -1974,12 +2480,16 @@
         {
           "seat": "Committeeman",
           "status": "filled",
-          "holder": "Dylan T Bard"
+          "holder": "Dylan Bard",
+          "source_url": "https://lancasterrepublicans.com/rclc-committee-members/",
+          "source_checked_at": "2026-12-01"
         },
         {
           "seat": "Committeewoman",
           "status": "filled",
-          "holder": "Wendy Voulopos"
+          "holder": "Wendy Voulopos",
+          "source_url": "https://lancasterrepublicans.com/rclc-committee-members/",
+          "source_checked_at": "2026-12-01"
         }
       ]
     },
@@ -1990,11 +2500,15 @@
         {
           "seat": "Committeeman",
           "status": "filled",
-          "holder": "Mitchell J Barnes"
+          "holder": "Mitchell Barnes",
+          "source_url": "https://lancasterrepublicans.com/rclc-committee-members/",
+          "source_checked_at": "2026-12-01"
         },
         {
           "seat": "Committeewoman",
-          "status": "empty"
+          "status": "empty",
+          "source_url": "https://lancasterrepublicans.com/rclc-committee-members/",
+          "source_checked_at": "2026-12-01"
         }
       ]
     },
@@ -2005,14 +2519,16 @@
         {
           "seat": "Committeeman",
           "status": "filled",
-          "holder": "Brett R Miller"
+          "holder": "Brett Miller",
+          "source_url": "https://lancasterrepublicans.com/rclc-committee-members/",
+          "source_checked_at": "2026-12-01"
         },
         {
           "seat": "Committeewoman",
           "status": "filled",
-          "holder": "Jennifer L Miller",
-          "source_url": "https://electionresults.lancastercountypa.gov/cdn/results/01000000-0c90-bed5-2b89-08dc580b8c0e/Detailed%20Results_2b17c9e4-4bdc-46c9-8fac-fd472d371665.PDF",
-          "source_checked_at": "2026-11-28"
+          "holder": "Jennifer Miller",
+          "source_url": "https://lancasterrepublicans.com/rclc-committee-members/",
+          "source_checked_at": "2026-12-01"
         }
       ]
     },
@@ -2023,11 +2539,15 @@
         {
           "seat": "Committeeman",
           "status": "filled",
-          "holder": "Daniel C White"
+          "holder": "Dan White",
+          "source_url": "https://lancasterrepublicans.com/rclc-committee-members/",
+          "source_checked_at": "2026-12-01"
         },
         {
           "seat": "Committeewoman",
-          "status": "empty"
+          "status": "empty",
+          "source_url": "https://lancasterrepublicans.com/rclc-committee-members/",
+          "source_checked_at": "2026-12-01"
         }
       ]
     },
@@ -2038,11 +2558,15 @@
         {
           "seat": "Committeeman",
           "status": "filled",
-          "holder": "Adam T Aloisi"
+          "holder": "Adam Aloisi",
+          "source_url": "https://lancasterrepublicans.com/rclc-committee-members/",
+          "source_checked_at": "2026-12-01"
         },
         {
           "seat": "Committeewoman",
-          "status": "empty"
+          "status": "empty",
+          "source_url": "https://lancasterrepublicans.com/rclc-committee-members/",
+          "source_checked_at": "2026-12-01"
         }
       ]
     },
@@ -2053,12 +2577,16 @@
         {
           "seat": "Committeeman",
           "status": "filled",
-          "holder": "Ed Pfursich"
+          "holder": "Edwin Pfursich",
+          "source_url": "https://lancasterrepublicans.com/rclc-committee-members/",
+          "source_checked_at": "2026-12-01"
         },
         {
           "seat": "Committeewoman",
           "status": "filled",
-          "holder": "Jacquelyn Pfursich"
+          "holder": "Jacquelyn Pfursich",
+          "source_url": "https://lancasterrepublicans.com/rclc-committee-members/",
+          "source_checked_at": "2026-12-01"
         }
       ]
     },
@@ -2068,11 +2596,15 @@
       "seats": [
         {
           "seat": "Committeeman",
-          "status": "empty"
+          "status": "empty",
+          "source_url": "https://lancasterrepublicans.com/rclc-committee-members/",
+          "source_checked_at": "2026-12-01"
         },
         {
           "seat": "Committeewoman",
-          "status": "empty"
+          "status": "empty",
+          "source_url": "https://lancasterrepublicans.com/rclc-committee-members/",
+          "source_checked_at": "2026-12-01"
         }
       ]
     },
@@ -2083,12 +2615,16 @@
         {
           "seat": "Committeeman",
           "status": "filled",
-          "holder": "Guy G Borghi"
+          "holder": "Guy Borghi",
+          "source_url": "https://lancasterrepublicans.com/rclc-committee-members/",
+          "source_checked_at": "2026-12-01"
         },
         {
           "seat": "Committeewoman",
           "status": "filled",
-          "holder": "Janet L Borghi"
+          "holder": "Janet Borghi",
+          "source_url": "https://lancasterrepublicans.com/rclc-committee-members/",
+          "source_checked_at": "2026-12-01"
         }
       ]
     },
@@ -2098,11 +2634,15 @@
       "seats": [
         {
           "seat": "Committeeman",
-          "status": "unknown"
+          "status": "empty",
+          "source_url": "https://lancasterrepublicans.com/rclc-committee-members/",
+          "source_checked_at": "2026-12-01"
         },
         {
           "seat": "Committeewoman",
-          "status": "empty"
+          "status": "empty",
+          "source_url": "https://lancasterrepublicans.com/rclc-committee-members/",
+          "source_checked_at": "2026-12-01"
         }
       ]
     },
@@ -2113,12 +2653,16 @@
         {
           "seat": "Committeeman",
           "status": "filled",
-          "holder": "Scott Wiglesworth"
+          "holder": "Scott Wiglesworth",
+          "source_url": "https://lancasterrepublicans.com/rclc-committee-members/",
+          "source_checked_at": "2026-12-01"
         },
         {
           "seat": "Committeewoman",
           "status": "filled",
-          "holder": "Melissa Montgomery-Woolfolk"
+          "holder": "Melissa Montgomery-Woolfolk",
+          "source_url": "https://lancasterrepublicans.com/rclc-committee-members/",
+          "source_checked_at": "2026-12-01"
         }
       ]
     },
@@ -2128,11 +2672,15 @@
       "seats": [
         {
           "seat": "Committeeman",
-          "status": "unknown"
+          "status": "empty",
+          "source_url": "https://lancasterrepublicans.com/rclc-committee-members/",
+          "source_checked_at": "2026-12-01"
         },
         {
           "seat": "Committeewoman",
-          "status": "empty"
+          "status": "empty",
+          "source_url": "https://lancasterrepublicans.com/rclc-committee-members/",
+          "source_checked_at": "2026-12-01"
         }
       ]
     },
@@ -2143,12 +2691,16 @@
         {
           "seat": "Committeeman",
           "status": "filled",
-          "holder": "Douglas Brubaker"
+          "holder": "Doug Brubaker",
+          "source_url": "https://lancasterrepublicans.com/rclc-committee-members/",
+          "source_checked_at": "2026-12-01"
         },
         {
           "seat": "Committeewoman",
           "status": "filled",
-          "holder": "Thelma J McEvoy"
+          "holder": "Thelma McEvoy",
+          "source_url": "https://lancasterrepublicans.com/rclc-committee-members/",
+          "source_checked_at": "2026-12-01"
         }
       ]
     },
@@ -2159,12 +2711,16 @@
         {
           "seat": "Committeeman",
           "status": "filled",
-          "holder": "Michael Tallarico"
+          "holder": "Michael Tallarico",
+          "source_url": "https://lancasterrepublicans.com/rclc-committee-members/",
+          "source_checked_at": "2026-12-01"
         },
         {
           "seat": "Committeewoman",
           "status": "filled",
-          "holder": "Mary Anne Richards"
+          "holder": "Mary Anne Richards",
+          "source_url": "https://lancasterrepublicans.com/rclc-committee-members/",
+          "source_checked_at": "2026-12-01"
         }
       ]
     },
@@ -2175,11 +2731,15 @@
         {
           "seat": "Committeeman",
           "status": "filled",
-          "holder": "Alex D Tran"
+          "holder": "Alex Tran",
+          "source_url": "https://lancasterrepublicans.com/rclc-committee-members/",
+          "source_checked_at": "2026-12-01"
         },
         {
           "seat": "Committeewoman",
-          "status": "unknown"
+          "status": "empty",
+          "source_url": "https://lancasterrepublicans.com/rclc-committee-members/",
+          "source_checked_at": "2026-12-01"
         }
       ]
     },
@@ -2190,12 +2750,16 @@
         {
           "seat": "Committeeman",
           "status": "filled",
-          "holder": "Terry Trego"
+          "holder": "Terry Trego",
+          "source_url": "https://lancasterrepublicans.com/rclc-committee-members/",
+          "source_checked_at": "2026-12-01"
         },
         {
           "seat": "Committeewoman",
           "status": "filled",
-          "holder": "Holly Trego"
+          "holder": "Holly Trego",
+          "source_url": "https://lancasterrepublicans.com/rclc-committee-members/",
+          "source_checked_at": "2026-12-01"
         }
       ]
     },
@@ -2206,12 +2770,16 @@
         {
           "seat": "Committeeman",
           "status": "filled",
-          "holder": "Matthew Frigm"
+          "holder": "Matthew Frigm",
+          "source_url": "https://lancasterrepublicans.com/rclc-committee-members/",
+          "source_checked_at": "2026-12-01"
         },
         {
           "seat": "Committeewoman",
           "status": "filled",
-          "holder": "Carol A Frigm"
+          "holder": "Carol Frigm",
+          "source_url": "https://lancasterrepublicans.com/rclc-committee-members/",
+          "source_checked_at": "2026-12-01"
         }
       ]
     },
@@ -2221,11 +2789,15 @@
       "seats": [
         {
           "seat": "Committeeman",
-          "status": "unknown"
+          "status": "empty",
+          "source_url": "https://lancasterrepublicans.com/rclc-committee-members/",
+          "source_checked_at": "2026-12-01"
         },
         {
           "seat": "Committeewoman",
-          "status": "unknown"
+          "status": "empty",
+          "source_url": "https://lancasterrepublicans.com/rclc-committee-members/",
+          "source_checked_at": "2026-12-01"
         }
       ]
     },
@@ -2236,12 +2808,16 @@
         {
           "seat": "Committeeman",
           "status": "filled",
-          "holder": "Ed Fisher"
+          "holder": "Ed Fisher",
+          "source_url": "https://lancasterrepublicans.com/rclc-committee-members/",
+          "source_checked_at": "2026-12-01"
         },
         {
           "seat": "Committeewoman",
           "status": "filled",
-          "holder": "Debra Bixler"
+          "holder": "Debra Bixler",
+          "source_url": "https://lancasterrepublicans.com/rclc-committee-members/",
+          "source_checked_at": "2026-12-01"
         }
       ]
     },
@@ -2251,13 +2827,16 @@
       "seats": [
         {
           "seat": "Committeeman",
-          "status": "filled",
-          "holder": "Brent N Smith"
+          "status": "empty",
+          "source_url": "https://lancasterrepublicans.com/rclc-committee-members/",
+          "source_checked_at": "2026-12-01"
         },
         {
           "seat": "Committeewoman",
           "status": "filled",
-          "holder": "Elen O'Donnell"
+          "holder": "Elen O’Donnell",
+          "source_url": "https://lancasterrepublicans.com/rclc-committee-members/",
+          "source_checked_at": "2026-12-01"
         }
       ]
     },
@@ -2267,11 +2846,15 @@
       "seats": [
         {
           "seat": "Committeeman",
-          "status": "empty"
+          "status": "empty",
+          "source_url": "https://lancasterrepublicans.com/rclc-committee-members/",
+          "source_checked_at": "2026-12-01"
         },
         {
           "seat": "Committeewoman",
-          "status": "empty"
+          "status": "empty",
+          "source_url": "https://lancasterrepublicans.com/rclc-committee-members/",
+          "source_checked_at": "2026-12-01"
         }
       ]
     },
@@ -2282,12 +2865,16 @@
         {
           "seat": "Committeeman",
           "status": "filled",
-          "holder": "David M Dumeyer"
+          "holder": "David Dumeyer",
+          "source_url": "https://lancasterrepublicans.com/rclc-committee-members/",
+          "source_checked_at": "2026-12-01"
         },
         {
           "seat": "Committeewoman",
           "status": "filled",
-          "holder": "Trudy Kay Lapp"
+          "holder": "Trudy Lapp",
+          "source_url": "https://lancasterrepublicans.com/rclc-committee-members/",
+          "source_checked_at": "2026-12-01"
         }
       ]
     },
@@ -2298,11 +2885,15 @@
         {
           "seat": "Committeeman",
           "status": "filled",
-          "holder": "Luke Weaver"
+          "holder": "Luke Weaver",
+          "source_url": "https://lancasterrepublicans.com/rclc-committee-members/",
+          "source_checked_at": "2026-12-01"
         },
         {
           "seat": "Committeewoman",
-          "status": "empty"
+          "status": "empty",
+          "source_url": "https://lancasterrepublicans.com/rclc-committee-members/",
+          "source_checked_at": "2026-12-01"
         }
       ]
     },
@@ -2313,12 +2904,16 @@
         {
           "seat": "Committeeman",
           "status": "filled",
-          "holder": "Robert B Hayward Jr"
+          "holder": "Robert Hayward",
+          "source_url": "https://lancasterrepublicans.com/rclc-committee-members/",
+          "source_checked_at": "2026-12-01"
         },
         {
           "seat": "Committeewoman",
           "status": "filled",
-          "holder": "Denise Zabala"
+          "holder": "Denise Zabala",
+          "source_url": "https://lancasterrepublicans.com/rclc-committee-members/",
+          "source_checked_at": "2026-12-01"
         }
       ]
     },
@@ -2329,12 +2924,16 @@
         {
           "seat": "Committeeman",
           "status": "filled",
-          "holder": "Neal A Rice"
+          "holder": "Neal Rice",
+          "source_url": "https://lancasterrepublicans.com/rclc-committee-members/",
+          "source_checked_at": "2026-12-01"
         },
         {
           "seat": "Committeewoman",
           "status": "filled",
-          "holder": "Melissa S Rice"
+          "holder": "Melissa Rice",
+          "source_url": "https://lancasterrepublicans.com/rclc-committee-members/",
+          "source_checked_at": "2026-12-01"
         }
       ]
     },
@@ -2344,11 +2943,15 @@
       "seats": [
         {
           "seat": "Committeeman",
-          "status": "unknown"
+          "status": "empty",
+          "source_url": "https://lancasterrepublicans.com/rclc-committee-members/",
+          "source_checked_at": "2026-12-01"
         },
         {
           "seat": "Committeewoman",
-          "status": "empty"
+          "status": "empty",
+          "source_url": "https://lancasterrepublicans.com/rclc-committee-members/",
+          "source_checked_at": "2026-12-01"
         }
       ]
     },
@@ -2358,12 +2961,16 @@
       "seats": [
         {
           "seat": "Committeeman",
-          "status": "empty"
+          "status": "empty",
+          "source_url": "https://lancasterrepublicans.com/rclc-committee-members/",
+          "source_checked_at": "2026-12-01"
         },
         {
           "seat": "Committeewoman",
           "status": "filled",
-          "holder": "Marilynn R Davison"
+          "holder": "Marilynn Davison",
+          "source_url": "https://lancasterrepublicans.com/rclc-committee-members/",
+          "source_checked_at": "2026-12-01"
         }
       ]
     },
@@ -2374,12 +2981,16 @@
         {
           "seat": "Committeeman",
           "status": "filled",
-          "holder": "David L Reath"
+          "holder": "David Reath",
+          "source_url": "https://lancasterrepublicans.com/rclc-committee-members/",
+          "source_checked_at": "2026-12-01"
         },
         {
           "seat": "Committeewoman",
           "status": "filled",
-          "holder": "Gina L Reath"
+          "holder": "Gina Reath",
+          "source_url": "https://lancasterrepublicans.com/rclc-committee-members/",
+          "source_checked_at": "2026-12-01"
         }
       ]
     },
@@ -2390,12 +3001,16 @@
         {
           "seat": "Committeeman",
           "status": "filled",
-          "holder": "Merv Smucker"
+          "holder": "Merv Smucker",
+          "source_url": "https://lancasterrepublicans.com/rclc-committee-members/",
+          "source_checked_at": "2026-12-01"
         },
         {
           "seat": "Committeewoman",
           "status": "filled",
-          "holder": "Kathy S Smucker"
+          "holder": "Kathy Smucker",
+          "source_url": "https://lancasterrepublicans.com/rclc-committee-members/",
+          "source_checked_at": "2026-12-01"
         }
       ]
     },
@@ -2405,11 +3020,15 @@
       "seats": [
         {
           "seat": "Committeeman",
-          "status": "empty"
+          "status": "empty",
+          "source_url": "https://lancasterrepublicans.com/rclc-committee-members/",
+          "source_checked_at": "2026-12-01"
         },
         {
           "seat": "Committeewoman",
-          "status": "empty"
+          "status": "empty",
+          "source_url": "https://lancasterrepublicans.com/rclc-committee-members/",
+          "source_checked_at": "2026-12-01"
         }
       ]
     },
@@ -2420,12 +3039,16 @@
         {
           "seat": "Committeeman",
           "status": "filled",
-          "holder": "Ray D'Agostino"
+          "holder": "Ray D’Agostino",
+          "source_url": "https://lancasterrepublicans.com/rclc-committee-members/",
+          "source_checked_at": "2026-12-01"
         },
         {
           "seat": "Committeewoman",
           "status": "filled",
-          "holder": "Elaine T Benner"
+          "holder": "Elaine Benner",
+          "source_url": "https://lancasterrepublicans.com/rclc-committee-members/",
+          "source_checked_at": "2026-12-01"
         }
       ]
     },
@@ -2436,12 +3059,16 @@
         {
           "seat": "Committeeman",
           "status": "filled",
-          "holder": "Immo Sulyok"
+          "holder": "Immo Sulyok",
+          "source_url": "https://lancasterrepublicans.com/rclc-committee-members/",
+          "source_checked_at": "2026-12-01"
         },
         {
           "seat": "Committeewoman",
           "status": "filled",
-          "holder": "Cindy Smucker"
+          "holder": "Cynthia Smucker",
+          "source_url": "https://lancasterrepublicans.com/rclc-committee-members/",
+          "source_checked_at": "2026-12-01"
         }
       ]
     },
@@ -2452,11 +3079,15 @@
         {
           "seat": "Committeeman",
           "status": "filled",
-          "holder": "Eric Bieber"
+          "holder": "Eric Bieber",
+          "source_url": "https://lancasterrepublicans.com/rclc-committee-members/",
+          "source_checked_at": "2026-12-01"
         },
         {
           "seat": "Committeewoman",
-          "status": "unknown"
+          "status": "empty",
+          "source_url": "https://lancasterrepublicans.com/rclc-committee-members/",
+          "source_checked_at": "2026-12-01"
         }
       ]
     },
@@ -2467,12 +3098,16 @@
         {
           "seat": "Committeeman",
           "status": "filled",
-          "holder": "Hilmar L Fricke"
+          "holder": "Hilmar Fricke",
+          "source_url": "https://lancasterrepublicans.com/rclc-committee-members/",
+          "source_checked_at": "2026-12-01"
         },
         {
           "seat": "Committeewoman",
           "status": "filled",
-          "holder": "Fay Snyder"
+          "holder": "Fay Snyder",
+          "source_url": "https://lancasterrepublicans.com/rclc-committee-members/",
+          "source_checked_at": "2026-12-01"
         }
       ]
     },
@@ -2483,12 +3118,16 @@
         {
           "seat": "Committeeman",
           "status": "filled",
-          "holder": "Dustin A Dommel"
+          "holder": "Dusty Dommel",
+          "source_url": "https://lancasterrepublicans.com/rclc-committee-members/",
+          "source_checked_at": "2026-12-01"
         },
         {
           "seat": "Committeewoman",
           "status": "filled",
-          "holder": "Angie Eichelberger"
+          "holder": "Angela Eichelberger",
+          "source_url": "https://lancasterrepublicans.com/rclc-committee-members/",
+          "source_checked_at": "2026-12-01"
         }
       ]
     },
@@ -2499,12 +3138,16 @@
         {
           "seat": "Committeeman",
           "status": "filled",
-          "holder": "Marc Frampton"
+          "holder": "Marc Frampton",
+          "source_url": "https://lancasterrepublicans.com/rclc-committee-members/",
+          "source_checked_at": "2026-12-01"
         },
         {
           "seat": "Committeewoman",
           "status": "filled",
-          "holder": "Jean Maher"
+          "holder": "Jean Maher",
+          "source_url": "https://lancasterrepublicans.com/rclc-committee-members/",
+          "source_checked_at": "2026-12-01"
         }
       ]
     },
@@ -2515,12 +3158,16 @@
         {
           "seat": "Committeeman",
           "status": "filled",
-          "holder": "Geoffrey Beers"
+          "holder": "Geoff Beers",
+          "source_url": "https://lancasterrepublicans.com/rclc-committee-members/",
+          "source_checked_at": "2026-12-01"
         },
         {
           "seat": "Committeewoman",
           "status": "filled",
-          "holder": "Jennifer Beers"
+          "holder": "Jennifer Beers",
+          "source_url": "https://lancasterrepublicans.com/rclc-committee-members/",
+          "source_checked_at": "2026-12-01"
         }
       ]
     },
@@ -2531,12 +3178,16 @@
         {
           "seat": "Committeeman",
           "status": "filled",
-          "holder": "Jake Sudderth"
+          "holder": "Jake Sudderth",
+          "source_url": "https://lancasterrepublicans.com/rclc-committee-members/",
+          "source_checked_at": "2026-12-01"
         },
         {
           "seat": "Committeewoman",
           "status": "filled",
-          "holder": "Anne Rivers"
+          "holder": "Anne Rivers",
+          "source_url": "https://lancasterrepublicans.com/rclc-committee-members/",
+          "source_checked_at": "2026-12-01"
         }
       ]
     },
@@ -2546,11 +3197,15 @@
       "seats": [
         {
           "seat": "Committeeman",
-          "status": "empty"
+          "status": "empty",
+          "source_url": "https://lancasterrepublicans.com/rclc-committee-members/",
+          "source_checked_at": "2026-12-01"
         },
         {
           "seat": "Committeewoman",
-          "status": "empty"
+          "status": "empty",
+          "source_url": "https://lancasterrepublicans.com/rclc-committee-members/",
+          "source_checked_at": "2026-12-01"
         }
       ]
     },
@@ -2560,11 +3215,15 @@
       "seats": [
         {
           "seat": "Committeeman",
-          "status": "empty"
+          "status": "empty",
+          "source_url": "https://lancasterrepublicans.com/rclc-committee-members/",
+          "source_checked_at": "2026-12-01"
         },
         {
           "seat": "Committeewoman",
-          "status": "empty"
+          "status": "empty",
+          "source_url": "https://lancasterrepublicans.com/rclc-committee-members/",
+          "source_checked_at": "2026-12-01"
         }
       ]
     },
@@ -2574,11 +3233,15 @@
       "seats": [
         {
           "seat": "Committeeman",
-          "status": "empty"
+          "status": "empty",
+          "source_url": "https://lancasterrepublicans.com/rclc-committee-members/",
+          "source_checked_at": "2026-12-01"
         },
         {
           "seat": "Committeewoman",
-          "status": "empty"
+          "status": "empty",
+          "source_url": "https://lancasterrepublicans.com/rclc-committee-members/",
+          "source_checked_at": "2026-12-01"
         }
       ]
     },
@@ -2588,11 +3251,15 @@
       "seats": [
         {
           "seat": "Committeeman",
-          "status": "empty"
+          "status": "empty",
+          "source_url": "https://lancasterrepublicans.com/rclc-committee-members/",
+          "source_checked_at": "2026-12-01"
         },
         {
           "seat": "Committeewoman",
-          "status": "empty"
+          "status": "empty",
+          "source_url": "https://lancasterrepublicans.com/rclc-committee-members/",
+          "source_checked_at": "2026-12-01"
         }
       ]
     },
@@ -2603,11 +3270,16 @@
         {
           "seat": "Committeeman",
           "status": "filled",
-          "holder": "Max Anater"
+          "holder": "Max Anater",
+          "source_url": "https://lancasterrepublicans.com/rclc-committee-members/",
+          "source_checked_at": "2026-12-01"
         },
         {
           "seat": "Committeewoman",
-          "status": "unknown"
+          "status": "filled",
+          "holder": "Mary Anater",
+          "source_url": "https://lancasterrepublicans.com/rclc-committee-members/",
+          "source_checked_at": "2026-12-01"
         }
       ]
     },
@@ -2617,11 +3289,15 @@
       "seats": [
         {
           "seat": "Committeeman",
-          "status": "empty"
+          "status": "empty",
+          "source_url": "https://lancasterrepublicans.com/rclc-committee-members/",
+          "source_checked_at": "2026-12-01"
         },
         {
           "seat": "Committeewoman",
-          "status": "empty"
+          "status": "empty",
+          "source_url": "https://lancasterrepublicans.com/rclc-committee-members/",
+          "source_checked_at": "2026-12-01"
         }
       ]
     },
@@ -2631,11 +3307,17 @@
       "seats": [
         {
           "seat": "Committeeman",
-          "status": "unknown"
+          "status": "filled",
+          "holder": "Joe Mohler",
+          "source_url": "https://lancasterrepublicans.com/rclc-committee-members/",
+          "source_checked_at": "2026-12-01"
         },
         {
           "seat": "Committeewoman",
-          "status": "unknown"
+          "status": "filled",
+          "holder": "Linda Beveridge",
+          "source_url": "https://lancasterrepublicans.com/rclc-committee-members/",
+          "source_checked_at": "2026-12-01"
         }
       ]
     },
@@ -2645,11 +3327,15 @@
       "seats": [
         {
           "seat": "Committeeman",
-          "status": "empty"
+          "status": "empty",
+          "source_url": "https://lancasterrepublicans.com/rclc-committee-members/",
+          "source_checked_at": "2026-12-01"
         },
         {
           "seat": "Committeewoman",
-          "status": "empty"
+          "status": "empty",
+          "source_url": "https://lancasterrepublicans.com/rclc-committee-members/",
+          "source_checked_at": "2026-12-01"
         }
       ]
     },
@@ -2660,11 +3346,16 @@
         {
           "seat": "Committeeman",
           "status": "filled",
-          "holder": "Lee Esh"
+          "holder": "Lee Esh",
+          "source_url": "https://lancasterrepublicans.com/rclc-committee-members/",
+          "source_checked_at": "2026-12-01"
         },
         {
           "seat": "Committeewoman",
-          "status": "unknown"
+          "status": "filled",
+          "holder": "Lenea DeTore",
+          "source_url": "https://lancasterrepublicans.com/rclc-committee-members/",
+          "source_checked_at": "2026-12-01"
         }
       ]
     },
@@ -2675,12 +3366,16 @@
         {
           "seat": "Committeeman",
           "status": "filled",
-          "holder": "Lee Stoltzfus"
+          "holder": "Lee Stoltzfus",
+          "source_url": "https://lancasterrepublicans.com/rclc-committee-members/",
+          "source_checked_at": "2026-12-01"
         },
         {
           "seat": "Committeewoman",
           "status": "filled",
-          "holder": "Darlene Stoltzfus"
+          "holder": "Darlene Stoltzfus",
+          "source_url": "https://lancasterrepublicans.com/rclc-committee-members/",
+          "source_checked_at": "2026-12-01"
         }
       ]
     },
@@ -2691,12 +3386,16 @@
         {
           "seat": "Committeeman",
           "status": "filled",
-          "holder": "Keith J Greiner"
+          "holder": "Keith Greiner",
+          "source_url": "https://lancasterrepublicans.com/rclc-committee-members/",
+          "source_checked_at": "2026-12-01"
         },
         {
           "seat": "Committeewoman",
           "status": "filled",
-          "holder": "Dawn C Bomberger"
+          "holder": "Dawn Bomberger",
+          "source_url": "https://lancasterrepublicans.com/rclc-committee-members/",
+          "source_checked_at": "2026-12-01"
         }
       ]
     },
@@ -2707,12 +3406,16 @@
         {
           "seat": "Committeeman",
           "status": "filled",
-          "holder": "Eric D W Reath"
+          "holder": "Eric Reath",
+          "source_url": "https://lancasterrepublicans.com/rclc-committee-members/",
+          "source_checked_at": "2026-12-01"
         },
         {
           "seat": "Committeewoman",
           "status": "filled",
-          "holder": "Jenna I Reath"
+          "holder": "Jenna Reath",
+          "source_url": "https://lancasterrepublicans.com/rclc-committee-members/",
+          "source_checked_at": "2026-12-01"
         }
       ]
     },
@@ -2723,12 +3426,16 @@
         {
           "seat": "Committeeman",
           "status": "filled",
-          "holder": "Timothy Osborne"
+          "holder": "Timothy Osborne",
+          "source_url": "https://lancasterrepublicans.com/rclc-committee-members/",
+          "source_checked_at": "2026-12-01"
         },
         {
           "seat": "Committeewoman",
           "status": "filled",
-          "holder": "Kristy Osborne"
+          "holder": "Kristy Osborne",
+          "source_url": "https://lancasterrepublicans.com/rclc-committee-members/",
+          "source_checked_at": "2026-12-01"
         }
       ]
     },
@@ -2739,12 +3446,16 @@
         {
           "seat": "Committeeman",
           "status": "filled",
-          "holder": "Tyler Hochstetler"
+          "holder": "Tyler Hochstetler",
+          "source_url": "https://lancasterrepublicans.com/rclc-committee-members/",
+          "source_checked_at": "2026-12-01"
         },
         {
           "seat": "Committeewoman",
           "status": "filled",
-          "holder": "Duffy Johnson"
+          "holder": "Duffy Johnson",
+          "source_url": "https://lancasterrepublicans.com/rclc-committee-members/",
+          "source_checked_at": "2026-12-01"
         }
       ]
     },
@@ -2755,11 +3466,16 @@
         {
           "seat": "Committeeman",
           "status": "filled",
-          "holder": "Jon Kabel"
+          "holder": "Jon Kabel",
+          "source_url": "https://lancasterrepublicans.com/rclc-committee-members/",
+          "source_checked_at": "2026-12-01"
         },
         {
           "seat": "Committeewoman",
-          "status": "unknown"
+          "status": "filled",
+          "holder": "Laura Schultz",
+          "source_url": "https://lancasterrepublicans.com/rclc-committee-members/",
+          "source_checked_at": "2026-12-01"
         }
       ]
     },
@@ -2770,12 +3486,16 @@
         {
           "seat": "Committeeman",
           "status": "filled",
-          "holder": "R Larson Lundquist"
+          "holder": "R. Larson Lundquist",
+          "source_url": "https://lancasterrepublicans.com/rclc-committee-members/",
+          "source_checked_at": "2026-12-01"
         },
         {
           "seat": "Committeewoman",
           "status": "filled",
-          "holder": "Sara Irvine"
+          "holder": "Sarah Irvine",
+          "source_url": "https://lancasterrepublicans.com/rclc-committee-members/",
+          "source_checked_at": "2026-12-01"
         }
       ]
     },
@@ -2786,12 +3506,16 @@
         {
           "seat": "Committeeman",
           "status": "filled",
-          "holder": "Allen Wesley Carr Jr"
+          "holder": "Allen Wesley Carr Jr.",
+          "source_url": "https://lancasterrepublicans.com/rclc-committee-members/",
+          "source_checked_at": "2026-12-01"
         },
         {
           "seat": "Committeewoman",
           "status": "filled",
-          "holder": "Julia A Livingston"
+          "holder": "Julia Livingston",
+          "source_url": "https://lancasterrepublicans.com/rclc-committee-members/",
+          "source_checked_at": "2026-12-01"
         }
       ]
     },
@@ -2802,12 +3526,16 @@
         {
           "seat": "Committeeman",
           "status": "filled",
-          "holder": "Roy E Baldwin"
+          "holder": "Roy Baldwin",
+          "source_url": "https://lancasterrepublicans.com/rclc-committee-members/",
+          "source_checked_at": "2026-12-01"
         },
         {
           "seat": "Committeewoman",
           "status": "filled",
-          "holder": "Margaret B Barranger"
+          "holder": "Margaret Barranger",
+          "source_url": "https://lancasterrepublicans.com/rclc-committee-members/",
+          "source_checked_at": "2026-12-01"
         }
       ]
     },
@@ -2818,11 +3546,15 @@
         {
           "seat": "Committeeman",
           "status": "filled",
-          "holder": "Mark Stanavage"
+          "holder": "Mark Stanavage",
+          "source_url": "https://lancasterrepublicans.com/rclc-committee-members/",
+          "source_checked_at": "2026-12-01"
         },
         {
           "seat": "Committeewoman",
-          "status": "empty"
+          "status": "empty",
+          "source_url": "https://lancasterrepublicans.com/rclc-committee-members/",
+          "source_checked_at": "2026-12-01"
         }
       ]
     },
@@ -2832,11 +3564,15 @@
       "seats": [
         {
           "seat": "Committeeman",
-          "status": "empty"
+          "status": "empty",
+          "source_url": "https://lancasterrepublicans.com/rclc-committee-members/",
+          "source_checked_at": "2026-12-01"
         },
         {
           "seat": "Committeewoman",
-          "status": "empty"
+          "status": "empty",
+          "source_url": "https://lancasterrepublicans.com/rclc-committee-members/",
+          "source_checked_at": "2026-12-01"
         }
       ]
     },
@@ -2846,12 +3582,16 @@
       "seats": [
         {
           "seat": "Committeeman",
-          "status": "empty"
+          "status": "empty",
+          "source_url": "https://lancasterrepublicans.com/rclc-committee-members/",
+          "source_checked_at": "2026-12-01"
         },
         {
           "seat": "Committeewoman",
           "status": "filled",
-          "holder": "Beverly J Martin"
+          "holder": "Bev Martin",
+          "source_url": "https://lancasterrepublicans.com/rclc-committee-members/",
+          "source_checked_at": "2026-12-01"
         }
       ]
     },
@@ -2861,12 +3601,16 @@
       "seats": [
         {
           "seat": "Committeeman",
-          "status": "empty"
+          "status": "empty",
+          "source_url": "https://lancasterrepublicans.com/rclc-committee-members/",
+          "source_checked_at": "2026-12-01"
         },
         {
           "seat": "Committeewoman",
           "status": "filled",
-          "holder": "Barbara Green"
+          "holder": "Barbara Green",
+          "source_url": "https://lancasterrepublicans.com/rclc-committee-members/",
+          "source_checked_at": "2026-12-01"
         }
       ]
     },
@@ -2877,12 +3621,16 @@
         {
           "seat": "Committeeman",
           "status": "filled",
-          "holder": "Michael Rudisill"
+          "holder": "Michael Rudisill",
+          "source_url": "https://lancasterrepublicans.com/rclc-committee-members/",
+          "source_checked_at": "2026-12-01"
         },
         {
           "seat": "Committeewoman",
           "status": "filled",
-          "holder": "Julie Brooks Rudisill"
+          "holder": "Julie Rudisill",
+          "source_url": "https://lancasterrepublicans.com/rclc-committee-members/",
+          "source_checked_at": "2026-12-01"
         }
       ]
     },
@@ -2892,11 +3640,15 @@
       "seats": [
         {
           "seat": "Committeeman",
-          "status": "empty"
+          "status": "empty",
+          "source_url": "https://lancasterrepublicans.com/rclc-committee-members/",
+          "source_checked_at": "2026-12-01"
         },
         {
           "seat": "Committeewoman",
-          "status": "empty"
+          "status": "empty",
+          "source_url": "https://lancasterrepublicans.com/rclc-committee-members/",
+          "source_checked_at": "2026-12-01"
         }
       ]
     },
@@ -2906,11 +3658,16 @@
       "seats": [
         {
           "seat": "Committeeman",
-          "status": "unknown"
+          "status": "filled",
+          "holder": "Daryll Woemer",
+          "source_url": "https://lancasterrepublicans.com/rclc-committee-members/",
+          "source_checked_at": "2026-12-01"
         },
         {
           "seat": "Committeewoman",
-          "status": "empty"
+          "status": "empty",
+          "source_url": "https://lancasterrepublicans.com/rclc-committee-members/",
+          "source_checked_at": "2026-12-01"
         }
       ]
     },
@@ -2921,12 +3678,16 @@
         {
           "seat": "Committeeman",
           "status": "filled",
-          "holder": "Wendell Huyard"
+          "holder": "Wendell Huyard",
+          "source_url": "https://lancasterrepublicans.com/rclc-committee-members/",
+          "source_checked_at": "2026-12-01"
         },
         {
           "seat": "Committeewoman",
           "status": "filled",
-          "holder": "Mary Jo Huyard"
+          "holder": "Mary Jo Huyard",
+          "source_url": "https://lancasterrepublicans.com/rclc-committee-members/",
+          "source_checked_at": "2026-12-01"
         }
       ]
     },
@@ -2936,12 +3697,17 @@
       "seats": [
         {
           "seat": "Committeeman",
-          "status": "unknown"
+          "status": "filled",
+          "holder": "Jeffrey Metzger",
+          "source_url": "https://lancasterrepublicans.com/rclc-committee-members/",
+          "source_checked_at": "2026-12-01"
         },
         {
           "seat": "Committeewoman",
           "status": "filled",
-          "holder": "Cathy Kambouroglos"
+          "holder": "Cathy Kambouroglos",
+          "source_url": "https://lancasterrepublicans.com/rclc-committee-members/",
+          "source_checked_at": "2026-12-01"
         }
       ]
     },
@@ -2952,12 +3718,16 @@
         {
           "seat": "Committeeman",
           "status": "filled",
-          "holder": "Eric Beezer"
+          "holder": "Eric Beezer",
+          "source_url": "https://lancasterrepublicans.com/rclc-committee-members/",
+          "source_checked_at": "2026-12-01"
         },
         {
           "seat": "Committeewoman",
           "status": "filled",
-          "holder": "Valerie Harnish"
+          "holder": "Valerie Harnish",
+          "source_url": "https://lancasterrepublicans.com/rclc-committee-members/",
+          "source_checked_at": "2026-12-01"
         }
       ]
     },
@@ -2968,12 +3738,16 @@
         {
           "seat": "Committeeman",
           "status": "filled",
-          "holder": "Nathan Van Name"
+          "holder": "Nathan Van Name",
+          "source_url": "https://lancasterrepublicans.com/rclc-committee-members/",
+          "source_checked_at": "2026-12-01"
         },
         {
           "seat": "Committeewoman",
           "status": "filled",
-          "holder": "Corie Adams"
+          "holder": "Corie Adams",
+          "source_url": "https://lancasterrepublicans.com/rclc-committee-members/",
+          "source_checked_at": "2026-12-01"
         }
       ]
     },
@@ -2984,11 +3758,16 @@
         {
           "seat": "Committeeman",
           "status": "filled",
-          "holder": "Stephen Ferich"
+          "holder": "Steve Ferich",
+          "source_url": "https://lancasterrepublicans.com/rclc-committee-members/",
+          "source_checked_at": "2026-12-01"
         },
         {
           "seat": "Committeewoman",
-          "status": "unknown"
+          "status": "filled",
+          "holder": "Christine Wilson",
+          "source_url": "https://lancasterrepublicans.com/rclc-committee-members/",
+          "source_checked_at": "2026-12-01"
         }
       ]
     },
@@ -2999,11 +3778,15 @@
         {
           "seat": "Committeeman",
           "status": "filled",
-          "holder": "Kevin L Lapp"
+          "holder": "Kevin Lapp",
+          "source_url": "https://lancasterrepublicans.com/rclc-committee-members/",
+          "source_checked_at": "2026-12-01"
         },
         {
           "seat": "Committeewoman",
-          "status": "empty"
+          "status": "empty",
+          "source_url": "https://lancasterrepublicans.com/rclc-committee-members/",
+          "source_checked_at": "2026-12-01"
         }
       ]
     },
@@ -3013,11 +3796,16 @@
       "seats": [
         {
           "seat": "Committeeman",
-          "status": "unknown"
+          "status": "filled",
+          "holder": "Joey Eckman",
+          "source_url": "https://lancasterrepublicans.com/rclc-committee-members/",
+          "source_checked_at": "2026-12-01"
         },
         {
           "seat": "Committeewoman",
-          "status": "empty"
+          "status": "empty",
+          "source_url": "https://lancasterrepublicans.com/rclc-committee-members/",
+          "source_checked_at": "2026-12-01"
         }
       ]
     },
@@ -3027,13 +3815,16 @@
       "seats": [
         {
           "seat": "Committeeman",
-          "status": "filled",
-          "holder": "Nathan Geesey"
+          "status": "empty",
+          "source_url": "https://lancasterrepublicans.com/rclc-committee-members/",
+          "source_checked_at": "2026-12-01"
         },
         {
           "seat": "Committeewoman",
           "status": "filled",
-          "holder": "Anne L Cooper"
+          "holder": "Anne Cooper",
+          "source_url": "https://lancasterrepublicans.com/rclc-committee-members/",
+          "source_checked_at": "2026-12-01"
         }
       ]
     },
@@ -3043,11 +3834,17 @@
       "seats": [
         {
           "seat": "Committeeman",
-          "status": "unknown"
+          "status": "filled",
+          "holder": "Todd Heckman",
+          "source_url": "https://lancasterrepublicans.com/rclc-committee-members/",
+          "source_checked_at": "2026-12-01"
         },
         {
           "seat": "Committeewoman",
-          "status": "unknown"
+          "status": "filled",
+          "holder": "Sue Roehm",
+          "source_url": "https://lancasterrepublicans.com/rclc-committee-members/",
+          "source_checked_at": "2026-12-01"
         }
       ]
     },
@@ -3057,12 +3854,15 @@
       "seats": [
         {
           "seat": "Committeeman",
-          "status": "empty"
+          "status": "empty",
+          "source_url": "https://lancasterrepublicans.com/rclc-committee-members/",
+          "source_checked_at": "2026-12-01"
         },
         {
           "seat": "Committeewoman",
-          "status": "filled",
-          "holder": "Devon Musser"
+          "status": "empty",
+          "source_url": "https://lancasterrepublicans.com/rclc-committee-members/",
+          "source_checked_at": "2026-12-01"
         }
       ]
     },
@@ -3073,12 +3873,16 @@
         {
           "seat": "Committeeman",
           "status": "filled",
-          "holder": "Michael E Zimmerman"
+          "holder": "Michael Zimmerman",
+          "source_url": "https://lancasterrepublicans.com/rclc-committee-members/",
+          "source_checked_at": "2026-12-01"
         },
         {
           "seat": "Committeewoman",
           "status": "filled",
-          "holder": "Lisa L Buckwalter"
+          "holder": "Lisa Buckwalter",
+          "source_url": "https://lancasterrepublicans.com/rclc-committee-members/",
+          "source_checked_at": "2026-12-01"
         }
       ]
     },
@@ -3089,12 +3893,16 @@
         {
           "seat": "Committeeman",
           "status": "filled",
-          "holder": "Victor Knight"
+          "holder": "Victor Knight",
+          "source_url": "https://lancasterrepublicans.com/rclc-committee-members/",
+          "source_checked_at": "2026-12-01"
         },
         {
           "seat": "Committeewoman",
           "status": "filled",
-          "holder": "Michelle Knight"
+          "holder": "Michelle Knight",
+          "source_url": "https://lancasterrepublicans.com/rclc-committee-members/",
+          "source_checked_at": "2026-12-01"
         }
       ]
     },
@@ -3105,12 +3913,16 @@
         {
           "seat": "Committeeman",
           "status": "filled",
-          "holder": "Michael K Leaman"
+          "holder": "Michael Leaman",
+          "source_url": "https://lancasterrepublicans.com/rclc-committee-members/",
+          "source_checked_at": "2026-12-01"
         },
         {
           "seat": "Committeewoman",
           "status": "filled",
-          "holder": "Lori J Leaman"
+          "holder": "Lori Leaman",
+          "source_url": "https://lancasterrepublicans.com/rclc-committee-members/",
+          "source_checked_at": "2026-12-01"
         }
       ]
     },
@@ -3121,12 +3933,16 @@
         {
           "seat": "Committeeman",
           "status": "filled",
-          "holder": "Mark A Harris"
+          "holder": "Mark Harris",
+          "source_url": "https://lancasterrepublicans.com/rclc-committee-members/",
+          "source_checked_at": "2026-12-01"
         },
         {
           "seat": "Committeewoman",
           "status": "filled",
-          "holder": "Denise R Harris"
+          "holder": "Denise Harris",
+          "source_url": "https://lancasterrepublicans.com/rclc-committee-members/",
+          "source_checked_at": "2026-12-01"
         }
       ]
     },
@@ -3137,12 +3953,16 @@
         {
           "seat": "Committeeman",
           "status": "filled",
-          "holder": "Jim Keck"
+          "holder": "Jim Keck",
+          "source_url": "https://lancasterrepublicans.com/rclc-committee-members/",
+          "source_checked_at": "2026-12-01"
         },
         {
           "seat": "Committeewoman",
           "status": "filled",
-          "holder": "Stephanie A Keck"
+          "holder": "Stephanie Keck",
+          "source_url": "https://lancasterrepublicans.com/rclc-committee-members/",
+          "source_checked_at": "2026-12-01"
         }
       ]
     },
@@ -3153,12 +3973,16 @@
         {
           "seat": "Committeeman",
           "status": "filled",
-          "holder": "S Frederick Herr"
+          "holder": "Frederick Herr",
+          "source_url": "https://lancasterrepublicans.com/rclc-committee-members/",
+          "source_checked_at": "2026-12-01"
         },
         {
           "seat": "Committeewoman",
           "status": "filled",
-          "holder": "Martha Fiffer Raush"
+          "holder": "Martha “Fiffer” Raush",
+          "source_url": "https://lancasterrepublicans.com/rclc-committee-members/",
+          "source_checked_at": "2026-12-01"
         }
       ]
     },
@@ -3169,11 +3993,16 @@
         {
           "seat": "Committeeman",
           "status": "filled",
-          "holder": "Rolland King"
+          "holder": "Rolland King",
+          "source_url": "https://lancasterrepublicans.com/rclc-committee-members/",
+          "source_checked_at": "2026-12-01"
         },
         {
           "seat": "Committeewoman",
-          "status": "unknown"
+          "status": "filled",
+          "holder": "Zoe King",
+          "source_url": "https://lancasterrepublicans.com/rclc-committee-members/",
+          "source_checked_at": "2026-12-01"
         }
       ]
     },
@@ -3184,12 +4013,16 @@
         {
           "seat": "Committeeman",
           "status": "filled",
-          "holder": "Matthew B Reever"
+          "holder": "Matthew Reever",
+          "source_url": "https://lancasterrepublicans.com/rclc-committee-members/",
+          "source_checked_at": "2026-12-01"
         },
         {
           "seat": "Committeewoman",
           "status": "filled",
-          "holder": "Janet E Purcell"
+          "holder": "Janet Purcell",
+          "source_url": "https://lancasterrepublicans.com/rclc-committee-members/",
+          "source_checked_at": "2026-12-01"
         }
       ]
     },
@@ -3200,12 +4033,16 @@
         {
           "seat": "Committeeman",
           "status": "filled",
-          "holder": "Carlton Lee Rintz"
+          "holder": "Carlton “Herk” Rintz",
+          "source_url": "https://lancasterrepublicans.com/rclc-committee-members/",
+          "source_checked_at": "2026-12-01"
         },
         {
           "seat": "Committeewoman",
           "status": "filled",
-          "holder": "Cathy E Rintz"
+          "holder": "Cathy Rintz",
+          "source_url": "https://lancasterrepublicans.com/rclc-committee-members/",
+          "source_checked_at": "2026-12-01"
         }
       ]
     },
@@ -3216,11 +4053,15 @@
         {
           "seat": "Committeeman",
           "status": "filled",
-          "holder": "Jeffrey Weinman"
+          "holder": "Jeffrey Weinman",
+          "source_url": "https://lancasterrepublicans.com/rclc-committee-members/",
+          "source_checked_at": "2026-12-01"
         },
         {
           "seat": "Committeewoman",
-          "status": "empty"
+          "status": "empty",
+          "source_url": "https://lancasterrepublicans.com/rclc-committee-members/",
+          "source_checked_at": "2026-12-01"
         }
       ]
     },
@@ -3231,12 +4072,16 @@
         {
           "seat": "Committeeman",
           "status": "filled",
-          "holder": "Keith Edward Kauffman"
+          "holder": "Keith Kauffman",
+          "source_url": "https://lancasterrepublicans.com/rclc-committee-members/",
+          "source_checked_at": "2026-12-01"
         },
         {
           "seat": "Committeewoman",
           "status": "filled",
-          "holder": "Kathleen Trevino"
+          "holder": "Kathleen Trevino",
+          "source_url": "https://lancasterrepublicans.com/rclc-committee-members/",
+          "source_checked_at": "2026-12-01"
         }
       ]
     },
@@ -3247,12 +4092,16 @@
         {
           "seat": "Committeeman",
           "status": "filled",
-          "holder": "Mike Hall"
+          "holder": "Mike Hall",
+          "source_url": "https://lancasterrepublicans.com/rclc-committee-members/",
+          "source_checked_at": "2026-12-01"
         },
         {
           "seat": "Committeewoman",
           "status": "filled",
-          "holder": "Amber Martin"
+          "holder": "Amber Martin",
+          "source_url": "https://lancasterrepublicans.com/rclc-committee-members/",
+          "source_checked_at": "2026-12-01"
         }
       ]
     },
@@ -3263,12 +4112,16 @@
         {
           "seat": "Committeeman",
           "status": "filled",
-          "holder": "Alan Spoonhour"
+          "holder": "Alan Spoonhour",
+          "source_url": "https://lancasterrepublicans.com/rclc-committee-members/",
+          "source_checked_at": "2026-12-01"
         },
         {
           "seat": "Committeewoman",
           "status": "filled",
-          "holder": "Marcia Spoonhour"
+          "holder": "Marcia Spoonhour",
+          "source_url": "https://lancasterrepublicans.com/rclc-committee-members/",
+          "source_checked_at": "2026-12-01"
         }
       ]
     },
@@ -3279,12 +4132,16 @@
         {
           "seat": "Committeeman",
           "status": "filled",
-          "holder": "James Gilles"
+          "holder": "James Gilles",
+          "source_url": "https://lancasterrepublicans.com/rclc-committee-members/",
+          "source_checked_at": "2026-12-01"
         },
         {
           "seat": "Committeewoman",
           "status": "filled",
-          "holder": "Lori S Longenecker"
+          "holder": "Lori Longenecker",
+          "source_url": "https://lancasterrepublicans.com/rclc-committee-members/",
+          "source_checked_at": "2026-12-01"
         }
       ]
     },
@@ -3295,12 +4152,16 @@
         {
           "seat": "Committeeman",
           "status": "filled",
-          "holder": "James Shrum"
+          "holder": "James Shrum",
+          "source_url": "https://lancasterrepublicans.com/rclc-committee-members/",
+          "source_checked_at": "2026-12-01"
         },
         {
           "seat": "Committeewoman",
           "status": "filled",
-          "holder": "Nicky Woods"
+          "holder": "Nicole Woods",
+          "source_url": "https://lancasterrepublicans.com/rclc-committee-members/",
+          "source_checked_at": "2026-12-01"
         }
       ]
     },
@@ -3311,12 +4172,16 @@
         {
           "seat": "Committeeman",
           "status": "filled",
-          "holder": "Paul T Mummau Jr"
+          "holder": "Paul Mummau",
+          "source_url": "https://lancasterrepublicans.com/rclc-committee-members/",
+          "source_checked_at": "2026-12-01"
         },
         {
           "seat": "Committeewoman",
           "status": "filled",
-          "holder": "Donna Coble"
+          "holder": "Donna Coble",
+          "source_url": "https://lancasterrepublicans.com/rclc-committee-members/",
+          "source_checked_at": "2026-12-01"
         }
       ]
     },
@@ -3327,12 +4192,16 @@
         {
           "seat": "Committeeman",
           "status": "filled",
-          "holder": "Raymond Stoltzfus"
+          "holder": "Raymond Stoltzfus",
+          "source_url": "https://lancasterrepublicans.com/rclc-committee-members/",
+          "source_checked_at": "2026-12-01"
         },
         {
           "seat": "Committeewoman",
           "status": "filled",
-          "holder": "Emily Stoltzfus"
+          "holder": "Emily Stoltzfus",
+          "source_url": "https://lancasterrepublicans.com/rclc-committee-members/",
+          "source_checked_at": "2026-12-01"
         }
       ]
     },
@@ -3343,12 +4212,16 @@
         {
           "seat": "Committeeman",
           "status": "filled",
-          "holder": "Lonnel J Swarr"
+          "holder": "Lonnie Swarr",
+          "source_url": "https://lancasterrepublicans.com/rclc-committee-members/",
+          "source_checked_at": "2026-12-01"
         },
         {
           "seat": "Committeewoman",
           "status": "filled",
-          "holder": "Carrie Swarr"
+          "holder": "Carrie Swarr",
+          "source_url": "https://lancasterrepublicans.com/rclc-committee-members/",
+          "source_checked_at": "2026-12-01"
         }
       ]
     },
@@ -3358,11 +4231,16 @@
       "seats": [
         {
           "seat": "Committeeman",
-          "status": "unknown"
+          "status": "filled",
+          "holder": "James Starr",
+          "source_url": "https://lancasterrepublicans.com/rclc-committee-members/",
+          "source_checked_at": "2026-12-01"
         },
         {
           "seat": "Committeewoman",
-          "status": "empty"
+          "status": "empty",
+          "source_url": "https://lancasterrepublicans.com/rclc-committee-members/",
+          "source_checked_at": "2026-12-01"
         }
       ]
     },
@@ -3373,12 +4251,16 @@
         {
           "seat": "Committeeman",
           "status": "filled",
-          "holder": "Thomas Walsh"
+          "holder": "Thomas Walsh",
+          "source_url": "https://lancasterrepublicans.com/rclc-committee-members/",
+          "source_checked_at": "2026-12-01"
         },
         {
           "seat": "Committeewoman",
           "status": "filled",
-          "holder": "Loretta J Radanovic"
+          "holder": "Loretta Radanovic",
+          "source_url": "https://lancasterrepublicans.com/rclc-committee-members/",
+          "source_checked_at": "2026-12-01"
         }
       ]
     },
@@ -3388,11 +4270,15 @@
       "seats": [
         {
           "seat": "Committeeman",
-          "status": "unknown"
+          "status": "empty",
+          "source_url": "https://lancasterrepublicans.com/rclc-committee-members/",
+          "source_checked_at": "2026-12-01"
         },
         {
           "seat": "Committeewoman",
-          "status": "empty"
+          "status": "empty",
+          "source_url": "https://lancasterrepublicans.com/rclc-committee-members/",
+          "source_checked_at": "2026-12-01"
         }
       ]
     },
@@ -3403,12 +4289,16 @@
         {
           "seat": "Committeeman",
           "status": "filled",
-          "holder": "Michael D Novak"
+          "holder": "Michael Novak",
+          "source_url": "https://lancasterrepublicans.com/rclc-committee-members/",
+          "source_checked_at": "2026-12-01"
         },
         {
           "seat": "Committeewoman",
           "status": "filled",
-          "holder": "Beth V Novak"
+          "holder": "Beth Novak",
+          "source_url": "https://lancasterrepublicans.com/rclc-committee-members/",
+          "source_checked_at": "2026-12-01"
         }
       ]
     },
@@ -3419,12 +4309,16 @@
         {
           "seat": "Committeeman",
           "status": "filled",
-          "holder": "John Schroeder"
+          "holder": "John Schroeder",
+          "source_url": "https://lancasterrepublicans.com/rclc-committee-members/",
+          "source_checked_at": "2026-12-01"
         },
         {
           "seat": "Committeewoman",
           "status": "filled",
-          "holder": "Jill Schroeder"
+          "holder": "Jill Schroeder",
+          "source_url": "https://lancasterrepublicans.com/rclc-committee-members/",
+          "source_checked_at": "2026-12-01"
         }
       ]
     },
@@ -3435,12 +4329,16 @@
         {
           "seat": "Committeeman",
           "status": "filled",
-          "holder": "Brent A Siegrist"
+          "holder": "Brent Siegrist",
+          "source_url": "https://lancasterrepublicans.com/rclc-committee-members/",
+          "source_checked_at": "2026-12-01"
         },
         {
           "seat": "Committeewoman",
           "status": "filled",
-          "holder": "Esther Smoker"
+          "holder": "Esther Smoker",
+          "source_url": "https://lancasterrepublicans.com/rclc-committee-members/",
+          "source_checked_at": "2026-12-01"
         }
       ]
     },
@@ -3451,12 +4349,16 @@
         {
           "seat": "Committeeman",
           "status": "filled",
-          "holder": "Timothy J Ryan"
+          "holder": "Tim Ryan",
+          "source_url": "https://lancasterrepublicans.com/rclc-committee-members/",
+          "source_checked_at": "2026-12-01"
         },
         {
           "seat": "Committeewoman",
           "status": "filled",
-          "holder": "Tina Mummau Dagen"
+          "holder": "Michelle Nix",
+          "source_url": "https://lancasterrepublicans.com/rclc-committee-members/",
+          "source_checked_at": "2026-12-01"
         }
       ]
     },
@@ -3467,12 +4369,16 @@
         {
           "seat": "Committeeman",
           "status": "filled",
-          "holder": "Robert D Kettering"
+          "holder": "Robert Kettering",
+          "source_url": "https://lancasterrepublicans.com/rclc-committee-members/",
+          "source_checked_at": "2026-12-01"
         },
         {
           "seat": "Committeewoman",
           "status": "filled",
-          "holder": "Nancy Sprowls"
+          "holder": "Nancy Sprowls",
+          "source_url": "https://lancasterrepublicans.com/rclc-committee-members/",
+          "source_checked_at": "2026-12-01"
         }
       ]
     },
@@ -3483,12 +4389,16 @@
         {
           "seat": "Committeeman",
           "status": "filled",
-          "holder": "Ken Kowalski"
+          "holder": "Ken Kowalski",
+          "source_url": "https://lancasterrepublicans.com/rclc-committee-members/",
+          "source_checked_at": "2026-12-01"
         },
         {
           "seat": "Committeewoman",
           "status": "filled",
-          "holder": "Sara Shenk"
+          "holder": "Sara Shenk",
+          "source_url": "https://lancasterrepublicans.com/rclc-committee-members/",
+          "source_checked_at": "2026-12-01"
         }
       ]
     },
@@ -3499,12 +4409,16 @@
         {
           "seat": "Committeeman",
           "status": "filled",
-          "holder": "Mark E Erb"
+          "holder": "Mark Erb",
+          "source_url": "https://lancasterrepublicans.com/rclc-committee-members/",
+          "source_checked_at": "2026-12-01"
         },
         {
           "seat": "Committeewoman",
           "status": "filled",
-          "holder": "Ann M Hess"
+          "holder": "Ann Hess",
+          "source_url": "https://lancasterrepublicans.com/rclc-committee-members/",
+          "source_checked_at": "2026-12-01"
         }
       ]
     },
@@ -3514,12 +4428,15 @@
       "seats": [
         {
           "seat": "Committeeman",
-          "status": "unknown"
+          "status": "empty",
+          "source_url": "https://lancasterrepublicans.com/rclc-committee-members/",
+          "source_checked_at": "2026-12-01"
         },
         {
           "seat": "Committeewoman",
-          "status": "filled",
-          "holder": "Judy Mills"
+          "status": "empty",
+          "source_url": "https://lancasterrepublicans.com/rclc-committee-members/",
+          "source_checked_at": "2026-12-01"
         }
       ]
     },
@@ -3530,12 +4447,16 @@
         {
           "seat": "Committeeman",
           "status": "filled",
-          "holder": "Kyle Linardo"
+          "holder": "Kyle Linardo",
+          "source_url": "https://lancasterrepublicans.com/rclc-committee-members/",
+          "source_checked_at": "2026-12-01"
         },
         {
           "seat": "Committeewoman",
           "status": "filled",
-          "holder": "Lil Nissley"
+          "holder": "Lil Nissley",
+          "source_url": "https://lancasterrepublicans.com/rclc-committee-members/",
+          "source_checked_at": "2026-12-01"
         }
       ]
     },
@@ -3546,12 +4467,16 @@
         {
           "seat": "Committeeman",
           "status": "filled",
-          "holder": "Matt Wanner"
+          "holder": "J. Matthew Wanner",
+          "source_url": "https://lancasterrepublicans.com/rclc-committee-members/",
+          "source_checked_at": "2026-12-01"
         },
         {
           "seat": "Committeewoman",
           "status": "filled",
-          "holder": "Tamara Wanner"
+          "holder": "Tamara Wanner",
+          "source_url": "https://lancasterrepublicans.com/rclc-committee-members/",
+          "source_checked_at": "2026-12-01"
         }
       ]
     },
@@ -3562,12 +4487,16 @@
         {
           "seat": "Committeeman",
           "status": "filled",
-          "holder": "Robert L Beiler"
+          "holder": "Robert Beiler",
+          "source_url": "https://lancasterrepublicans.com/rclc-committee-members/",
+          "source_checked_at": "2026-12-01"
         },
         {
           "seat": "Committeewoman",
           "status": "filled",
-          "holder": "Teri Stoltzfus"
+          "holder": "Teri Stoltzfus",
+          "source_url": "https://lancasterrepublicans.com/rclc-committee-members/",
+          "source_checked_at": "2026-12-01"
         }
       ]
     },
@@ -3578,12 +4507,16 @@
         {
           "seat": "Committeeman",
           "status": "filled",
-          "holder": "Benjamin L Ingles"
+          "holder": "Ben Ingles",
+          "source_url": "https://lancasterrepublicans.com/rclc-committee-members/",
+          "source_checked_at": "2026-12-01"
         },
         {
           "seat": "Committeewoman",
           "status": "filled",
-          "holder": "Denise Byler"
+          "holder": "Denise Byler",
+          "source_url": "https://lancasterrepublicans.com/rclc-committee-members/",
+          "source_checked_at": "2026-12-01"
         }
       ]
     },
@@ -3594,12 +4527,16 @@
         {
           "seat": "Committeeman",
           "status": "filled",
-          "holder": "John Stoltzfus"
+          "holder": "John Stoltzfus",
+          "source_url": "https://lancasterrepublicans.com/rclc-committee-members/",
+          "source_checked_at": "2026-12-01"
         },
         {
           "seat": "Committeewoman",
           "status": "filled",
-          "holder": "Kelly Osborne"
+          "holder": "Kelly Osborne",
+          "source_url": "https://lancasterrepublicans.com/rclc-committee-members/",
+          "source_checked_at": "2026-12-01"
         }
       ]
     },
@@ -3610,12 +4547,16 @@
         {
           "seat": "Committeeman",
           "status": "filled",
-          "holder": "Rich Mellott"
+          "holder": "Richard Mellott",
+          "source_url": "https://lancasterrepublicans.com/rclc-committee-members/",
+          "source_checked_at": "2026-12-01"
         },
         {
           "seat": "Committeewoman",
           "status": "filled",
-          "holder": "Dale Keeney"
+          "holder": "Dale Keeney",
+          "source_url": "https://lancasterrepublicans.com/rclc-committee-members/",
+          "source_checked_at": "2026-12-01"
         }
       ]
     },
@@ -3626,14 +4567,16 @@
         {
           "seat": "Committeeman",
           "status": "filled",
-          "holder": "Jerry Steinman"
+          "holder": "Jerry Steinman",
+          "source_url": "https://lancasterrepublicans.com/rclc-committee-members/",
+          "source_checked_at": "2026-12-01"
         },
         {
           "seat": "Committeewoman",
           "status": "filled",
           "holder": "Kristy Kroeck",
-          "source_url": "https://www.warwick-republicans.com/about",
-          "source_checked_at": "2026-11-28"
+          "source_url": "https://lancasterrepublicans.com/rclc-committee-members/",
+          "source_checked_at": "2026-12-01"
         }
       ]
     },
@@ -3644,12 +4587,16 @@
         {
           "seat": "Committeeman",
           "status": "filled",
-          "holder": "Randall L Wenger"
+          "holder": "Randall Wenger",
+          "source_url": "https://lancasterrepublicans.com/rclc-committee-members/",
+          "source_checked_at": "2026-12-01"
         },
         {
           "seat": "Committeewoman",
           "status": "filled",
-          "holder": "Christina Ovalle"
+          "holder": "Christina Ovalle",
+          "source_url": "https://lancasterrepublicans.com/rclc-committee-members/",
+          "source_checked_at": "2026-12-01"
         }
       ]
     },
@@ -3659,11 +4606,15 @@
       "seats": [
         {
           "seat": "Committeeman",
-          "status": "empty"
+          "status": "empty",
+          "source_url": "https://lancasterrepublicans.com/rclc-committee-members/",
+          "source_checked_at": "2026-12-01"
         },
         {
           "seat": "Committeewoman",
-          "status": "empty"
+          "status": "empty",
+          "source_url": "https://lancasterrepublicans.com/rclc-committee-members/",
+          "source_checked_at": "2026-12-01"
         }
       ]
     },
@@ -3674,12 +4625,16 @@
         {
           "seat": "Committeeman",
           "status": "filled",
-          "holder": "Ryan Armstrong"
+          "holder": "Ryan Armstrong",
+          "source_url": "https://lancasterrepublicans.com/rclc-committee-members/",
+          "source_checked_at": "2026-12-01"
         },
         {
           "seat": "Committeewoman",
           "status": "filled",
-          "holder": "Angelea Lingo"
+          "holder": "Angie Lingo",
+          "source_url": "https://lancasterrepublicans.com/rclc-committee-members/",
+          "source_checked_at": "2026-12-01"
         }
       ]
     },
@@ -3690,12 +4645,16 @@
         {
           "seat": "Committeeman",
           "status": "filled",
-          "holder": "Scott Felty"
+          "holder": "Scott Felty",
+          "source_url": "https://lancasterrepublicans.com/rclc-committee-members/",
+          "source_checked_at": "2026-12-01"
         },
         {
           "seat": "Committeewoman",
           "status": "filled",
-          "holder": "Jessica Musser"
+          "holder": "Jessica Musser",
+          "source_url": "https://lancasterrepublicans.com/rclc-committee-members/",
+          "source_checked_at": "2026-12-01"
         }
       ]
     },
@@ -3706,12 +4665,16 @@
         {
           "seat": "Committeeman",
           "status": "filled",
-          "holder": "Justin Kratzer"
+          "holder": "Justin Kratzer",
+          "source_url": "https://lancasterrepublicans.com/rclc-committee-members/",
+          "source_checked_at": "2026-12-01"
         },
         {
           "seat": "Committeewoman",
           "status": "filled",
-          "holder": "Stephanie Hill"
+          "holder": "Stephanie Hill",
+          "source_url": "https://lancasterrepublicans.com/rclc-committee-members/",
+          "source_checked_at": "2026-12-01"
         }
       ]
     },
@@ -3721,13 +4684,16 @@
       "seats": [
         {
           "seat": "Committeeman",
-          "status": "filled",
-          "holder": "Andrew E Spade"
+          "status": "empty",
+          "source_url": "https://lancasterrepublicans.com/rclc-committee-members/",
+          "source_checked_at": "2026-12-01"
         },
         {
           "seat": "Committeewoman",
           "status": "filled",
-          "holder": "Nicole Weaver"
+          "holder": "Nicole Weaver",
+          "source_url": "https://lancasterrepublicans.com/rclc-committee-members/",
+          "source_checked_at": "2026-12-01"
         }
       ]
     },
@@ -3738,12 +4704,16 @@
         {
           "seat": "Committeeman",
           "status": "filled",
-          "holder": "Rick Rhinier"
+          "holder": "Rick Rhinier",
+          "source_url": "https://lancasterrepublicans.com/rclc-committee-members/",
+          "source_checked_at": "2026-12-01"
         },
         {
           "seat": "Committeewoman",
           "status": "filled",
-          "holder": "Jean Kelley"
+          "holder": "Jean Kelley",
+          "source_url": "https://lancasterrepublicans.com/rclc-committee-members/",
+          "source_checked_at": "2026-12-01"
         }
       ]
     }
@@ -3751,10 +4721,10 @@
   "totals": {
     "precincts": 240,
     "seats": 480,
-    "filled": 318,
-    "empty": 128,
+    "filled": 325,
+    "empty": 155,
     "empty_no_filer": 0,
-    "unknown": 34
+    "unknown": 0
   },
-  "notes": "Seat status from official precinct results for the REPUBLICAN COMMITTEEMAN and REPUBLICAN COMMITTEEWOMAN contests (vote for 1 each; the county candidate listing shows a 2-year term, so these seats are elected every even-year primary). filled = a ballot candidate received votes (no write-in total exceeded the ballot candidate anywhere). empty = no ballot candidate and zero votes cast. unknown = no ballot candidate but write-in votes were cast (including named write-ins), so a write-in may have won and accepted; the public report does not say. Precinct names are the contest titles printed in the results (Committeeman contest title used for both seats; Committeewoman titles in East Petersburg and two Hempfield districts omit the word 'District'). The results report has 241 reporting sections because Lancaster City 7-8 (0708) is reported in two parts (0708-2 CV and 0708-3 LS); their votes were combined into one 7-8 precinct, giving 240 committee districts and 480 seats. Appointments made after the primary are not captured. Holder names come from the official results export: on each seat already counted as filled, the winning ballot candidate as printed (named write-ins are never used). Warwick Area Republican Committee's public roster was checked 2026-11-28; its named members add evidence for filled seats in 16 Lancaster precincts. Its page is undated and 'VACANT' labels are not treated as verified vacancies. Different names on seats already filled by election results are retained for review; this roster may reflect later appointments or changes. The party bylaws, also present in the 2017 edition, require write-in committee members to receive at least the nomination-petition signature minimum; the county 2026 petition packet sets this at ten for a Republican Party Seat. In 91 previously unknown contests with no filed candidate, the certified report has one to nine total votes, so no write-in could qualify. Those seats are empty at the 2026 election date; appointments since then are unverified. The other 34 unresolved write-in seats remain unknown. Two previously unnamed filled committeewoman seats in East Petersburg North and East Hempfield Chestnut Ridge are named from their exact certified June 2, 2026 contest rows. Later membership changes are unknown."
+  "notes": "The Republican Committee of Lancaster County member roster, checked December 1, names 325 members and explicitly marks 155 seats VACANT in 240 precincts. November 30 is the page modification date shown in its public WordPress metadata. The 240 precinct labels were matched to the county primary inventory, and the roster order was checked against names in the election-derived data. The later party roster is the source for all seat statuses. The June 2 certified primary results are retained as historical evidence. Confirm any subsequent changes with the county party."
 }

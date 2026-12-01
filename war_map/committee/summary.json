@@ -20,11 +20,11 @@
  },
  "total": {
   "seats": 17946,
-  "filled": 5614,
-  "empty": 5003,
+  "filled": 5621,
+  "empty": 5030,
   "empty_no_filer": 169,
-  "unknown": 7160,
-  "named": 5598,
+  "unknown": 7126,
+  "named": 5605,
   "precincts": 8602,
   "mapped": 8271
  },
@@ -1887,21 +1887,24 @@
    "file": "lackawanna.json"
   },
   "Lancaster": {
-   "method": "election_results",
+   "method": "roster",
    "election": "May 19, 2026 General Primary",
-   "as_of": "2026-06-02",
-   "checked_at": "2026-11-28",
+   "as_of": "2026-11-30",
+   "checked_at": "2026-12-01",
    "coverage": "full",
    "precincts": 240,
    "seats": 480,
-   "filled": 318,
-   "empty": 128,
+   "filled": 325,
+   "empty": 155,
    "empty_no_filer": 0,
-   "unknown": 34,
-   "named": 318,
+   "unknown": 0,
+   "named": 325,
    "mapped": 239,
-   "later_roster_seats": 3,
-   "both_open": 47,
+   "later_roster_seats": 480,
+   "roster_vacancies": {
+    "2026-11-30": 155
+   },
+   "both_open": 58,
    "next_election": {
     "year": 2028,
     "date": "2028-04-25",
@@ -1913,6 +1916,16 @@
     "last_election_year": 2026
    },
    "sources": [
+    {
+     "url": "https://lancasterrepublicans.com/rclc-committee-members/",
+     "title": "Republican Committee of Lancaster County member roster, page updated November 30, 2026",
+     "type": "roster"
+    },
+    {
+     "url": "https://lancasterrepublicans.com/wp-json/wp/v2/pages/6695?_fields=date,modified,modified_gmt,link,content",
+     "title": "Public roster page and November 30 modification timestamp",
+     "type": "roster"
+    },
     {
      "url": "https://electionresults.lancastercountypa.gov/cdn/results/01000000-0c90-bed5-2b89-08dc580b8c0e/Detailed%20Results_2b17c9e4-4bdc-46c9-8fac-fd472d371665.PDF",
      "title": "Lancaster County 2026 Primary Election, Detailed Results Report (Precinct/District Results), official",
