@@ -1,6 +1,7 @@
 (async () => {
   const rows = document.getElementById('organization-rows');
   const search = document.getElementById('group-search');
+  const priority = document.getElementById('group-focus');
   const count = document.getElementById('group-count');
 
   async function readJSON(url) {
@@ -11,6 +12,8 @@
 
   function element(tag, text) {
     const node = document.createElement(tag);
+    const roles = { tr: 'row', td: 'cell', th: 'rowheader' };
+    if (roles[tag]) node.setAttribute('role', roles[tag]);
     if (text) node.textContent = text;
     return node;
   }
@@ -25,8 +28,9 @@
     return url ? new URL(url).pathname.replace(/\/$/, '').toLowerCase() : '';
   }
 
-  function evidenceCell(value) {
+  function evidenceCell(value, label) {
     const cell = element('td');
+    cell.dataset.label = label;
     if (value) cell.append(link(value[1], value[0]));
     else cell.textContent = 'Unverified';
     return cell;
@@ -44,7 +48,7 @@
     const [groups, accounts, evidence] = await Promise.all([
       readJSON('../groups.json?v=20261201-expanded4'),
       readJSON('../../accounts.json?v=20261201-landscape94'),
-      readJSON('evidence.json?v=20261201'),
+      readJSON('evidence.json?v=20261201-ux'),
     ]);
     const accountByProfile = new Map(accounts.map(account => [profileKey(account.profile_url), account]));
     groups.sort((a, b) => a.name.localeCompare(b.name));
@@ -52,6 +56,7 @@
     function render() {
       const query = search.value.trim().toLowerCase();
       const matches = groups.filter(group => {
+        if (priority.value && !group.focus[priority.value]) return false;
         const milestone = evidence[group.name]?.progress?.[0] ?? '';
         return [group.name, group.kind, group.scope, group.summary, milestone]
           .some(value => value.toLowerCase().includes(query));
@@ -70,6 +75,7 @@
         name.scope = 'row';
         name.append(link(group.site, group.name));
         const audience = element('td');
+        audience.dataset.label = 'X followers';
         audience.append(group.x
           ? link(group.x, account?.followers_display || 'Unverified')
           : document.createTextNode('Unverified'));
@@ -77,16 +83,24 @@
           audience.append(element('small', 'Checked ' + account.checked_at));
         }
         const mission = element('td', group.summary);
+        mission.dataset.label = 'Mission and priorities';
         const source = element('small');
         source.append(link(group.source, 'Mission source'));
         mission.append(source);
-        row.append(name, evidenceCell(record?.founded), audience, mission, evidenceCell(record?.progress));
+        if (priority.value) {
+          const focusSource = element('small');
+          const description = group.mode === 'coverage' ? 'Topic coverage' : 'Stated priority';
+          focusSource.append(link(group.focus[priority.value], description));
+          mission.append(focusSource);
+        }
+        row.append(name, evidenceCell(record?.founded, 'Founded'), audience, mission, evidenceCell(record?.progress, 'Documented progress'));
         result.append(row);
       }
       rows.replaceChildren(result);
     }
 
     search.addEventListener('input', render);
+    priority.addEventListener('change', render);
     render();
   } catch {
     resultMessage('Organization comparison unavailable. Use the priorities grid or X dashboard below.');

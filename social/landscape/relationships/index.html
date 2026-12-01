@@ -6,84 +6,101 @@
   <meta name="description" content="See which groups are formally connected, which claim the same chapters, and who shares the same resources.">
   <title>GOP and America First relationships | Young Patriots of Pennsylvania</title>
   <link rel="stylesheet" href="../../../theme.css">
-  <link rel="stylesheet" href="../../../directory.css">
+  <link rel="stylesheet" href="../../../directory.css?v=20261201-ux">
 </head>
 <body>
+  <a class="directory-skip" href="#main">Skip to content</a>
   <div class="directory">
-    <nav aria-label="Page navigation"><a href="../../../">Home</a><a href="../../">X Dashboard</a><a href="../">Landscape and priorities</a><a href="./" aria-current="page">Relationships</a><a href="#organization-comparison">Organization comparison</a><a href="../../../sitemap/">Site Map</a></nav>
-    <main id="main">
+    <nav aria-label="Page navigation"><a href="../../../">Home</a><a href="../../">X Dashboard</a><a href="../">Landscape and priorities</a><a href="./" aria-current="page">Relationships</a><a href="../../../sitemap/">Site Map</a></nav>
+    <main id="main" tabindex="-1">
       <header><h1>GOP and America First relationships</h1><p>See which groups are formally connected, which claim the same chapters, and who shares the same resources.</p></header>
-      <section aria-labelledby="connections">
-        <h2 id="connections">Connections and disputes</h2>
-        <p>Sources reviewed December 1, 2026. An arrow points from the group making the statement or publishing the link to the group it names. Public recommendations and profile links establish who shared a resource. Governance and funding require separate evidence.</p>
-        <div class="table-scroll" role="region" aria-label="Relationship evidence" tabindex="0">
-          <table>
-            <thead><tr><th scope="col">Relationship</th><th scope="col">Groups</th><th scope="col">Evidence</th></tr></thead>
-            <tbody>
-          <tr><td>Sister organizations</td><th scope="row">America First Policy Institute → America First Works</th><td>AFPI identifies Works as its sister advocacy organization. <a href="https://annualreport.americafirstpolicy.com/">AFPI annual report</a></td></tr>
-          <tr><td>Separate affiliated organizations</td><th scope="row">Turning Point USA → Turning Point Action</th><td>Turning Point USA describes Turning Point Action as a separate 501(c)(4) that works on elections and precinct leadership. <a href="https://tpusa.com/help/">TPUSA FAQ</a> · <a href="https://www.tpaction.com/about">Turning Point Action</a></td></tr>
-          <tr><td>Policy and advocacy partners</td><th scope="row">Heritage Foundation ↔ Heritage Action</th><td>Heritage Action describes itself as an independent partner affiliated with the foundation. <a href="https://heritageaction.com/about/">Heritage Action FAQ</a></td></tr>
-          <tr><td>Competing charter claims</td><th scope="row">College Republicans of America / National Federation of College Republicans</th><td>Both sources list Connecticut, Delaware, and Illinois. Current affiliation for those states remains unresolved in this review. <a href="https://www.uscollegegop.com/news/july-4-2025">CRA announcement</a> · <a href="https://www.nationalfcr.com/charters">NFCR charter list</a></td></tr>
-          <tr><td>Public recommendation</td><th scope="row">Monroe Society → America First Info</th><td>Monroe shared the directory in posts to help readers find local Young Republican and College Republican groups. <a href="https://x.com/monroe_society/status/2126750046712701075">November 28 post</a> · <a href="https://x.com/monroe_society/status/2127233601733562858">November 29 post</a></td></tr>
-          <tr><td>Profile links</td><th scope="row">Young Patriots profiles → America First Info</th><td>A December 1 review found 26 profiles displaying the directory URL. The profile list below is a dated snapshot. <a href="https://x.com/YPsOfAmerica">Young Patriots of America profile</a></td></tr>
-          <tr><td>Public distancing</td><th scope="row">Monroe Society → Young Patriots</th><td>Monroe said it was putting distance between itself and Young Patriots for now. <a href="https://x.com/monroe_society/status/2127559829401055394">Monroe statement</a></td></tr>
-          <tr><td>Directory listing</td><th scope="row">RINO Removal Project → Republicans for National Renewal / Precinct Strategy</th><td>The publisher describes a link exchange and offers featured placement for a fee. <a href="https://rinoremovalproject.org/strategic-partners/">Partner directory</a></td></tr>
-          <tr><td>Public support statement</td><th scope="row">Republicans for National Renewal → RINO Removal Project</th><td>Republicans for National Renewal separately says it assists the project. <a href="https://rnrenewal.org/">RNR home, Support Our Partners</a></td></tr>
-          <tr><td>Shared policy topic</td><th scope="row">Club for Growth / Republicans for National Renewal</th><td>Both address trade. Club for Growth calls for removing barriers. Republicans for National Renewal favors negotiating trade deals around American workers. <a href="https://www.clubforgrowth.org/issue/free-trade/">Club for Growth on trade</a> · <a href="https://rnrenewal.org/">RNR issue summary</a></td></tr>
-          <tr><td>Separate state party records</td><th scope="row">America First Party of Florida / America First Party of Nebraska</th><td>Each appears in its own state election authority’s records. An affiliation between the two is unverified. <a href="https://dos.fl.gov/elections/candidates-committees/political-parties/">Florida party register</a> · <a href="https://sos.nebraska.gov/secretary-state-certifies-two-new-political-parties">Nebraska certification</a></td></tr>
-            </tbody>
-          </table>
-        </div>
-      </section>
+      <nav class="section-links" aria-label="On this page"><a href="#organization-comparison">Compare organizations</a><a href="#connections">Connections and disputes</a><a href="#profile-links">X account snapshot</a><a href="#entity-status">Tax status</a></nav>
       <section id="organization-comparison" aria-labelledby="comparison-title">
         <h2 id="comparison-title">Organization age, mission and progress</h2>
         <p>Founding dates refer to the organizations. X follower snapshots link to the account and show when they were checked. Milestones include published tools, programs and reported results, with a source for each.</p>
         <p>For example, Turning Point USA and the College Republican National Committee both organize students. Their documented work gives you a way to compare chapter reach with campaign field training. America First Info and We the Precinct both cover local GOP participation, with a public directory and a precinct training project respectively.</p>
-        <label for="group-search">Search groups, missions and milestones</label>
-        <input id="group-search" type="search" placeholder="Try college, trade or precinct" autocomplete="off">
+        <div class="comparison-controls">
+          <label>Search groups, missions and milestones
+            <input id="group-search" type="search" placeholder="Try college, trade or precinct" autocomplete="off">
+          </label>
+          <label>Documented topic or priority
+            <select id="group-focus">
+              <option value="">All topics and priorities</option>
+              <option value="precinct">Precinct / party seats</option>
+              <option value="campus">Campus / youth</option>
+              <option value="borders">Borders / immigration</option>
+              <option value="jobs">Industry / jobs</option>
+              <option value="restraint">Foreign-policy restraint</option>
+              <option value="family">Family / education</option>
+              <option value="governance">Governance / elections</option>
+            </select>
+          </label>
+        </div>
         <p id="group-count" aria-live="polite"></p>
         <div class="table-scroll" role="region" aria-label="Organization comparison" tabindex="0">
-          <table>
-            <thead><tr><th scope="col">Organization</th><th scope="col">Founded</th><th scope="col">X followers</th><th scope="col">Mission and priorities</th><th scope="col">Documented progress</th></tr></thead>
-            <tbody id="organization-rows"><tr><td colspan="5">Loading organization records…</td></tr></tbody>
+          <table role="table" class="stacked-table">
+            <thead role="rowgroup"><tr role="row"><th role="columnheader" scope="col">Organization</th><th role="columnheader" scope="col">Founded</th><th role="columnheader" scope="col">X followers</th><th role="columnheader" scope="col">Mission and priorities</th><th role="columnheader" scope="col">Documented progress</th></tr></thead>
+            <tbody role="rowgroup" id="organization-rows"><tr role="row"><td role="cell" colspan="5">Loading organization records…</td></tr></tbody>
           </table>
         </div>
         <p><a href="../">Compare policy overlap in the priorities grid</a> · <a href="../../">Sort accounts by reach or recent activity</a></p>
+      </section>
+      <section aria-labelledby="connections">
+        <h2 id="connections">Connections and disputes</h2>
+        <p>Sources reviewed December 1, 2026. An arrow points from the group making the statement or publishing the link to the group it names. Public recommendations and profile links establish who shared a resource. Governance and funding require separate evidence.</p>
+        <div class="table-scroll" role="region" aria-label="Relationship evidence" tabindex="0">
+          <table role="table" class="stacked-table">
+            <thead role="rowgroup"><tr role="row"><th role="columnheader" scope="col">Relationship</th><th role="columnheader" scope="col">Groups</th><th role="columnheader" scope="col">Evidence</th></tr></thead>
+            <tbody role="rowgroup">
+          <tr role="row"><td role="cell" data-label="Relationship">Sister organizations</td><th role="rowheader" scope="row">America First Policy Institute → America First Works</th><td role="cell" data-label="Evidence">AFPI identifies Works as its sister advocacy organization. <a href="https://annualreport.americafirstpolicy.com/">AFPI annual report</a></td></tr>
+          <tr role="row"><td role="cell" data-label="Relationship">Separate affiliated organizations</td><th role="rowheader" scope="row">Turning Point USA → Turning Point Action</th><td role="cell" data-label="Evidence">Turning Point USA describes Turning Point Action as a separate 501(c)(4) that works on elections and precinct leadership. <a href="https://tpusa.com/help/">TPUSA FAQ</a> · <a href="https://www.tpaction.com/about">Turning Point Action</a></td></tr>
+          <tr role="row"><td role="cell" data-label="Relationship">Policy and advocacy partners</td><th role="rowheader" scope="row">Heritage Foundation ↔ Heritage Action</th><td role="cell" data-label="Evidence">Heritage Action describes itself as an independent partner affiliated with the foundation. <a href="https://heritageaction.com/about/">Heritage Action FAQ</a></td></tr>
+          <tr role="row"><td role="cell" data-label="Relationship">Competing charter claims</td><th role="rowheader" scope="row">College Republicans of America / National Federation of College Republicans</th><td role="cell" data-label="Evidence">Both sources list Connecticut, Delaware, and Illinois. Current affiliation for those states remains unresolved in this review. <a href="https://www.uscollegegop.com/news/july-4-2025">CRA announcement</a> · <a href="https://www.nationalfcr.com/charters">NFCR charter list</a></td></tr>
+          <tr role="row"><td role="cell" data-label="Relationship">Public recommendation</td><th role="rowheader" scope="row">Monroe Society → America First Info</th><td role="cell" data-label="Evidence">Monroe shared the directory in posts to help readers find local Young Republican and College Republican groups. <a href="https://x.com/monroe_society/status/2126750046712701075">November 28 post</a> · <a href="https://x.com/monroe_society/status/2127233601733562858">November 29 post</a></td></tr>
+          <tr role="row"><td role="cell" data-label="Relationship">Profile links</td><th role="rowheader" scope="row">Young Patriots profiles → America First Info</th><td role="cell" data-label="Evidence">A December 1 review found 26 profiles displaying the directory URL. The profile list below is a dated snapshot. <a href="https://x.com/YPsOfAmerica">Young Patriots of America profile</a></td></tr>
+          <tr role="row"><td role="cell" data-label="Relationship">Public distancing</td><th role="rowheader" scope="row">Monroe Society → Young Patriots</th><td role="cell" data-label="Evidence">Monroe said it was putting distance between itself and Young Patriots for now. <a href="https://x.com/monroe_society/status/2127559829401055394">Monroe statement</a></td></tr>
+          <tr role="row"><td role="cell" data-label="Relationship">Directory listing</td><th role="rowheader" scope="row">RINO Removal Project → Republicans for National Renewal / Precinct Strategy</th><td role="cell" data-label="Evidence">The publisher describes a link exchange and offers featured placement for a fee. <a href="https://rinoremovalproject.org/strategic-partners/">Partner directory</a></td></tr>
+          <tr role="row"><td role="cell" data-label="Relationship">Public support statement</td><th role="rowheader" scope="row">Republicans for National Renewal → RINO Removal Project</th><td role="cell" data-label="Evidence">Republicans for National Renewal separately says it assists the project. <a href="https://rnrenewal.org/">RNR home, Support Our Partners</a></td></tr>
+          <tr role="row"><td role="cell" data-label="Relationship">Shared policy topic</td><th role="rowheader" scope="row">Club for Growth / Republicans for National Renewal</th><td role="cell" data-label="Evidence">Both address trade. Club for Growth calls for removing barriers. Republicans for National Renewal favors negotiating trade deals around American workers. <a href="https://www.clubforgrowth.org/issue/free-trade/">Club for Growth on trade</a> · <a href="https://rnrenewal.org/">RNR issue summary</a></td></tr>
+          <tr role="row"><td role="cell" data-label="Relationship">Separate state party records</td><th role="rowheader" scope="row">America First Party of Florida / America First Party of Nebraska</th><td role="cell" data-label="Evidence">Each appears in its own state election authority’s records. An affiliation between the two is unverified. <a href="https://dos.fl.gov/elections/candidates-committees/political-parties/">Florida party register</a> · <a href="https://sos.nebraska.gov/secretary-state-certifies-two-new-political-parties">Nebraska certification</a></td></tr>
+            </tbody>
+          </table>
+        </div>
       </section>
       <details id="profile-links" open>
         <summary>26 Young Patriots profile links observed December 1, 2026</summary>
         <p>Each displayed amfirstinfo.com in its profile when checked. The snapshot covers the profiles reviewed, and website links may change.</p>
         <p>Dates and counts shown here were observed on X on December 1, 2026. The join date is the age of the account. These counts measure audience size at the time of review.</p>
         <div class="table-scroll" role="region" aria-label="X account snapshot" tabindex="0">
-          <table class="account-snapshot">
-            <thead><tr><th scope="col">X profile</th><th scope="col">Joined X</th><th scope="col">Followers</th></tr></thead>
-            <tbody>
-              <tr><th scope="row"><a href="https://x.com/NebraskaYP">@NebraskaYP</a></th><td>Unverified</td><td>Unverified</td></tr>
-              <tr><th scope="row"><a href="https://x.com/Youngpatriotsec">@Youngpatriotsec</a></th><td>November 2026</td><td>554</td></tr>
-              <tr><th scope="row"><a href="https://x.com/YoungPatriotsVA">@YoungPatriotsVA</a></th><td>November 2026</td><td>504</td></tr>
-              <tr><th scope="row"><a href="https://x.com/YPCOFrontRange">@YPCOFrontRange</a></th><td>Unverified</td><td>Unverified</td></tr>
-              <tr><th scope="row"><a href="https://x.com/YPofDallas">@YPofDallas</a></th><td>September 2017</td><td>Unverified</td></tr>
-              <tr><th scope="row"><a href="https://x.com/YPofLouisiana">@YPofLouisiana</a></th><td>July 2020</td><td>Unverified</td></tr>
-              <tr><th scope="row"><a href="https://x.com/YPofNorcal">@YPofNorcal</a></th><td>Unverified</td><td>Unverified</td></tr>
-              <tr><th scope="row"><a href="https://x.com/YPofThePlains">@YPofThePlains</a></th><td>Unverified</td><td>Unverified</td></tr>
-              <tr><th scope="row"><a href="https://x.com/YPsofAlaska">@YPsofAlaska</a></th><td>Unverified</td><td>Unverified</td></tr>
-              <tr><th scope="row"><a href="https://x.com/YPsOfAmerica">@YPsOfAmerica</a></th><td>October 2026</td><td>≈ 17.2K</td></tr>
-              <tr><th scope="row"><a href="https://x.com/YPsOfCalifornia">@YPsOfCalifornia</a></th><td>Unverified</td><td>Unverified</td></tr>
-              <tr><th scope="row"><a href="https://x.com/YPsofCincinnati">@YPsofCincinnati</a></th><td>Unverified</td><td>Unverified</td></tr>
-              <tr><th scope="row"><a href="https://x.com/YPsOfDixie">@YPsOfDixie</a></th><td>Unverified</td><td>Unverified</td></tr>
-              <tr><th scope="row"><a href="https://x.com/YPsOfGeorgia">@YPsOfGeorgia</a></th><td>Unverified</td><td>Unverified</td></tr>
-              <tr><th scope="row"><a href="https://x.com/YPsOfHawaii">@YPsOfHawaii</a></th><td>November 2026</td><td>722</td></tr>
-              <tr><th scope="row"><a href="https://x.com/YPsOfIdaho">@YPsOfIdaho</a></th><td>Unverified</td><td>Unverified</td></tr>
-              <tr><th scope="row"><a href="https://x.com/YPsofIllinois">@YPsofIllinois</a></th><td>November 2026</td><td>1,127</td></tr>
-              <tr><th scope="row"><a href="https://x.com/YPsOfMars">@YPsOfMars</a></th><td>Unverified</td><td>Unverified</td></tr>
-              <tr><th scope="row"><a href="https://x.com/YPsOfMichigan">@YPsOfMichigan</a></th><td>November 2026</td><td>3,634</td></tr>
-              <tr><th scope="row"><a href="https://x.com/YPsOfNEOhio">@YPsOfNEOhio</a></th><td>Unverified</td><td>Unverified</td></tr>
-              <tr><th scope="row"><a href="https://x.com/YPsOfNewYork">@YPsOfNewYork</a></th><td>Unverified</td><td>Unverified</td></tr>
-              <tr><th scope="row"><a href="https://x.com/YPsOfNorthDakot">@YPsOfNorthDakot</a></th><td>November 2026</td><td>902</td></tr>
-              <tr><th scope="row"><a href="https://x.com/YPsofNY">@YPsofNY</a></th><td>November 2026</td><td>1,027</td></tr>
-              <tr><th scope="row"><a href="https://x.com/YPsOfOklahoma">@YPsOfOklahoma</a></th><td>September 2025</td><td>1,842</td></tr>
-              <tr><th scope="row"><a href="https://x.com/YPsOfPNW">@YPsOfPNW</a></th><td>November 2026</td><td>766</td></tr>
-              <tr><th scope="row"><a href="https://x.com/YPsOfWisconsin">@YPsOfWisconsin</a></th><td>November 2026</td><td>2,277</td></tr>
+          <table role="table" class="account-snapshot">
+            <thead role="rowgroup"><tr role="row"><th role="columnheader" scope="col">X profile</th><th role="columnheader" scope="col">Joined X</th><th role="columnheader" scope="col">Followers</th></tr></thead>
+            <tbody role="rowgroup">
+              <tr role="row"><th role="rowheader" scope="row"><a href="https://x.com/NebraskaYP">@NebraskaYP</a></th><td role="cell">Unverified</td><td role="cell">Unverified</td></tr>
+              <tr role="row"><th role="rowheader" scope="row"><a href="https://x.com/Youngpatriotsec">@Youngpatriotsec</a></th><td role="cell">November 2026</td><td role="cell">554</td></tr>
+              <tr role="row"><th role="rowheader" scope="row"><a href="https://x.com/YoungPatriotsVA">@YoungPatriotsVA</a></th><td role="cell">November 2026</td><td role="cell">504</td></tr>
+              <tr role="row"><th role="rowheader" scope="row"><a href="https://x.com/YPCOFrontRange">@YPCOFrontRange</a></th><td role="cell">Unverified</td><td role="cell">Unverified</td></tr>
+              <tr role="row"><th role="rowheader" scope="row"><a href="https://x.com/YPofDallas">@YPofDallas</a></th><td role="cell">September 2017</td><td role="cell">Unverified</td></tr>
+              <tr role="row"><th role="rowheader" scope="row"><a href="https://x.com/YPofLouisiana">@YPofLouisiana</a></th><td role="cell">July 2020</td><td role="cell">Unverified</td></tr>
+              <tr role="row"><th role="rowheader" scope="row"><a href="https://x.com/YPofNorcal">@YPofNorcal</a></th><td role="cell">Unverified</td><td role="cell">Unverified</td></tr>
+              <tr role="row"><th role="rowheader" scope="row"><a href="https://x.com/YPofThePlains">@YPofThePlains</a></th><td role="cell">Unverified</td><td role="cell">Unverified</td></tr>
+              <tr role="row"><th role="rowheader" scope="row"><a href="https://x.com/YPsofAlaska">@YPsofAlaska</a></th><td role="cell">Unverified</td><td role="cell">Unverified</td></tr>
+              <tr role="row"><th role="rowheader" scope="row"><a href="https://x.com/YPsOfAmerica">@YPsOfAmerica</a></th><td role="cell">October 2026</td><td role="cell">≈ 17.2K</td></tr>
+              <tr role="row"><th role="rowheader" scope="row"><a href="https://x.com/YPsOfCalifornia">@YPsOfCalifornia</a></th><td role="cell">Unverified</td><td role="cell">Unverified</td></tr>
+              <tr role="row"><th role="rowheader" scope="row"><a href="https://x.com/YPsofCincinnati">@YPsofCincinnati</a></th><td role="cell">Unverified</td><td role="cell">Unverified</td></tr>
+              <tr role="row"><th role="rowheader" scope="row"><a href="https://x.com/YPsOfDixie">@YPsOfDixie</a></th><td role="cell">Unverified</td><td role="cell">Unverified</td></tr>
+              <tr role="row"><th role="rowheader" scope="row"><a href="https://x.com/YPsOfGeorgia">@YPsOfGeorgia</a></th><td role="cell">Unverified</td><td role="cell">Unverified</td></tr>
+              <tr role="row"><th role="rowheader" scope="row"><a href="https://x.com/YPsOfHawaii">@YPsOfHawaii</a></th><td role="cell">November 2026</td><td role="cell">722</td></tr>
+              <tr role="row"><th role="rowheader" scope="row"><a href="https://x.com/YPsOfIdaho">@YPsOfIdaho</a></th><td role="cell">Unverified</td><td role="cell">Unverified</td></tr>
+              <tr role="row"><th role="rowheader" scope="row"><a href="https://x.com/YPsofIllinois">@YPsofIllinois</a></th><td role="cell">November 2026</td><td role="cell">1,127</td></tr>
+              <tr role="row"><th role="rowheader" scope="row"><a href="https://x.com/YPsOfMars">@YPsOfMars</a></th><td role="cell">Unverified</td><td role="cell">Unverified</td></tr>
+              <tr role="row"><th role="rowheader" scope="row"><a href="https://x.com/YPsOfMichigan">@YPsOfMichigan</a></th><td role="cell">November 2026</td><td role="cell">3,634</td></tr>
+              <tr role="row"><th role="rowheader" scope="row"><a href="https://x.com/YPsOfNEOhio">@YPsOfNEOhio</a></th><td role="cell">Unverified</td><td role="cell">Unverified</td></tr>
+              <tr role="row"><th role="rowheader" scope="row"><a href="https://x.com/YPsOfNewYork">@YPsOfNewYork</a></th><td role="cell">Unverified</td><td role="cell">Unverified</td></tr>
+              <tr role="row"><th role="rowheader" scope="row"><a href="https://x.com/YPsOfNorthDakot">@YPsOfNorthDakot</a></th><td role="cell">November 2026</td><td role="cell">902</td></tr>
+              <tr role="row"><th role="rowheader" scope="row"><a href="https://x.com/YPsofNY">@YPsofNY</a></th><td role="cell">November 2026</td><td role="cell">1,027</td></tr>
+              <tr role="row"><th role="rowheader" scope="row"><a href="https://x.com/YPsOfOklahoma">@YPsOfOklahoma</a></th><td role="cell">September 2025</td><td role="cell">1,842</td></tr>
+              <tr role="row"><th role="rowheader" scope="row"><a href="https://x.com/YPsOfPNW">@YPsOfPNW</a></th><td role="cell">November 2026</td><td role="cell">766</td></tr>
+              <tr role="row"><th role="rowheader" scope="row"><a href="https://x.com/YPsOfWisconsin">@YPsOfWisconsin</a></th><td role="cell">November 2026</td><td role="cell">2,277</td></tr>
             </tbody>
           </table>
         </div>
@@ -99,6 +116,6 @@
       </section>
     </main>
   </div>
-  <script src="comparison.js?v=20261201" defer></script>
+  <script src="comparison.js?v=20261201-ux" defer></script>
 </body>
 </html>

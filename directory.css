@@ -18,3 +18,27 @@
 .directory input[type="search"]{display:block;width:min(100%,26rem);margin:.3rem 0 .75rem;padding:.55rem .7rem;border:1px solid var(--gold-ink);border-radius:var(--radius);font:inherit}
 .directory .account-snapshot{min-width:28rem}
 .directory td small{display:block}
+
+.directory-skip{position:absolute;left:1rem;top:1rem;transform:translateY(-200%);padding:.6rem 1rem;background:#fff;z-index:10}
+.directory-skip:focus{transform:none}
+.directory nav a{display:inline-flex;align-items:center;min-height:44px}
+.directory .section-links{margin-bottom:1rem;border-bottom:1px solid var(--line)}
+.directory .comparison-controls{display:flex;flex-wrap:wrap;align-items:flex-end;gap:.6rem 1rem}
+.directory .comparison-controls label{flex:1 1 15rem;font-weight:700}
+.directory .comparison-controls :is(input,select){display:block;width:100%;margin:.3rem 0 0;padding:.55rem .7rem;border:1px solid var(--gold-ink);border-radius:var(--radius);background:#fff;color:var(--ink);font:inherit;min-height:44px}
+.directory .stacked-table th[scope="row"]{min-width:10rem}
+.directory th[scope="row"]{overflow-wrap:anywhere}
+
+@media (max-width:700px){
+  .directory{width:calc(100% - 1rem)}
+  .directory section,.directory details{padding:.9rem}
+  .directory .stacked-table{display:block;min-width:0}
+  .directory .stacked-table thead{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+  .directory .stacked-table tbody{display:block}
+  .directory .stacked-table tbody tr{display:flex;flex-direction:column;gap:.35rem;padding:.75rem;border:1px solid var(--line);border-radius:var(--radius);margin-bottom:.65rem}
+  .directory .stacked-table tbody :is(th,td){display:block;padding:0;border:0}
+  .directory .stacked-table td::before{content:attr(data-label);display:block;font-weight:700;color:var(--navy)}
+  .directory .stacked-table th[scope="row"]{order:-1;min-width:0}
+  .directory .account-snapshot{min-width:0;font-size:.92rem}
+  .directory .account-snapshot :is(th,td){padding:.4rem .2rem}
+}
