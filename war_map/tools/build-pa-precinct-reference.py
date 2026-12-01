@@ -102,10 +102,53 @@ def match_municipalities(county, features, units, registration):
     return len(used)
 
 
-def build(source, report, output, registration_path=None):
+def apply_penn_township(features, local, units, registration):
+    rows = registration[("WESTMORELAND", "4", "PENN")]
+    if any(row[27] != "W" or row[29] != "P" for row in rows):
+        raise ValueError("Expected only ward and precinct subdivisions for Penn Township")
+    codes = {(int(row[28]), int(row[30])): row[3] for row in rows}
+    local_features = local["features"]
+    keys = {(item["properties"]["ward"], item["properties"]["precinct"]) for item in local_features}
+    if len(local_features) != 11 or keys != codes.keys():
+        raise ValueError("Penn Township map does not match the November registration records")
+
+    township, = (item for item in units["WESTMORELAND"] if item["properties"]["MUNICIPAL1"] == "PENN"
+                 and item["properties"]["CLASS_OF_M"].endswith("TWP"))
+    municipal = shape(cleaned(township["geometry"]))
+    outlines = [shape(cleaned(item["geometry"])) for item in local_features]
+    union = union_all(outlines)
+    if union.intersection(municipal).area < .995 * max(union.area, municipal.area):
+        raise ValueError("Penn Township precincts do not align with the township outline")
+    if sum(part.area for part in outlines) - union.area > .0001 * union.area:
+        raise ValueError("Penn Township precinct outlines overlap")
+
+    old = [item for item in features if item["properties"]["name"].startswith("PENN WARD ")]
+    old_union = union_all([shape(item["geometry"]) for item in old])
+    if len(old) != 12 or old_union.intersection(municipal).area < .995 * max(old_union.area, municipal.area):
+        raise ValueError("Expected twelve former precincts inside Penn Township")
+    features[:] = [item for item in features if item not in old]
+    for item, outline in zip(local_features, outlines, strict=True):
+        ward, precinct = item["properties"]["ward"], item["properties"]["precinct"]
+        code = codes[ward, precinct]
+        features.append({
+            "type": "Feature",
+            "properties": {
+                "id": "42129" + code.zfill(6),
+                "name": f"Penn Township Ward {ward} Precinct {precinct}",
+                "stateRegistrationCode": code,
+                "localMatch": True,
+            },
+            "geometry": mapping(outline),
+        })
+    return len(local_features)
+
+
+def build(source, report, output, registration_path=None, penn_township_path=None):
     directory = json.loads((output / "november-2026.json").read_text())["counties"]
     counties = sorted(directory)
     counts = precinct_counts(report)
+    if penn_township_path and not registration_path:
+        raise ValueError("Penn Township verification requires state registration records")
     if registration_path:
         units, registration = municipality_input(source, registration_path, counties)
     fips = {f"42{2 * index + 1:03}": county for index, county in enumerate(counties)}
@@ -153,15 +196,24 @@ def build(source, report, output, registration_path=None):
         sources = [STATE_LAYER, STATE_REPORT]
         if municipal_count:
             sources.extend([MUNICIPAL_LAYER, REGISTRATION_SOURCE])
-        write(output / file, {
+        layer = {
             "type": "FeatureCollection",
             "sources": sources,
             "checked": CHECKED,
             "features": features,
-        })
+        }
+        local_count = 0
+        if county == "Westmoreland" and penn_township_path:
+            local = json.loads(penn_township_path.read_text())
+            local_count = apply_penn_township(features, local, units, registration)
+            layer["localSource"] = local["source"]
+            layer["note"] = "Solid green outlines follow the official Penn Township ward map. All 11 precincts match the November 2026 registration file. Dashed shapes are older state reference boundaries. Solid blue shapes match whole municipalities."
+        write(output / file, layer)
         coverage[county] = {"status": "reference", "mapCount": len(features), "reportingCount": target, "file": file}
         if municipal_count:
             coverage[county]["municipalCount"] = municipal_count
+        if local_count:
+            coverage[county]["localCount"] = local_count
     write(output / "coverage.json", {"checked": CHECKED, "reportingSource": STATE_REPORT, "counties": coverage})
 
 
@@ -171,5 +223,6 @@ if __name__ == "__main__":
     parser.add_argument("report", type=Path, help="November district reporting PDF converted to text")
     parser.add_argument("output", type=Path, help="Site precinct directory")
     parser.add_argument("--registration", type=Path, help="November SURE precinct CSV, with PennDOT muni-*.json in the source directory")
+    parser.add_argument("--penn-township", type=Path, help="Precincts extracted from the official Penn Township ward map")
     args = parser.parse_args()
-    build(args.source, args.report.read_text(), args.output, args.registration)
+    build(args.source, args.report.read_text(), args.output, args.registration, args.penn_township)

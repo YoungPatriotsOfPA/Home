@@ -59,7 +59,7 @@ async function read(url) {
 async function start() {
   const [directory, geo, coverage] = await Promise.all([
     read('november-2026.json?v=20261201'), read('../counties.geojson'),
-    read('coverage.json?v=20261201-butler-donora')
+    read('coverage.json?v=20261201-local-precinct-boundaries')
   ]);
   const countySelect = byId('county');
   const search = byId('search');
@@ -83,13 +83,14 @@ async function start() {
   const coverageLabels = {verified: 'Verified', partial: 'Partially verified', reference: 'Reference only'};
   const coverageRows = Object.entries(coverage.counties);
   const reportingTotal = coverageRows.reduce((sum, [, info]) => sum + info.reportingCount, 0);
-  const verifiedTotal = coverageRows.reduce((sum, [, info]) =>
-    sum + (info.status === 'reference' ? 0 : info.mapCount), 0);
+  const verifiedCount = info => info.status === 'reference' ? (info.localCount ?? 0) : info.mapCount;
+  const verifiedTotal = coverageRows.reduce((sum, [, info]) => sum + verifiedCount(info), 0);
   const municipalTotal = coverageRows.reduce((sum, [, info]) => sum + (info.municipalCount ?? 0), 0);
-  byId('boundary-summary').textContent = format.format(verifiedTotal) + ' county-verified boundaries across '
-    + coverageRows.filter(([, info]) => info.status !== 'reference').length + ' counties. '
+  byId('boundary-summary').textContent = format.format(verifiedTotal) + ' boundaries verified from local records across '
+    + coverageRows.filter(([, info]) => verifiedCount(info)).length + ' counties. '
     + format.format(municipalTotal) + ' more match whole-municipality boundaries. Pennsylvania reported '
-    + format.format(reportingTotal) + ' precincts statewide.';
+    + format.format(reportingTotal) + ' precincts statewide. '
+    + format.format(reportingTotal - verifiedTotal - municipalTotal) + ' still lack fully verified outlines.';
   byId('reporting-source').href = coverage.reportingSource;
   byId('coverage-rows').replaceChildren(...coverageRows.map(([county, info]) => {
     const link = element('a', county);
@@ -97,22 +98,24 @@ async function start() {
     const heading = element('th', null, [link]);
     heading.scope = 'row';
     let label = info.municipalCount ? 'Reference · ' + info.municipalCount + ' municipal matches' : coverageLabels[info.status];
+    if (info.localCount) label += ' · ' + info.localCount + ' verified from township maps';
     if (county === 'Adams' && info.status === 'reference') label += ' plus official Straban and Conewago maps';
     if (info.status === 'reference' && info.mapCount !== info.reportingCount) label += ' · count differs';
+    const missing = info.reportingCount - verifiedCount(info) - (info.municipalCount ?? 0);
     return element('tr', null, [heading, element('td', format.format(info.reportingCount)),
-      element('td', format.format(info.mapCount)), element('td', label)]);
+      element('td', format.format(info.mapCount)), element('td', format.format(missing)), element('td', label)]);
   }));
 
   function render() {
     const county = countySelect.value;
-    const {status, file: layerUrl, reportingCount, municipalCount = 0} = coverage.counties[county];
+    const {status, file: layerUrl, reportingCount, municipalCount = 0, localCount = 0} = coverage.counties[county];
     const isReference = status === 'reference';
     byId('straban-boundaries').hidden = county !== 'Adams';
     const state = layers.get(county);
     if (!state) {
       const pending = {};
       layers.set(county, pending);
-      read(layerUrl + '?v=20261201-butler-donora')
+      read(layerUrl + '?v=20261201-local-precinct-boundaries')
         .then(data => {
           pending.paths = new Map([...data.features, ...(data.partialAreas ?? [])].map(({properties, geometry}) =>
             [properties.id, pathData(rings(geometry))]));
@@ -143,24 +146,27 @@ async function start() {
       .map(({properties}) => properties.id));
     byId('map-heading').textContent = isReference ? 'Reference precinct boundaries' : 'Precinct boundaries';
     map.classList.toggle('reference-map', isReference);
-    const countLabel = isReference ? ' reference shapes' : ' verified shapes';
+    const countLabel = isReference ? ' shapes on map' : ' verified shapes';
     const electionTotal = format.format(reportingCount) + ' precincts in the November election.';
     const foundText = terms.length ? format.format(matchedBoundaries.size) + ' of ' : '';
     const covered = format.format(precinctFeatures.length);
     const partialAreas = layer?.partialAreas ?? [];
     const partialText = partialAreas.length ? format.format(partialAreas.length) + ' precincts with partial outlines. ' : '';
+    const localText = localCount ? format.format(localCount) + ' verified from township maps. ' : '';
     const municipalText = municipalCount ? format.format(municipalCount) + ' municipal matches. ' : '';
     byId('boundary-count').textContent = layer
-      ? foundText + covered + countLabel + '. ' + municipalText + partialText + electionTotal
+      ? foundText + covered + countLabel + '. ' + localText + municipalText + partialText + electionTotal
       : state?.error ? 'Boundary layer unavailable. Reload to try again.' : 'Loading ' + county + ' boundaries…';
     byId('boundary-note').textContent = layer ? (layer.note ?? boundaryNotes[county]
       ?? (isReference ? 'Dashed shapes use older state GIS. Solid blue shapes match July 2026 municipal boundaries and November registration.'
         : 'County GIS boundaries were cross-checked against the November election records.')) : '';
     byId('boundary-links').hidden = !layer;
     byId('municipal-source').hidden = !layer || !municipalCount;
+    byId('township-boundary-source').hidden = !layer?.localSource;
     for (const [id, url] of [
       ['boundary-gis', layer?.sources[0]], ['boundary-verification', layer?.sources[1]],
-      ['municipal-gis', municipalCount && layer?.sources[2]], ['boundary-download', layer && layerUrl]
+      ['municipal-gis', municipalCount && layer?.sources[2]], ['township-boundary-gis', layer?.localSource],
+      ['boundary-download', layer && layerUrl]
     ]) {
       const link = byId(id);
       if (url) link.href = url;
@@ -225,11 +231,11 @@ async function start() {
     };
     const precinctShapes = [...precinctFeatures, ...partialAreas].map(({properties}, index) => {
       const partial = index >= precinctFeatures.length;
-      const {id, name, previous, municipalMatch} = properties;
-      const qualifier = partial ? ' (confirmed portion)' : municipalMatch ? ' (municipal match)' : isReference ? ' (reference)' : '';
+      const {id, name, previous, municipalMatch, localMatch} = properties;
+      const qualifier = partial ? ' (confirmed portion)' : municipalMatch ? ' (municipal match)' : localMatch ? ' (township map)' : isReference ? ' (reference)' : '';
       const label = name + ' · ' + id + qualifier;
       const path = svg('path', {
-        class: 'precinct-outline' + (partial ? ' partial-area' : municipalMatch ? ' municipal-match' : '')
+        class: 'precinct-outline' + (partial ? ' partial-area' : municipalMatch ? ' municipal-match' : localMatch ? ' local-match' : '')
           + ((partial ? matches(name) : matchedBoundaries.has(id)) ? '' : ' dimmed'),
         'data-precinct': id,
         d: state.paths.get(id)
