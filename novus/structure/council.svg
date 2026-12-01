@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 790" role="img" aria-labelledby="title desc">
+  <title id="title">A council of five or seven</title>
+  <desc id="desc">Five regional leads each support roughly ten states. If the council grows to seven, add Communications and Operations and Logistics seats. All roles are proposed, not filled.</desc>
+  <defs>
+    <pattern id="grain" width="12" height="12" patternUnits="userSpaceOnUse"><circle cx="2" cy="3" r=".55" fill="#c8b58d" opacity=".3"/><circle cx="9" cy="10" r=".4" fill="#c8b58d" opacity=".3"/></pattern>
+    <linearGradient id="paper" x2="0" y2="1"><stop stop-color="#fbf8ef"/><stop offset="1" stop-color="#efe8d6"/></linearGradient>
+    <linearGradient id="navy" x2="1" y2="1"><stop stop-color="#08243f"/><stop offset="1" stop-color="#173e59"/></linearGradient>
+    <style>
+      text{font-family:Georgia,serif;fill:#102a43}
+      .sans{font-family:Arial,Helvetica,sans-serif}
+      .small{font-size:21px;letter-spacing:2.8px;font-weight:700}
+      .body{font-size:22px}
+      .muted{fill:#4e6372}
+      .on-dark{fill:#fff8e9}
+      .on-dark-muted{fill:#d9e5e8}
+    </style>
+  </defs>
+  <rect width="1200" height="790" rx="20" fill="url(#paper)"/>
+  <rect width="1200" height="790" rx="20" fill="url(#grain)"/>
+  <path d="M20 20h1160v750H20z" fill="none" stroke="#b99355" stroke-width="2"/>
+  <path d="M36 36h1128v718H36z" fill="none" stroke="#d5bf93" stroke-width="1"/>
+  <path d="M20 162h1160" stroke="#bd975c" stroke-width="6"/>
+  <path d="M20 20h1160v140H20z" fill="url(#navy)"/>
+  <text x="70" y="67" class="sans small" style="fill:#e9c581">NOVUS · STRUCTURE</text>
+  <text x="70" y="126" font-size="52" font-weight="700" class="on-dark">A council of five or seven</text>
+  <text x="1128" y="98" text-anchor="end" class="sans on-dark-muted" font-size="17">PROPOSED MODEL</text>
+  <text x="600" y="210" text-anchor="middle" class="sans small">FIVE REGIONAL LEADS</text>
+  <path d="M55 224h1090" stroke="#c1a471" stroke-width="2"/>
+  <g fill="#fffdf7" stroke="#baa16f" stroke-width="2">
+    <rect x="46" y="248" width="204" height="158" rx="11"/>
+    <rect x="272" y="248" width="204" height="158" rx="11"/>
+    <rect x="498" y="248" width="204" height="158" rx="11"/>
+    <rect x="724" y="248" width="204" height="158" rx="11"/>
+    <rect x="950" y="248" width="204" height="158" rx="11"/>
+  </g>
+  <g fill="#163e59">
+    <circle cx="148" cy="283" r="25"/><circle cx="374" cy="283" r="25"/><circle cx="600" cy="283" r="25"/><circle cx="826" cy="283" r="25"/><circle cx="1052" cy="283" r="25"/>
+  </g>
+  <g text-anchor="middle" font-size="22" font-weight="700" class="on-dark">
+    <text x="148" y="291" class="on-dark">I</text><text x="374" y="291" class="on-dark">II</text><text x="600" y="291" class="on-dark">III</text><text x="826" y="291" class="on-dark">IV</text><text x="1052" y="291" class="on-dark">V</text>
+  </g>
+  <g text-anchor="middle">
+    <text x="148" y="340" font-size="25" font-weight="700">Regional lead</text><text x="374" y="340" font-size="25" font-weight="700">Regional lead</text><text x="600" y="340" font-size="25" font-weight="700">Regional lead</text><text x="826" y="340" font-size="25" font-weight="700">Regional lead</text><text x="1052" y="340" font-size="25" font-weight="700">Regional lead</text>
+    <text x="148" y="378" class="sans body muted">≈10 states</text><text x="374" y="378" class="sans body muted">≈10 states</text><text x="600" y="378" class="sans body muted">≈10 states</text><text x="826" y="378" class="sans body muted">≈10 states</text><text x="1052" y="378" class="sans body muted">≈10 states</text>
+  </g>
+  <g stroke="#b99355" stroke-width="3" fill="none"><path d="M148 406v46M374 406v46M600 406v46M826 406v46M1052 406v46M148 452h904M600 452v22"/></g>
+  <rect x="104" y="474" width="992" height="102" rx="10" fill="#173e59"/>
+  <text x="600" y="516" text-anchor="middle" font-size="27" font-weight="700" class="on-dark">State chapters · weekly check-ins</text>
+  <text x="600" y="551" text-anchor="middle" class="sans on-dark-muted" font-size="19">50 states + DC · DC joins one region · local decisions stay local</text>
+  <text x="600" y="614" text-anchor="middle" class="sans small">IF EXPANDED TO SEVEN · ADD TWO SUPPORT SEATS</text>
+  <g fill="#fffdf7" stroke="#baa16f" stroke-width="2"><rect x="150" y="636" width="436" height="92" rx="9"/><rect x="614" y="636" width="436" height="92" rx="9"/></g>
+  <g text-anchor="middle"><text x="368" y="674" font-size="29" font-weight="700">Communications</text><text x="832" y="674" font-size="29" font-weight="700">Operations + Logistics</text><text x="368" y="706" class="sans" font-size="18" fill="#4e6372">Shared messages and materials</text><text x="832" y="706" class="sans" font-size="18" fill="#4e6372">Meetings, systems, follow-through</text></g>
+  <text x="600" y="751" text-anchor="middle" class="sans" font-size="17" fill="#4e6372">Five or seven voting seats · assignments and rules set when adopted</text>
+</svg>
