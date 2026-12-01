@@ -1,0 +1,31 @@
+(async function(){
+  const $=id=>document.getElementById(id);
+  const stateNames=['Alabama','Alaska','Arizona','Arkansas','California','Colorado','Connecticut','Delaware','Florida','Georgia','Hawaii','Idaho','Illinois','Indiana','Iowa','Kansas','Kentucky','Louisiana','Maine','Maryland','Massachusetts','Michigan','Minnesota','Mississippi','Missouri','Montana','Nebraska','Nevada','New Hampshire','New Jersey','New Mexico','New York','North Carolina','North Dakota','Ohio','Oklahoma','Oregon','Pennsylvania','Rhode Island','South Carolina','South Dakota','Tennessee','Texas','Utah','Vermont','Virginia','Washington','West Virginia','Wisconsin','Wyoming'];
+  for(const name of stateNames){const o=document.createElement('option');o.value=o.textContent=name;$('state').append(o)}
+  let accounts=[];
+  try{const response=await fetch('accounts.json');if(!response.ok)throw new Error('Data unavailable');accounts=await response.json()}catch{$('rows').innerHTML='<tr><td colspan="5" class="empty">Account data is unavailable. Please try again later.</td></tr>';return}
+  const clean=s=>String(s??'');
+  function node(tag,cls,text){const e=document.createElement(tag);if(cls)e.className=cls;if(text!==undefined)e.textContent=clean(text);return e}
+  function link(href,text){const a=node('a','',text);a.href=href;a.target='_blank';a.rel='noopener noreferrer';return a}
+  const day=86400000;
+  function verifiedRecent(a){if(!a.latest_post_at||!a.latest_post_url||!a.checked_at)return false;const now=Date.now(),checked=Date.parse(a.checked_at+'T23:59:59Z'),posted=Date.parse(a.latest_post_at);return Number.isFinite(checked)&&Number.isFinite(posted)&&now-checked<=14*day&&posted<=now+day&&now-posted<=14*day}
+  function metricCurrent(a){return a.followers!=null&&a.checked_at&&Date.now()-Date.parse(a.checked_at+'T23:59:59Z')<=30*day}
+  function render(){
+    const term=$('search').value.trim().toLowerCase(),state=$('state').value,cat=$('category').value,threshold=Number($('threshold').value);
+    const filtered=accounts.filter(a=>(!state||a.state===state)&&(!cat||a.category===cat)&&(!term||[a.state,a.category,a.name,a.handle].some(v=>clean(v).toLowerCase().includes(term)))).sort((a,b)=>a.state.localeCompare(b.state)||a.category.localeCompare(b.category)||a.name.localeCompare(b.name));
+    $('account-count').textContent=filtered.length;$('state-count').textContent=new Set(filtered.filter(a=>a.state!=='National').map(a=>a.state)).size+' / 50';$('active-count').textContent=filtered.filter(verifiedRecent).length;
+    const body=$('rows');body.replaceChildren();
+    if(!filtered.length){const tr=node('tr'),td=node('td','empty',state?'No verified account in this view yet. Choose another state or category.':'No accounts match these filters.');td.colSpan=5;tr.append(td);body.append(tr);return}
+    for(const a of filtered){
+      const tr=node('tr');
+      const account=node('td','account');account.append(link(a.profile_url,a.name),link(a.profile_url,'@'+a.handle));
+      const kind=node('td','',a.state);kind.append(node('span','sub',a.category));
+      const reach=node('td');reach.append(node('div','',metricCurrent(a)?a.followers_display:'Unverified'));const reachGood=metricCurrent(a)&&a.followers>=threshold;const reachClass=metricCurrent(a)?reachGood?'good':'low':'unknown';reach.append(node('span','pill '+reachClass,metricCurrent(a)?reachGood?'● Large account':'● Below threshold':'● Unverified'));if(a.followers_display)reach.append(node('small','sub','Checked '+a.checked_at));
+      const activity=node('td');if(verifiedRecent(a)){activity.append(node('span','pill good','● Active'));activity.append(link(a.latest_post_url,'View post · '+a.latest_post_at.slice(0,10)))}else{activity.append(node('span','pill unknown','● Unverified'));if(a.latest_post_url){activity.append(link(a.latest_post_url,'Latest observed · '+a.latest_post_at.slice(0,10)))}}
+      const source=node('td','source');source.append(link(a.identity_source,'Organization site ↗'),node('span','sub','Checked '+a.identity_checked_at));
+      tr.append(account,kind,reach,activity,source);body.append(tr)
+    }
+  }
+  for(const id of ['search','state','category','threshold'])$(id).addEventListener(id==='search'?'input':'change',render);
+  render();
+})();
