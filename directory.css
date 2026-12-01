@@ -10,9 +10,11 @@
 .directory li+li{margin-top:.35rem}
 .directory .site-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,17rem),1fr));gap:1rem}
 .directory .site-grid section{margin:0}
-.directory .profile-list{columns:14rem;overflow-wrap:anywhere}
 .directory .table-scroll{overflow-x:auto}
 .directory table{width:100%;min-width:36rem;border-collapse:collapse}
 .directory :is(th,td){padding:.6rem;text-align:left;vertical-align:top;border-bottom:1px solid var(--line)}
 .directory thead th{background:var(--parchment)}
 .directory :focus-visible{outline:3px solid var(--gold-ink);outline-offset:3px}
+.directory input[type="search"]{display:block;width:min(100%,26rem);margin:.3rem 0 .75rem;padding:.55rem .7rem;border:1px solid var(--gold-ink);border-radius:var(--radius);font:inherit}
+.directory .account-snapshot{min-width:28rem}
+.directory td small{display:block}
