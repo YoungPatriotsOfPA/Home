@@ -20,6 +20,43 @@
   const day=86400000;
   function verifiedRecent(a){if(!a.latest_post_at||!a.latest_post_url||!a.checked_at)return false;const now=Date.now(),checked=Date.parse(a.checked_at+'T23:59:59Z'),posted=Date.parse(a.latest_post_at);return Number.isFinite(checked)&&Number.isFinite(posted)&&now-checked<=14*day&&posted<=now+day&&now-posted<=14*day}
   function metricCurrent(a){return a.followers!=null&&a.checked_at&&Date.now()-Date.parse(a.checked_at+'T23:59:59Z')<=30*day}
+  const svgNS='http://www.w3.org/2000/svg';
+  const mapAnchors=new Map();
+  let mapView='accounts';
+  function stateMetrics(name){const cat=$('category').value,term=$('search').value.trim().toLowerCase();const listed=accounts.filter(a=>a.state===name&&(!cat||a.category===cat)&&(!term||[a.state,a.category,a.name,a.handle].some(v=>clean(v).toLowerCase().includes(term))));return {count:listed.length,recent:listed.filter(verifiedRecent).length}}
+  function selectMapState(name){$('state').value=name;render()}
+  function updateMap(){
+    const selected=$('state').value;
+    for(const [name,anchor] of mapAnchors){
+      const {count,recent}=stateMetrics(name);
+      anchor.dataset.tier=mapView==='accounts'?(count===0?'none':count===1?'one':'many'):(count===0?'none':recent?'active':'unverified');
+      anchor.setAttribute('aria-current',String(selected===name));
+      const label=name+': '+count+' source-linked '+(count===1?'account':'accounts')+', '+recent+' verified recent '+(recent===1?'post':'posts');
+      anchor.setAttribute('aria-label',label);anchor.querySelector('title').textContent=label;
+    }
+    const dc=stateMetrics('District of Columbia');
+    $('dc-map').textContent='DC · '+dc.count+' '+(dc.count===1?'account':'accounts');
+    $('dc-map').dataset.tier=mapView==='accounts'?(dc.count===0?'none':dc.count===1?'one':'many'):(dc.count===0?'none':dc.recent?'active':'unverified');
+    $('dc-map').setAttribute('aria-pressed',String(selected==='District of Columbia'));
+    $('map-reset').disabled=!selected;
+    if(selected){const {count,recent}=stateMetrics(selected);$('map-selection').textContent=selected+': '+count+' source-linked '+(count===1?'account':'accounts')+' · '+recent+' verified recent '+(recent===1?'post':'posts')+'. The table is filtered to this place.'}
+    else $('map-selection').textContent='Select a state to see its account coverage.';
+  }
+  async function initMap(){
+    try{
+      const response=await fetch('../us-states.json');if(!response.ok)throw new Error('Map data unavailable');
+      const states=await response.json(),map=$('coverage-map-svg');
+      for(const state of states){
+        const anchor=document.createElementNS(svgNS,'a');anchor.setAttribute('href','#account-table');anchor.dataset.state=state.code;
+        const title=document.createElementNS(svgNS,'title');anchor.append(title);
+        const path=document.createElementNS(svgNS,'path');path.setAttribute('d',state.path);anchor.append(path);
+        if(state.label){const label=document.createElementNS(svgNS,'text');label.setAttribute('x',state.label[0]);label.setAttribute('y',state.label[1]);label.setAttribute('aria-hidden','true');label.textContent=state.code;anchor.append(label)}
+        anchor.addEventListener('click',event=>{event.preventDefault();selectMapState(state.name)});
+        mapAnchors.set(state.name,anchor);map.append(anchor);
+      }
+      $('map-status').hidden=true;updateMap();
+    }catch{$('map-status').textContent='Map unavailable. Use the State filter below.'}
+  }
   function render(){
     const term=$('search').value.trim().toLowerCase(),state=$('state').value,cat=$('category').value,threshold=Number($('threshold').value);
     const [sortKey,direction]=$('sort').value.split(':');
@@ -38,6 +75,7 @@
     };
     const filtered=accounts.filter(a=>(!state||a.state===state)&&(!cat||a.category===cat)&&(!term||[a.state,a.category,a.name,a.handle].some(v=>clean(v).toLowerCase().includes(term)))).sort((a,b)=>compare(a,b)||a.state.localeCompare(b.state)||a.category.localeCompare(b.category)||a.name.localeCompare(b.name));
     for(const th of document.querySelectorAll('th[data-sort]')){th.removeAttribute('aria-sort');if(th.dataset.sort===sortKey)th.setAttribute('aria-sort',direction==='asc'?'ascending':'descending')}
+    updateMap();
     $('account-count').textContent=filtered.length;$('state-count').textContent=new Set(filtered.filter(a=>a.state!=='National').map(a=>a.state)).size+' / 51';$('active-count').textContent=filtered.filter(verifiedRecent).length;$('large-count').textContent=filtered.filter(a=>metricCurrent(a)&&a.followers>=threshold).length;
     const body=$('rows');body.replaceChildren();
     if(!filtered.length){const tr=node('tr'),td=node('td','empty',state?'No verified account in this view yet. Choose another state or category.':'No accounts match these filters.');td.colSpan=5;tr.append(td);body.append(tr);return}
@@ -53,5 +91,8 @@
   }
   for(const button of document.querySelectorAll('th button[data-sort]'))button.addEventListener('click',()=>{const key=button.dataset.sort;const [current,dir]=$('sort').value.split(':');$('sort').value=key+':'+(current===key?(dir==='asc'?'desc':'asc'):(key==='followers'||key==='activity'?'desc':'asc'));render()});
   for(const id of ['search','state','category','threshold','sort'])$(id).addEventListener(id==='search'?'input':'change',render);
-  render();
+  for(const button of document.querySelectorAll('[data-map-view]'))button.addEventListener('click',()=>{mapView=button.dataset.mapView;for(const other of document.querySelectorAll('[data-map-view]'))other.setAttribute('aria-pressed',String(other===button));$('map-legend-accounts').hidden=mapView!=='accounts';$('map-legend-activity').hidden=mapView!=='activity';updateMap()});
+  $('dc-map').addEventListener('click',()=>selectMapState('District of Columbia'));
+  $('map-reset').addEventListener('click',()=>selectMapState(''));
+  render();initMap();
 })();
