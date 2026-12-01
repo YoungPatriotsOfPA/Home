@@ -35,7 +35,7 @@ const SEAT_STATE = {
   unknown: {color: '#6b7891', label: 'Not known'},
   none: {color: '#2a3446', label: 'No record matched'}
 };
-const COMMITTEE_DATA_VERSION = '?v=20261201-statewide';
+const COMMITTEE_DATA_VERSION = '?v=20261201-four-counties';
 const VACANCY_RED = '#ff3b47';
 const SEAT_COLOR = {filled: '#4f9a66', empty: '#d9434c', empty_no_filer: '#e3a33b', unknown: '#6b7891'};
 const SEAT_TEXT = {filled: 'Filled at source date', empty: 'Empty at source date', empty_no_filer: 'No Republican filed; occupancy unverified', unknown: 'Not known'};
@@ -652,7 +652,7 @@ function renderCounty() {
       const units = doc?.precincts.filter(p => !p.map_id && p.unit_type !== 'at_large') || [];
       const list = unlinkedSection.querySelector('.unlinked-list');
       list.replaceChildren(...units.map(p => h('details', {},
-        h('summary', {text: p.name + ' · ' + p.seats.length + ' seats'}),
+        h('summary', {text: p.name + ' · ' + (p.seats.length ? fmt(p.seats.length) + ' seats' : 'Seat count unverified')}),
         p.seats.length ? h('ul', {class: 'seats'}, p.seats.map(s => h('li', {class: 'seat ' + s.status,
           text: s.seat + ' — ' + (s.holder || (s.status === 'unknown' ? 'Occupancy unverified' : SEAT_TEXT[s.status]))})))
           : h('p', {class: 'note', text: 'Seat allocation unverified.'}),
@@ -817,19 +817,27 @@ async function renderChairsPrecinct(f, address, token) {
   const com = await loadCommittee(county);
   if (token !== renderToken) return;
   const rec = com?.byMapId.get(p.id);
+  const boundarySource = com?.sources.find(source => source.type === 'precinct_map');
   const evidence = com ? (METHOD_LABEL[com.method] || com.method) + (com.election ? ' · ' + com.election : '') + (com.as_of ? ' · base evidence as of ' + com.as_of : '') : '';
-  const seatsList = rec ? h('ul', {class: 'seats'}, rec.seats.map(s => h('li', {class: 'seat ' + s.status},
+  const seatsList = rec?.seats.length ? h('ul', {class: 'seats'}, rec.seats.map(s => h('li', {class: 'seat ' + s.status},
     h('span', {class: 'seat-label'}, h('i', {style: 'background:' + SEAT_COLOR[s.status]}), s.seat),
     h('span', {class: 'seat-status', text: SEAT_TEXT[s.status]}),
-    h('strong', {class: 'seat-holder', text: s.holder || (s.status === 'filled' ? (s.source_url ? 'Roster does not identify this specific officeholder' : 'Name not on record') : s.status === 'unknown' ? (com.method === 'election_results' ? 'Write-in winner, or no clear winner; not named in results' : 'No result on record') : s.status === 'empty_no_filer' ? 'Occupancy unverified' : 'No winner at source date')}),
-    s.source_url && s.source_checked_at ? h('small', {class: 'seat-evidence'}, h('a', {href: s.source_url, text: 'Source checked ' + longDate(s.source_checked_at)})) : null)))
-    : h('p', {class: 'lede', text: !com || !com.precincts.length ? 'No public committee record was found for ' + county + ' County.'
+    h('strong', {class: 'seat-holder', text: s.holder || (s.status === 'filled' ? (s.source_url ? 'Roster does not identify this specific officeholder' : 'Name not on record') : s.status === 'unknown' ? 'Winner or occupant unverified' : s.status === 'empty_no_filer' ? 'Occupancy unverified' : 'No winner at source date')}),
+    s.source_url && s.source_checked_at ? h('small', {class: 'seat-evidence'}, h('a', {href: s.source_url, text: 'Source checked ' + longDate(s.source_checked_at)})) : null,
+    s.write_in ? h('small', {class: 'seat-evidence'},
+      h('a', {href: s.write_in.source_url, text: 'Archived write-in workbook'}),
+      ' · ' + fmt(s.write_in.votes) + ' votes for one recipient · ' +
+      (s.write_in.filing_date_recorded ? 'filing date listed' : 'filing date unlisted') +
+      ' · individual certification unverified') : null)))
+    : h('p', {class: 'lede', text: rec ? 'Precinct committee seat allocation unverified.' : !com || !com.precincts.length ? 'No public committee record was found for ' + county + ' County.'
       : 'This map precinct has no matching committee unit in ' + county + ' County\'s record. Some committees elect by municipality or at large; the county record (JSON) lists every documented unit.'});
   $('panel').replaceChildren(...[
     ...head({eyebrow: county + ' County · ' + p.municipality, title: p.name,
       back: {label: 'Back to ' + county + ' County', go: () => selectCounty(county)},
       lede: address ? 'Your address: ' + address.label : 'Republican committee seats' + (rec && rec.name !== p.name ? ' · listed as "' + rec.name + '"' : '')}),
     seatsList,
+    ch?.coverage_note ? h('p', {class: 'note', text: ch.coverage_note}) : null,
+    boundarySource ? h('p', {}, h('a', {href: boundarySource.url, text: boundarySource.title.split(';')[0]})) : null,
     rec ? h('p', {class: 'note'}, evidence + '. Names are shown only as printed in official results or a published roster. Later roster checks are marked on individual seats; appointments after each source date may not be reflected.',
       rec.source_url ? [' ', h('a', {href: rec.source_url, text: 'Official precinct report'})] : null) : null,
     nextElectionBlock(ch?.next_election),

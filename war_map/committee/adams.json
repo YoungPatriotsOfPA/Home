@@ -1,6 +1,6 @@
 {
   "county": "Adams",
-  "checked_at": "2026-11-28",
+  "checked_at": "2026-12-01",
   "method": "election_results",
   "election": "May 20, 2025 Municipal Primary",
   "as_of": "2025-05-30",
@@ -81,6 +81,18 @@
       "type": "source_directory",
       "as_of": "2026-11-28",
       "sha256": "710d92ac59713d5fb2f0769c3046ab0c65173b00862c12909f716be57f3ebe86"
+    },
+    {
+      "url": "https://adamscountypa.gov/getmedia/6b3e4fdc-3337-497e-8df9-cf81df23fc86/Election-Districts-Straban-Township.pdf",
+      "title": "Adams County GIS Straban Township election district map, April 15, 2026; boundary changes for Districts 1–4",
+      "type": "precinct_map",
+      "as_of": "2026-04-15"
+    },
+    {
+      "url": "https://www.openrecords.pa.gov/Appeals/DocketSheet.cfm?docket=20231681",
+      "title": "Pennsylvania Office of Open Records disposition of a 2023 appeal concerning access to Adams County Republican Committee bylaws; no bylaws published in the docket",
+      "type": "source_directory",
+      "as_of": "2026-12-01"
     }
   ],
   "precincts": [
@@ -1934,12 +1946,12 @@
     },
     {
       "name": "Straban 3",
-      "source_url": "https://www.adamscountypa.gov/getmedia/5565c4f3-36c4-44bb-bd7a-ba168542bed3/g_TGIF-APR-17-2026.pdf",
+      "source_url": "https://adamscountypa.gov/getmedia/6b3e4fdc-3337-497e-8df9-cf81df23fc86/Election-Districts-Straban-Township.pdf",
       "seats": []
     },
     {
       "name": "Straban 4",
-      "source_url": "https://www.adamscountypa.gov/getmedia/5565c4f3-36c4-44bb-bd7a-ba168542bed3/g_TGIF-APR-17-2026.pdf",
+      "source_url": "https://adamscountypa.gov/getmedia/6b3e4fdc-3337-497e-8df9-cf81df23fc86/Election-Districts-Straban-Township.pdf",
       "seats": []
     },
     {
@@ -2077,6 +2089,6 @@
     "unknown": 216
   },
   "coverage": "partial",
-  "coverage_note": "The May 2025 Republican committee election listed 51 precincts and 331 seats. The county created Straban Township Districts 3 and 4 for the May 19, 2026 primary, bringing the county to 53 precincts. Their committee seat allocations and occupants are unverified; they appear here without inferred seats. Historical 2025 seats remain on this county page but are excluded from the statewide complete-inventory total.",
-  "notes": "Adams County Republicans elect committee members in odd-year municipal primaries for 4-year terms, and the number of seats varies by election district (1 to 12; 331 total) under the party's by-laws, so seats_per_precinct is null and seats are labelled Member 1..N. The 2026 Republican primary ballot has no county committee contest and the 2024 primary results have none either. Seat status: for each district with N seats, ballot candidates in the unofficial precinct report remain unknown; remaining seats were checked against the county write-in winners list, and unresolved write-in votes remain unknown. The county published a separate Republican committee write-in winners list with explicit tie draws (see sources). Determinable winners from that list are counted filled without storing their names; seats subject to unresolved draws or unmatched write-in votes remain unknown. Write-in winners may subsequently have declined. The precinct report used is labelled UNOFFICIAL; it is the only 2025 primary precinct report on the county's archive page. Only the county’s May 30 write-in winners list supports filled statuses; ballot candidates visible only in the unofficial precinct report remain unknown. These statuses reflect the election outcome through the May 30 write-in winners list, not current occupancy; subsequent declines, vacancies, and appointments are not captured. The unofficial ballot-candidate report does not establish winners. Named write-in winners are transcribed only where the county certified list supports them; other counted write-in seats remain unnamed. The county created Straban Township Districts 3 and 4 for the May 2026 primary. The 2025 committee election covered 51 precincts; this page shows all 53 current precinct names but only 331 allocated seats from the 2025 election. The new districts have no inferred seats, and current allocation and occupancy remain unverified. All 115 filled write-in winner seats in 33 precincts now carry names transcribed from visually reviewed county scan pages. Berwick and Oxford 1 have respectively seven and eight named write-in winners for the seven and eight positions remaining after two ballot candidates shown in the unofficial precinct report. Those write-ins are counted from the county winner sheet; ballot candidates remain unknown because the precinct report is marked unofficial. Unresolved draws and all other unknown seats remain unknown. The county also published a March 18, 2025 Republican candidate list showing filed committee candidates, including Straban 1 and 2. This pre-election list does not certify any ballot winner, fill an unknown seat, or establish allocation for the Straban 3 and 4 districts created in 2026. The county party leadership page, checked November 28, 2026, lists Region 17 (Straban) Captain S. Moyer and Co-Captain C. Redding. The page gives only initials and surnames and no publication date. These are region leadership roles, not verified committee seat holders or evidence of the new Straban 3 and 4 seat allocation; no seat status changes are inferred. The county party member-resources page and its organization handbook, checked November 28, 2026, describe elected or appointed precinct members and regional captains but provide no Straban 3 or 4 committee seat allocation. No seat totals or statuses are inferred from these directory materials."
+  "coverage_note": "The May 2025 Republican committee election listed 51 precincts and 331 seats. The county created Straban Township Districts 3 and 4 for the May 19, 2026 primary, bringing the county to 53 precincts. Their committee seat allocations and occupants are unverified; they appear here without inferred seats. Historical 2025 seats remain on this county page but are excluded from the statewide complete-inventory total. The county GIS map redraws Districts 1 and 2 as well. The historical committee counts for those two districts describe the former boundaries.",
+  "notes": "Adams County Republicans elect committee members in odd-year municipal primaries for 4-year terms, and the number of seats varies by election district (1 to 12; 331 total) under the party's by-laws, so seats_per_precinct is null and seats are labelled Member 1..N. The 2026 Republican primary ballot has no county committee contest and the 2024 primary results have none either. Seat status: for each district with N seats, ballot candidates in the unofficial precinct report remain unknown; remaining seats were checked against the county write-in winners list, and unresolved write-in votes remain unknown. The county published a separate Republican committee write-in winners list with explicit tie draws (see sources). Determinable winners from that list are counted filled without storing their names; seats subject to unresolved draws or unmatched write-in votes remain unknown. Write-in winners may subsequently have declined. The precinct report used is labelled UNOFFICIAL; it is the only 2025 primary precinct report on the county's archive page. Only the county’s May 30 write-in winners list supports filled statuses; ballot candidates visible only in the unofficial precinct report remain unknown. These statuses reflect the election outcome through the May 30 write-in winners list, not current occupancy; subsequent declines, vacancies, and appointments are not captured. The unofficial ballot-candidate report does not establish winners. Named write-in winners are transcribed only where the county certified list supports them; other counted write-in seats remain unnamed. The county created Straban Township Districts 3 and 4 for the May 2026 primary. The 2025 committee election covered 51 precincts; this page shows all 53 current precinct names but only 331 allocated seats from the 2025 election. The new districts have no inferred seats, and current allocation and occupancy remain unverified. All 115 filled write-in winner seats in 33 precincts now carry names transcribed from visually reviewed county scan pages. Berwick and Oxford 1 have respectively seven and eight named write-in winners for the seven and eight positions remaining after two ballot candidates shown in the unofficial precinct report. Those write-ins are counted from the county winner sheet; ballot candidates remain unknown because the precinct report is marked unofficial. Unresolved draws and all other unknown seats remain unknown. The county also published a March 18, 2025 Republican candidate list showing filed committee candidates, including Straban 1 and 2. This pre-election list does not certify any ballot winner, fill an unknown seat, or establish allocation for the Straban 3 and 4 districts created in 2026. The county party leadership page, checked November 28, 2026, lists Region 17 (Straban) Captain S. Moyer and Co-Captain C. Redding. The page gives only initials and surnames and no publication date. These are region leadership roles, not verified committee seat holders or evidence of the new Straban 3 and 4 seat allocation; no seat status changes are inferred. The county party member-resources page and its organization handbook, checked November 28, 2026, describe elected or appointed precinct members and regional captains but provide no Straban 3 or 4 committee seat allocation. No seat totals or statuses are inferred from these directory materials. The April 15 county GIS map confirms the revised boundaries for Districts 1–4. The county party names regional leaders for Straban but does not give precinct assignments or allocations for the new boundaries."
 }

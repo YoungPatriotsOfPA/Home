@@ -67,7 +67,7 @@ tbody small { color: var(--muted); margin-left: .35rem; }
 .guidance h2 { grid-column: 1 / -1; }
 .guidance p { margin: 0; line-height: 1.5; }
 .county-links { display: flex; flex-wrap: wrap; gap: .35rem 1rem; }
-.appointments header, .ward-appointment { grid-column: 1 / -1; }
+.appointments header, .ward-appointment, .county-evidence > header { grid-column: 1 / -1; }
 .appointments header p { margin-top: .45rem; }
 .ward-appointment { padding: 1rem; border: 1px solid var(--line); background: #f2eee4; }
 .appointments ol { margin: .45rem 0 .6rem; padding-left: 1.35rem; line-height: 1.5; }

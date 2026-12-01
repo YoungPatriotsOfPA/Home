@@ -34,7 +34,7 @@ export function validate(doc, {mapPrecincts = null} = {}) {
     if (p.map_id != null && typeof p.map_id !== 'string') errors.push(`precinct ${p.name}: map_id must be a string`);
     if (p.source_url != null && (typeof p.source_url !== 'string' || !/^https?:\/\//.test(p.source_url))) errors.push(`precinct ${p.name}: source_url must be a web URL`);
     for (const s of p.seats) {
-      for (const k of Object.keys(s)) if (!['seat', 'status', 'holder', 'source_url', 'source_checked_at'].includes(k)) errors.push(`precinct ${p.name}: unexpected seat field "${k}"`);
+      for (const k of Object.keys(s)) if (!['seat', 'status', 'holder', 'source_url', 'source_checked_at', 'write_in'].includes(k)) errors.push(`precinct ${p.name}: unexpected seat field "${k}"`);
       if (!STATUSES.includes(s.status)) errors.push(`precinct ${p.name}: bad status ${s.status}`);
       if (s.source_url != null && (typeof s.source_url !== 'string' || !/^https?:\/\//.test(s.source_url))) errors.push(`precinct ${p.name}: seat source_url must be a web URL`);
       if (s.source_checked_at != null && (typeof s.source_checked_at !== 'string' || !/^\d{4}-\d{2}-\d{2}$/.test(s.source_checked_at))) errors.push(`precinct ${p.name}: seat source_checked_at must be YYYY-MM-DD`);

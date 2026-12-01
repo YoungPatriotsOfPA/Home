@@ -45,9 +45,9 @@
    "method": "election_results",
    "election": "May 20, 2025 Municipal Primary",
    "as_of": "2025-05-30",
-   "checked_at": "2026-11-28",
+   "checked_at": "2026-12-01",
    "coverage": "partial",
-   "coverage_note": "The May 2025 Republican committee election listed 51 precincts and 331 seats. The county created Straban Township Districts 3 and 4 for the May 19, 2026 primary, bringing the county to 53 precincts. Their committee seat allocations and occupants are unverified; they appear here without inferred seats. Historical 2025 seats remain on this county page but are excluded from the statewide complete-inventory total.",
+   "coverage_note": "The May 2025 Republican committee election listed 51 precincts and 331 seats. The county created Straban Township Districts 3 and 4 for the May 19, 2026 primary, bringing the county to 53 precincts. Their committee seat allocations and occupants are unverified; they appear here without inferred seats. Historical 2025 seats remain on this county page but are excluded from the statewide complete-inventory total. The county GIS map redraws Districts 1 and 2 as well. The historical committee counts for those two districts describe the former boundaries.",
    "precincts": 53,
    "seats": 331,
    "filled": 115,
@@ -138,6 +138,18 @@
      "title": "Adams County Republican Committee organization handbook: precinct members and regional structure; publication date not stated, checked November 28, 2026",
      "type": "source_directory",
      "as_of": "2026-11-28"
+    },
+    {
+     "url": "https://adamscountypa.gov/getmedia/6b3e4fdc-3337-497e-8df9-cf81df23fc86/Election-Districts-Straban-Township.pdf",
+     "title": "Adams County GIS Straban Township election district map, April 15, 2026; boundary changes for Districts 1–4",
+     "type": "precinct_map",
+     "as_of": "2026-04-15"
+    },
+    {
+     "url": "https://www.openrecords.pa.gov/Appeals/DocketSheet.cfm?docket=20231681",
+     "title": "Pennsylvania Office of Open Records disposition of a 2023 appeal concerning access to Adams County Republican Committee bylaws; no bylaws published in the docket",
+     "type": "source_directory",
+     "as_of": "2026-12-01"
     }
    ],
    "file": "adams.json"
@@ -246,6 +258,12 @@
      "title": "Upper St. Clair Republican Committee bylaws, September 16, 2026; voting membership and appointments (§§1.1–1.6, 8)",
      "type": "rules",
      "as_of": "2026-09-16"
+    },
+    {
+     "url": "https://www.alleghenycounty.us/Government/Department-Directory/Geographic-Information-Systems-GIS",
+     "title": "Allegheny County GIS voting district maps and boundary data directory; checked December 1, 2026",
+     "type": "precinct_map",
+     "as_of": "2026-12-01"
     }
    ],
    "file": "allegheny.json"
@@ -1476,9 +1494,9 @@
    "method": "election_results",
    "election": "April 23, 2024 General Primary",
    "as_of": "2024-05-20",
-   "checked_at": "2026-11-28",
+   "checked_at": "2026-12-01",
    "coverage": "partial",
-   "coverage_note": "The 2024 Republican committee election covered 428 precincts and 856 seats. Delaware County reduced its election precincts to 383 effective before the May 19, 2026 primary. No public Republican committee rule or current countywide roster found reconciles the surviving 2024 committee positions to the consolidated precincts. This historical inventory is excluded from the statewide complete-inventory total until current allocations are verified.",
+   "coverage_note": "The 2024 Republican committee election covered 428 precincts and 856 seats. Delaware County reduced its election precincts to 383 effective before the May 19, 2026 primary. No public Republican committee rule or current countywide roster found reconciles the surviving 2024 committee positions to the consolidated precincts. This historical inventory is excluded from the statewide complete-inventory total until current allocations are verified. The county publishes a before-and-after precinct chart covering the boundary and label changes.",
    "precincts": 428,
    "seats": 856,
    "filled": 370,
@@ -1559,6 +1577,18 @@
      "title": "Ridley Township Republican Organization, Committee People by Ward and Precinct (undated live roster; checked November 28, 2026)",
      "type": "roster",
      "as_of": "2026-11-28"
+    },
+    {
+     "url": "https://www.delcopa.gov/sites/default/files/media/2026-Precinct-Consolidations-Before-After-01-22.pdf",
+     "title": "Delaware County Board of Elections precinct-by-precinct before-and-after chart, posted alongside the January 29, 2026 consolidation record",
+     "type": "precinct_map",
+     "as_of": "2026-01-29"
+    },
+    {
+     "url": "https://www.delcopa.gov/sites/default/files/2026-03/P2026-Notice-of-General-Primary-2-19-2026-rev-3.pdf",
+     "title": "Delaware County official May 2026 primary notice: 383 precincts; Republican State Committee and Democratic County Committee contests",
+     "type": "rules",
+     "as_of": "2026-02-19"
     }
    ],
    "file": "delaware.json"
@@ -1567,8 +1597,9 @@
    "method": "none_found",
    "election": "Republican county committee selection method unverified",
    "as_of": "2026-11-28",
-   "checked_at": "2026-11-28",
+   "checked_at": "2026-12-01",
    "coverage": "partial",
+   "coverage_note": "Elk County publishes polling districts and a countywide Republican chair election. The Republican precinct committee seat count and occupancy remain unverified.",
    "precincts": 29,
    "seats": 0,
    "filled": 0,
@@ -1619,6 +1650,18 @@
      "title": "Pennsylvania Election Code Section 807: county party rules govern committee election or appointment and certified rules must be filed with county board of elections",
      "type": "rules",
      "as_of": "2026-11-28"
+    },
+    {
+     "url": "https://countyofelkpa.gov/elk-county-offices/elections-voter-registration/polling-locations/",
+     "title": "Elk County Elections public polling place list by precinct, checked December 1, 2026",
+     "type": "source_directory",
+     "as_of": "2026-12-01"
+    },
+    {
+     "url": "https://pagop.org/home/about/counties/",
+     "title": "Pennsylvania Republican Party Find My County directory links to the Elk County party page; checked December 1, 2026",
+     "type": "source_directory",
+     "as_of": "2026-12-01"
     }
    ],
    "file": "elk.json"

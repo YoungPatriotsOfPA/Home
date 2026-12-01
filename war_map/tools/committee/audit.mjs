@@ -99,6 +99,15 @@ for (const entry of manifest.counties) {
   const sourcesByUrl = new Map((doc.sources || []).map(source => [source.url, source]));
   for (const precinct of doc.precincts || []) for (const seat of precinct.seats || []) {
     const location = `${entry.slug}/${precinct.name}/${seat.seat}`;
+    if (Object.hasOwn(seat, 'write_in')) {
+      const writeIn = seat.write_in;
+      if (!Number.isSafeInteger(writeIn?.votes) || writeIn.votes < 1 ||
+          typeof writeIn.filing_date_recorded !== 'boolean' ||
+          sourcesByUrl.get(writeIn.source_url)?.type !== 'results' ||
+          !date(writeIn.checked_at) || writeIn.checked_at > doc.checked_at ||
+          !['filled', 'unknown'].includes(seat.status))
+        errors.push(`${location}: invalid write-in evidence`);
+    }
     if (!seat.source_url && !seat.source_checked_at) continue;
     if (!seat.source_url || !date(seat.source_checked_at)) {
       errors.push(`${location}: seat source needs a URL and real check date`);

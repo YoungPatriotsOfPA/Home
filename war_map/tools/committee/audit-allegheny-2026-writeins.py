@@ -4,6 +4,8 @@
 Download the official workbook from the Internet Archive URL in this file, and
 the county's precinct XML ZIP from WPRDC. Then run:
   python3 audit-allegheny-2026-writeins.py WRITEINS.xlsx DETAILXML.zip
+Add --apply to attach vote evidence to the mapped seats without changing their
+occupancy.
 
 Requires openpyxl. Only names, office/precinct labels, and vote counts are read;
 the workbook's addresses are neither printed nor copied to site data.
@@ -45,7 +47,7 @@ def key(text):
     return re.sub(r'[^a-z0-9]', '', text.lower())
 
 
-def main(workbook_path, detail_path):
+def main(workbook_path, detail_path, apply):
     check_hash(workbook_path, WORKBOOK_SHA256)
     check_hash(detail_path, DETAIL_SHA256)
     county = json.loads(COUNTY.read_text())
@@ -89,7 +91,15 @@ def main(workbook_path, detail_path):
         assert named_votes > ballot_max, (identity, named_votes, ballot_max)
         counts['named_recipients'] += 1
         counts['dated_filing' if row[16] else 'no_dated_filing'] += 1
+        seat['write_in'] = {
+            'votes': named_votes,
+            'filing_date_recorded': bool(row[16]),
+            'source_url': WORKBOOK_URL,
+            'checked_at': '2026-12-01',
+        }
     assert counts == {'named_recipients': 41, 'dated_filing': 32, 'no_dated_filing': 9}, counts
+    if apply:
+        COUNTY.write_text(json.dumps(county, indent=2, ensure_ascii=False) + '\n')
     print(f"Allegheny: {counts['named_recipients']} uniquely mapped write-in recipients; "
           f"{counts['dated_filing']} dated filings, {counts['no_dated_filing']} undated; "
           '39 Republican committee write-in winners in the BOE certification minutes, '
@@ -98,6 +108,6 @@ def main(workbook_path, detail_path):
 
 
 if __name__ == '__main__':
-    if len(sys.argv) != 3:
-        raise SystemExit(f'Usage: {Path(sys.argv[0]).name} WRITEINS.xlsx DETAILXML.zip')
-    main(Path(sys.argv[1]), Path(sys.argv[2]))
+    if sys.argv[3:] not in ([], ['--apply']) or len(sys.argv) < 3:
+        raise SystemExit(f'Usage: {Path(sys.argv[0]).name} WRITEINS.xlsx DETAILXML.zip [--apply]')
+    main(Path(sys.argv[1]), Path(sys.argv[2]), apply='--apply' in sys.argv)
