@@ -103,6 +103,14 @@ SOURCES = {
         125, "name2_",
         "https://services.co.schuylkill.pa.us/arcgis/rest/services/Hosted/Election_Precincts/FeatureServer/0",
     ),
+    "Lycoming": (
+        80, "code_1",
+        "https://gis.lyco.org/arcgis/rest/services/Hosted/Voting_Public_View/FeatureServer/1",
+    ),
+    "Northumberland": (
+        74, "PRECINCTID",
+        "https://gis.norrycopa.net/arcgis/rest/services/Projects/VotingPrecincts/MapServer/1",
+    ),
     "Snyder": (
         25, "NAME",
         "https://mapservices.pasda.psu.edu/server/rest/services/pasda/SnyderCounty/MapServer/11",
@@ -180,6 +188,8 @@ LAYER_NOTES = {
     "Clearfield": "The county’s 2026 GIS includes all eight districts of the consolidated City of DuBois. All 63 county precinct codes match the November polling-place file.",
     "Lehigh": "The county GIS shows 158 whole precincts. Three additional school-district codes in the November polling-place file share those precincts.",
     "Schuylkill": "County GIS is matched to November precincts by municipality and district name. South Manheim’s two GIS features form one precinct.",
+    "Northumberland": "The county GIS matches all 74 November precinct codes. The source also includes part of Pillow Borough, which has no Northumberland polling code.",
+    "Lycoming": "The county voting map shows 80 precincts. Williamsport shapes are matched by the ward labels because the county GIS and state polling file use different numbering.",
     "Union": "County GIS shows 27 features, including two parts of Union Township. Those appear as one outline to match the state’s 26 reporting precincts.",
     "Wayne": "The county GIS shows 35 whole precincts. Mount Pleasant appears as one township precinct with two school-district entries in the state registration data.",
     "Wyoming": "The county GIS shows 28 whole precincts. Windham Township is shown as one precinct across its two school-district codes.",
@@ -220,6 +230,10 @@ def county_code(county, row, code_field):
         return BERKS_CODES.get(row["NAME"], str(code))
     if county in {"Bucks", "Northampton"}:
         return str(code).split("-")[0]
+    if county == "Northumberland":
+        if str(code).strip() in {"DC", "0DC"} and row["NAME"] == "PILLOW BOROUGH":
+            return None
+        return str(code).strip().zfill(2)
     if county == "Monroe":
         return re.sub(r"-(?=[A-Z]$)", "", str(code))
     if county == "Lancaster":
@@ -233,6 +247,8 @@ def county_code(county, row, code_field):
         return str(code).zfill(2)
     if county == "Clearfield":
         return code.split("-")[-1]
+    if county == "Lycoming" and row["mfull"] == "Williamsport City":
+        return f"60{int(row['ward_1'].split()[-1]):02}"
     if county == "Erie":
         municipality, ward, district = code.split("-")
         identifier = municipality.zfill(2) + ward + district.zfill(2)
