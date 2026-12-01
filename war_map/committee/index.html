@@ -7,7 +7,7 @@
 <meta name="description" content="Map and county-by-county breakdown of Republican precinct committee vacancies, older election gaps, and unknown seats in Pennsylvania.">
 <link rel="icon" href="../../favicon.ico">
 <link rel="stylesheet" href="vacancy-map.css?v=20261201-municipal">
-<script src="vacancy-map.js?v=20261201-municipal" defer></script>
+<script src="vacancy-map.js?v=20261201-statewide" defer></script>
 <script src="municipal-appointments.js?v=20261201-allegheny-roster-review" defer></script>
 </head>
 <body>
@@ -24,7 +24,7 @@
       </div>
       <button id="screenshot" type="button" aria-pressed="false">Screenshot mode</button>
     </div>
-    <p class="subhead">Precinct committee seats by county and quality of evidence. <a href="#appointments">How to request an appointment</a></p>
+    <p class="subhead">Precinct committee seats by county and quality of evidence. <a href="#statewide-review">Statewide source review</a> · <a href="#appointments">Appointment rules</a></p>
     <div class="totals" aria-label="Statewide evidence totals">
       <div class="total recent"><strong id="recent-total">—</strong><span>Open in recent rosters</span></div>
       <div class="total earlier"><strong id="earlier-total">—</strong><span>Empty in earlier records</span></div>
@@ -48,10 +48,10 @@
     <noscript><p>The county map requires JavaScript. <a href="summary.json">Open the county data</a>.</p></noscript>
   </section>
 
-  <section class="county-section" aria-labelledby="county-heading">
+  <section class="county-section" id="statewide-review" aria-labelledby="county-heading">
     <div class="county-heading">
       <div>
-        <h2 id="county-heading">County breakdown</h2>
+        <h2 id="county-heading">Statewide source review</h2>
         <p id="county-status" aria-live="polite">Select a county on the map or in the table.</p>
       </div>
       <nav class="county-links" aria-label="County actions">
@@ -64,6 +64,20 @@
       <p class="coverage">This list covers units assigned exactly two seats. Confirm current availability with the county party, especially for election results or older rosters.</p>
       <ul id="both-open-list" class="both-open-list" aria-live="polite"></ul>
     </details>
+    <p>Public records reviewed through December 1, 2026. <span id="roster-review"></span> Election returns record who won at certification. Later appointments, resignations, and unresolved write-ins require separate evidence.</p>
+    <p class="coverage">The state bulk file covers statewide and legislative races. County election boards maintain local returns, and county party rules govern committee elections and appointments. <a href="https://www.pa.gov/agencies/dos/resources/voting-and-elections-resources/voting-and-election-statistics/election-data">Pennsylvania election data</a> · <a href="https://www.legis.state.pa.us/WU01/LI/LI/US/HTM/1937/0/0320..HTM">Pennsylvania Election Code § 807</a> · <a href="summary.json">Download county evidence (JSON)</a></p>
+    <p class="coverage">Clarion’s party bylaws confirm a four-year cycle and allow the county chair to appoint qualified residents to vacancies. The party precinct directory has no membership date. <a href="https://www.clarioncountygop.org/uploads/2/6/4/3/26433379/ccrc_by-laws.pdf#page=1">Clarion party bylaws</a></p>
+    <p>
+      <label for="source-filter">Filter counties by evidence</label>
+      <select id="source-filter">
+        <option value="all">All counties</option>
+        <option value="roster">Recent countywide roster</option>
+        <option value="local">Later roster evidence</option>
+        <option value="partial">Incomplete seat inventory</option>
+        <option value="remaining">Other evidence</option>
+      </select>
+      <output id="source-filter-count" for="source-filter" aria-live="polite"></output>
+    </p>
     <div class="table-wrap">
       <table>
         <thead><tr>

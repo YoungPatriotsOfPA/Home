@@ -1,7 +1,7 @@
 'use strict';
 
 const ROSTER_CUTOFF = '2026-11-01';
-const DATA_VERSION = '?v=20261201-municipal';
+const DATA_VERSION = '?v=20261201-statewide';
 const SVG = 'http://www.w3.org/2000/svg';
 const format = new Intl.NumberFormat('en-US');
 const byId = id => document.getElementById(id);
@@ -18,6 +18,16 @@ const metricInfo = {
 };
 const labelOffsets = {Delaware: [-11, 11], Philadelphia: [24, 12], Montour: [3, -6]};
 const sourceType = {roster: 'Roster', election_results: 'Election results', candidate_listing: 'Candidate listing', seat_allocation: 'Seat allocation', none_found: 'No record'};
+const primarySourceTypes = {
+  roster: ['roster'], election_results: ['results'], candidate_listing: ['candidate_listing', 'results'],
+  seat_allocation: ['district_allocation', 'results', 'rules'], none_found: ['results']
+};
+const evidenceGroup = record => {
+  if (record.coverage === 'partial') return 'partial';
+  if (record.method === 'roster' && record.as_of >= ROSTER_CUTOFF) return 'roster';
+  if (record.later_roster_seats && record.method !== 'roster') return 'local';
+  return 'remaining';
+};
 const project = ([lon, lat]) => [(lon + 80.65) * 160 + 23, (42.43 - lat) * 193 + 15];
 const countyURL = county => '../?layer=chairs&county=' + encodeURIComponent(county);
 const municipalGuideCounties = new Set(['Allegheny', 'Montgomery', 'Berks']);
@@ -192,6 +202,10 @@ async function start() {
   const shapes = new Map(geo.features.map(feature => [feature.properties.county, countyGeometry(feature.geometry)]));
   const map = byId('county-map');
   const rows = byId('county-rows');
+  const sourceFilter = byId('source-filter');
+  const countywideRosters = counties.filter(county => evidenceGroup(county.record) === 'roster');
+  byId('roster-review').textContent = countywideRosters.length + ' counties have countywide roster evidence dated or checked in November: ' +
+    countywideRosters.map(county => county.name).sort().join(', ') + '.';
   const stateCaption = byId('map-caption');
   const status = byId('county-status');
   const precinctLink = byId('precinct-link');
@@ -335,7 +349,9 @@ async function start() {
       mark.label.textContent = number(value);
     }
     const ordered = [...counties].sort((a, b) => b.values[metric] - a.values[metric] || a.name.localeCompare(b.name));
-    rows.replaceChildren(...ordered.map(county => {
+    const shown = ordered.filter(({record}) => sourceFilter.value === 'all' || evidenceGroup(record) === sourceFilter.value);
+    byId('source-filter-count').textContent = shown.length + ' of ' + counties.length + ' counties';
+    rows.replaceChildren(...shown.map(county => {
       const {record, name, values} = county;
       const row = document.createElement('tr');
       row.dataset.county = name;
@@ -354,7 +370,9 @@ async function start() {
         heading.append(badge);
       }
       const source = document.createElement('td');
-      const primary = record.sources.find(s => s.type === (record.method === 'roster' ? 'roster' : 'results'));
+      const primary = (primarySourceTypes[record.method] || []).map(type =>
+        record.sources.find(s => s.type === type && s.as_of === record.as_of) ||
+        record.sources.find(s => s.type === type)).find(Boolean);
       const base = (sourceType[record.method] || 'Record') + ' · ' + evidenceDate(record.as_of);
       if (primary) {
         const link = document.createElement('a');
@@ -363,12 +381,14 @@ async function start() {
         link.title = primary.title;
         source.append(link);
       } else source.textContent = base;
+      if (evidenceGroup(record) === 'local') source.append(document.createElement('br'), 'Later roster evidence');
       const valuesToShow = [values.recent, values.earlier, values.both, record.unknown, record.empty_no_filer, record.filled, record.seats];
       row.append(heading, ...valuesToShow.map(value => td(record.seats ? value : null)), source);
       return row;
     }));
   }
 
+  sourceFilter.addEventListener('change', renderMetric);
   byId('metrics').addEventListener('change', event => {
     if (!Object.hasOwn(metricInfo, event.target.value)) return;
     metric = event.target.value;

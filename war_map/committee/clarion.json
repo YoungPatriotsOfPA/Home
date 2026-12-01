@@ -1,6 +1,6 @@
 {
   "county": "Clarion",
-  "checked_at": "2026-11-28",
+  "checked_at": "2026-12-01",
   "method": "election_results",
   "election": "April 23, 2024 General Primary",
   "as_of": "2024-05-14",
@@ -24,6 +24,18 @@
       "title": "Clarion County archived election results page",
       "type": "results",
       "as_of": "2026-11-24"
+    },
+    {
+      "url": "https://www.clarioncountygop.org/uploads/2/6/4/3/26433379/ccrc_by-laws.pdf#page=1",
+      "title": "Clarion County Republican Committee bylaws, Rule 2(a)–(b): four-year cycle from 1996, chair appointment authority, party registration and election district residency (checked December 1, 2026)",
+      "type": "party_rules",
+      "as_of": "2026-12-01"
+    },
+    {
+      "url": "https://www.clarioncountygop.org/clarion-county-precinct-committeepersons.html",
+      "title": "County party precinct directory (undated member entries, checked December 1, 2026)",
+      "type": "source_directory",
+      "as_of": "2026-12-01"
     }
   ],
   "precincts": [
@@ -656,5 +668,5 @@
     "empty_no_filer": 0,
     "unknown": 54
   },
-  "notes": "Clarion Republican county committee members were last on the ballot in the April 23, 2024 primary as 'Republican County Committee <precinct>', vote for 2 per precinct; the May 19, 2026 primary report has Democratic county committee contests but no Republican ones. A seat is 'filled' when a printed ballot candidate received votes, 'empty' when no candidate ran and zero write-in votes were cast, and 'unknown' when write-in votes were cast; this includes seats where the report names a write-in recipient, because it does not show whether that person qualified or accepted. The 2024 report lists 40 precincts, matching the map's county file. Appointments or vacancies since 2024 are not reflected. Printed ballot winners are named from the SHA-pinned official results. Unresolved write-ins and later membership changes remain unknown."
+  "notes": "Clarion Republican county committee members were last on the ballot in the April 23, 2024 primary as 'Republican County Committee <precinct>', vote for 2 per precinct; the May 19, 2026 primary report has Democratic county committee contests but no Republican ones. A seat is 'filled' when a printed ballot candidate received votes, 'empty' when no candidate ran and zero write-in votes were cast, and 'unknown' when write-in votes were cast; this includes seats where the report names a write-in recipient, because it does not show whether that person qualified or accepted. The 2024 report lists 40 precincts, matching the map's county file. Appointments or vacancies since 2024 are not reflected. Printed ballot winners are named from the SHA-pinned official results. Unresolved write-ins and later membership changes remain unknown. Rule 2 of the published county party bylaws sets four-year terms starting with the 1996 primary. It allows the county chair to fill vacancies after the party reorganizes, for the remainder of the term. Members must be qualified Republican electors residing in the district. The party precinct directory has no current membership date, so its vacancy labels are not counted as current openings."
 }

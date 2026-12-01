@@ -107,7 +107,7 @@ for (const file of readdirSync(dir).filter(f => f.endsWith('.json') && !['summar
     ...(bothOpen ? {both_open: bothOpen} : {}),
     ...(Object.keys(bothOpenRosters).length ? {both_open_rosters: bothOpenRosters} : {}),
     ...(next ? {next_election: next} : {}),
-    sources: (d.sources || []).map(s => ({url: s.url, title: s.title, type: s.type})), file
+    sources: (d.sources || []).map(s => ({url: s.url, title: s.title, type: s.type, as_of: s.as_of})), file
   };
 }
 emit(join(dir, 'summary.json'), JSON.stringify({built_from: 'war_map/committee/*.json', schedule: SCHEDULE,
