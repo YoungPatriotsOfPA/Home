@@ -9,12 +9,12 @@
   <meta property="og:title" content="Novus Ordo Seclorum | Young Patriots of Pennsylvania">
   <meta property="og:description" content="A new order of the ages: faith, liberty, family, neighborly service, and local self-government.">
   <meta property="og:url" content="https://youngpatriotsofpa.github.io/Home/novus/">
-  <meta property="og:image" content="https://youngpatriotsofpa.github.io/Home/assets/novus-badge.png">
+  <meta property="og:image" content="https://youngpatriotsofpa.github.io/Home/assets/novus-badge.png?v=20261130-eagle">
   <meta property="og:image:width" content="1254">
   <meta property="og:image:height" content="1254">
   <meta property="og:image:alt" content="Novus eagle badge with thirteen stars, a Chi-Rho shield, olive branch, arrows, and Roman laurel">
   <meta name="twitter:card" content="summary">
-  <meta name="twitter:image" content="https://youngpatriotsofpa.github.io/Home/assets/novus-badge.png">
+  <meta name="twitter:image" content="https://youngpatriotsofpa.github.io/Home/assets/novus-badge.png?v=20261130-eagle">
   <title>Novus Ordo Seclorum | Young Patriots of Pennsylvania</title>
   <link rel="icon" type="image/x-icon" href="../favicon.ico?v=20261128-logo">
   <link rel="icon" type="image/png" sizes="32x32" href="../assets/favicon-32.png?v=20261128-logo">
@@ -92,7 +92,7 @@
       <h1>Novus Ordo Seclorum</h1>
       <p>A new order of the ages. Recover the founding habit of self-government: study the record, form a conscience, build a community, and take responsibility for the seats where decisions are made.</p>
       <div class="novus-jump" aria-label="On this page"><a href="#why">Why</a><a href="#what">What</a><a href="#who">Who</a><a href="#how">How</a></div></div>
-      <figure class="novus-badge"><img src="../assets/novus-badge.png" width="1254" height="1254" alt="Original Novus eagle badge with thirteen stars, a Chi-Rho shield, Roman laurel, olive branch, arrows, and the mottos E Pluribus Unum and Novus Ordo Seclorum"><figcaption><a href="../assets/novus-badge.png" download="novus-ordo-seclorum-badge.png">Download PNG for X</a><button id="copy-badge" type="button" hidden>Copy image</button><small>Original Novus adaptation of Great Seal imagery; not an official U.S. seal.</small></figcaption></figure>
+      <figure class="novus-badge"><img src="../assets/novus-badge.png?v=20261130-eagle" width="1254" height="1254" alt="Original Novus eagle badge with thirteen stars, a Chi-Rho shield, Roman laurel, olive branch, arrows, and the mottos E Pluribus Unum and Novus Ordo Seclorum"><figcaption><a href="../assets/novus-badge.png?v=20261130-eagle" download="novus-ordo-seclorum-badge.png">Download PNG for X</a><button id="copy-badge" type="button" hidden>Copy image</button><small>Original Novus adaptation of Great Seal imagery; not an official U.S. seal.</small></figcaption></figure>
     </div></div>
     <div class="novus-intro"><div class="novus-wrap">
       <blockquote lang="la">E Pluribus Unum <span lang="en">— Out of many, one.</span></blockquote>
@@ -168,7 +168,7 @@
       copyBadge.hidden = false;
       copyBadge.addEventListener('click', async () => {
         try {
-          const response = await fetch('../assets/novus-badge.png');
+          const response = await fetch('../assets/novus-badge.png?v=20261130-eagle');
           if (!response.ok) throw new Error('Badge unavailable');
           const blob = await response.blob();
           await navigator.clipboard.write([new ClipboardItem({ 'image/png': blob })]);
