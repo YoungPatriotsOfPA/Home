@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Pennsylvania precinct directory | PA Civic Atlas</title>
+<link rel="icon" href="../../favicon.ico">
+<link rel="stylesheet" href="../committee/vacancy-map.css?v=20261201-allegheny-precincts">
+<link rel="stylesheet" href="precincts.css?v=20261201">
+<script src="precincts.js?v=20261201" defer></script>
+</head>
+<body>
+<header class="site-header">
+  <a href="../../">PA Civic Atlas</a>
+  <a href="../">2024 results map</a>
+  <a href="../committee/">Committee vacancy map</a>
+</header>
+<main>
+  <h1>Pennsylvania precinct directory</h1>
+  <p class="subhead">November 2026 precinct records and polling locations from the Pennsylvania Department of State.</p>
+  <p id="state-count" class="coverage" role="status">Loading the statewide directory…</p>
+  <div class="controls">
+    <label for="county">County <select id="county"></select></label>
+    <label for="search">Find a district or polling site <input id="search" type="search" placeholder="Name or district code"></label>
+  </div>
+  <div class="map-links">
+    <a id="committee-link" href="../committee/">County committee evidence</a>
+    <a id="local-boundaries" hidden>County precinct boundaries</a>
+    <a href="https://www.pa.gov/services/vote/find-your-local-polling-place">Verify a polling place by address</a>
+  </div>
+  <div class="precinct-layout">
+    <section aria-labelledby="map-heading">
+      <h2 id="map-heading">Polling locations</h2>
+      <p id="polling-count" class="coverage"></p>
+      <figure>
+        <svg id="polling-map" role="img" aria-label="County outline with polling locations"></svg>
+        <figcaption id="location">Select a marker or polling site to see the state’s precinct labels for that location.</figcaption>
+      </figure>
+      <details id="site-details">
+        <summary>Polling site list</summary>
+        <ul id="site-list"></ul>
+      </details>
+    </section>
+    <section aria-labelledby="district-heading">
+      <h2 id="district-heading">State precinct records</h2>
+      <p id="district-count" class="coverage" aria-live="polite"></p>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th scope="col">Precinct label</th><th scope="col">State code</th></tr></thead>
+          <tbody id="districts"></tbody>
+        </table>
+      </div>
+    </section>
+  </div>
+  <section class="county-section" aria-labelledby="sources-heading">
+    <h2 id="sources-heading">Sources and coverage</h2>
+    <p>The statewide registration release includes precinct records and some precinct splits. The polling-location layer uses its own precinct codes. Marker positions show polling sites. Precinct boundary polygons and current committee occupancy require separate sources.</p>
+    <p>Checked December 1, 2026. <a href="https://www.pa.gov/content/dam/copapwp-pagov/en/dos/resources/voting-and-elections/voting-and-election-statistics/voter-registration-statistics/vrstat2026_g-9098-_20261110.txt">November 10 precinct file</a> · <a href="https://www.arcgis.com/apps/mapviewer/index.html?webmap=e10ef5c01c9e41ec9b8a7df8e4f83311">State polling-location map</a> · <a href="november-2026.json" download>Download directory data</a></p>
+  </section>
+</main>
+</body>
+</html>
