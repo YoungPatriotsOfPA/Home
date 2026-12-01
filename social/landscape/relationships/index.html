@@ -6,7 +6,7 @@
   <meta name="description" content="See which groups are formally connected, which claim the same chapters, and who shares the same resources.">
   <title>GOP and America First relationships | Young Patriots of Pennsylvania</title>
   <link rel="stylesheet" href="../../../theme.css">
-  <link rel="stylesheet" href="../../../directory.css?v=20261201-ux">
+  <link rel="stylesheet" href="../../../directory.css?v=20261201-reach">
 </head>
 <body>
   <a class="directory-skip" href="#main">Skip to content</a>
@@ -35,6 +35,15 @@
               <option value="governance">Governance / elections</option>
             </select>
           </label>
+          <label>Sort by
+            <select id="group-order">
+              <option value="name">Organization name</option>
+              <option value="followers">X followers, highest first</option>
+            </select>
+          </label>
+          <label class="milestone-filter">
+            <input id="group-milestone" type="checkbox"> Only groups with a documented milestone
+          </label>
         </div>
         <p id="group-count" aria-live="polite"></p>
         <div class="table-scroll" role="region" aria-label="Organization comparison" tabindex="0">
@@ -56,6 +65,7 @@
           <tr role="row"><td role="cell" data-label="Relationship">Separate affiliated organizations</td><th role="rowheader" scope="row">Turning Point USA → Turning Point Action</th><td role="cell" data-label="Evidence">Turning Point USA describes Turning Point Action as a separate 501(c)(4) that works on elections and precinct leadership. <a href="https://tpusa.com/help/">TPUSA FAQ</a> · <a href="https://www.tpaction.com/about">Turning Point Action</a></td></tr>
           <tr role="row"><td role="cell" data-label="Relationship">Policy and advocacy partners</td><th role="rowheader" scope="row">Heritage Foundation ↔ Heritage Action</th><td role="cell" data-label="Evidence">Heritage Action describes itself as an independent partner affiliated with the foundation. <a href="https://heritageaction.com/about/">Heritage Action FAQ</a></td></tr>
           <tr role="row"><td role="cell" data-label="Relationship">Competing charter claims</td><th role="rowheader" scope="row">College Republicans of America / National Federation of College Republicans</th><td role="cell" data-label="Evidence">Both sources list Connecticut, Delaware, and Illinois. Current affiliation for those states remains unresolved in this review. <a href="https://www.uscollegegop.com/news/july-4-2025">CRA announcement</a> · <a href="https://www.nationalfcr.com/charters">NFCR charter list</a></td></tr>
+          <tr role="row"><td role="cell" data-label="Relationship">Joint initiative</td><th role="rowheader" scope="row">America First Legal ↔ Turning Point USA</th><td role="cell" data-label="Evidence">They launched a student legal-rights initiative in June 2022. <a href="https://aflegal.org/press-release/afl-tpusa-launch-initiative-to-help-students-stand-up-for-equal-rights-and-fight-woke-discrimination-2/">Joint launch announcement</a></td></tr>
           <tr role="row"><td role="cell" data-label="Relationship">Public recommendation</td><th role="rowheader" scope="row">Monroe Society → America First Info</th><td role="cell" data-label="Evidence">Monroe shared the directory in posts to help readers find local Young Republican and College Republican groups. <a href="https://x.com/monroe_society/status/2126750046712701075">November 28 post</a> · <a href="https://x.com/monroe_society/status/2127233601733562858">November 29 post</a></td></tr>
           <tr role="row"><td role="cell" data-label="Relationship">Profile links</td><th role="rowheader" scope="row">Young Patriots profiles → America First Info</th><td role="cell" data-label="Evidence">A December 1 review found 26 profiles displaying the directory URL. The profile list below is a dated snapshot. <a href="https://x.com/YPsOfAmerica">Young Patriots of America profile</a></td></tr>
           <tr role="row"><td role="cell" data-label="Relationship">Public distancing</td><th role="rowheader" scope="row">Monroe Society → Young Patriots</th><td role="cell" data-label="Evidence">Monroe said it was putting distance between itself and Young Patriots for now. <a href="https://x.com/monroe_society/status/2127559829401055394">Monroe statement</a></td></tr>
@@ -116,6 +126,6 @@
       </section>
     </main>
   </div>
-  <script src="comparison.js?v=20261201-ux" defer></script>
+  <script src="comparison.js?v=20261201-reach" defer></script>
 </body>
 </html>

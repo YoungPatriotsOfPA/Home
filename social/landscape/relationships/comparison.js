@@ -2,6 +2,8 @@
   const rows = document.getElementById('organization-rows');
   const search = document.getElementById('group-search');
   const priority = document.getElementById('group-focus');
+  const order = document.getElementById('group-order');
+  const milestoneOnly = document.getElementById('group-milestone');
   const count = document.getElementById('group-count');
 
   async function readJSON(url) {
@@ -48,28 +50,34 @@
     const [groups, accounts, evidence] = await Promise.all([
       readJSON('../groups.json?v=20261201-expanded4'),
       readJSON('../../accounts.json?v=20261201-landscape94'),
-      readJSON('evidence.json?v=20261201-ux'),
+      readJSON('evidence.json?v=20261201-reach'),
     ]);
     const accountByProfile = new Map(accounts.map(account => [profileKey(account.profile_url), account]));
     groups.sort((a, b) => a.name.localeCompare(b.name));
+    const getAccount = group => accountByProfile.get(profileKey(group.x));
+    const followerCount = group => getAccount(group)?.followers ?? -1;
 
     function render() {
       const query = search.value.trim().toLowerCase();
       const matches = groups.filter(group => {
         if (priority.value && !group.focus[priority.value]) return false;
         const milestone = evidence[group.name]?.progress?.[0] ?? '';
+        if (milestoneOnly.checked && !milestone) return false;
         return [group.name, group.kind, group.scope, group.summary, milestone]
           .some(value => value.toLowerCase().includes(query));
       });
+      if (order.value === 'followers') {
+        matches.sort((a, b) => followerCount(b) - followerCount(a));
+      }
       count.textContent = matches.length + ' of ' + groups.length + ' groups shown';
       if (!matches.length) {
-        resultMessage('No groups match this search.');
+        resultMessage('No groups match these filters.');
         return;
       }
       const result = document.createDocumentFragment();
       for (const group of matches) {
         const record = evidence[group.name];
-        const account = accountByProfile.get(profileKey(group.x));
+        const account = getAccount(group);
         const row = element('tr');
         const name = element('th');
         name.scope = 'row';
@@ -82,6 +90,7 @@
         if (account?.followers_display) {
           audience.append(element('small', 'Checked ' + account.checked_at));
         }
+        if (group.x_note) audience.append(element('small', group.x_note));
         const mission = element('td', group.summary);
         mission.dataset.label = 'Mission and priorities';
         const source = element('small');
@@ -101,6 +110,8 @@
 
     search.addEventListener('input', render);
     priority.addEventListener('change', render);
+    order.addEventListener('change', render);
+    milestoneOnly.addEventListener('change', render);
     render();
   } catch {
     resultMessage('Organization comparison unavailable. Use the priorities grid or X dashboard below.');
