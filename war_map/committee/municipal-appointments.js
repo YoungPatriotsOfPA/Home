@@ -24,7 +24,7 @@ function appLink(label, href) {
 }
 
 async function municipalJSON(name) {
-  const response = await fetch(name + '?v=20261201-local-contacts');
+  const response = await fetch(name + '?v=20261201-allegheny-roster-review');
   if (!response.ok) throw new Error('Could not load ' + name);
   return response.json();
 }
@@ -60,6 +60,12 @@ function renderMunicipality(county, data, precincts, rosterSources) {
     precinctCount(unknown) + ' with at least one unverified seat.',
   ];
   municipalNotice.textContent = evidence.join(' ');
+  const review = data.vacancy_review;
+  const reviewed = review?.municipalities.includes(name);
+  if (reviewed && !recentCount) {
+    municipalNotice.append(' Public records checked ' + formatMunicipalDate(review.checked_at) +
+      ' yielded no newer precinct roster for this municipality.');
+  }
   element('municipal-divisions').replaceChildren(...pairs.map(({unit, bonus, recent}) => {
     const item = document.createElement('li');
     const label = unit.name + (bonus ? ' · ' + bonus + (bonus === 1 ? ' bonus seat' : ' bonus seats') + ' separate' : '');
@@ -80,7 +86,9 @@ function renderMunicipality(county, data, precincts, rosterSources) {
   if (contact?.email) contacts.append(' · ', appLink(contact.email, 'mailto:' + contact.email));
   if (contact?.url) contacts.append(' · ', appLink('Local committee page', contact.url));
   if (!contactLinks) {
-    contacts.append(' · ', appLink('Ask the county party to route your request', data.county_contact));
+    const request = data.county_chair ? 'Ask County Chair ' + data.county_chair.name + '’s office to route your request'
+      : 'Ask the county party to route your request';
+    contacts.append(' · ', appLink(request, data.county_contact));
     if (data.county_phone) contacts.append(' · ', appLink('Call the county office', 'tel:' + data.county_phone));
   }
   const sources = element('municipal-sources');
@@ -89,6 +97,9 @@ function renderMunicipality(county, data, precincts, rosterSources) {
     ' · ', appLink('County appointment steps', '#appointment-' + county),
     ' · ', appLink('County seat records', county + '.json'));
   if (contact?.source) sources.append(' · ', appLink('Local leadership source', contact.source));
+  if (!contactLinks && data.county_chair) sources.append(' · ', appLink('County party leadership', data.county_chair.source));
+  if (reviewed) sources.append(' · ', appLink('Official precinct returns (ZIP)', review.precinct_results),
+    ' · ', appLink('Election board records', review.board_records));
   if (!contactLinks && data.county_phone_source) sources.append(' · ', appLink('County phone source', data.county_phone_source));
   if (data.region_source) sources.append(' · ', appLink('Berks region assignments', data.region_source));
 }
