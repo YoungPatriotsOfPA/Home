@@ -34,6 +34,13 @@
     .novus-hero h1{color:#fff;font-size:clamp(3rem,7vw,5.7rem);max-width:13ch;margin:.2rem 0 1rem}
     .novus-hero p{max-width:44rem;font-size:clamp(1.15rem,2vw,1.4rem);color:#f7f0e2}
     .novus-hero-layout{display:grid;grid-template-columns:minmax(0,1fr) minmax(15rem,21rem);align-items:center;gap:clamp(1.5rem,5vw,4rem)}
+    .novus-member-cta{grid-column:1/-1;margin-top:2rem;padding:1rem 1.25rem;border:1px solid #e9d8b1;background:#001638aa;border-radius:.4rem;display:flex;align-items:center;justify-content:space-between;gap:1rem;flex-wrap:wrap}
+    .novus-member-cta p{margin:0;font-size:1rem;max-width:40rem}
+    .novus-member-cta a{display:inline-block;color:var(--navy);background:var(--gold-bright);padding:.6rem .9rem;border-radius:.35rem;text-decoration:none;font-weight:700}
+    .novus-member-cta a:hover{background:#fff}
+    .novus-members-empty{max-width:48rem;padding:1.5rem;background:var(--parchment);border:1px solid var(--line);border-left:4px solid var(--gold);border-radius:.35rem}
+    .novus-members-empty p{margin:0}
+    .novus-members-empty p+p{margin-top:.6rem}
     .novus-badge{margin:0;text-align:center}
     .novus-badge img{display:block;width:100%;height:auto;box-shadow:0 12px 35px #00112b77}
     .novus-badge figcaption{display:flex;justify-content:center;gap:.6rem;flex-wrap:wrap;margin-top:.8rem;font-size:.9rem}
@@ -83,7 +90,7 @@
   <header class="novus-header">
     <div class="novus-bar">
       <a class="novus-brand" href="../"><img src="../assets/pa-badge.png" alt=""><span>Young Patriots<br>of Pennsylvania</span></a>
-      <nav class="novus-nav" aria-label="Main navigation"><a href="../">County atlas</a><a href="../war_map/">War Map</a><a href="../education.html">Education</a><a href="#why">Why</a><a href="#what">What</a><a href="#who">Who</a><a href="#how">How</a><a href="structure/">Structure</a></nav>
+      <nav class="novus-nav" aria-label="Main navigation"><a href="../">County atlas</a><a href="../war_map/">War Map</a><a href="../education.html">Education</a><a href="#why">Why</a><a href="#what">What</a><a href="#who">Who</a><a href="#how">How</a><a href="#members">Members</a><a href="structure/">Structure</a></nav>
     </div>
   </header>
   <main id="main">
@@ -91,8 +98,9 @@
       <div><div class="novus-eyebrow">A purpose for local renewal</div>
       <h1>Novus Ordo Seclorum</h1>
       <p>A new order of the ages. Recover the founding habit of self-government: study the record, form a conscience, build a community, and take responsibility for the seats where decisions are made.</p>
-      <div class="novus-jump" aria-label="On this page"><a href="#why">Why</a><a href="#what">What</a><a href="#who">Who</a><a href="#how">How</a></div></div>
+      <div class="novus-jump" aria-label="On this page"><a href="#why">Why</a><a href="#what">What</a><a href="#who">Who</a><a href="#how">How</a><a href="#members">Members</a></div></div>
       <figure class="novus-badge"><img src="../assets/novus-badge.png?v=20261130-eagle" width="1254" height="1254" alt="Original Novus eagle badge with thirteen stars, a Chi-Rho shield, Roman laurel, olive branch, arrows, and the mottos E Pluribus Unum and Novus Ordo Seclorum"><figcaption><a href="../assets/novus-badge.png?v=20261130-eagle" download="novus-ordo-seclorum-badge.png">Download PNG for X</a><button id="copy-badge" type="button" hidden>Copy image</button><small>Original Novus adaptation of Great Seal imagery; not an official U.S. seal.</small></figcaption></figure>
+      <div class="novus-member-cta"><p><strong>Building a state chapter?</strong> Reach out to request inclusion on the confirmed members list.</p><a href="https://x.com/YoungPatriotsPA" target="_blank" rel="noopener noreferrer">Contact @YoungPatriotsPA on X ↗</a></div>
     </div></div>
     <div class="novus-intro"><div class="novus-wrap">
       <blockquote lang="la">E Pluribus Unum <span lang="en">— Out of many, one.</span></blockquote>
@@ -152,6 +160,13 @@
         <li><span><strong>Step into responsibility.</strong> Help qualified residents seek committee, board, and elected seats through the ordinary public process; then report back on decisions and results.</span></li>
       </ol>
       <div class="novus-links"><a href="structure/">See the Structure plan</a><a href="../war_map/">Explore the War Map</a><a href="../education.html">Explore education materials</a><a href="../legislators.html">Find Pennsylvania legislators</a></div>
+    </div></section>
+
+    <section class="novus-section" id="members"><div class="novus-wrap">
+      <div class="novus-label">State chapters</div>
+      <h2>Confirmed members</h2>
+      <p class="lead">This list is for state chapters that directly confirm they have joined and agree to be named publicly. Each entry will link to the chapter and show when it was confirmed.</p>
+      <div class="novus-members-empty"><p><strong>No state chapters have been publicly confirmed yet.</strong></p><p>To request inclusion, <a href="https://x.com/YoungPatriotsPA" target="_blank" rel="noopener noreferrer">contact @YoungPatriotsPA on X</a>. We will add a chapter after direct confirmation.</p></div>
     </div></section>
 
     <section class="novus-section novus-sources" id="sources"><div class="novus-wrap">
