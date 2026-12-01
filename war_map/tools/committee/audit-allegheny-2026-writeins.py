@@ -73,7 +73,10 @@ def main(workbook_path, detail_path):
             precinct = precincts.get(key(row[7]))
         assert precinct is not None, (row[7], ward, district)
         seat = next(s for s in precinct['seats'] if s['seat'] == office)
-        assert seat['status'] == 'unknown', (precinct['name'], office, seat)
+        # A later public precinct roster can establish occupancy independently.
+        local_roster = any(s['url'] == seat.get('source_url') and s['type'] == 'roster' for s in county['sources'])
+        assert seat['status'] == 'unknown' or (seat['status'] == 'filled' and local_roster), (
+            precinct['name'], office, seat)
         identity = (precinct['name'], office)
         assert identity not in seen, identity
         seen.add(identity)

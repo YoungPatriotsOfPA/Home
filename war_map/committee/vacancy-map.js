@@ -1,7 +1,7 @@
 'use strict';
 
 const ROSTER_CUTOFF = '2026-11-01';
-const DATA_VERSION = '?v=20261201-both';
+const DATA_VERSION = '?v=20261201-rosters';
 const SVG = 'http://www.w3.org/2000/svg';
 const format = new Intl.NumberFormat('en-US');
 const byId = id => document.getElementById(id);

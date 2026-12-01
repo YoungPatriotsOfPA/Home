@@ -20,11 +20,11 @@
  },
  "total": {
   "seats": 17946,
-  "filled": 5607,
+  "filled": 5614,
   "empty": 5003,
   "empty_no_filer": 169,
-  "unknown": 7167,
-  "named": 5593,
+  "unknown": 7160,
+  "named": 5598,
   "precincts": 8602,
   "mapped": 8271
  },
@@ -138,13 +138,13 @@
    "coverage": "full",
    "precincts": 1327,
    "seats": 2654,
-   "filled": 430,
+   "filled": 437,
    "empty": 731,
    "empty_no_filer": 0,
-   "unknown": 1493,
-   "named": 428,
+   "unknown": 1486,
+   "named": 433,
    "mapped": 1327,
-   "later_roster_seats": 29,
+   "later_roster_seats": 51,
    "both_open": 307,
    "next_election": {
     "year": 2030,
@@ -196,6 +196,16 @@
      "url": "https://www.monroevillegop.com/members",
      "title": "Monroeville Republican Committee current officer directory; checked December 1, 2026; precinct assignments are not listed",
      "type": "source_directory"
+    },
+    {
+     "url": "https://findlaygop.org/about-us-1",
+     "title": "Findlay Township Republican Committee public roll for districts 1–3, checked December 1, 2026; page has no roster publication date",
+     "type": "roster"
+    },
+    {
+     "url": "https://www.sfrepublicancommittee.org/about",
+     "title": "South Fayette Republican Committee public district membership roll, checked December 1, 2026; page has no roster publication date",
+     "type": "roster"
     }
    ],
    "file": "allegheny.json"
@@ -2562,6 +2572,16 @@
     {
      "url": "https://billypenn.com/2026/07/20/write-in-candidates-election-lawsuit-philadelphia-commissioners-wolfe/",
      "title": "July court order reporting on four Philadelphia write-in candidates",
+     "type": "source_directory"
+    },
+    {
+     "url": "https://phillygop.org/wards",
+     "title": "Philadelphia Republican City Committee ward directory, checked December 1, 2026. The 65 city-party ward tables cite the June 24 list and may omit later filled seats. The independent Ward 30 page does not list division occupants.",
+     "type": "source_directory"
+    },
+    {
+     "url": "https://ujsportal.pacourts.us/Report/PacDocketSheet?docketNumber=1080%20CD%202026&dnh=HstinhQu%2BUxAmAFTvccqZg%3D%3D",
+     "title": "Pennsylvania Commonwealth Court appeal docket 1080 CD 2026, checked December 1, 2026; status Active",
      "type": "source_directory"
     }
    ],

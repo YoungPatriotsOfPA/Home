@@ -35,7 +35,7 @@ const SEAT_STATE = {
   unknown: {color: '#6b7891', label: 'Not known'},
   none: {color: '#2a3446', label: 'No record matched'}
 };
-const COMMITTEE_DATA_VERSION = '?v=20261201-both';
+const COMMITTEE_DATA_VERSION = '?v=20261201-rosters';
 const VACANCY_RED = '#ff3b47';
 const SEAT_COLOR = {filled: '#4f9a66', empty: '#d9434c', empty_no_filer: '#e3a33b', unknown: '#6b7891'};
 const SEAT_TEXT = {filled: 'Filled at source date', empty: 'Empty at source date', empty_no_filer: 'No Republican filed; occupancy unverified', unknown: 'Not known'};
@@ -625,7 +625,7 @@ function renderCounty() {
         h('b', {text: fmt(vacancyCount.get(c.county)) + ' precincts'}), ' here had a seat documented empty at the source date, marked with red dots. ',
         h('button', {type: 'button', class: 'linkish', text: 'List them', onclick: () => { const sf = $('seat-filter'); if (sf) { sf.value = 'any-open'; renderChips(); $('chips').scrollIntoView({behavior: 'smooth', block: 'start'}); } }}))) : null,
       ch ? h('p', {class: 'note', text: (METHOD_LABEL[ch.method] || ch.method) + (ch.election ? ' · ' + ch.election : '') + (ch.as_of ? ' · base evidence as of ' + ch.as_of : '') + ' · checked ' + ch.checked_at + '. Appointments after each source date may not be reflected.' +
-        (ch.later_roster_seats ? ' ' + ch.later_roster_seats + ' named seat' + (ch.later_roster_seats === 1 ? ' has' : 's have') + ' later roster checks shown in precinct details.' : '') +
+        (ch.later_roster_seats ? ' ' + ch.later_roster_seats + ' seat' + (ch.later_roster_seats === 1 ? ' has' : 's have') + ' later roster checks shown in precinct details.' : '') +
         (ch.named ? ' Holders are named as printed in official results or a published roster.' : ch.filled ? ' This county\'s record doesn\'t include holders\' names yet.' : '')}) : null,
       ch?.both_open ? h('p', {}, h('a', {href: 'committee/?metric=both&county=' + encodeURIComponent(c.county) + '#county-heading', text: 'List ' + fmt(ch.both_open) + ' precincts with both seats open at source date →'})) : null,
       nextElectionBlock(ch?.next_election),
@@ -821,7 +821,7 @@ async function renderChairsPrecinct(f, address, token) {
   const seatsList = rec ? h('ul', {class: 'seats'}, rec.seats.map(s => h('li', {class: 'seat ' + s.status},
     h('span', {class: 'seat-label'}, h('i', {style: 'background:' + SEAT_COLOR[s.status]}), s.seat),
     h('span', {class: 'seat-status', text: SEAT_TEXT[s.status]}),
-    h('strong', {class: 'seat-holder', text: s.holder || (s.status === 'filled' ? 'Name not on record' : s.status === 'unknown' ? (com.method === 'election_results' ? 'Write-in winner, or no clear winner; not named in results' : 'No result on record') : s.status === 'empty_no_filer' ? 'Occupancy unverified' : 'No winner at source date')}),
+    h('strong', {class: 'seat-holder', text: s.holder || (s.status === 'filled' ? (s.source_url ? 'Roster does not identify this specific officeholder' : 'Name not on record') : s.status === 'unknown' ? (com.method === 'election_results' ? 'Write-in winner, or no clear winner; not named in results' : 'No result on record') : s.status === 'empty_no_filer' ? 'Occupancy unverified' : 'No winner at source date')}),
     s.source_url && s.source_checked_at ? h('small', {class: 'seat-evidence'}, h('a', {href: s.source_url, text: 'Source checked ' + longDate(s.source_checked_at)})) : null)))
     : h('p', {class: 'lede', text: !com || !com.precincts.length ? 'No public committee record was found for ' + county + ' County.'
       : 'This map precinct has no matching committee unit in ' + county + ' County\'s record. Some committees elect by municipality or at large; the county record (JSON) lists every documented unit.'});

@@ -58,7 +58,7 @@ def reconcile(doc, votes):
     next(s for s in doc['sources'] if s['url'] == RESULTS)['sha256'] = SHA
     if not any(s['url'] == RULING for s in doc['sources']):
         doc['sources'].append({'url': RULING, 'title': 'July court order reporting on four Philadelphia write-in candidates', 'type': 'source_directory', 'as_of': '2026-07-20'})
-    doc['notes'] = (
+    note = (
         'Philadelphia uses ward-divisions with two Republican Ward Executive Committee seats each. '
         'The June City Commissioners winners list gives 304 winners across 1,703 divisions. The June list had '
         '3,101 gaps and one unresolved second-seat tie in 42-06. The July court order recognizing four further '
@@ -68,6 +68,8 @@ def reconcile(doc, votes):
         'Remaining gaps represent historical election evidence. Appointments and later certifications require '
         'a newer roster or an official division-level determination.'
     )
+    if not doc['notes'].startswith(note):
+        doc['notes'] = note
     return counts
 
 
