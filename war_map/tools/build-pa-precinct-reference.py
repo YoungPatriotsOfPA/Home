@@ -20,6 +20,7 @@ STATE_REPORT = "https://www.pa.gov/content/dam/copapwp-pagov/en/vote/elections/p
 CHECKED = "2026-12-01"
 MUNICIPAL_LAYER = "https://mapservices.pasda.psu.edu/server/rest/services/pasda/PennDOT/MapServer/10"
 REGISTRATION_SOURCE = "https://www.pa.gov/content/dam/copapwp-pagov/en/dos/resources/voting-and-elections/voting-and-election-statistics/vrstat2026_g-9098-_20261110.txt"
+WHOLE_MUNICIPAL_COUNTIES = {"Lackawanna", "Luzerne", "Westmoreland"}
 MUNICIPAL_CLASS = {"BORO": "6", "CITY": "2", "TOWN": "5", "1TWP": "4", "2TWP": "4"}
 
 
@@ -73,8 +74,9 @@ def municipality_input(source, registration_path, counties):
     return units, registration
 
 
-def match_municipalities(county, features, units, registration):
-    """Match only single-precinct municipalities with a coincident state GIS outline."""
+def match_municipalities(county, features, units, registration, districts):
+    """Map whole-municipality precincts using the current municipal outline."""
+    current_labels = {code: name_key(label) for code, label in districts}
     source_polygons = [shape(feature["geometry"]) for feature in features]
     tree = STRtree(source_polygons)
     used = set()
@@ -86,19 +88,37 @@ def match_municipalities(county, features, units, registration):
         if len(rows) != 1 or any(rows[0][27:31]) or rows[0][31] != "0":
             continue
         municipal = shape(cleaned(item["geometry"]))
+        code = rows[0][3]
+        muni_key = name_key(municipality)
+        candidates = []
         for index in tree.query(municipal, predicate="intersects"):
             precinct = source_polygons[index]
             label = features[index]["properties"]["name"]
-            if not label.endswith(" Voting District") or name_key(label.removesuffix(" Voting District")) != name_key(municipality):
+            if index in used:
                 continue
-            # These are independent data sources with small differences in source digitizing.
-            # Require 99.5 percent area agreement before claiming a municipal match.
-            if index in used or municipal.intersection(precinct).area < .995 * max(municipal.area, precinct.area):
+            agreement = municipal.intersection(precinct).area / max(municipal.area, precinct.area)
+            old_name = name_key(label.removesuffix(" Voting District"))
+            if old_name == muni_key and label.endswith(" Voting District") and agreement >= .995:
+                candidates.append(index)
                 continue
-            used.add(index)
-            features[index]["geometry"] = mapping(municipal)
-            features[index]["properties"]["municipalMatch"] = True
-            features[index]["properties"]["stateRegistrationCode"] = rows[0][3]
+            if county not in WHOLE_MUNICIPAL_COUNTIES or current_labels.get(code) != muni_key:
+                continue
+            # The two November records establish the undivided precinct. The older
+            # outline is used only to identify which display feature to replace.
+            old_single_district = old_name in {muni_key, muni_key + "DISTRICT01"}
+            if old_single_district and agreement >= .8:
+                candidates.append(index)
+        if len(candidates) != 1:
+            continue
+        index = candidates[0]
+        used.add(index)
+        features[index]["geometry"] = mapping(municipal)
+        properties = features[index]["properties"]
+        properties["municipalMatch"] = True
+        properties["stateRegistrationCode"] = code
+        if county in WHOLE_MUNICIPAL_COUNTIES:
+            kind = {"2": "City", "4": "Township", "5": "Town", "6": "Borough"}[rows[0][25]]
+            properties["name"] = f"{municipality.title()} {kind}"
     return len(used)
 
 
@@ -192,7 +212,7 @@ def build(source, report, output, registration_path=None, penn_township_path=Non
             })
 
         file = f"reference/{county.lower()}.geojson"
-        municipal_count = match_municipalities(county, features, units, registration) if registration_path else 0
+        municipal_count = match_municipalities(county, features, units, registration, directory[county]["districts"]) if registration_path else 0
         sources = [STATE_LAYER, STATE_REPORT]
         if municipal_count:
             sources.extend([MUNICIPAL_LAYER, REGISTRATION_SOURCE])
@@ -207,7 +227,7 @@ def build(source, report, output, registration_path=None, penn_township_path=Non
             local = json.loads(penn_township_path.read_text())
             local_count = apply_penn_township(features, local, units, registration)
             layer["localSource"] = local["source"]
-            layer["note"] = "Solid green outlines follow the official Penn Township ward map. All 11 precincts match the November 2026 registration file. Dashed shapes are older state reference boundaries. Solid blue shapes match whole municipalities."
+            layer["note"] = "Solid green outlines follow the official Penn Township ward map. All 11 precincts match the November 2026 registration file. Dashed shapes are older state reference boundaries. Solid blue outlines use July 2026 PennDOT municipal boundaries where the November records show a single precinct for the municipality."
         write(output / file, layer)
         coverage[county] = {"status": "reference", "mapCount": len(features), "reportingCount": target, "file": file}
         if municipal_count:

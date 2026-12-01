@@ -59,7 +59,7 @@ async function read(url) {
 async function start() {
   const [directory, geo, coverage] = await Promise.all([
     read('november-2026.json?v=20261201'), read('../counties.geojson'),
-    read('coverage.json?v=20261201-local-precinct-boundaries')
+    read('coverage.json?v=20261201-whole-municipality-precincts')
   ]);
   const countySelect = byId('county');
   const search = byId('search');
@@ -115,7 +115,7 @@ async function start() {
     if (!state) {
       const pending = {};
       layers.set(county, pending);
-      read(layerUrl + '?v=20261201-local-precinct-boundaries')
+      read(layerUrl + '?v=20261201-whole-municipality-precincts')
         .then(data => {
           pending.paths = new Map([...data.features, ...(data.partialAreas ?? [])].map(({properties, geometry}) =>
             [properties.id, pathData(rings(geometry))]));
@@ -158,14 +158,15 @@ async function start() {
       ? foundText + covered + countLabel + '. ' + localText + municipalText + partialText + electionTotal
       : state?.error ? 'Boundary layer unavailable. Reload to try again.' : 'Loading ' + county + ' boundaries…';
     byId('boundary-note').textContent = layer ? (layer.note ?? boundaryNotes[county]
-      ?? (isReference ? 'Dashed shapes use older state GIS. Solid blue shapes match July 2026 municipal boundaries and November registration.'
+      ?? (isReference ? 'Dashed shapes use older state GIS. Solid blue outlines use July 2026 PennDOT municipal boundaries and November precinct records.'
         : 'County GIS boundaries were cross-checked against the November election records.')) : '';
     byId('boundary-links').hidden = !layer;
     byId('municipal-source').hidden = !layer || !municipalCount;
     byId('township-boundary-source').hidden = !layer?.localSource;
     for (const [id, url] of [
       ['boundary-gis', layer?.sources[0]], ['boundary-verification', layer?.sources[1]],
-      ['municipal-gis', municipalCount && layer?.sources[2]], ['township-boundary-gis', layer?.localSource],
+      ['municipal-gis', municipalCount && layer?.sources[2]],
+      ['municipal-registration', municipalCount && layer?.sources[3]], ['township-boundary-gis', layer?.localSource],
       ['boundary-download', layer && layerUrl]
     ]) {
       const link = byId(id);

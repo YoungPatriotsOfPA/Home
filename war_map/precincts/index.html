@@ -6,8 +6,8 @@
 <title>Pennsylvania precinct directory | PA Civic Atlas</title>
 <link rel="icon" href="../../favicon.ico">
 <link rel="stylesheet" href="../committee/vacancy-map.css?v=20261201-allegheny-precincts">
-<link rel="stylesheet" href="precincts.css?v=20261201-local-precinct-boundaries">
-<script src="precincts.js?v=20261201-local-precinct-boundaries" defer></script>
+<link rel="stylesheet" href="precincts.css?v=20261201-whole-municipality-precincts">
+<script src="precincts.js?v=20261201-whole-municipality-precincts" defer></script>
 </head>
 <body>
 <header class="site-header">
@@ -56,7 +56,7 @@
         <p id="boundary-count" class="coverage" role="status"></p>
         <label><input id="show-polling" type="checkbox"> Show polling locations</label>
         <p id="boundary-note"></p>
-        <p id="boundary-links" hidden><a id="boundary-gis">GIS source</a> · <a id="boundary-verification">Precinct verification</a><span id="municipal-source" hidden> · <a id="municipal-gis">PennDOT municipal GIS</a></span><span id="township-boundary-source" hidden> · <a id="township-boundary-gis">Township boundary map (PDF)</a></span> · <a id="boundary-download" download>Download GeoJSON</a></p>
+        <p id="boundary-links" hidden><a id="boundary-gis">GIS source</a> · <a id="boundary-verification">Precinct verification</a><span id="municipal-source" hidden> · <a id="municipal-gis">PennDOT municipal GIS</a> · <a id="municipal-registration">November precinct registration</a></span><span id="township-boundary-source" hidden> · <a id="township-boundary-gis">Township boundary map (PDF)</a></span> · <a id="boundary-download" download>Download GeoJSON</a></p>
       </div>
       <p id="polling-count" class="coverage"></p>
       <figure>
@@ -82,7 +82,7 @@
   <section class="county-section" aria-labelledby="coverage-heading">
     <h2 id="coverage-heading">Boundary coverage by county</h2>
     <p id="boundary-summary" class="coverage"></p>
-    <p>Verified counts use local GIS, official township maps, or published boundary changes. Blue municipal matches show single-precinct municipalities where July 2026 PennDOT geography agrees with the state’s precinct reference and November registration records. Dashed reference shapes may predate splits or mergers.</p>
+    <p>Verified counts use local GIS, official township maps, or published boundary changes. Blue municipal matches show single-precinct municipalities using July 2026 PennDOT municipal boundaries and November election records. Dashed reference shapes may predate splits or mergers.</p>
     <div class="table-wrap">
       <table>
         <thead><tr><th scope="col">County</th><th scope="col">November precincts</th><th scope="col">Shapes on map</th><th scope="col">Without a verified outline</th><th scope="col">Boundary status</th></tr></thead>
