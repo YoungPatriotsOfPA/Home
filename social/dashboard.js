@@ -2,10 +2,12 @@
   const $=id=>document.getElementById(id);
   const stateNames=['Alabama','Alaska','Arizona','Arkansas','California','Colorado','Connecticut','Delaware','District of Columbia','Florida','Georgia','Hawaii','Idaho','Illinois','Indiana','Iowa','Kansas','Kentucky','Louisiana','Maine','Maryland','Massachusetts','Michigan','Minnesota','Mississippi','Missouri','Montana','Nebraska','Nevada','New Hampshire','New Jersey','New Mexico','New York','North Carolina','North Dakota','Ohio','Oklahoma','Oregon','Pennsylvania','Rhode Island','South Carolina','South Dakota','Tennessee','Texas','Utah','Vermont','Virginia','Washington','West Virginia','Wisconsin','Wyoming'];
   for(const name of stateNames){const o=document.createElement('option');o.value=o.textContent=name;$('state').append(o)}
+  const initialState = new URLSearchParams(location.search).get('state');
+  if (stateNames.includes(initialState)) $('state').value = initialState;
   let accounts=[];
-  try{const response=await fetch('accounts.json?v=20261201-landscape94');if(!response.ok)throw new Error('Data unavailable');accounts=await response.json()}catch{$('rows').innerHTML='<tr><td colspan="5" class="empty">Account data is unavailable. Please try again later.</td></tr>';return}
+  try{const response=await fetch('accounts.json?v=20261201-pa');if(!response.ok)throw new Error('Data unavailable');accounts=await response.json()}catch{$('rows').innerHTML='<tr><td colspan="5" class="empty">Account data is unavailable. Please try again later.</td></tr>';return}
   $('coverage-gaps').textContent=stateNames.filter(state=>!accounts.some(a=>a.state===state)).join(', ')||'None';
-  const categories=['GOP','Young Republicans','College Republicans','Teen Age Republicans','Precinct Projects','National organizations','Independent movement & research','America First policy & legal','Separate parties'];
+  const categories=['GOP','Young Republicans','College Republicans','Teen Age Republicans','Precinct Projects','National organizations','Independent movement & research','America First policy & legal','Separate parties','Local GOP committees','Legislative caucuses','Young Patriots'];
   for(const category of categories){
     const count=accounts.filter(a=>a.category===category).length;
     const a=document.createElement('a');a.className='category-total';a.href='#account-table';
@@ -94,6 +96,7 @@
     for(const a of filtered){
       const tr=node('tr');
       const account=node('td','account');account.append(link(a.profile_url,a.name),link(a.profile_url,'@'+a.handle));
+      if(a.joined_display)account.append(node('small','','Joined X '+a.joined_display));
       const kind=node('td','',a.state);kind.append(node('span','sub',a.category));
       const reach=node('td');reach.append(node('div','',a.followers_display||'Unverified'));const current=metricCurrent(a),reachGood=current&&a.followers>=threshold;const reachClass=current?reachGood?'good':'low':'unknown';reach.append(node('span','pill '+reachClass,current?reachGood?'● Large account':'● Below threshold':a.followers_display?'● Snapshot stale':'● Unverified'));if(a.followers_display)reach.append(node('small','sub','Checked '+a.checked_at));
       const activity=node('td');if(verifiedRecent(a)){activity.append(node('span','pill good','● Active'));activity.append(link(a.latest_post_url,'View post · '+a.latest_post_at.slice(0,10)))}else{activity.append(node('span','pill unknown','● Unverified'));if(a.latest_post_url){activity.append(link(a.latest_post_url,'Latest observed · '+a.latest_post_at.slice(0,10)))}}
