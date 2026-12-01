@@ -3,7 +3,7 @@
   const stateNames=['Alabama','Alaska','Arizona','Arkansas','California','Colorado','Connecticut','Delaware','District of Columbia','Florida','Georgia','Hawaii','Idaho','Illinois','Indiana','Iowa','Kansas','Kentucky','Louisiana','Maine','Maryland','Massachusetts','Michigan','Minnesota','Mississippi','Missouri','Montana','Nebraska','Nevada','New Hampshire','New Jersey','New Mexico','New York','North Carolina','North Dakota','Ohio','Oklahoma','Oregon','Pennsylvania','Rhode Island','South Carolina','South Dakota','Tennessee','Texas','Utah','Vermont','Virginia','Washington','West Virginia','Wisconsin','Wyoming'];
   for(const name of stateNames){const o=document.createElement('option');o.value=o.textContent=name;$('state').append(o)}
   let accounts=[];
-  try{const response=await fetch('accounts.json?v=20261130-expanded2');if(!response.ok)throw new Error('Data unavailable');accounts=await response.json()}catch{$('rows').innerHTML='<tr><td colspan="5" class="empty">Account data is unavailable. Please try again later.</td></tr>';return}
+  try{const response=await fetch('accounts.json?v=20261201-sort83');if(!response.ok)throw new Error('Data unavailable');accounts=await response.json()}catch{$('rows').innerHTML='<tr><td colspan="5" class="empty">Account data is unavailable. Please try again later.</td></tr>';return}
   $('coverage-gaps').textContent=stateNames.filter(state=>!accounts.some(a=>a.state===state)).join(', ')||'None';
   const categories=['GOP','Young Republicans','College Republicans','Precinct Projects','National organizations'];
   for(const category of categories){
@@ -22,7 +22,22 @@
   function metricCurrent(a){return a.followers!=null&&a.checked_at&&Date.now()-Date.parse(a.checked_at+'T23:59:59Z')<=30*day}
   function render(){
     const term=$('search').value.trim().toLowerCase(),state=$('state').value,cat=$('category').value,threshold=Number($('threshold').value);
-    const filtered=accounts.filter(a=>(!state||a.state===state)&&(!cat||a.category===cat)&&(!term||[a.state,a.category,a.name,a.handle].some(v=>clean(v).toLowerCase().includes(term)))).sort((a,b)=>a.state.localeCompare(b.state)||a.category.localeCompare(b.category)||a.name.localeCompare(b.name));
+    const [sortKey,direction]=$('sort').value.split(':');
+    const sign=direction==='asc'?1:-1;
+    const compare=(a,b)=>{
+      if(sortKey==='followers'){
+        if(a.followers==null||b.followers==null){if(a.followers==null&&b.followers==null)return 0;return a.followers==null?1:-1}
+        return sign*(a.followers-b.followers);
+      }
+      if(sortKey==='activity'){
+        const left=a.latest_post_at?Date.parse(a.latest_post_at):null,right=b.latest_post_at?Date.parse(b.latest_post_at):null;
+        if(left==null||right==null){if(left==null&&right==null)return 0;return left==null?1:-1}
+        return sign*(left-right);
+      }
+      return sign*clean(sortKey==='account'?a.name:a.state).localeCompare(clean(sortKey==='account'?b.name:b.state));
+    };
+    const filtered=accounts.filter(a=>(!state||a.state===state)&&(!cat||a.category===cat)&&(!term||[a.state,a.category,a.name,a.handle].some(v=>clean(v).toLowerCase().includes(term)))).sort((a,b)=>compare(a,b)||a.state.localeCompare(b.state)||a.category.localeCompare(b.category)||a.name.localeCompare(b.name));
+    for(const th of document.querySelectorAll('th[data-sort]')){th.removeAttribute('aria-sort');if(th.dataset.sort===sortKey)th.setAttribute('aria-sort',direction==='asc'?'ascending':'descending')}
     $('account-count').textContent=filtered.length;$('state-count').textContent=new Set(filtered.filter(a=>a.state!=='National').map(a=>a.state)).size+' / 51';$('active-count').textContent=filtered.filter(verifiedRecent).length;$('large-count').textContent=filtered.filter(a=>metricCurrent(a)&&a.followers>=threshold).length;
     const body=$('rows');body.replaceChildren();
     if(!filtered.length){const tr=node('tr'),td=node('td','empty',state?'No verified account in this view yet. Choose another state or category.':'No accounts match these filters.');td.colSpan=5;tr.append(td);body.append(tr);return}
@@ -36,6 +51,7 @@
       tr.append(account,kind,reach,activity,source);body.append(tr)
     }
   }
-  for(const id of ['search','state','category','threshold'])$(id).addEventListener(id==='search'?'input':'change',render);
+  for(const button of document.querySelectorAll('th button[data-sort]'))button.addEventListener('click',()=>{const key=button.dataset.sort;const [current,dir]=$('sort').value.split(':');$('sort').value=key+':'+(current===key?(dir==='asc'?'desc':'asc'):(key==='followers'||key==='activity'?'desc':'asc'));render()});
+  for(const id of ['search','state','category','threshold','sort'])$(id).addEventListener(id==='search'?'input':'change',render);
   render();
 })();
