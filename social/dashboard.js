@@ -23,6 +23,7 @@
   const svgNS='http://www.w3.org/2000/svg';
   const mapAnchors=new Map();
   const stateCodes=new Map([['District of Columbia','DC']]);
+  const afpiChapterStates=new Set(['Arizona','California','Florida','Georgia','Minnesota','New Jersey','New Mexico','North Carolina','Ohio','Pennsylvania']);
   let mapView='accounts';
   function matchingAccounts(name){const cat=$('category').value,term=$('search').value.trim().toLowerCase();return accounts.filter(a=>a.state===name&&(!cat||a.category===cat)&&(!term||[a.state,a.category,a.name,a.handle].some(v=>clean(v).toLowerCase().includes(term))))}
   function stateMetrics(name){const listed=matchingAccounts(name);return {count:listed.length,recent:listed.filter(verifiedRecent).length}}
@@ -50,6 +51,7 @@
       if(!listed.length)panel.append(node('p','','No source-linked account matches the current filters.'));
       else{const list=node('ul');for(const a of listed){const item=node('li');item.append(link(a.profile_url,a.name+' · @'+a.handle),node('small','',(a.followers_display?'Followers: '+a.followers_display+' · checked '+a.checked_at:'Follower count unverified')+' · '+(verifiedRecent(a)?'Recent post verified':'Recent activity unverified')));list.append(item)}panel.append(list)}
       const code=stateCodes.get(selected);if(code){const guide=node('p','map-guide');guide.append(link('https://amfirstinfo.com/#'+code,'Open independent '+selected+' GOP guide ↗'),document.createTextNode(' · Directory information; verify current rules and dates with the state party or election office.'));panel.append(guide)}
+      if(afpiChapterStates.has(selected)){const chapter=node('p','map-guide');chapter.append(link('https://americafirstpolicy.com/state-chapter/','AFPI lists a '+selected+' policy chapter ↗'),document.createTextNode(' · Published chapter list checked 2026-12-01; current activity not independently verified.'));panel.append(chapter)}
     }else $('map-selection').textContent='Select a state to see its account coverage.';
   }
   async function initMap(){
