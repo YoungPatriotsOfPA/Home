@@ -1,7 +1,7 @@
 'use strict';
 
 const ROSTER_CUTOFF = '2026-11-01';
-const DATA_VERSION = '?v=20261201-lancaster-roster';
+const DATA_VERSION = '?v=20261201-local-rosters';
 const SVG = 'http://www.w3.org/2000/svg';
 const format = new Intl.NumberFormat('en-US');
 const byId = id => document.getElementById(id);
@@ -12,6 +12,7 @@ const evidenceDate = iso => iso
 const metricInfo = {
   recent: {label: 'Recent roster openings', note: 'Explicit vacancies in county or party rosters dated or checked Nov. 1, 2026 or later.', colors: ['#f4dcda', '#eab4b2', '#d68b88', '#c47976']},
   earlier: {label: 'Earlier gaps', note: 'Seats recorded empty in election results or earlier rosters. Later appointments or rulings may change these figures.', colors: ['#f7e7c8', '#f2d49a', '#e9bb74', '#dfab62']},
+  both_recent: {label: 'Both seats open in recent rosters', note: 'Both positions have explicit vacancy evidence from rosters dated or checked Nov. 1, 2026 or later.', colors: ['#ebdff3', '#dbc5e8', '#cdb0df', '#b897cc']},
   both: {label: 'Two-seat precincts with both open', note: 'Both positions were documented empty at the source date. Select a county to see precincts and their dated sources.', colors: ['#ebdff3', '#dbc5e8', '#cdb0df', '#b897cc']},
   unverified: {label: 'Unverified occupancy', note: 'The sum of unknown seats and seats with no filed candidate. Counties without a verified inventory may have additional uncounted seats.', colors: ['#e0e9f3', '#ccdced', '#aec6df', '#94b2d3']}
 };
@@ -20,11 +21,15 @@ const sourceType = {roster: 'Roster', election_results: 'Election results', cand
 const project = ([lon, lat]) => [(lon + 80.65) * 160 + 23, (42.43 - lat) * 193 + 15];
 const countyURL = county => '../?layer=chairs&county=' + encodeURIComponent(county);
 
-function metricValues(record) {
-  const recent = Object.entries(record.roster_vacancies || {})
-    .filter(([date]) => date >= ROSTER_CUTOFF)
+function recentRosterCount(counts = {}) {
+  return Object.entries(counts).filter(([date]) => date >= ROSTER_CUTOFF)
     .reduce((total, [, count]) => total + count, 0);
-  return {recent, earlier: record.empty - recent, unverified: record.unknown + record.empty_no_filer, both: record.both_open || 0};
+}
+
+function metricValues(record) {
+  const recent = recentRosterCount(record.roster_vacancies);
+  return {recent, earlier: record.empty - recent, unverified: record.unknown + record.empty_no_filer,
+    both: record.both_open || 0, both_recent: recentRosterCount(record.both_open_rosters)};
 }
 
 function countyGeometry(geometry) {
@@ -109,22 +114,34 @@ async function start() {
     const panel = byId('both-open-panel');
     const list = byId('both-open-list');
     const {name, record, values} = county;
-    panel.hidden = !values.both;
-    byId('both-open-heading').textContent = name + ' County · ' + number(values.both) + ' precincts with both seats open at source date';
-    if (!values.both) {
+    const recentOnly = metric === 'both_recent';
+    const count = recentOnly ? values.both_recent : values.both;
+    panel.hidden = !count;
+    byId('both-open-heading').textContent = name + ' County · ' + number(count) +
+      ' precincts with both seats open ' + (recentOnly ? 'in recent rosters' : 'at source date');
+    if (!count) {
       list.replaceChildren();
       return;
     }
-    if (metric === 'both') panel.open = true;
+    if (metric === 'both' || recentOnly) panel.open = true;
     list.textContent = 'Loading precincts…';
     try {
       const doc = await loadJSON(record.file + DATA_VERSION);
-      if (selected !== county) return;
+      if (selected !== county || recentOnly !== (metric === 'both_recent')) return;
       const sources = new Map(doc.sources.map(source => [source.url, source]));
       const baseSource = doc.sources.find(source => source.type === (doc.method === 'roster' ? 'roster' : 'results'));
       const precincts = doc.precincts.filter(p => p.unit_type !== 'at_large' &&
         p.seats.length === 2 && p.seats.every(seat => seat.status === 'empty'));
-      list.replaceChildren(...precincts.map(p => {
+      const entries = precincts.map(precinct => {
+        const evidence = precinct.seats.map(seat => {
+          const url = seat.source_url || precinct.source_url;
+          return url ? sources.get(url) : baseSource;
+        });
+        const freshRoster = evidence.every(source => source?.type === 'roster' && source.as_of >= ROSTER_CUTOFF);
+        return {precinct, evidence, freshRoster};
+      }).filter(entry => !recentOnly || entry.freshRoster);
+      entries.sort((a, b) => Number(b.freshRoster) - Number(a.freshRoster));
+      list.replaceChildren(...entries.map(({precinct: p, evidence, freshRoster}) => {
         const li = document.createElement('li');
         if (p.map_id) {
           const link = document.createElement('a');
@@ -132,9 +149,7 @@ async function start() {
           link.textContent = p.name;
           li.append(link);
         } else li.append(p.name);
-        const evidence = p.seats.map(seat => sources.get(seat.source_url || p.source_url) || baseSource);
         const distinct = [...new Set(evidence)];
-        const freshRoster = evidence.every(source => source?.type === 'roster' && source.as_of >= ROSTER_CUTOFF);
         li.append(' · ' + (freshRoster ? 'Recent roster' : 'Historical evidence') + ' · ');
         distinct.forEach((source, i) => {
           if (i) li.append(' / ');
@@ -149,7 +164,7 @@ async function start() {
         return li;
       }));
     } catch {
-      if (selected === county) list.textContent = 'Precinct evidence could not load. Try selecting the county again.';
+      if (selected === county && recentOnly === (metric === 'both_recent')) list.textContent = 'Precinct evidence could not load. Try selecting the county again.';
     }
   }
 
@@ -159,7 +174,7 @@ async function start() {
     for (const row of rows.rows) row.classList.toggle('selected', row.dataset.county === county.name);
     const {values, record, name} = county;
     const counts = record.seats
-      ? number(values.recent) + ' recent openings · ' + number(values.earlier) + ' earlier gaps · ' + number(values.unverified) + ' unverified · ' + number(values.both) + ' two-seat precincts with both open at source date'
+      ? number(values.recent) + ' recent openings · ' + number(values.earlier) + ' earlier gaps · ' + number(values.unverified) + ' unverified · ' + number(values.both_recent) + ' precincts with both open in recent rosters · ' + number(values.both) + ' at any source date'
       : 'No verified seat inventory';
     status.textContent = name + ' County · ' + counts;
     precinctLink.href = countyURL(name);
@@ -192,7 +207,7 @@ async function start() {
   function renderMetric() {
     const info = metricInfo[metric];
     stateCaption.textContent = 'County labels show ' + info.label.toLowerCase() + '. ' + info.note;
-    if (metric === 'both') stateCaption.textContent += ' ' + number(totals.both) + ' recorded statewide.';
+    if (metric === 'both' || metric === 'both_recent') stateCaption.textContent += ' ' + number(totals[metric]) + ' recorded statewide.';
     byId('svg-title').textContent = 'Pennsylvania county map showing ' + info.label.toLowerCase();
     for (const county of counties) {
       const mark = groups.get(county.name);
@@ -244,7 +259,7 @@ async function start() {
     if (!Object.hasOwn(metricInfo, event.target.value)) return;
     metric = event.target.value;
     renderMetric();
-    if (metric === 'both' && selected) byId('both-open-panel').open = Boolean(selected.values.both);
+    if (selected) renderBothOpen(selected);
   });
   byId('screenshot').addEventListener('click', event => {
     const on = document.body.classList.toggle('screenshot-mode');

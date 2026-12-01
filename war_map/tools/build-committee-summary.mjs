@@ -72,15 +72,24 @@ for (const file of readdirSync(dir).filter(f => f.endsWith('.json') && !['summar
   const rosterUrls = new Set(rosterDates.keys());
   const laterRosterSeats = d.precincts.reduce((n, p) => n + p.seats.filter(s => s.source_checked_at && s.source_checked_at > d.as_of && rosterUrls.has(s.source_url)).length, 0);
   const rosterVacancies = {};
+  const bothOpenRosters = {};
+  let bothOpen = 0;
   for (const precinct of d.precincts) {
-    for (const seat of precinct.seats) {
-      if (seat.status !== 'empty') continue;
-      const date = seat.source_url ? rosterDates.get(seat.source_url) : d.method === 'roster' ? d.as_of : null;
+    const emptySeats = precinct.seats.filter(seat => seat.status === 'empty');
+    const dates = emptySeats.map(seat => {
+      const url = seat.source_url || precinct.source_url;
+      return url ? rosterDates.get(url) : d.method === 'roster' ? d.as_of : null;
+    });
+    for (const date of dates) {
       if (date) rosterVacancies[date] = (rosterVacancies[date] || 0) + 1;
     }
+    if (precinct.unit_type === 'at_large' || precinct.seats.length !== 2 || emptySeats.length !== 2) continue;
+    bothOpen++;
+    if (dates.every(Boolean)) {
+      const [earliest] = dates.sort();
+      bothOpenRosters[earliest] = (bothOpenRosters[earliest] || 0) + 1;
+    }
   }
-  const bothOpen = d.precincts.filter(p => p.unit_type !== 'at_large' &&
-    p.seats.length === 2 && p.seats.every(s => s.status === 'empty')).length;
   const atLargeUnits = d.precincts.filter(p => p.unit_type === 'at_large');
   const next = nextElection(d);
   const target = d.coverage === 'partial' ? partialTotal : total;
@@ -96,6 +105,7 @@ for (const file of readdirSync(dir).filter(f => f.endsWith('.json') && !['summar
     ...(laterRosterSeats ? {later_roster_seats: laterRosterSeats} : {}),
     ...(Object.keys(rosterVacancies).length ? {roster_vacancies: rosterVacancies} : {}),
     ...(bothOpen ? {both_open: bothOpen} : {}),
+    ...(Object.keys(bothOpenRosters).length ? {both_open_rosters: bothOpenRosters} : {}),
     ...(next ? {next_election: next} : {}),
     sources: (d.sources || []).map(s => ({url: s.url, title: s.title, type: s.type})), file
   };

@@ -35,7 +35,7 @@ const SEAT_STATE = {
   unknown: {color: '#6b7891', label: 'Not known'},
   none: {color: '#2a3446', label: 'No record matched'}
 };
-const COMMITTEE_DATA_VERSION = '?v=20261201-lancaster-roster';
+const COMMITTEE_DATA_VERSION = '?v=20261201-local-rosters';
 const VACANCY_RED = '#ff3b47';
 const SEAT_COLOR = {filled: '#4f9a66', empty: '#d9434c', empty_no_filer: '#e3a33b', unknown: '#6b7891'};
 const SEAT_TEXT = {filled: 'Filled at source date', empty: 'Empty at source date', empty_no_filer: 'No Republican filed; occupancy unverified', unknown: 'Not known'};

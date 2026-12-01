@@ -53,7 +53,7 @@
   },
   {
    "url": "https://phillygop.org/wards",
-   "title": "Philadelphia Republican City Committee ward directory, checked December 1, 2026. The 65 city-party ward tables cite the June 24 list and may omit later filled seats. The independent Ward 30 page does not list division occupants.",
+   "title": "Philadelphia Republican City Committee ward directory, checked December 1, 2026. The 65 city-party ward tables cite the June 24 list and may omit later filled seats. The directory links to the independent Ward 30 site.",
    "type": "source_directory",
    "as_of": "2026-12-01"
   },
@@ -62,6 +62,25 @@
    "title": "Pennsylvania Commonwealth Court appeal docket 1080 CD 2026, checked December 1, 2026; status Active",
    "type": "source_directory",
    "as_of": "2026-12-01"
+  },
+  {
+   "url": "https://phillygop30thward.com/data/seats.json",
+   "title": "Philadelphia 30th Ward Republican Committee, division seats including post-primary appointments; ward checked November 30, 2026",
+   "type": "roster",
+   "as_of": "2026-11-30",
+   "sha256": "c3cb596441111ef02aab073a1e176847bfed2bc2174bfed25cd52adb98dcf654"
+  },
+  {
+   "url": "https://phillygop30thward.com/",
+   "title": "Philadelphia 30th Ward Republican Committee, member names and division seat counts",
+   "type": "source_directory",
+   "as_of": "2026-11-30"
+  },
+  {
+   "url": "https://assets.ctfassets.net/i9q3kobl32q0/2Fl5mMO5dKQkKkI6SKeM4S/cc1f29f4ca07370fa160bed0726b3554/Republican_City_Committee_Rules__REVISED_ByLAWS__April_2014__1_.pdf",
+   "title": "Philadelphia Republican City Committee rules, Ward Executive Committee Section B: four-year terms elected at the gubernatorial primary",
+   "type": "rules",
+   "as_of": "2014-04"
   }
  ],
  "precincts": [
@@ -10002,11 +10021,15 @@
    "seats": [
     {
      "seat": "Member of the Ward Executive Committee",
-     "status": "empty"
+     "status": "empty",
+     "source_url": "https://phillygop30thward.com/data/seats.json",
+     "source_checked_at": "2026-12-01"
     },
     {
      "seat": "Member of the Ward Executive Committee",
-     "status": "empty"
+     "status": "empty",
+     "source_url": "https://phillygop30thward.com/data/seats.json",
+     "source_checked_at": "2026-12-01"
     }
    ]
   },
@@ -10016,14 +10039,14 @@
    "seats": [
     {
      "seat": "Member of the Ward Executive Committee",
-     "status": "unknown",
-     "source_url": "https://vote.phila.gov/media/2026_Primary_Committeepeople_Results.xlsx",
+     "status": "empty",
+     "source_url": "https://phillygop30thward.com/data/seats.json",
      "source_checked_at": "2026-12-01"
     },
     {
      "seat": "Member of the Ward Executive Committee",
-     "status": "unknown",
-     "source_url": "https://vote.phila.gov/media/2026_Primary_Committeepeople_Results.xlsx",
+     "status": "empty",
+     "source_url": "https://phillygop30thward.com/data/seats.json",
      "source_checked_at": "2026-12-01"
     }
    ]
@@ -10034,13 +10057,15 @@
    "seats": [
     {
      "seat": "Member of the Ward Executive Committee",
-     "status": "unknown",
-     "source_url": "https://vote.phila.gov/media/2026_Primary_Committeepeople_Results.xlsx",
+     "status": "empty",
+     "source_url": "https://phillygop30thward.com/data/seats.json",
      "source_checked_at": "2026-12-01"
     },
     {
      "seat": "Member of the Ward Executive Committee",
-     "status": "empty"
+     "status": "empty",
+     "source_url": "https://phillygop30thward.com/data/seats.json",
+     "source_checked_at": "2026-12-01"
     }
    ]
   },
@@ -10050,13 +10075,16 @@
    "seats": [
     {
      "seat": "Member of the Ward Executive Committee",
-     "status": "unknown",
-     "source_url": "https://vote.phila.gov/media/2026_Primary_Committeepeople_Results.xlsx",
-     "source_checked_at": "2026-12-01"
+     "status": "filled",
+     "source_url": "https://phillygop30thward.com/data/seats.json",
+     "source_checked_at": "2026-12-01",
+     "holder": "Shirah Brown"
     },
     {
      "seat": "Member of the Ward Executive Committee",
-     "status": "empty"
+     "status": "empty",
+     "source_url": "https://phillygop30thward.com/data/seats.json",
+     "source_checked_at": "2026-12-01"
     }
    ]
   },
@@ -10066,11 +10094,15 @@
    "seats": [
     {
      "seat": "Member of the Ward Executive Committee",
-     "status": "empty"
+     "status": "empty",
+     "source_url": "https://phillygop30thward.com/data/seats.json",
+     "source_checked_at": "2026-12-01"
     },
     {
      "seat": "Member of the Ward Executive Committee",
-     "status": "empty"
+     "status": "empty",
+     "source_url": "https://phillygop30thward.com/data/seats.json",
+     "source_checked_at": "2026-12-01"
     }
    ]
   },
@@ -10080,11 +10112,15 @@
    "seats": [
     {
      "seat": "Member of the Ward Executive Committee",
-     "status": "empty"
+     "status": "empty",
+     "source_url": "https://phillygop30thward.com/data/seats.json",
+     "source_checked_at": "2026-12-01"
     },
     {
      "seat": "Member of the Ward Executive Committee",
-     "status": "empty"
+     "status": "empty",
+     "source_url": "https://phillygop30thward.com/data/seats.json",
+     "source_checked_at": "2026-12-01"
     }
    ]
   },
@@ -10094,11 +10130,15 @@
    "seats": [
     {
      "seat": "Member of the Ward Executive Committee",
-     "status": "empty"
+     "status": "empty",
+     "source_url": "https://phillygop30thward.com/data/seats.json",
+     "source_checked_at": "2026-12-01"
     },
     {
      "seat": "Member of the Ward Executive Committee",
-     "status": "empty"
+     "status": "empty",
+     "source_url": "https://phillygop30thward.com/data/seats.json",
+     "source_checked_at": "2026-12-01"
     }
    ]
   },
@@ -10108,13 +10148,15 @@
    "seats": [
     {
      "seat": "Member of the Ward Executive Committee",
-     "status": "unknown",
-     "source_url": "https://vote.phila.gov/media/2026_Primary_Committeepeople_Results.xlsx",
+     "status": "empty",
+     "source_url": "https://phillygop30thward.com/data/seats.json",
      "source_checked_at": "2026-12-01"
     },
     {
      "seat": "Member of the Ward Executive Committee",
-     "status": "empty"
+     "status": "empty",
+     "source_url": "https://phillygop30thward.com/data/seats.json",
+     "source_checked_at": "2026-12-01"
     }
    ]
   },
@@ -10124,11 +10166,15 @@
    "seats": [
     {
      "seat": "Member of the Ward Executive Committee",
-     "status": "empty"
+     "status": "empty",
+     "source_url": "https://phillygop30thward.com/data/seats.json",
+     "source_checked_at": "2026-12-01"
     },
     {
      "seat": "Member of the Ward Executive Committee",
-     "status": "empty"
+     "status": "empty",
+     "source_url": "https://phillygop30thward.com/data/seats.json",
+     "source_checked_at": "2026-12-01"
     }
    ]
   },
@@ -10138,11 +10184,15 @@
    "seats": [
     {
      "seat": "Member of the Ward Executive Committee",
-     "status": "empty"
+     "status": "empty",
+     "source_url": "https://phillygop30thward.com/data/seats.json",
+     "source_checked_at": "2026-12-01"
     },
     {
      "seat": "Member of the Ward Executive Committee",
-     "status": "empty"
+     "status": "empty",
+     "source_url": "https://phillygop30thward.com/data/seats.json",
+     "source_checked_at": "2026-12-01"
     }
    ]
   },
@@ -10153,11 +10203,15 @@
     {
      "seat": "Member of the Ward Executive Committee",
      "status": "filled",
+     "source_url": "https://phillygop30thward.com/data/seats.json",
+     "source_checked_at": "2026-12-01",
      "holder": "SCOTT COHEN"
     },
     {
      "seat": "Member of the Ward Executive Committee",
-     "status": "empty"
+     "status": "empty",
+     "source_url": "https://phillygop30thward.com/data/seats.json",
+     "source_checked_at": "2026-12-01"
     }
    ]
   },
@@ -10167,13 +10221,15 @@
    "seats": [
     {
      "seat": "Member of the Ward Executive Committee",
-     "status": "unknown",
-     "source_url": "https://vote.phila.gov/media/2026_Primary_Committeepeople_Results.xlsx",
+     "status": "empty",
+     "source_url": "https://phillygop30thward.com/data/seats.json",
      "source_checked_at": "2026-12-01"
     },
     {
      "seat": "Member of the Ward Executive Committee",
-     "status": "empty"
+     "status": "empty",
+     "source_url": "https://phillygop30thward.com/data/seats.json",
+     "source_checked_at": "2026-12-01"
     }
    ]
   },
@@ -10183,13 +10239,15 @@
    "seats": [
     {
      "seat": "Member of the Ward Executive Committee",
-     "status": "unknown",
-     "source_url": "https://vote.phila.gov/media/2026_Primary_Committeepeople_Results.xlsx",
+     "status": "empty",
+     "source_url": "https://phillygop30thward.com/data/seats.json",
      "source_checked_at": "2026-12-01"
     },
     {
      "seat": "Member of the Ward Executive Committee",
-     "status": "empty"
+     "status": "empty",
+     "source_url": "https://phillygop30thward.com/data/seats.json",
+     "source_checked_at": "2026-12-01"
     }
    ]
   },
@@ -10199,11 +10257,15 @@
    "seats": [
     {
      "seat": "Member of the Ward Executive Committee",
-     "status": "empty"
+     "status": "empty",
+     "source_url": "https://phillygop30thward.com/data/seats.json",
+     "source_checked_at": "2026-12-01"
     },
     {
      "seat": "Member of the Ward Executive Committee",
-     "status": "empty"
+     "status": "empty",
+     "source_url": "https://phillygop30thward.com/data/seats.json",
+     "source_checked_at": "2026-12-01"
     }
    ]
   },
@@ -10213,11 +10275,15 @@
    "seats": [
     {
      "seat": "Member of the Ward Executive Committee",
-     "status": "empty"
+     "status": "empty",
+     "source_url": "https://phillygop30thward.com/data/seats.json",
+     "source_checked_at": "2026-12-01"
     },
     {
      "seat": "Member of the Ward Executive Committee",
-     "status": "empty"
+     "status": "empty",
+     "source_url": "https://phillygop30thward.com/data/seats.json",
+     "source_checked_at": "2026-12-01"
     }
    ]
   },
@@ -10227,13 +10293,15 @@
    "seats": [
     {
      "seat": "Member of the Ward Executive Committee",
-     "status": "unknown",
-     "source_url": "https://vote.phila.gov/media/2026_Primary_Committeepeople_Results.xlsx",
+     "status": "empty",
+     "source_url": "https://phillygop30thward.com/data/seats.json",
      "source_checked_at": "2026-12-01"
     },
     {
      "seat": "Member of the Ward Executive Committee",
-     "status": "empty"
+     "status": "empty",
+     "source_url": "https://phillygop30thward.com/data/seats.json",
+     "source_checked_at": "2026-12-01"
     }
    ]
   },
@@ -10243,11 +10311,15 @@
    "seats": [
     {
      "seat": "Member of the Ward Executive Committee",
-     "status": "empty"
+     "status": "empty",
+     "source_url": "https://phillygop30thward.com/data/seats.json",
+     "source_checked_at": "2026-12-01"
     },
     {
      "seat": "Member of the Ward Executive Committee",
-     "status": "empty"
+     "status": "empty",
+     "source_url": "https://phillygop30thward.com/data/seats.json",
+     "source_checked_at": "2026-12-01"
     }
    ]
   },
@@ -25487,10 +25559,10 @@
  "totals": {
   "precincts": 1703,
   "seats": 3406,
-  "filled": 304,
-  "empty": 2465,
+  "filled": 305,
+  "empty": 2472,
   "empty_no_filer": 0,
-  "unknown": 637
+  "unknown": 629
  },
- "notes": "Philadelphia uses ward-divisions with two Republican Ward Executive Committee seats each. The June City Commissioners winners list gives 304 winners across 1,703 divisions. The June list had 3,101 gaps and one unresolved second-seat tie in 42-06. The July court order recognizing four further write-in winners was reported without a division-level list. The official division workbook was checked December 1, 2026. It shows Republican write-in votes in 430 divisions with June gaps. Up to one gap per recorded write-in vote is retained as unknown, yielding 636 additional unverified positions. Remaining gaps represent historical election evidence. Appointments and later certifications require a newer roster or an official division-level determination. December 1, 2026 follow-up: the City Commissioners Republican workbook still has a June 24, 2026 last-modified date and exactly matches all 304 records in the June winners workbook by race, party, and name. The 65 ward sites on the city party subdomains each attribute their division tables to that June 24 list and warn that later fills may not appear. The independent Ward 30 site does not give a division-level committee roster. This review does not establish a newer citywide roster. Philadelphia Common Pleas case 260600655 records the July 14 mandamus order. The public Commonwealth Court docket lists the consolidated appeal as active as of December 1, 2026. No revised City Commissioners certification was located. The affected seats are not treated as filled based on the order alone."
+ "notes": "Philadelphia uses ward-divisions with two Republican Ward Executive Committee seats each. The June City Commissioners winners list gives 304 winners across 1,703 divisions. The June list had 3,101 gaps and one unresolved second-seat tie in 42-06. The July court order recognizing four further write-in winners was reported without a division-level list. The official division workbook was checked December 1, 2026. It shows Republican write-in votes in 430 divisions with June gaps. Up to one gap per recorded write-in vote is retained as unknown, yielding 636 additional unverified positions. Remaining gaps represent historical election evidence. Appointments and later certifications require a newer roster or an official division-level determination. December 1, 2026 follow-up: the City Commissioners Republican workbook still has a June 24, 2026 last-modified date and exactly matches all 304 records in the June winners workbook by race, party, and name. The 65 ward sites on the city party subdomains each attribute their division tables to that June 24 list and warn that later fills may not appear. The independent Ward 30 Republican Committee publishes division-level counts that incorporate appointments. Its November 30 check names or corroborates two occupants and explicitly shows 32 vacancies in 17 divisions, including 15 with both seats vacant. These records resolve eight previously unverified seats in Ward 30. The ward source does not establish a newer citywide roster. Philadelphia Common Pleas case 260600655 records the July 14 mandamus order. The public Commonwealth Court docket lists the consolidated appeal as active as of December 1, 2026. No revised City Commissioners certification was located. The affected seats are not treated as filled based on the order alone."
 }

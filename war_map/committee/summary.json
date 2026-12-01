@@ -20,11 +20,11 @@
  },
  "total": {
   "seats": 17946,
-  "filled": 5621,
-  "empty": 5030,
+  "filled": 5630,
+  "empty": 5037,
   "empty_no_filer": 169,
-  "unknown": 7126,
-  "named": 5605,
+  "unknown": 7110,
+  "named": 5609,
   "precincts": 8602,
   "mapped": 8271
  },
@@ -138,13 +138,13 @@
    "coverage": "full",
    "precincts": 1327,
    "seats": 2654,
-   "filled": 437,
+   "filled": 445,
    "empty": 731,
    "empty_no_filer": 0,
-   "unknown": 1486,
-   "named": 433,
+   "unknown": 1478,
+   "named": 436,
    "mapped": 1327,
-   "later_roster_seats": 51,
+   "later_roster_seats": 60,
    "both_open": 307,
    "next_election": {
     "year": 2030,
@@ -206,6 +206,21 @@
      "url": "https://www.sfrepublicancommittee.org/about",
      "title": "South Fayette Republican Committee public district membership roll, checked December 1, 2026; page has no roster publication date",
      "type": "roster"
+    },
+    {
+     "url": "https://uscgop.org/committee-members",
+     "title": "Upper St. Clair Republican Committee voting member list: linked September 2026 PDF, PDF modification date September 8; checked December 1",
+     "type": "roster"
+    },
+    {
+     "url": "https://hamptontwpgop.com/the-committee",
+     "title": "Hampton Republican district representatives, undated roster checked December 1; some entries differ from June results",
+     "type": "source_directory"
+    },
+    {
+     "url": "https://img1.wsimg.com/blobby/go/8003f9b8-826d-47bb-9222-989c4961f8ea/2026.09%20USC%20RC%20BYLAWS.pdf",
+     "title": "Upper St. Clair Republican Committee bylaws, September 16, 2026; voting membership and appointments (§§1.1–1.6, 8)",
+     "type": "rules"
     }
    ],
    "file": "allegheny.json"
@@ -1607,6 +1622,9 @@
     "2026-11-28": 91
    },
    "both_open": 37,
+   "both_open_rosters": {
+    "2026-11-28": 37
+   },
    "sources": [
     {
      "url": "https://www.livevoterturnout.com/ENR/franklinpaenr/14/en/Index_14.html",
@@ -1905,6 +1923,9 @@
     "2026-11-30": 155
    },
    "both_open": 58,
+   "both_open_rosters": {
+    "2026-11-30": 58
+   },
    "next_election": {
     "year": 2028,
     "date": "2028-04-25",
@@ -1988,6 +2009,9 @@
     "2026-11-19": 46
    },
    "both_open": 16,
+   "both_open_rosters": {
+    "2026-11-19": 16
+   },
    "sources": [
     {
      "url": "https://www.lawrencecountypa.gov/getmedia/f37ec8d4-fe7c-4145-a6df-64b489157db8/POLLING-SITES-2026-UPDATED.pdf",
@@ -2184,6 +2208,9 @@
     "2026-11-24": 51
    },
    "both_open": 18,
+   "both_open_rosters": {
+    "2026-11-24": 18
+   },
    "sources": [
     {
      "url": "https://www.lycomingcountypa.gov/Documents/Government/Departments/Voter%20Services/PreviousResults/2026GPOfficial.pdf",
@@ -2544,13 +2571,30 @@
    "coverage": "full",
    "precincts": 1703,
    "seats": 3406,
-   "filled": 304,
-   "empty": 2465,
+   "filled": 305,
+   "empty": 2472,
    "empty_no_filer": 0,
-   "unknown": 637,
-   "named": 304,
+   "unknown": 629,
+   "named": 305,
    "mapped": 1703,
-   "both_open": 1101,
+   "later_roster_seats": 34,
+   "roster_vacancies": {
+    "2026-11-30": 32
+   },
+   "both_open": 1107,
+   "both_open_rosters": {
+    "2026-11-30": 15
+   },
+   "next_election": {
+    "year": 2030,
+    "date": "2030-05-21",
+    "petitions_from": "2030-02-19",
+    "petitions_to": "2030-03-12",
+    "date_status": "projected_from_current_law",
+    "cycle_years": 4,
+    "cycle_confirmed": true,
+    "last_election_year": 2026
+   },
    "sources": [
     {
      "url": "https://vote.phila.gov/media/2026_PRI_COMMITTEEPEOPLE_WINNERS_REPUBLICAN.xlsx",
@@ -2589,13 +2633,28 @@
     },
     {
      "url": "https://phillygop.org/wards",
-     "title": "Philadelphia Republican City Committee ward directory, checked December 1, 2026. The 65 city-party ward tables cite the June 24 list and may omit later filled seats. The independent Ward 30 page does not list division occupants.",
+     "title": "Philadelphia Republican City Committee ward directory, checked December 1, 2026. The 65 city-party ward tables cite the June 24 list and may omit later filled seats. The directory links to the independent Ward 30 site.",
      "type": "source_directory"
     },
     {
      "url": "https://ujsportal.pacourts.us/Report/PacDocketSheet?docketNumber=1080%20CD%202026&dnh=HstinhQu%2BUxAmAFTvccqZg%3D%3D",
      "title": "Pennsylvania Commonwealth Court appeal docket 1080 CD 2026, checked December 1, 2026; status Active",
      "type": "source_directory"
+    },
+    {
+     "url": "https://phillygop30thward.com/data/seats.json",
+     "title": "Philadelphia 30th Ward Republican Committee, division seats including post-primary appointments; ward checked November 30, 2026",
+     "type": "roster"
+    },
+    {
+     "url": "https://phillygop30thward.com/",
+     "title": "Philadelphia 30th Ward Republican Committee, member names and division seat counts",
+     "type": "source_directory"
+    },
+    {
+     "url": "https://assets.ctfassets.net/i9q3kobl32q0/2Fl5mMO5dKQkKkI6SKeM4S/cc1f29f4ca07370fa160bed0726b3554/Republican_City_Committee_Rules__REVISED_ByLAWS__April_2014__1_.pdf",
+     "title": "Philadelphia Republican City Committee rules, Ward Executive Committee Section B: four-year terms elected at the gubernatorial primary",
+     "type": "rules"
     }
    ],
    "file": "philadelphia.json"
@@ -2716,6 +2775,9 @@
     "2024-05-21": 14
    },
    "both_open": 3,
+   "both_open_rosters": {
+    "2024-05-21": 3
+   },
    "sources": [
     {
      "url": "https://www.snydercounty.org/wp-content/uploads/2024/08/Republican-Committee.Snyder.County.8.16.2024.pdf",

@@ -39,10 +39,15 @@ def reconcile(doc, votes):
     if set(votes) != {p['name'] for p in doc['precincts']} or len(votes) != 1703:
         raise ValueError('Philadelphia ward and division keys do not match')
     counts = Counter()
+    roster_counts = Counter()
+    roster_urls = {source['url'] for source in doc['sources'] if source['type'] == 'roster'}
     for precinct in doc['precincts']:
         seats = precinct['seats']
         if len(seats) != 2:
             raise ValueError(f'Unexpected Philadelphia seat allocation for {precinct["name"]}')
+        if all(seat.get('source_url') in roster_urls for seat in seats):
+            roster_counts.update(seat['status'] for seat in seats)
+            continue
         gaps = [seat for seat in seats if seat['status'] == 'empty' or
                 (seat['status'] == 'unknown' and seat.get('source_url') == RESULTS)]
         # Each vote can account for at most one unconfirmed seat. Keep June winners
@@ -51,8 +56,14 @@ def reconcile(doc, votes):
             if i < votes[precinct['name']]:
                 seat.update(status='unknown', source_url=RESULTS, source_checked_at=CHECKED)
         counts.update(seat['status'] for seat in seats)
-    if counts != {'filled': 304, 'empty': 2465, 'unknown': 637}:
+    expected = Counter(filled=304, empty=2465, unknown=637)
+    # Ward 30 was subsequently verified by the local committee. Keep those
+    # 34 later observations out of this historical June workbook check.
+    if roster_counts:
+        expected.subtract({'filled': 1, 'empty': 25, 'unknown': 8})
+    if counts != expected:
         raise ValueError(f'Unexpected Philadelphia reconciliation: {counts}')
+    counts.update(roster_counts)
     doc['totals'].update(counts)
     doc['checked_at'] = CHECKED
     next(s for s in doc['sources'] if s['url'] == RESULTS)['sha256'] = SHA

@@ -7,7 +7,7 @@
 <meta name="description" content="Map and county-by-county breakdown of Republican precinct committee vacancies, older election gaps, and unknown seats in Pennsylvania.">
 <link rel="icon" href="../../favicon.ico">
 <link rel="stylesheet" href="vacancy-map.css?v=20261201-both">
-<script src="vacancy-map.js?v=20261201-lancaster-roster" defer></script>
+<script src="vacancy-map.js?v=20261201-local-rosters" defer></script>
 </head>
 <body>
 <header class="site-header">
@@ -34,6 +34,7 @@
       <label><input type="radio" name="metric" value="recent" checked> Recent roster openings</label>
       <label><input type="radio" name="metric" value="earlier"> Earlier gaps</label>
       <label><input type="radio" name="metric" value="unverified"> Unverified occupancy</label>
+      <label><input type="radio" name="metric" value="both_recent"> Both seats open in recent rosters</label>
       <label><input type="radio" name="metric" value="both"> Both seats open at source date</label>
     </fieldset>
     <figure>
@@ -99,23 +100,27 @@
     </div>
     <div>
       <h3>Philadelphia</h3>
-      <p>The City Commissioners’ roster still matches the 304 June winners. Philly GOP’s ward tables cite that same June 24 roster and may omit later appointments. The appeal over the July write-in order was listed as active when checked. The division workbook shows why 636 seats with possible write-ins are unverified. <a href="https://vote.phila.gov/media/2026_REPUBLICAN_COMMITTEEPEOPLE.xlsx">City roster workbook</a> · <a href="https://phillygop.org/wards">Ward directory</a> · <a href="https://ujsportal.pacourts.us/Report/PacDocketSheet?docketNumber=1080%20CD%202026&amp;dnh=HstinhQu%2BUxAmAFTvccqZg%3D%3D">Commonwealth Court appeal docket</a></p>
+      <p>The 30th Ward Republican Committee’s November 30 check reports 32 vacancies across its 17 divisions, with both seats open in 15. The other 65 ward sites use the June City Commissioners list, which may omit later appointments. <a href="https://phillygop30thward.com/data/seats.json">30th Ward division counts</a>. The appeal over the July write-in order was listed as active when checked. The June division workbook documented possible write-ins in 430 divisions with gaps. <a href="https://vote.phila.gov/media/2026_REPUBLICAN_COMMITTEEPEOPLE.xlsx">City roster workbook</a> · <a href="https://phillygop.org/wards">Ward directory</a> · <a href="https://ujsportal.pacourts.us/Report/PacDocketSheet?docketNumber=1080%20CD%202026&amp;dnh=HstinhQu%2BUxAmAFTvccqZg%3D%3D">Commonwealth Court appeal docket</a></p>
     </div>
     <div>
       <h3>Allegheny</h3>
-      <p>The county reported 39 write-in winners without a precinct list. Local rosters checked December 1 verify seven more occupied seats across Findlay Districts 1–3 and Bethel Park Ward 5 District 1. South Fayette’s roster corroborates 15 previously recorded occupants. Local membership evidence leaves the June certification route unresolved. <a href="https://www.alleghenycounty.us/files/assets/county/v/1/government/elections/documents/board-of-elections/2026/06-08-2026-boe-meeting-minutes.pdf">Certification minutes</a> · <a href="https://findlaygop.org/about-us-1">Findlay roster</a> · <a href="https://www.bpgop.org/members">Bethel Park roster</a> · <a href="https://www.sfrepublicancommittee.org/about">South Fayette roster</a></p>
+      <p>The county reported 39 write-in winners without a precinct list. Local rosters checked December 1 verify seven more occupied seats across Findlay Districts 1–3 and Bethel Park Ward 5 District 1. South Fayette’s roster corroborates 15 previously recorded occupants. A September Upper St. Clair roster resolves eight previously unverified positions. Four other districts each list a voting member whose exact seat label remains unclear. Blank rows on that list do not establish vacancies. The June certification route remains unresolved. <a href="https://www.alleghenycounty.us/files/assets/county/v/1/government/elections/documents/board-of-elections/2026/06-08-2026-boe-meeting-minutes.pdf">Certification minutes</a> · <a href="https://findlaygop.org/about-us-1">Findlay roster</a> · <a href="https://www.bpgop.org/members">Bethel Park roster</a> · <a href="https://www.sfrepublicancommittee.org/about">South Fayette roster</a> · <a href="https://uscgop.org/committee-members">Upper St. Clair roster</a> · <a href="https://hamptontwpgop.com/the-committee">Hampton roster</a></p>
     </div>
     <div>
       <h3>Montgomery</h3>
-      <p>The county lists leading write-ins and says it is verifying eligibility. An older local roster agrees with the June gaps in Ambler 2 and Whitpain 5 and 6, but conflicts with June results in Whitpain 7. <a href="https://webapp07.montcopa.org/election/2026UnofficialPrimaryElectionSummaryReport.pdf">County report</a> · <a href="https://www.wissgop.com/meet-our-team">Local roster</a></p>
+      <p>The county lists leading write-ins and says it is verifying eligibility. Abington–Rockledge’s roster predates the primary. Whitpain’s roster conflicts with June results in one precinct. The Upper Moreland party page lists committee officers without their precincts. <a href="https://webapp07.montcopa.org/election/2026UnofficialPrimaryElectionSummaryReport.pdf">County report</a> · <a href="https://atrogop.org/committee-members/">Abington–Rockledge roster</a> · <a href="https://www.wissgop.com/meet-our-team">Whitpain roster</a> · <a href="https://umrc-mcrc.nationbuilder.com/">Upper Moreland party page</a></p>
     </div>
     <div>
       <h3>Berks</h3>
-      <p>The county points to its June Grand Totals for certified write-in winners. The public party directory did not supply a dated seating roster. The two-seat filter excludes precincts assigned bonus seats. <a href="https://www.berkspa.gov/departments/election-services/election-results/2024-general-primary-write-ins-7ba52d3353df3577294b5e04dd141583">County certification and write-ins</a> · <a href="https://berksgop.org/members">Berks GOP directory</a></p>
+      <p>The county points to its June Grand Totals for certified write-in winners. The county party’s directory lists regional chairs. Its members page publishes rules and forms. Neither supplies a dated precinct roster. The two-seat filter excludes precincts assigned bonus seats. <a href="https://www.berkspa.gov/departments/election-services/election-results/2024-general-primary-write-ins-7ba52d3353df3577294b5e04dd141583">County certification and write-ins</a> · <a href="https://berksgop.org/about">Regional directory</a> · <a href="https://berksgop.org/members">Party members page</a></p>
     </div>
   </section>
   <section class="guidance" aria-labelledby="guidance-heading">
     <h2 id="guidance-heading">Serving on your precinct committee</h2>
+    <div>
+      <h3>When the seats are elected</h3>
+      <p>County party rules set the election cycle. Philadelphia, Allegheny, Montgomery and Berks elected Republican committee members at the May 19, 2026 primary. Under current rules, Lancaster is projected to vote again April 25, 2028, and Philadelphia, Allegheny and Berks on May 21, 2030. Montgomery’s next cycle remains unverified. County party rules may also allow appointments between elections. <a href="https://www.pa.gov/agencies/vote/elections/types-of-elections">Pennsylvania primary schedule</a> · <a href="https://assets.montgomerycountypa.gov/files/2026-Committeeperson-Petition-Packet-2-2-26-2-53677.pdf">Montgomery’s 2026 petition instructions</a></p>
+    </div>
     <div>
       <h3>Why precinct seats matter</h3>
       <p>Committee members give their precinct a voice in local party decisions. They help recruit candidates and volunteers, organize registration and turnout, and may vote on party leadership or endorsements under county rules. The Precinct Strategy focuses on filling these seats from the precinct up. <a href="https://lancasterrepublicans.com/about/rclc-bylaws/">Example county bylaws</a> · <a href="https://www.precinctstrategy.com/">Precinct Strategy</a> · <a href="https://precinctprojectusa.org/background">Precinct Project USA</a></p>
@@ -130,7 +135,7 @@
     </div>
     <div>
       <h3>Where to start</h3>
-      <p>For immediate appointments, prioritize a verified opening where an eligible local resident can serve. Give precincts with both seats vacant first look if the goal is to restore local representation. Franklin, Lycoming and Lawrence have recent countywide rosters. Ask for updated rosters in Philadelphia, Allegheny, Montgomery and Berks before relying on their earlier counts. <a href="https://www.franklincountyrepublicans.org/about-fcrc">Franklin</a> · <a href="https://www.lycomingcountypa.gov/Documents/Government/Departments/Voter%20Services/RepublicanCommittee.pdf">Lycoming</a> · <a href="https://lawrencecountypa.gov/getmedia/22a187c1-6e6d-4ea9-88a4-d7db094171e9/REPUBLICAN-COUNTY-COMMITTEE-2026-updated-NOV-19-2026.pdf">Lawrence</a></p>
+      <p>For immediate appointments, prioritize a verified opening where an eligible local resident can serve. Give precincts with both seats vacant first look if the goal is to restore local representation. Franklin, Lancaster, Lycoming and Lawrence have recent countywide rosters. Use the local 30th Ward list for that part of Philadelphia. Elsewhere in Philadelphia, Allegheny, Montgomery and Berks, check for newer rosters before relying on earlier counts. <a href="https://www.franklincountyrepublicans.org/about-fcrc">Franklin</a> · <a href="https://www.lycomingcountypa.gov/Documents/Government/Departments/Voter%20Services/RepublicanCommittee.pdf">Lycoming</a> · <a href="https://lawrencecountypa.gov/getmedia/22a187c1-6e6d-4ea9-88a4-d7db094171e9/REPUBLICAN-COUNTY-COMMITTEE-2026-updated-NOV-19-2026.pdf">Lawrence</a></p>
     </div>
     <div>
       <h3>Find your seat and ask about appointment</h3>
