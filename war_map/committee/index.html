@@ -6,8 +6,8 @@
 <title>Pennsylvania Republican Committee Vacancies | PA Civic Atlas</title>
 <meta name="description" content="Map and county-by-county breakdown of Republican precinct committee vacancies, older election gaps, and unknown seats in Pennsylvania.">
 <link rel="icon" href="../../favicon.ico">
-<link rel="stylesheet" href="vacancy-map.css?v=20261201-four-counties">
-<script src="vacancy-map.js?v=20261201-four-counties" defer></script>
+<link rel="stylesheet" href="vacancy-map.css?v=20261201-allegheny-precincts">
+<script src="vacancy-map.js?v=20261201-allegheny-precincts" defer></script>
 <script src="municipal-appointments.js?v=20261201-allegheny-roster-review" defer></script>
 </head>
 <body>
@@ -210,7 +210,7 @@
     </div>
     <div>
       <h3 id="allegheny-write-ins">Allegheny</h3>
-      <p>The archived county workbook records individual vote totals for 41 committee contests across 35 precincts. Thirty-two have a filing date recorded. Nine entries match people on the published Bethel Park, Findlay and Upper St. Clair rosters already reflected in the occupancy counts. The precinct map now shows the workbook evidence at each seat. The county minutes record 39 winners countywide without identifying them individually. <a href="../?layer=chairs&amp;county=Allegheny&amp;precinct=42003-Findlay%20Dist%203">Example seat evidence</a> · <a href="https://www.alleghenycounty.us/Government/Department-Directory/Geographic-Information-Systems-GIS">Allegheny County precinct maps</a></p>
+      <p>The archived county workbook records individual vote totals for 41 contests across 35 precincts. The local review corroborates nine previously documented occupants in Bethel Park, Findlay and Upper St. Clair. No additional precinct occupant or individual write-in win could be verified. The board reported 39 write-in winners and said recipients still had paperwork to return. <a href="#allegheny-roster-review">See the 35 precincts and their sources</a></p>
       <p>Local rosters checked December 1 verify seven more occupied seats across Findlay Districts 1–3 and Bethel Park Ward 5 District 1. South Fayette’s roster corroborates 15 previously recorded occupants. A September Upper St. Clair roster resolves eight previously unverified positions. Four other districts each list a voting member whose exact seat label remains unclear. Blank rows on that list do not establish vacancies. <a href="https://www.alleghenycounty.us/files/assets/county/v/1/government/elections/documents/board-of-elections/2026/06-08-2026-boe-meeting-minutes.pdf">Certification minutes</a> · <a href="https://findlaygop.org/about-us-1">Findlay roster</a> · <a href="https://www.bpgop.org/members">Bethel Park roster</a> · <a href="https://www.sfrepublicancommittee.org/about">South Fayette roster</a> · <a href="https://uscgop.org/committee-members">Upper St. Clair roster</a> · <a href="https://hamptontwpgop.com/the-committee">Hampton roster</a></p>
       <p>The December 1 follow-up checked the 17 municipalities that use the county contact. The June returns show 20 precincts in those municipalities where neither committee contest received a vote. Current occupancy remains unverified. <a href="https://data.wprdc.org/dataset/ea85f4b5-0b95-41b8-86ee-f1e6d16fc409/resource/a956b1a0-cfb8-4188-8472-d096f83e38db/download/detailxml.zip">County precinct returns (ZIP)</a> · <a href="https://www.alleghenycounty.us/Government/Elections/Board-of-Elections">Election board records</a></p>
     </div>
@@ -234,6 +234,19 @@
       <h3>Berks</h3>
       <p>The county points to its June Grand Totals for certified write-in winners. The county party’s directory lists regional chairs. Its members page publishes rules and forms. Neither supplies a dated precinct roster. The two-seat filter excludes precincts assigned bonus seats. <a href="https://www.berkspa.gov/departments/election-services/election-results/2024-general-primary-write-ins-7ba52d3353df3577294b5e04dd141583">County certification and write-ins</a> · <a href="https://berksgop.org/about">Regional directory</a> · <a href="https://berksgop.org/members">Party members page</a></p>
     </div>
+  </section>
+  <section class="county-section" aria-label="Allegheny write-in review">
+    <details id="allegheny-roster-review">
+      <summary><strong>Allegheny write-in review by precinct</strong></summary>
+      <p id="allegheny-roster-status" class="coverage" aria-live="polite">Loading the precinct review…</p>
+      <p>County district PDFs establish the boundaries. The local party pages supplied precinct rosters where available. Heidelberg’s directory names the vote recipient as local chair. Section 5.3 allows a chair to serve without holding a precinct seat. <a href="https://data.wprdc.org/dataset/allegheny-county-voting-district-boundaries">County GIS district index</a> · <a href="https://irp.cdn-website.com/d2155d5d/files/uploaded/2022-07-09+RCAC+BYLAWS.pdf">County party bylaws</a></p>
+      <div class="table-wrap">
+        <table class="roster-review-table">
+          <thead><tr><th scope="col">Precinct</th><th scope="col">Write-in votes and roster evidence</th><th scope="col">Sources checked</th></tr></thead>
+          <tbody id="allegheny-roster-rows"></tbody>
+        </table>
+      </div>
+    </details>
   </section>
   <section class="guidance" aria-labelledby="guidance-heading">
     <h2 id="guidance-heading">Serving on your precinct committee</h2>

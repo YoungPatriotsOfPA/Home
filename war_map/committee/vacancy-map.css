@@ -63,6 +63,8 @@ tbody th button { border: 0; padding: 0; text-align: left; color: #244f78; backg
 tbody tr.selected { background: #e7edf5; }
 tbody td:last-child, thead th:last-child { min-width: 10rem; }
 tbody small { color: var(--muted); margin-left: .35rem; }
+.roster-review-table { text-align: left; }
+.roster-review-table td > div + div { margin-top: .25rem; }
 .guidance { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1rem 1.5rem; }
 .guidance h2 { grid-column: 1 / -1; }
 .guidance p { margin: 0; line-height: 1.5; }

@@ -1,7 +1,7 @@
 'use strict';
 
 const ROSTER_CUTOFF = '2026-11-01';
-const DATA_VERSION = '?v=20261201-four-counties';
+const DATA_VERSION = '?v=20261201-allegheny-precincts';
 const SVG = 'http://www.w3.org/2000/svg';
 const format = new Intl.NumberFormat('en-US');
 const byId = id => document.getElementById(id);
@@ -99,6 +99,61 @@ async function loadJSON(url) {
   const result = await fetch(url);
   if (!result.ok) throw new Error(url + ' returned ' + result.status);
   return result.json();
+}
+
+function setupAlleghenyWriteInReview() {
+  const review = byId('allegheny-roster-review');
+  const note = byId('allegheny-roster-status');
+  let loaded = false;
+  review.addEventListener('toggle', async () => {
+    if (!review.open || loaded) return;
+    loaded = true;
+    try {
+      const [county, records] = await Promise.all([
+        loadJSON('allegheny.json' + DATA_VERSION),
+        loadJSON('../data/allegheny-write-in-review.json' + DATA_VERSION)
+      ]);
+      const rows = [];
+      for (const precinct of county.precincts) {
+        const sources = records.precincts[precinct.map_id];
+        if (!sources) continue;
+        const row = document.createElement('tr');
+        const heading = document.createElement('th');
+        heading.scope = 'row';
+        const mapLink = document.createElement('a');
+        mapLink.href = precinctURL('Allegheny', precinct.map_id);
+        mapLink.textContent = precinct.name;
+        heading.append(mapLink);
+        const evidence = document.createElement('td');
+        for (const seat of precinct.seats.filter(seat => seat.write_in)) {
+          const line = document.createElement('div');
+          line.textContent = seat.seat + ' · ' + number(seat.write_in.votes) + ' votes · ' +
+            (seat.status === 'filled' ? 'Occupant corroborated by roster' : 'Occupant unverified');
+          evidence.append(line);
+        }
+        const links = document.createElement('td');
+        for (const [label, url] of [['County district PDF', sources.district_map], ['Local GOP source', sources.local_source]]) {
+          const link = document.createElement('a');
+          link.href = url;
+          link.textContent = label;
+          if (links.hasChildNodes()) links.append(' · ');
+          links.append(link);
+        }
+        row.append(heading, evidence, links);
+        rows.push(row);
+      }
+      byId('allegheny-roster-rows').replaceChildren(...rows);
+      note.textContent = number(rows.length) + ' precincts checked on ' + evidenceDate(records.checked_at) + '. Individual election certification remains unverified.';
+    } catch {
+      loaded = false;
+      note.textContent = 'The precinct review could not load. Close and reopen this section to retry.';
+    }
+  });
+  function openLinkedReview() {
+    if (location.hash === '#allegheny-roster-review') review.open = true;
+  }
+  window.addEventListener('hashchange', openLinkedReview);
+  openLinkedReview();
 }
 
 async function setupPhiladelphiaWards() {
@@ -405,6 +460,7 @@ async function start() {
   if (initialCounty) chooseCounty(initialCounty);
 }
 
+setupAlleghenyWriteInReview();
 start().catch(error => {
   byId('map-caption').textContent = 'The county map could not load. Open the county data below or try reloading this page.';
   console.error(error);
