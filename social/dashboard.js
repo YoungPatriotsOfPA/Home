@@ -5,9 +5,9 @@
   const initialState = new URLSearchParams(location.search).get('state');
   if (stateNames.includes(initialState)) $('state').value = initialState;
   let accounts=[];
-  try{const response=await fetch('accounts.json?v=20261201-pa');if(!response.ok)throw new Error('Data unavailable');accounts=await response.json()}catch{$('rows').innerHTML='<tr><td colspan="5" class="empty">Account data is unavailable. Please try again later.</td></tr>';return}
+  try{const response=await fetch('accounts.json?v=20261201-pa-49');if(!response.ok)throw new Error('Data unavailable');accounts=await response.json()}catch{$('rows').innerHTML='<tr><td colspan="5" class="empty">Account data is unavailable. Please try again later.</td></tr>';return}
   $('coverage-gaps').textContent=stateNames.filter(state=>!accounts.some(a=>a.state===state)).join(', ')||'None';
-  const categories=['GOP','Young Republicans','College Republicans','Teen Age Republicans','Precinct Projects','National organizations','Independent movement & research','America First policy & legal','Separate parties','Local GOP committees','Legislative caucuses','Young Patriots'];
+  const categories=['GOP','Young Republicans','College Republicans','Teen Age Republicans','Precinct Projects','National organizations','Independent movement & research','America First policy & legal','Separate parties','Local GOP committees','Legislative caucuses','Campaign committees','Young Patriots'];
   for(const category of categories){
     const count=accounts.filter(a=>a.category===category).length;
     const a=document.createElement('a');a.className='category-total';a.href='#account-table';
