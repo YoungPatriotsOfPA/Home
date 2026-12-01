@@ -3,9 +3,9 @@
   const stateNames=['Alabama','Alaska','Arizona','Arkansas','California','Colorado','Connecticut','Delaware','District of Columbia','Florida','Georgia','Hawaii','Idaho','Illinois','Indiana','Iowa','Kansas','Kentucky','Louisiana','Maine','Maryland','Massachusetts','Michigan','Minnesota','Mississippi','Missouri','Montana','Nebraska','Nevada','New Hampshire','New Jersey','New Mexico','New York','North Carolina','North Dakota','Ohio','Oklahoma','Oregon','Pennsylvania','Rhode Island','South Carolina','South Dakota','Tennessee','Texas','Utah','Vermont','Virginia','Washington','West Virginia','Wisconsin','Wyoming'];
   for(const name of stateNames){const o=document.createElement('option');o.value=o.textContent=name;$('state').append(o)}
   let accounts=[];
-  try{const response=await fetch('accounts.json?v=20261201-landscape92');if(!response.ok)throw new Error('Data unavailable');accounts=await response.json()}catch{$('rows').innerHTML='<tr><td colspan="5" class="empty">Account data is unavailable. Please try again later.</td></tr>';return}
+  try{const response=await fetch('accounts.json?v=20261201-landscape94');if(!response.ok)throw new Error('Data unavailable');accounts=await response.json()}catch{$('rows').innerHTML='<tr><td colspan="5" class="empty">Account data is unavailable. Please try again later.</td></tr>';return}
   $('coverage-gaps').textContent=stateNames.filter(state=>!accounts.some(a=>a.state===state)).join(', ')||'None';
-  const categories=['GOP','Young Republicans','College Republicans','Teen Age Republicans','Precinct Projects','National organizations','Independent movement & research','America First policy & legal'];
+  const categories=['GOP','Young Republicans','College Republicans','Teen Age Republicans','Precinct Projects','National organizations','Independent movement & research','America First policy & legal','Separate parties'];
   for(const category of categories){
     const count=accounts.filter(a=>a.category===category).length;
     const a=document.createElement('a');a.className='category-total';a.href='#account-table';

@@ -2,7 +2,7 @@
   const $=id=>document.getElementById(id);
   const focusKeys=[['precinct','Precinct / party seats'],['campus','Campus / youth'],['borders','Borders / immigration'],['jobs','Industry / jobs'],['restraint','Foreign-policy restraint'],['family','Family / education'],['governance','Governance / elections']];
   let groups=[];
-  try{const response=await fetch('groups.json?v=20261201');if(!response.ok)throw new Error('Research unavailable');groups=await response.json()}catch{$('matrix-rows').innerHTML='<tr><td colspan="9">Research data is unavailable. Try again later.</td></tr>';return}
+  try{const response=await fetch('groups.json?v=20261201-expanded4');if(!response.ok)throw new Error('Research unavailable');groups=await response.json()}catch{$('matrix-rows').innerHTML='<tr><td colspan="9">Research data is unavailable. Try again later.</td></tr>';return}
   const kinds=[...new Set(groups.map(g=>g.kind))].sort();
   for(const kind of kinds){const option=document.createElement('option');option.value=option.textContent=kind;$('kind').append(option)}
   for(const [key,name] of focusKeys){const option=document.createElement('option');option.value=key;option.textContent=name;$('focus').append(option)}

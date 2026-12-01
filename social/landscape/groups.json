@@ -247,7 +247,7 @@
   },
   {
     "name": "America First Party of Nebraska",
-    "kind": "Separate ballot parties",
+    "kind": "Separate political parties",
     "scope": "Nebraska",
     "mode": "priority",
     "site": "https://americafirstne.com/",
@@ -263,7 +263,7 @@
   },
   {
     "name": "America First Party of Florida",
-    "kind": "Separate ballot parties",
+    "kind": "Separate political parties",
     "scope": "Florida",
     "mode": "priority",
     "site": "https://dos.fl.gov/elections/candidates-committees/political-parties/",
@@ -283,6 +283,226 @@
     "summary": "A campaign and volunteer network by its own description; no separate ballot-party status was established.",
     "focus": {},
     "source": "https://americafirstrepublicansnj.com/",
+    "checked_at": "2026-12-01"
+  },
+  {
+    "name": "Republican Main Street Partnership",
+    "kind": "Congressional and party wings",
+    "scope": "National",
+    "mode": "priority",
+    "site": "https://www.republicanmainstreet.org/copy-of-about",
+    "x": null,
+    "summary": "An alliance of governing Republicans in Congress focused on practical legislation, swing districts, families, and economic issues. Its PAC is a related electoral arm.",
+    "focus": {
+      "jobs": "https://www.republicanmainstreet.org/copy-of-about",
+      "family": "https://www.republicanmainstreet.org/copy-of-about",
+      "governance": "https://www.republicanmainstreet.org/republican-main-street-pac"
+    },
+    "source": "https://www.republicanmainstreet.org/copy-of-about",
+    "checked_at": "2026-12-01"
+  },
+  {
+    "name": "Republican Liberty Caucus",
+    "kind": "Congressional and party wings",
+    "scope": "National",
+    "mode": "priority",
+    "site": "https://rlc.org/about-the-republican-liberty-caucus/",
+    "x": null,
+    "summary": "A membership caucus working within the GOP for individual rights, limited government, free enterprise, school choice, and congressional war authorization.",
+    "focus": {
+      "jobs": "https://2026.rlc.org/about/principles",
+      "restraint": "https://2026.rlc.org/about/principles",
+      "family": "https://2026.rlc.org/about/principles",
+      "governance": "https://2026.rlc.org/about/principles"
+    },
+    "source": "https://rlc.org/about-the-republican-liberty-caucus/",
+    "checked_at": "2026-12-01"
+  },
+  {
+    "name": "Turning Point USA",
+    "kind": "Youth organizations",
+    "scope": "National",
+    "mode": "priority",
+    "site": "https://tpusa.com/about/",
+    "x": null,
+    "summary": "A high-school and college chapter network promoting free markets, limited government, faith, family, and American civic identity. Its advocacy affiliate is a separate organization.",
+    "focus": {
+      "campus": "https://tpusa.com/about/",
+      "jobs": "https://tpusa.com/memberrenewal/",
+      "family": "https://tpusa.com/memberrenewal/"
+    },
+    "source": "https://tpusa.com/about/",
+    "checked_at": "2026-12-01"
+  },
+  {
+    "name": "Turning Point Action",
+    "kind": "Precinct organizing",
+    "scope": "National",
+    "mode": "priority",
+    "site": "https://www.tpaction.com/about",
+    "x": null,
+    "summary": "A separate 501(c)(4) organization focused on precinct activism, local candidates, voter engagement, and its stated education and election priorities.",
+    "focus": {
+      "precinct": "https://www.tpaction.com/about",
+      "family": "https://www.tpaction.com/issues",
+      "governance": "https://www.tpaction.com/issues"
+    },
+    "source": "https://www.tpaction.com/about",
+    "checked_at": "2026-12-01"
+  },
+  {
+    "name": "The Heritage Foundation",
+    "kind": "Policy and legal",
+    "scope": "National",
+    "mode": "priority",
+    "site": "https://www.heritage.org/about-heritage/mission",
+    "x": null,
+    "summary": "A conservative policy institution covering free enterprise, limited government, traditional values, borders, education, and elections; it created Heritage Action.",
+    "focus": {
+      "borders": "https://www.heritage.org/about-heritage/mission",
+      "jobs": "https://www.heritage.org/about-heritage/mission",
+      "family": "https://www.heritage.org/about-heritage/mission",
+      "governance": "https://www.heritage.org/about-heritage/mission"
+    },
+    "source": "https://www.heritage.org/about-heritage/mission",
+    "checked_at": "2026-12-01"
+  },
+  {
+    "name": "Heritage Action for America",
+    "kind": "Policy and legal",
+    "scope": "National",
+    "mode": "priority",
+    "site": "https://heritageaction.com/about/",
+    "x": null,
+    "summary": "An independent partner affiliated with The Heritage Foundation that lobbies for its policies, organizes Sentinel activists, and publishes congressional vote guidance.",
+    "focus": {
+      "governance": "https://heritageaction.com/about/"
+    },
+    "source": "https://heritageaction.com/about/",
+    "checked_at": "2026-12-01"
+  },
+  {
+    "name": "Club for Growth",
+    "kind": "Policy and legal",
+    "scope": "National",
+    "mode": "priority",
+    "site": "https://www.clubforgrowth.org/about/what-we-do/",
+    "x": null,
+    "summary": "A free-enterprise advocacy network focused on taxes, spending, regulation, free trade, and school choice. It explicitly says it takes no position on immigration or social issues.",
+    "focus": {
+      "jobs": "https://www.clubforgrowth.org/issue/free-trade/",
+      "family": "https://www.clubforgrowth.org/about/what-we-do/",
+      "governance": "https://www.clubforgrowth.org/about/what-we-do/"
+    },
+    "source": "https://www.clubforgrowth.org/about/what-we-do/",
+    "checked_at": "2026-12-01"
+  },
+  {
+    "name": "GatorPAC",
+    "kind": "Candidate and activist PACs",
+    "scope": "National activity · Mississippi base",
+    "mode": "priority",
+    "site": "https://gatorpac.com/what-we-do",
+    "x": null,
+    "summary": "A PAC backing constitutional-conservative candidates and recruiting activists; its 2026 statement names borders, veterans, and election turnout.",
+    "focus": {
+      "borders": "https://gatorpac.com/articles/gatorpac-announces-midterm-elections-main-effort",
+      "family": "https://gatorpac.com/what-we-do",
+      "governance": "https://gatorpac.com/articles/gatorpac-announces-midterm-elections-main-effort"
+    },
+    "source": "https://gatorpac.com/what-we-do",
+    "checked_at": "2026-12-01"
+  },
+  {
+    "name": "Patriots United",
+    "kind": "State activist networks",
+    "scope": "Footprint unverified",
+    "mode": "priority",
+    "site": "https://patriotsunited.us/",
+    "x": null,
+    "summary": "A self-described grassroots America First organization focused on local civic action, borders, election integrity, and veterans; its chapter footprint was not verified.",
+    "focus": {
+      "borders": "https://patriotsunited.us/",
+      "governance": "https://patriotsunited.us/"
+    },
+    "source": "https://patriotsunited.us/",
+    "checked_at": "2026-12-01"
+  },
+  {
+    "name": "Defend Florida",
+    "kind": "State activist networks",
+    "scope": "Florida",
+    "mode": "priority",
+    "site": "https://defendflorida.org/",
+    "x": null,
+    "summary": "A Florida election-security organization. Its Reclaim Campaign discusses county meetings, candidate recruitment, and plans to expand beyond Florida.",
+    "focus": {
+      "precinct": "https://defendflorida.org/p2/",
+      "governance": "https://defendflorida.org/"
+    },
+    "source": "https://defendflorida.org/p2/",
+    "checked_at": "2026-12-01"
+  },
+  {
+    "name": "Conservative Party USA",
+    "kind": "Separate political parties",
+    "scope": "National organization · ballot status varies by state",
+    "mode": "priority",
+    "site": "https://home.cpartyusa.org/about-us/",
+    "x": "https://x.com/CPARTYUSA",
+    "summary": "A separate conservative political party organization with state links; its platform discusses borders, family policy, election administration, and reciprocal trade. State ballot status requires separate verification.",
+    "focus": {
+      "borders": "https://home.cpartyusa.org/party-planks/",
+      "jobs": "https://home.cpartyusa.org/party-planks/",
+      "family": "https://home.cpartyusa.org/party-planks/",
+      "governance": "https://home.cpartyusa.org/party-planks/"
+    },
+    "source": "https://home.cpartyusa.org/party-planks/",
+    "checked_at": "2026-12-01"
+  },
+  {
+    "name": "Liberato.US",
+    "kind": "Independent reference",
+    "scope": "National",
+    "mode": "coverage",
+    "site": "https://www.liberato.us/",
+    "x": null,
+    "summary": "A conservative reporting and activist resource covering GOP organization, election administration, and parental and cultural issues; coverage does not establish a policy endorsement.",
+    "focus": {
+      "precinct": "https://www.liberato.us/",
+      "family": "https://www.liberato.us/",
+      "governance": "https://www.liberato.us/"
+    },
+    "source": "https://www.liberato.us/",
+    "checked_at": "2026-12-01"
+  },
+  {
+    "name": "High School Republican National Federation",
+    "kind": "Youth organizations",
+    "scope": "National",
+    "mode": "priority",
+    "site": "https://hsreps.gop/about",
+    "x": null,
+    "summary": "A high-school Republican chapter network for student organizing and campaigns; its current site did not establish an X account. Its roster includes some local Teenage Republican labels, but no formal national relationship with National TARS was established.",
+    "focus": {
+      "campus": "https://hsreps.gop/about",
+      "governance": "https://hsreps.gop/about"
+    },
+    "source": "https://hsreps.gop/about",
+    "checked_at": "2026-12-01"
+  },
+  {
+    "name": "Young Americans for Freedom",
+    "kind": "Youth organizations",
+    "scope": "National",
+    "mode": "priority",
+    "site": "https://yaf.org/chapters/",
+    "x": null,
+    "summary": "A Young America's Foundation project with high-school and college chapters for conservative ideas, speaker events, and student training; its chapter agreement restricts election activity.",
+    "focus": {
+      "campus": "https://yaf.org/chapters/"
+    },
+    "source": "https://yaf.org/chapters/",
     "checked_at": "2026-12-01"
   }
 ]
