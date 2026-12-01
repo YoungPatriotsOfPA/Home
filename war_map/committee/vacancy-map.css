@@ -73,6 +73,13 @@ tbody small { color: var(--muted); margin-left: .35rem; }
 .appointments ol { margin: .45rem 0 .6rem; padding-left: 1.35rem; line-height: 1.5; }
 .appointments li + li { margin-top: .4rem; }
 .appointments [id] { scroll-margin-top: 1rem; }
+.ward-directory { grid-column: 1 / -1; }
+.ward-directory .ward-picker { margin: .65rem 0; }
+.ward-picker label { font-weight: 700; }
+.ward-picker select { font: inherit; padding: .25rem; }
+.ward-divisions, .ward-leaders { margin: .4rem 0 .75rem; padding: 0; list-style: none; }
+.ward-divisions { display: flex; flex-wrap: wrap; gap: .35rem; }
+.ward-divisions a { display: inline-block; padding: .2rem .45rem; border: 1px solid var(--line); border-radius: .25rem; }
 footer { margin-top: 1.25rem; font-size: .85rem; }
 .screenshot-mode .site-header, .screenshot-mode .metrics, .screenshot-mode .county-section, .screenshot-mode .guidance, .screenshot-mode footer { display: none; }
 .screenshot-mode #county-map { max-height: min(62vh, 660px); }

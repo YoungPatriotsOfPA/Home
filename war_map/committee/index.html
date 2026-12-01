@@ -6,8 +6,8 @@
 <title>Pennsylvania Republican Committee Vacancies | PA Civic Atlas</title>
 <meta name="description" content="Map and county-by-county breakdown of Republican precinct committee vacancies, older election gaps, and unknown seats in Pennsylvania.">
 <link rel="icon" href="../../favicon.ico">
-<link rel="stylesheet" href="vacancy-map.css?v=20261201-appointments">
-<script src="vacancy-map.js?v=20261201-appointments" defer></script>
+<link rel="stylesheet" href="vacancy-map.css?v=20261201-philly-wards">
+<script src="vacancy-map.js?v=20261201-philly-wards" defer></script>
 </head>
 <body>
 <header class="site-header">
@@ -95,14 +95,20 @@
       </ol>
       <p><a href="https://phillygop30thward.com/committee-seat.html">Ward 30 eligibility</a> · <a href="https://assets.ctfassets.net/i9q3kobl32q0/2Fl5mMO5dKQkKkI6SKeM4S/cc1f29f4ca07370fa160bed0726b3554/Republican_City_Committee_Rules__REVISED_ByLAWS__April_2014__1_.pdf#page=25">Philadelphia Republican rules</a></p>
     </div>
-    <div id="appointment-philadelphia">
-      <h3>Philadelphia · Other wards</h3>
+    <div id="appointment-philadelphia" class="ward-directory">
+      <h3>Philadelphia · Ward-by-ward appointment guide</h3>
+      <p>Choose a ward to see its Republican contacts and division records. The 65 ward sites outside Ward 30 use the June election list. Those records can guide a vacancy inquiry. Current openings need confirmation from the ward.</p>
+      <p class="ward-picker"><label for="philly-ward">Ward</label> <select id="philly-ward" disabled></select></p>
+      <p id="philly-ward-evidence" aria-live="polite">Loading ward records…</p>
+      <ul id="philly-ward-divisions" class="ward-divisions"></ul>
       <ol>
-        <li>Check your division and Republican registration. Find the Republican leader for your ward.</li>
-        <li>Ask the ward leader to confirm a current vacancy and how to request appointment. If the ward leader position is open, ask the Republican City Committee to route your inquiry.</li>
-        <li>If appointed by the ward leader, confirm your division and effective date.</li>
+        <li>Check your ward, division and Republican registration. <a href="https://atlas.phila.gov/">Philadelphia Atlas</a> · <a href="https://www.pa.gov/agencies/vote/voter-registration/check-my-registration-status">PA registration lookup</a></li>
+        <li>Give the contact below your name and division. Ask whether a seat is still open, what the ward needs to consider your request, and how to submit it.</li>
+        <li>If the ward leader appoints you, confirm your division and effective date. Philadelphia Republican Rule IX, Article 2 authorizes the ward leader to fill the seat for the rest of the term.</li>
       </ol>
-      <p><a href="https://phillygop.org/wards">Ward leader directory</a> · <a href="mailto:admin@phillygop.com">Republican City Committee</a></p>
+      <ul id="philly-ward-leaders" class="ward-leaders"></ul>
+      <p><a id="philly-ward-contact-source" href="https://phillygop.org/wards">Ward contact source</a> · <a href="https://phillygop.org/wards">City party directory</a> · <a href="https://vote.phila.gov/news/2026/06/02/2026-primary-committeepeople-write-in-results-reports/">June election records</a></p>
+      <noscript><p><a href="https://phillygop.org/wards">Open the party’s ward directory for contacts</a>.</p></noscript>
     </div>
     <div id="appointment-allegheny">
       <h3>Allegheny</h3>

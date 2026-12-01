@@ -1,7 +1,7 @@
 'use strict';
 
 const ROSTER_CUTOFF = '2026-11-01';
-const DATA_VERSION = '?v=20261201-appointments';
+const DATA_VERSION = '?v=20261201-philly-wards';
 const SVG = 'http://www.w3.org/2000/svg';
 const format = new Intl.NumberFormat('en-US');
 const byId = id => document.getElementById(id);
@@ -20,6 +20,8 @@ const labelOffsets = {Delaware: [-11, 11], Philadelphia: [24, 12], Montour: [3, 
 const sourceType = {roster: 'Roster', election_results: 'Election results', candidate_listing: 'Candidate listing', seat_allocation: 'Seat allocation', none_found: 'No record'};
 const project = ([lon, lat]) => [(lon + 80.65) * 160 + 23, (42.43 - lat) * 193 + 15];
 const countyURL = county => '../?layer=chairs&county=' + encodeURIComponent(county);
+const precinctURL = (county, id) => countyURL(county) + '&precinct=' + encodeURIComponent(id);
+const phillyWardURL = ward => '?metric=both&county=Philadelphia&ward=' + ward + '#appointment-philadelphia';
 
 function recentRosterCount(counts = {}) {
   return Object.entries(counts).filter(([date]) => date >= ROSTER_CUTOFF)
@@ -86,6 +88,100 @@ async function loadJSON(url) {
   const result = await fetch(url);
   if (!result.ok) throw new Error(url + ' returned ' + result.status);
   return result.json();
+}
+
+async function setupPhiladelphiaWards() {
+  const picker = byId('philly-ward');
+  const evidence = byId('philly-ward-evidence');
+  const [contacts, doc] = await Promise.all([
+    loadJSON('../data/philly-ward-contacts.json' + DATA_VERSION),
+    loadJSON('philadelphia.json' + DATA_VERSION)
+  ]);
+  const sources = new Map(doc.sources.map(source => [source.url, source]));
+  const wards = Object.keys(contacts.wards).sort();
+  for (const ward of wards) picker.add(new Option('Ward ' + Number(ward), ward));
+  const requested = new URLSearchParams(location.search).get('ward')?.padStart(2, '0');
+  picker.value = wards.includes(requested) ? requested : '30';
+  picker.disabled = false;
+
+  function renderWard() {
+    const ward = picker.value;
+    const {source, leaders} = contacts.wards[ward];
+    const records = doc.precincts.filter(precinct => precinct.name.startsWith(ward + '-'));
+    const pairs = records.filter(precinct => precinct.seats.length === 2 &&
+      precinct.seats.every(seat => seat.status === 'empty'));
+    const rosterPairs = pairs.filter(precinct => precinct.seats.every(seat => {
+      const record = sources.get(seat.source_url);
+      return record?.type === 'roster' && record.as_of >= ROSTER_CUTOFF;
+    }));
+    const earlier = pairs.filter(precinct => !rosterPairs.includes(precinct));
+    const unknown = records.filter(precinct => precinct.seats.some(seat => seat.status === 'unknown')).length;
+    const parts = [];
+    if (rosterPairs.length) {
+      const dates = new Set(rosterPairs.flatMap(precinct =>
+        precinct.seats.map(seat => evidenceDate(sources.get(seat.source_url).as_of))));
+      parts.push(number(rosterPairs.length) + ' divisions with both seats open in the roster (' + [...dates].join(', ') + ').');
+    } else {
+      parts.push('Current vacancy pairs are unverified.');
+    }
+    if (earlier.length) parts.push(number(earlier.length) + ' divisions with two empty seats in the June records.');
+    if (unknown) parts.push(number(unknown) + ' divisions with at least one unverified seat.');
+    evidence.textContent = parts.join(' ');
+
+    byId('philly-ward-divisions').replaceChildren(...[...rosterPairs, ...earlier].map(precinct => {
+      const item = document.createElement('li');
+      const link = document.createElement('a');
+      link.href = precinctURL('Philadelphia', precinct.map_id);
+      link.textContent = precinct.name;
+      link.setAttribute('aria-label', 'Division ' + precinct.name + ' · ' +
+        (rosterPairs.includes(precinct) ? 'recent roster' : 'June election record'));
+      item.append(link);
+      return item;
+    }));
+
+    const addContact = (row, label, href) => {
+      const link = document.createElement('a');
+      link.href = href;
+      link.textContent = label;
+      row.append(' · ', link);
+    };
+    const rows = leaders.map(leader => {
+      const item = document.createElement('li');
+      item.textContent = leader.name + (leader.section ? ' (' + leader.section +
+        (leader.section === '39A' ? ', divisions 25–46' : ', divisions 1–24') + ')' : '');
+      if (leader.email) addContact(item, leader.email, 'mailto:' + leader.email);
+      if (leader.phone) addContact(item, leader.phone.replace(/^\+1(\d{3})(\d{3})(\d{4})$/, '$1-$2-$3'), 'tel:' + leader.phone);
+      return item;
+    });
+    if (!rows.length || ward === '40') {
+      const item = document.createElement('li');
+      item.textContent = ward === '40'
+        ? 'Ward 40 is split. The party publishes one contact. Confirm the correct section with the city committee.'
+        : 'The party lists the ward leader position as open. Ask the city committee to route your request.';
+      addContact(item, 'Email the Republican City Committee', 'mailto:' + contacts.central_contact);
+      rows.push(item);
+    }
+    if (ward === '39' || ward === '40') {
+      const splitSource = document.createElement('li');
+      const link = document.createElement('a');
+      link.href = contacts.split_wards_source;
+      link.textContent = 'Ward section boundaries';
+      splitSource.append(link);
+      rows.push(splitSource);
+    }
+    byId('philly-ward-leaders').replaceChildren(...rows);
+    const details = byId('philly-ward-contact-source');
+    details.href = source;
+    details.textContent = 'Ward ' + Number(ward) + ' contact page · checked ' + evidenceDate(contacts.checked_at);
+  }
+
+  picker.addEventListener('change', () => {
+    const url = new URL(location.href);
+    url.searchParams.set('ward', picker.value);
+    history.replaceState(null, '', url);
+    renderWard();
+  });
+  renderWard();
 }
 
 async function start() {
@@ -161,9 +257,10 @@ async function start() {
             li.append(link);
           } else li.append(date);
         });
-        if (name === 'Philadelphia' && p.name.startsWith('30-')) {
+        if (name === 'Philadelphia') {
           const link = document.createElement('a');
-          link.href = '#appointment-ward-30';
+          const ward = p.name.slice(0, 2);
+          link.href = ward === '30' ? '#appointment-ward-30' : phillyWardURL(ward);
           link.textContent = 'Appointment steps';
           link.setAttribute('aria-label', 'Appointment steps for Philadelphia division ' + p.name);
           li.append(' · ', link);
@@ -282,5 +379,10 @@ async function start() {
 
 start().catch(error => {
   byId('map-caption').textContent = 'The county map could not load. Open the county data below or try reloading this page.';
+  console.error(error);
+});
+
+setupPhiladelphiaWards().catch(error => {
+  byId('philly-ward-evidence').textContent = 'Ward records could not load. Use the city party directory below.';
   console.error(error);
 });
