@@ -4,6 +4,15 @@
   for(const name of stateNames){const o=document.createElement('option');o.value=o.textContent=name;$('state').append(o)}
   let accounts=[];
   try{const response=await fetch('accounts.json');if(!response.ok)throw new Error('Data unavailable');accounts=await response.json()}catch{$('rows').innerHTML='<tr><td colspan="5" class="empty">Account data is unavailable. Please try again later.</td></tr>';return}
+  const categories=['GOP','Young Republicans','College Republicans','Precinct Projects'];
+  for(const category of categories){
+    const count=accounts.filter(a=>a.category===category).length;
+    const a=document.createElement('a');a.className='category-total';a.href='#account-table';
+    const strong=document.createElement('strong');strong.textContent=count;
+    a.append(strong,document.createTextNode(' '+category));
+    a.addEventListener('click',()=>{$('category').value=category;render()});
+    $('category-totals').append(a);
+  }
   const clean=s=>String(s??'');
   function node(tag,cls,text){const e=document.createElement(tag);if(cls)e.className=cls;if(text!==undefined)e.textContent=clean(text);return e}
   function link(href,text){const a=node('a','',text);a.href=href;a.target='_blank';a.rel='noopener noreferrer';return a}
@@ -20,7 +29,7 @@
       const tr=node('tr');
       const account=node('td','account');account.append(link(a.profile_url,a.name),link(a.profile_url,'@'+a.handle));
       const kind=node('td','',a.state);kind.append(node('span','sub',a.category));
-      const reach=node('td');reach.append(node('div','',metricCurrent(a)?a.followers_display:'Unverified'));const reachGood=metricCurrent(a)&&a.followers>=threshold;const reachClass=metricCurrent(a)?reachGood?'good':'low':'unknown';reach.append(node('span','pill '+reachClass,metricCurrent(a)?reachGood?'● Large account':'● Below threshold':'● Unverified'));if(a.followers_display)reach.append(node('small','sub','Checked '+a.checked_at));
+      const reach=node('td');reach.append(node('div','',a.followers_display||'Unverified'));const current=metricCurrent(a),reachGood=current&&a.followers>=threshold;const reachClass=current?reachGood?'good':'low':'unknown';reach.append(node('span','pill '+reachClass,current?reachGood?'● Large account':'● Below threshold':a.followers_display?'● Snapshot stale':'● Unverified'));if(a.followers_display)reach.append(node('small','sub','Checked '+a.checked_at));
       const activity=node('td');if(verifiedRecent(a)){activity.append(node('span','pill good','● Active'));activity.append(link(a.latest_post_url,'View post · '+a.latest_post_at.slice(0,10)))}else{activity.append(node('span','pill unknown','● Unverified'));if(a.latest_post_url){activity.append(link(a.latest_post_url,'Latest observed · '+a.latest_post_at.slice(0,10)))}}
       const source=node('td','source');source.append(link(a.identity_source,'Organization site ↗'),node('span','sub','Checked '+a.identity_checked_at));
       tr.append(account,kind,reach,activity,source);body.append(tr)
