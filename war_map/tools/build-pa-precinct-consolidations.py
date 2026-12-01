@@ -9,6 +9,7 @@ from shapely.geometry import mapping, shape
 
 FAYETTE = "https://www.fayettecountypa.org/230/Election-Bureau"
 WASHINGTON = "https://www.washingtoncopa.gov/elections"
+WASHINGTON_DOCKET = "https://efile.ctrack.washingtoncourts.us/portal/court/3d764b2a-2faa-4613-aac6-7da3b06325f4/case/6c778257-0b4a-4c3c-ad9a-cdd7c6208756"
 FAYETTE_GROUPS = {
     "Brownsville Borough Precinct 1": ["BROWNSVILLE WARD 01", "BROWNSVILLE WARD 03"],
     "Connellsville City Precinct 2": ["CONNELLSVILLE WARD 02", "CONNELLSVILLE WARD 03"],
@@ -132,6 +133,6 @@ if __name__ == "__main__":
     washington = json.loads(args.washington_source.read_text())
     features, excluded, partial_areas = build_washington(washington)
     write(args.precinct_dir / "washington-boundaries.geojson", features, excluded,
-          [washington["url"], WASHINGTON], 154, "partial",
-          "The county’s published 2026 mergers were applied to its former GIS precincts. Donora 1 includes former precincts 1 and 2. Donora 2 includes former precincts 5 and 7. The gray hatched area is former Donora Precinct 4, which the county divided between the two. Its published notice gives no dividing line.",
+          [washington["url"], WASHINGTON, WASHINGTON_DOCKET], 154, "partial",
+          "The county’s published 2026 mergers were applied to its former GIS precincts. Donora 1 includes former precincts 1 and 2. Donora 2 includes former precincts 5 and 7. The gray hatched area is former Donora Precinct 4, which the county divided between the two. The public docket lists the March 30, 2026 order and exhibits under CV-2026-01744. The online docket lists the full filing as unavailable to anonymous viewers, so the dividing line remains unverified.",
           partial_areas)

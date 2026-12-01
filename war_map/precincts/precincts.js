@@ -59,7 +59,7 @@ async function read(url) {
 async function start() {
   const [directory, geo, coverage] = await Promise.all([
     read('november-2026.json?v=20261201'), read('../counties.geojson'),
-    read('coverage.json?v=20261201-municipal-and-ward-boundaries')
+    read('coverage.json?v=20261201-ward-boundaries-donora-docket')
   ]);
   const countySelect = byId('county');
   const search = byId('search');
@@ -115,7 +115,7 @@ async function start() {
     if (!state) {
       const pending = {};
       layers.set(county, pending);
-      read(layerUrl + '?v=20261201-municipal-and-ward-boundaries')
+      read(layerUrl + '?v=20261201-ward-boundaries-donora-docket')
         .then(data => {
           pending.paths = new Map([...data.features, ...(data.partialAreas ?? [])].map(({properties, geometry}) =>
             [properties.id, pathData(rings(geometry))]));
@@ -164,11 +164,13 @@ async function start() {
     byId('municipal-source').hidden = !layer || !municipalCount;
     byId('township-boundary-source').hidden = !layer?.localSource;
     byId('ward-boundary-source').hidden = !layer?.wardSource;
+    const docket = county === 'Washington' && layer?.sources[2];
+    byId('precinct-court-source').hidden = !docket;
     for (const [id, url] of [
       ['boundary-gis', layer?.sources[0]], ['boundary-verification', layer?.sources[1]],
       ['municipal-gis', municipalCount && layer?.sources[2]],
       ['municipal-registration', municipalCount && layer?.sources[3]], ['township-boundary-gis', layer?.localSource],
-      ['ward-boundary-gis', layer?.wardSource],
+      ['ward-boundary-gis', layer?.wardSource], ['precinct-court-docket', docket],
       ['boundary-download', layer && layerUrl]
     ]) {
       const link = byId(id);
