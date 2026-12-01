@@ -59,7 +59,7 @@ async function read(url) {
 async function start() {
   const [directory, geo, coverage] = await Promise.all([
     read('november-2026.json?v=20261201'), read('../counties.geojson'),
-    read('coverage.json?v=20261201-statewide')
+    read('coverage.json?v=20261201-county-maps')
   ]);
   const countySelect = byId('county');
   const search = byId('search');
@@ -76,6 +76,7 @@ async function start() {
   countySelect.value = names.includes(params.get('county')) ? params.get('county') : names[0];
   showPolling.checked = countySelect.value === 'Delaware' || coverage.counties[countySelect.value].status === 'reference';
   search.value = params.get('q') || '';
+  byId('conewago-boundaries').open = normalized(search.value).includes('conewago');
   const records = Object.values(counties).reduce((sum, c) => sum + c.districts.length, 0);
   byId('state-count').textContent = format.format(records) + ' state precinct records across ' + names.length + ' counties.';
 
@@ -84,8 +85,10 @@ async function start() {
   const reportingTotal = coverageRows.reduce((sum, [, info]) => sum + info.reportingCount, 0);
   const verifiedTotal = coverageRows.reduce((sum, [, info]) =>
     sum + (info.status === 'reference' ? 0 : info.mapCount), 0);
-  byId('boundary-summary').textContent = format.format(verifiedTotal) + ' verified map shapes across '
-    + coverageRows.filter(([, info]) => info.status !== 'reference').length + ' counties. Pennsylvania reported '
+  const municipalTotal = coverageRows.reduce((sum, [, info]) => sum + (info.municipalCount ?? 0), 0);
+  byId('boundary-summary').textContent = format.format(verifiedTotal) + ' county-verified boundaries across '
+    + coverageRows.filter(([, info]) => info.status !== 'reference').length + ' counties. '
+    + format.format(municipalTotal) + ' more match whole-municipality boundaries. Pennsylvania reported '
     + format.format(reportingTotal) + ' precincts statewide.';
   byId('reporting-source').href = coverage.reportingSource;
   byId('coverage-rows').replaceChildren(...coverageRows.map(([county, info]) => {
@@ -93,8 +96,8 @@ async function start() {
     link.href = '?county=' + encodeURIComponent(county);
     const heading = element('th', null, [link]);
     heading.scope = 'row';
-    let label = coverageLabels[info.status];
-    if (county === 'Adams' && info.status === 'reference') label += ' plus the official Straban map';
+    let label = info.municipalCount ? 'Reference · ' + info.municipalCount + ' municipal matches' : coverageLabels[info.status];
+    if (county === 'Adams' && info.status === 'reference') label += ' plus official Straban and Conewago maps';
     if (info.status === 'reference' && info.mapCount !== info.reportingCount) label += ' · count differs';
     return element('tr', null, [heading, element('td', format.format(info.reportingCount)),
       element('td', format.format(info.mapCount)), element('td', label)]);
@@ -102,14 +105,14 @@ async function start() {
 
   function render() {
     const county = countySelect.value;
-    const {status, file: layerUrl, reportingCount} = coverage.counties[county];
+    const {status, file: layerUrl, reportingCount, municipalCount = 0} = coverage.counties[county];
     const isReference = status === 'reference';
     byId('straban-boundaries').hidden = county !== 'Adams';
     const state = layers.get(county);
     if (!state) {
       const pending = {};
       layers.set(county, pending);
-      read(layerUrl + '?v=20261201-statewide')
+      read(layerUrl + '?v=20261201-county-maps')
         .then(data => {
           pending.paths = new Map(data.features.map(({properties, geometry}) =>
             [properties.id, pathData(rings(geometry))]));
@@ -144,15 +147,18 @@ async function start() {
     const electionTotal = format.format(reportingCount) + ' precincts in the November election.';
     const foundText = terms.length ? format.format(matchedBoundaries.size) + ' of ' : '';
     const covered = format.format(precinctFeatures.length);
+    const municipalText = municipalCount ? format.format(municipalCount) + ' municipal matches. ' : '';
     byId('boundary-count').textContent = layer
-      ? foundText + covered + countLabel + '. ' + electionTotal
+      ? foundText + covered + countLabel + '. ' + municipalText + electionTotal
       : state?.error ? 'Boundary layer unavailable. Reload to try again.' : 'Loading ' + county + ' boundaries…';
     byId('boundary-note').textContent = layer ? (layer.note ?? boundaryNotes[county]
-      ?? (isReference ? 'The statewide GIS uses older voting districts. Their geometry has not been verified for November 2026.'
+      ?? (isReference ? 'Dashed shapes use older state GIS. Solid blue shapes match July 2026 municipal boundaries and November registration.'
         : 'County GIS boundaries were cross-checked against the November election records.')) : '';
     byId('boundary-links').hidden = !layer;
+    byId('municipal-source').hidden = !layer || !municipalCount;
     for (const [id, url] of [
-      ['boundary-gis', layer?.sources[0]], ['boundary-verification', layer?.sources[1]], ['boundary-download', layer && layerUrl]
+      ['boundary-gis', layer?.sources[0]], ['boundary-verification', layer?.sources[1]],
+      ['municipal-gis', municipalCount && layer?.sources[2]], ['boundary-download', layer && layerUrl]
     ]) {
       const link = byId(id);
       if (url) link.href = url;
@@ -216,10 +222,11 @@ async function start() {
       selectedButton = undefined;
     };
     const precinctShapes = precinctFeatures.map(({properties}) => {
-      const {id, name, previous} = properties;
-      const label = name + ' · ' + id + (isReference ? ' (reference)' : '');
+      const {id, name, previous, municipalMatch} = properties;
+      const qualifier = municipalMatch ? ' (municipal match)' : isReference ? ' (reference)' : '';
+      const label = name + ' · ' + id + qualifier;
       const path = svg('path', {
-        class: 'precinct-outline' + (matchedBoundaries.has(id) ? '' : ' dimmed'),
+        class: 'precinct-outline' + (municipalMatch ? ' municipal-match' : '') + (matchedBoundaries.has(id) ? '' : ' dimmed'),
         'data-precinct': id,
         d: state.paths.get(id)
       });

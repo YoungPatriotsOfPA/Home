@@ -6,8 +6,8 @@
 <title>Pennsylvania precinct directory | PA Civic Atlas</title>
 <link rel="icon" href="../../favicon.ico">
 <link rel="stylesheet" href="../committee/vacancy-map.css?v=20261201-allegheny-precincts">
-<link rel="stylesheet" href="precincts.css?v=20261201-statewide">
-<script src="precincts.js?v=20261201-statewide" defer></script>
+<link rel="stylesheet" href="precincts.css?v=20261201-county-maps">
+<script src="precincts.js?v=20261201-county-maps" defer></script>
 </head>
 <body>
 <header class="site-header">
@@ -38,6 +38,16 @@
       </a>
       <figcaption><a href="https://adamscountypa.gov/getmedia/6b3e4fdc-3337-497e-8df9-cf81df23fc86/Election-Districts-Straban-Township.pdf">Open the county’s full map and polling addresses (PDF)</a></figcaption>
     </figure>
+    <details id="conewago-boundaries">
+      <summary>Conewago Township’s three election districts</summary>
+      <p>Adams County GIS published this map on March 13, 2025. The county’s November 2026 list confirms all three districts.</p>
+      <figure>
+        <a href="https://conewagotwp.us/wp-content/uploads/2025/03/ElectionDistricts-ConewagoTwp.pdf">
+          <img src="conewago-2025.jpg" width="971" height="1500" loading="lazy" alt="Official Conewago Township map showing District 1 in the east, District 2 in the south and west, and District 3 in the north.">
+        </a>
+        <figcaption><a href="https://conewagotwp.us/wp-content/uploads/2025/03/ElectionDistricts-ConewagoTwp.pdf">Open the official Conewago map (PDF)</a></figcaption>
+      </figure>
+    </details>
   </section>
   <div class="precinct-layout">
     <section aria-labelledby="map-heading">
@@ -46,7 +56,7 @@
         <p id="boundary-count" class="coverage" role="status"></p>
         <label><input id="show-polling" type="checkbox"> Show polling locations</label>
         <p id="boundary-note"></p>
-        <p id="boundary-links" hidden><a id="boundary-gis">GIS source</a> · <a id="boundary-verification">Precinct verification</a> · <a id="boundary-download" download>Download GeoJSON</a></p>
+        <p id="boundary-links" hidden><a id="boundary-gis">GIS source</a> · <a id="boundary-verification">Precinct verification</a><span id="municipal-source" hidden> · <a id="municipal-gis">PennDOT municipal GIS</a></span> · <a id="boundary-download" download>Download GeoJSON</a></p>
       </div>
       <p id="polling-count" class="coverage"></p>
       <figure>
@@ -72,7 +82,7 @@
   <section class="county-section" aria-labelledby="coverage-heading">
     <h2 id="coverage-heading">Boundary coverage by county</h2>
     <p id="boundary-summary" class="coverage"></p>
-    <p>Verified counts reflect county GIS or published changes cross-checked against the November precinct totals. Reference shapes can predate precinct splits or mergers, even when totals match.</p>
+    <p>County-verified counts use local GIS or published boundary changes. Blue municipal matches show single-precinct municipalities where July 2026 PennDOT geography agrees with the state’s precinct reference and November registration records. Dashed reference shapes may predate splits or mergers.</p>
     <div class="table-wrap">
       <table>
         <thead><tr><th scope="col">County</th><th scope="col">November precincts</th><th scope="col">Shapes on map</th><th scope="col">Boundary status</th></tr></thead>

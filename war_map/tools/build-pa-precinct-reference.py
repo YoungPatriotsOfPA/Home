@@ -5,6 +5,7 @@ Input is the state's Election Day reporting PDF converted using pdftotext
 Requires Shapely 2. County-specific overlays take precedence.
 """
 import argparse
+import csv
 import json
 import re
 from collections import defaultdict
@@ -12,10 +13,14 @@ from pathlib import Path
 
 from shapely import make_valid, set_precision, union_all
 from shapely.geometry import mapping, shape
+from shapely.strtree import STRtree
 
 STATE_LAYER = "https://services3.arcgis.com/dBSpWiMm4bd648G0/arcgis/rest/services/Voting_Districts/FeatureServer/0"
 STATE_REPORT = "https://www.pa.gov/content/dam/copapwp-pagov/en/vote/elections/pados_enrsupplementalboard_2026general.pdf"
 CHECKED = "2026-12-01"
+MUNICIPAL_LAYER = "https://mapservices.pasda.psu.edu/server/rest/services/pasda/PennDOT/MapServer/10"
+REGISTRATION_SOURCE = "https://www.pa.gov/content/dam/copapwp-pagov/en/dos/resources/voting-and-elections/voting-and-election-statistics/vrstat2026_g-9098-_20261110.txt"
+MUNICIPAL_CLASS = {"BORO": "6", "CITY": "2", "TOWN": "5", "1TWP": "4", "2TWP": "4"}
 
 
 def precinct_counts(report):
@@ -49,10 +54,60 @@ def write(path, data):
     path.write_text(json.dumps(data, separators=(",", ":")) + "\n")
 
 
-def build(source, report, output):
+def name_key(name):
+    return re.sub(r"[^A-Z0-9]", "", name.upper().replace("MT ", "MOUNT "))
+
+
+def municipality_input(source, registration_path, counties):
+    units = defaultdict(list)
+    for chunk in sorted(source.glob("muni-*.json")):
+        for item in json.loads(chunk.read_text()):
+            units[item["properties"]["COUNTY_NAM"].upper()].append(item)
+    if set(units) != {county.upper() for county in counties}:
+        raise ValueError("PennDOT municipal data must cover all 67 counties")
+    registration = defaultdict(list)
+    with registration_path.open() as stream:
+        for row in csv.reader(stream):
+            county = counties[int(row[2]) - 1].upper()
+            registration[(county, row[25], name_key(row[26]))].append(row)
+    return units, registration
+
+
+def match_municipalities(county, features, units, registration):
+    """Match only single-precinct municipalities with a coincident state GIS outline."""
+    source_polygons = [shape(feature["geometry"]) for feature in features]
+    tree = STRtree(source_polygons)
+    used = set()
+    for item in units[county.upper()]:
+        props = item["properties"]
+        municipality = props["MUNICIPAL1"]
+        rows = registration[(county.upper(), MUNICIPAL_CLASS[props["CLASS_OF_M"]], name_key(municipality))]
+        # Registration rows without subdivision label fields describe whole municipalities.
+        if len(rows) != 1 or any(rows[0][27:31]) or rows[0][31] != "0":
+            continue
+        municipal = shape(cleaned(item["geometry"]))
+        for index in tree.query(municipal, predicate="intersects"):
+            precinct = source_polygons[index]
+            label = features[index]["properties"]["name"]
+            if not label.endswith(" Voting District") or name_key(label.removesuffix(" Voting District")) != name_key(municipality):
+                continue
+            # These are independent data sources with small differences in source digitizing.
+            # Require 99.5 percent area agreement before claiming a municipal match.
+            if index in used or municipal.intersection(precinct).area < .995 * max(municipal.area, precinct.area):
+                continue
+            used.add(index)
+            features[index]["geometry"] = mapping(municipal)
+            features[index]["properties"]["municipalMatch"] = True
+            features[index]["properties"]["stateRegistrationCode"] = rows[0][3]
+    return len(used)
+
+
+def build(source, report, output, registration_path=None):
     directory = json.loads((output / "november-2026.json").read_text())["counties"]
     counties = sorted(directory)
     counts = precinct_counts(report)
+    if registration_path:
+        units, registration = municipality_input(source, registration_path, counties)
     fips = {f"42{2 * index + 1:03}": county for index, county in enumerate(counties)}
     grouped = defaultdict(list)
     for chunk in sorted(source.glob("chunk-*.json")):
@@ -94,13 +149,19 @@ def build(source, report, output):
             })
 
         file = f"reference/{county.lower()}.geojson"
+        municipal_count = match_municipalities(county, features, units, registration) if registration_path else 0
+        sources = [STATE_LAYER, STATE_REPORT]
+        if municipal_count:
+            sources.extend([MUNICIPAL_LAYER, REGISTRATION_SOURCE])
         write(output / file, {
             "type": "FeatureCollection",
-            "sources": [STATE_LAYER, STATE_REPORT],
+            "sources": sources,
             "checked": CHECKED,
             "features": features,
         })
         coverage[county] = {"status": "reference", "mapCount": len(features), "reportingCount": target, "file": file}
+        if municipal_count:
+            coverage[county]["municipalCount"] = municipal_count
     write(output / "coverage.json", {"checked": CHECKED, "reportingSource": STATE_REPORT, "counties": coverage})
 
 
@@ -109,5 +170,6 @@ if __name__ == "__main__":
     parser.add_argument("source", type=Path, help="Folder of chunk-*.json ArcGIS GeoJSON feature arrays")
     parser.add_argument("report", type=Path, help="November district reporting PDF converted to text")
     parser.add_argument("output", type=Path, help="Site precinct directory")
+    parser.add_argument("--registration", type=Path, help="November SURE precinct CSV, with PennDOT muni-*.json in the source directory")
     args = parser.parse_args()
-    build(args.source, args.report.read_text(), args.output)
+    build(args.source, args.report.read_text(), args.output, args.registration)

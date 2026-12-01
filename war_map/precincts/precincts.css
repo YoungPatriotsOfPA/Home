@@ -34,5 +34,6 @@
 
 .reference-map .precinct-outline { fill: #e1e6ed; stroke: #66798d; stroke-dasharray: 2 1; }
 .reference-map .precinct-outline.dimmed { opacity: .45; }
+.reference-map .municipal-match { fill: #b4d2e8; stroke: #416785; stroke-dasharray: none; }
 .reference-map .precinct-outline:hover, .reference-map .precinct-outline.selected { fill: #f3cc72; }
 #coverage-heading { scroll-margin-top: 1rem; }

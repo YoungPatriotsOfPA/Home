@@ -75,6 +75,42 @@ SOURCES = {
         162, "PRECINCT_ID",
         "https://arcweb1.ycpc.org/server/rest/services/OPEN_DATA/DIST_Precinct/FeatureServer/0",
     ),
+    "Blair": (
+        93, "NAME",
+        "https://gis.blaircountypa.gov/server/rest/services/EVR_FMPP/FeatureServer/2",
+    ),
+    "Centre": (
+        87, "Precinct",
+        "https://gissites4.centrecountypa.gov/arcgis/rest/services/OpenData/MapServer/22",
+    ),
+    "Clinton": (
+        33, "VOTING_DIS",
+        "https://services1.arcgis.com/Ru6ecPOBfY5kiCIx/arcgis/rest/services/VOTING_DISTRICTS/FeatureServer/0",
+    ),
+    "Clearfield": (
+        63, "PCT",
+        "https://arcgis.clearfieldco.org/ccserver/services/Hosted/Voting_Precincts/MapServer/WFSServer",
+    ),
+    "Erie": (
+        149, "precinctid",
+        "https://services8.arcgis.com/15sffEBrvVwNdaNA/arcgis/rest/services/ElectionGeography_public_38611594b4cf42ab8961883f0b8d1282/FeatureServer/1",
+    ),
+    "Lehigh": (
+        158, "PRECINCTID",
+        "https://services1.arcgis.com/XWDNR4PQlDQwrRCL/arcgis/rest/services/Precincts2/FeatureServer/0",
+    ),
+    "Schuylkill": (
+        125, "name2_",
+        "https://services.co.schuylkill.pa.us/arcgis/rest/services/Hosted/Election_Precincts/FeatureServer/0",
+    ),
+    "Wayne": (
+        35, "NAME",
+        "https://services1.arcgis.com/VMKRr2Ecl6EFwJpm/arcgis/rest/services/VotingDistricts_Polling_School/FeatureServer/0",
+    ),
+    "Wyoming": (
+        28, "WARD",
+        "https://services.arcgis.com/0POQ0PQT9pHLMnL2/arcgis/rest/services/VOTING_gdb/FeatureServer/1",
+    ),
 }
 # Verify the GIS corrections against the November state polling-place codes.
 BERKS_CODES = {
@@ -87,6 +123,20 @@ MONTGOMERY_CODES = {"MONTGOMERY 3": "460003", "MONTGOMERY 7": "460007"}
 
 def normalized_label(county, value):
     label = value.upper().strip()
+    if county == "Blair":
+        label = re.sub(r"\b(TOWNSHIP|BOROUGH|TWP|BORO)\b", "", label)
+        label = re.sub(r"\b(WARD|WD)\b", "W", label)
+        label = re.sub(r"\b(PRECINCT|PCT)\b", "P", label)
+        label = re.sub(r"\b(DISTRICT|DIST)\b", "D", label)
+        if not label.startswith("ALTOONA"):
+            label = re.sub(r"\b(D|P) (?=\d)", "", label)
+        label = re.sub(r"\b0+(?=\d)", "", label)
+        label = re.sub(r"^ALTOONA W 1 P 1$", "ALTOONA W 1", label)
+    if county == "Clinton":
+        label = label.replace("TOWNSHIP", "TWP").replace("EAST KEATING TWP", "NOYES TWP")
+        label = label.replace("FIRST", "1ST").replace("SECOND", "2ND").replace("THIRD", "3RD")
+        label = label.replace("FOURTH", "4TH").replace("FIFTH", "5TH")
+        label = label.replace("PINE CREEK TWP II", "PINE CREEK 2").replace("PINE CREEK TWP I", "PINE CREEK 1")
     if county == "Crawford":
         label = re.sub(r"^(E|N|S) ", lambda match: {"E": "EAST ", "N": "NORTH ", "S": "SOUTH "}[match[1]], label)
         label = label.replace("BLOOMING VAL.", "BLOOMING VALLEY").replace("CAMBRIDGE SPG", "CAMBRIDGE SPRINGS")
@@ -96,6 +146,12 @@ def normalized_label(county, value):
         label = re.sub(r"(?<!VENANGO)(?<!WOODCOCK) TWP$", "", label)
     if county == "Forest":
         label = label.replace("TOWNSHIP", "TWP").replace("BOROUGH", "BORO")
+    if county == "Wayne":
+        label = label.replace("TOWNSHIP", "TWP").replace("BOROUGH", "BORO")
+        if label == "FORMER CONVENT":
+            label = "STARRUCCA BORO"
+    if county == "Wyoming":
+        label = label.replace(" DIST ", " #").replace(" TOWNSHIP DISTRICT", " TOWNSHIP")
     if county == "Pike":
         label = label.replace("BOROUGH", "BORO").replace("TOWNSHIP", "TWP")
         if not label.startswith(("MILFORD", "MATAMORAS")):
@@ -104,14 +160,39 @@ def normalized_label(county, value):
 
 
 LAYER_NOTES = {
+    "Blair": "Tunnelhill’s Blair County portion shares the Allegheny Township District 4 reporting precinct. County GIS labels and statewide geography resolve conflicting GIS IDs in Altoona Ward 5 and Greenfield.",
+    "Centre": "The map shows November 2026 precincts. College West has one outline for two polling codes. The county began a separate change process for Ferguson Township in October.",
+    "Clinton": "East Keating joined Noyes Township. The former GIS shapes are combined into one Noyes precinct, matching the county’s November reporting.",
+    "Clearfield": "The county’s 2026 GIS includes all eight districts of the consolidated City of DuBois. All 63 county precinct codes match the November polling-place file.",
+    "Lehigh": "The county GIS shows 158 whole precincts. Three additional school-district codes in the November polling-place file share those precincts.",
+    "Schuylkill": "County GIS is matched to November precincts by municipality and district name. South Manheim’s two GIS features form one precinct.",
+    "Wayne": "The county GIS shows 35 whole precincts. Mount Pleasant appears as one township precinct with two school-district entries in the state registration data.",
+    "Wyoming": "The county GIS shows 28 whole precincts. Windham Township is shown as one precinct across its two school-district codes.",
     "Bucks": "County GIS shows 304 whole precincts. The state polling file lists extra school-district subcodes for Hilltown Fairhill 2 and New Britain West 2.",
     "Lancaster": "The county GIS and polling-place files match, including Lancaster City’s 7th Ward, 8th Precinct school-district portions.",
     "York": "The county GIS and the state reporting count both include two portions of Jackson District 1. The polling-place list uses one code for both.",
 }
 
 
+def schuylkill_key(municipality, district):
+    municipality = municipality.upper().strip().replace("ST.", "SAINT").replace("MT.", "MOUNT")
+    ambiguous = municipality.startswith(("MAHANOY ", "TREMONT "))
+    if ambiguous:
+        municipality = re.sub(r"\b(TWP|BORO)\b", lambda m: {"TWP": "TOWNSHIP", "BORO": "BOROUGH"}[m[1]], municipality)
+    else:
+        municipality = re.sub(r"\b(TWP|BORO|TOWNSHIP|BOROUGH|CITY)\b", "", municipality)
+    district = district.upper().strip()
+    if re.match(r"^[A-Z ]+(?:TWP|BORO|TOWNSHIP|BOROUGH)\.?$", district):
+        district = ""
+    district = district.replace("FIRST", "1").replace("SECOND", "2")
+    district = re.sub(r"(?<=\d)(ST|ND|RD|TH)\b|\b(PRECINCT|PREC|WARD|DISTRICT|DIST)\b", "", district)
+    return municipality.strip(), re.sub(r"[^A-Z0-9]", "", district)
+
+
 def county_code(county, row, code_field):
     code = row[code_field]
+    if county == "Blair" and row["PRECINCTID"] == "25_01":
+        return "ALLEGHENY - 4"
     if county == "Montgomery":
         if code is None:
             return MONTGOMERY_CODES[row["Sure_System_Name"]]
@@ -133,6 +214,14 @@ def county_code(county, row, code_field):
         if row["MCD_NAME"] == "SUSQUEHANNA TWP":
             return f"56{int(row['NAME2'].split()[-1]):02}00"
         return {"190201": "190200", "230300": "230200"}.get(code, code)
+    if county == "Centre":
+        return str(code).zfill(2)
+    if county == "Clearfield":
+        return code.split("-")[-1]
+    if county == "Erie":
+        municipality, ward, district = code.split("-")
+        identifier = municipality.zfill(2) + ward + district.zfill(2)
+        return "40001" if identifier == "40000" else identifier
     if county == "York":
         return code if code.startswith("330001-") else code.split("-")[0]
     return str(code)
@@ -159,17 +248,42 @@ def build(county, source, polling_sites):
             if code not in precincts or code[:-1] not in precincts:
                 raise ValueError(f"Missing expected school-district split {code}")
             del precincts[code]
+    if county == "Centre":
+        if not precincts.pop("44-2").startswith("44-2 College"):
+            raise ValueError("Expected the additional College West polling code")
+    if county == "Lehigh":
+        for code in ("011704P", "011802P", "011905S"):
+            if code not in precincts or code[:-1] not in precincts:
+                raise ValueError(f"Missing expected school-district split {code}")
+            del precincts[code]
+    if county == "Wayne":
+        if not precincts.pop("380").startswith("MOUNT PLEASANT") or not precincts["230"].startswith("MOUNT PLEASANT"):
+            raise ValueError("Expected two Mount Pleasant polling codes")
+        precincts["230"] = "MOUNT PLEASANT TOWNSHIP"
+    if county == "Wyoming":
+        if not precincts.pop("30").startswith("WINDHAM") or not precincts.pop("31").startswith("WINDHAM"):
+            raise ValueError("Expected two Windham school-district codes")
+        precincts["30"] = "WINDHAM TOWNSHIP"
     if county == "York":
         jackson = precincts.pop("330001")
         precincts.update({f"330001-{split}": f"{jackson} (GIS portion {split})" for split in (1, 2)})
 
     label_codes = {normalized_label(county, name): code for code, name in precincts.items()}
+    if county == "Schuylkill":
+        schuylkill_codes = defaultdict(dict)
+        for code, name in precincts.items():
+            municipality, district = schuylkill_key(*re.split(r"\s*-\s*", name, maxsplit=1))
+            schuylkill_codes[municipality][district] = code
     groups = defaultdict(list)
     excluded = []
     for feature in source:
         code = county_code(county, feature["properties"], code_field)
-        if county in {"Crawford", "Forest", "Pike"}:
+        if county in {"Blair", "Clinton", "Crawford", "Forest", "Pike", "Wayne", "Wyoming"}:
             code = label_codes.get(normalized_label(county, code), code)
+        if county == "Schuylkill":
+            municipality, district = schuylkill_key(code, feature["properties"]["name1_"])
+            candidates = schuylkill_codes[municipality]
+            code = next(iter(candidates.values())) if len(candidates) == 1 else candidates[district]
         parts = polygon_parts(make_valid(shape(feature["geometry"])))
         polygons = [set_precision(part, 0.0000001) for part in parts]
         if code is None:
@@ -200,6 +314,8 @@ def build(county, source, polling_sites):
         "checked": "2026-12-01",
         "features": features,
     }
+    if county == "Clinton":
+        dataset["sources"].append("https://www.pa.gov/content/dam/copapwp-pagov/en/oa/documents/programs/information-technology/documents/geoboardquarterlymeeting_20260820_slides.pdf#page=64")
     if county in LAYER_NOTES:
         dataset["note"] = LAYER_NOTES[county]
     if excluded:
