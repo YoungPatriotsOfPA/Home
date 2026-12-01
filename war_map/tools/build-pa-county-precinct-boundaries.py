@@ -79,6 +79,10 @@ SOURCES = {
         93, "NAME",
         "https://gis.blaircountypa.gov/server/rest/services/EVR_FMPP/FeatureServer/2",
     ),
+    "Butler": (
+        95, "PRECINCT",
+        "https://services9.arcgis.com/5VOhDgerxIw33LoH/ArcGIS/rest/services/ELECTION_POLLING_LOCATIONS_2025/FeatureServer/4",
+    ),
     "Centre": (
         87, "Precinct",
         "https://gissites4.centrecountypa.gov/arcgis/rest/services/OpenData/MapServer/22",
@@ -148,6 +152,8 @@ def normalized_label(county, value):
             label = re.sub(r"\b(D|P) (?=\d)", "", label)
         label = re.sub(r"\b0+(?=\d)", "", label)
         label = re.sub(r"^ALTOONA W 1 P 1$", "ALTOONA W 1", label)
+    if county == "Butler":
+        label = re.sub(r"\bPREC\b", "", label)
     if county == "Clinton":
         label = label.replace("TOWNSHIP", "TWP").replace("EAST KEATING TWP", "NOYES TWP")
         label = label.replace("FIRST", "1ST").replace("SECOND", "2ND").replace("THIRD", "3RD")
@@ -183,6 +189,7 @@ def normalized_label(county, value):
 
 LAYER_NOTES = {
     "Blair": "Tunnelhill’s Blair County portion shares the Allegheny Township District 4 reporting precinct. County GIS labels and statewide geography resolve conflicting GIS IDs in Altoona Ward 5 and Greenfield.",
+    "Butler": "The county’s public election GIS matches all 95 November 2026 precincts by name.",
     "Centre": "The map shows November 2026 precincts. College West has one outline for two polling codes. The county began a separate change process for Ferguson Township in October.",
     "Clinton": "East Keating joined Noyes Township. The former GIS shapes are combined into one Noyes precinct, matching the county’s November reporting.",
     "Clearfield": "The county’s 2026 GIS includes all eight districts of the consolidated City of DuBois. All 63 county precinct codes match the November polling-place file.",
@@ -312,7 +319,7 @@ def build(county, source, polling_sites):
     excluded = []
     for feature in source:
         code = county_code(county, feature["properties"], code_field)
-        if county in {"Blair", "Clinton", "Crawford", "Forest", "Pike", "Snyder", "Union", "Wayne", "Wyoming"}:
+        if county in {"Blair", "Butler", "Clinton", "Crawford", "Forest", "Pike", "Snyder", "Union", "Wayne", "Wyoming"}:
             code = label_codes.get(normalized_label(county, code), code)
         if county == "Schuylkill":
             municipality, district = schuylkill_key(code, feature["properties"]["name1_"])

@@ -28,6 +28,7 @@
 .precinct-outline { fill: #a6c9c1; stroke: #315e58; cursor: pointer; }
 .precinct-outline.dimmed { fill: #e3e8ed; stroke: #8a97a4; }
 .precinct-outline:hover, .precinct-outline.selected { fill: #f3cc72; stroke: #443517; }
+.precinct-outline.partial-area { stroke: #a46e1b; stroke-dasharray: 2 1; }
 .unlabeled-boundary { fill: url(#unlabeled-area); stroke: #7a8793; }
 #straban-boundaries { margin-bottom: 1.5rem; }
 #straban-boundaries img { display: block; width: min(100%, 36rem); height: auto; border: 1px solid var(--line); }

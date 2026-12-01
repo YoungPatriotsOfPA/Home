@@ -59,7 +59,7 @@ async function read(url) {
 async function start() {
   const [directory, geo, coverage] = await Promise.all([
     read('november-2026.json?v=20261201'), read('../counties.geojson'),
-    read('coverage.json?v=20261201-county-coverage')
+    read('coverage.json?v=20261201-butler-donora')
   ]);
   const countySelect = byId('county');
   const search = byId('search');
@@ -112,9 +112,9 @@ async function start() {
     if (!state) {
       const pending = {};
       layers.set(county, pending);
-      read(layerUrl + '?v=20261201-county-coverage')
+      read(layerUrl + '?v=20261201-butler-donora')
         .then(data => {
-          pending.paths = new Map(data.features.map(({properties, geometry}) =>
+          pending.paths = new Map([...data.features, ...(data.partialAreas ?? [])].map(({properties, geometry}) =>
             [properties.id, pathData(rings(geometry))]));
           pending.data = data;
         })
@@ -147,9 +147,11 @@ async function start() {
     const electionTotal = format.format(reportingCount) + ' precincts in the November election.';
     const foundText = terms.length ? format.format(matchedBoundaries.size) + ' of ' : '';
     const covered = format.format(precinctFeatures.length);
+    const partialAreas = layer?.partialAreas ?? [];
+    const partialText = partialAreas.length ? format.format(partialAreas.length) + ' precincts with partial outlines. ' : '';
     const municipalText = municipalCount ? format.format(municipalCount) + ' municipal matches. ' : '';
     byId('boundary-count').textContent = layer
-      ? foundText + covered + countLabel + '. ' + municipalText + electionTotal
+      ? foundText + covered + countLabel + '. ' + municipalText + partialText + electionTotal
       : state?.error ? 'Boundary layer unavailable. Reload to try again.' : 'Loading ' + county + ' boundaries…';
     byId('boundary-note').textContent = layer ? (layer.note ?? boundaryNotes[county]
       ?? (isReference ? 'Dashed shapes use older state GIS. Solid blue shapes match July 2026 municipal boundaries and November registration.'
@@ -221,12 +223,14 @@ async function start() {
       selectedMarker = undefined;
       selectedButton = undefined;
     };
-    const precinctShapes = precinctFeatures.map(({properties}) => {
+    const precinctShapes = [...precinctFeatures, ...partialAreas].map(({properties}, index) => {
+      const partial = index >= precinctFeatures.length;
       const {id, name, previous, municipalMatch} = properties;
-      const qualifier = municipalMatch ? ' (municipal match)' : isReference ? ' (reference)' : '';
+      const qualifier = partial ? ' (confirmed portion)' : municipalMatch ? ' (municipal match)' : isReference ? ' (reference)' : '';
       const label = name + ' · ' + id + qualifier;
       const path = svg('path', {
-        class: 'precinct-outline' + (municipalMatch ? ' municipal-match' : '') + (matchedBoundaries.has(id) ? '' : ' dimmed'),
+        class: 'precinct-outline' + (partial ? ' partial-area' : municipalMatch ? ' municipal-match' : '')
+          + ((partial ? matches(name) : matchedBoundaries.has(id)) ? '' : ' dimmed'),
         'data-precinct': id,
         d: state.paths.get(id)
       });

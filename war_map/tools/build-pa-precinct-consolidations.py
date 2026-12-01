@@ -88,20 +88,22 @@ def build_washington(source):
     rows = {(item["properties"]["munic"], item["properties"]["district_n"]): item for item in source["features"]}
     if len(rows) != 180:
         raise ValueError("Expected 180 former Washington precincts")
-    # The notice splits former Donora 4. Keep the borough hatched until
-    # the actual line dividing it between the two new precincts is available.
-    donora = [rows.pop(("Donora Borough", str(number))) for number in (1, 2, 4, 5, 7)]
+    split_area = dissolve([rows.pop(("Donora Borough", "4"))])
+    confirmed_parts = [
+        feature(f"Donora {number}", [rows.pop(("Donora Borough", old)) for old in former])
+        for number, former in ((1, ("1", "2")), (2, ("5", "7")))
+    ]
     result = [feature(name, [rows.pop((muni, number)) for number in prior])
               for name, (muni, prior) in WASHINGTON_GROUPS.items()]
     for (muni, number), item in rows.items():
         result.append(feature(f"{muni} Precinct {number}", [item]))
-    return result, dissolve(donora)
+    return result, split_area, confirmed_parts
 
 
-def write(path, features, excluded, sources, expected, status, note):
+def write(path, features, excluded, sources, expected, status, note, partial_areas=()):
     if len(features) != expected or len({f["properties"]["id"] for f in features}) != expected:
         raise ValueError(f"Unexpected shape count for {path.stem}: {len(features)}")
-    path.write_text(json.dumps({
+    data = {
         "type": "FeatureCollection",
         "checked": "2026-12-01",
         "sources": sources,
@@ -109,7 +111,10 @@ def write(path, features, excluded, sources, expected, status, note):
         "note": note,
         "features": sorted(features, key=lambda f: f["properties"]["name"]),
         "unlabeledSourceArea": excluded,
-    }, separators=(",", ":")) + "\n")
+    }
+    if partial_areas:
+        data["partialAreas"] = partial_areas
+    path.write_text(json.dumps(data, separators=(",", ":")) + "\n")
 
 
 if __name__ == "__main__":
@@ -125,7 +130,8 @@ if __name__ == "__main__":
           "The 2026 county consolidation and renumbering list was applied to the former precinct polygons. The hatched Seven Springs area has no Fayette precinct code in the November polling list.")
 
     washington = json.loads(args.washington_source.read_text())
-    features, excluded = build_washington(washington)
+    features, excluded, partial_areas = build_washington(washington)
     write(args.precinct_dir / "washington-boundaries.geojson", features, excluded,
           [washington["url"], WASHINGTON], 154, "partial",
-          "The county’s published 2026 mergers were applied to its former GIS precincts. The county split former Donora Precinct 4 between two new districts. The borough is hatched pending a public map of that dividing line.")
+          "The county’s published 2026 mergers were applied to its former GIS precincts. Donora 1 includes former precincts 1 and 2. Donora 2 includes former precincts 5 and 7. The gray hatched area is former Donora Precinct 4, which the county divided between the two. Its published notice gives no dividing line.",
+          partial_areas)
