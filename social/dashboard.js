@@ -3,9 +3,9 @@
   const stateNames=['Alabama','Alaska','Arizona','Arkansas','California','Colorado','Connecticut','Delaware','District of Columbia','Florida','Georgia','Hawaii','Idaho','Illinois','Indiana','Iowa','Kansas','Kentucky','Louisiana','Maine','Maryland','Massachusetts','Michigan','Minnesota','Mississippi','Missouri','Montana','Nebraska','Nevada','New Hampshire','New Jersey','New Mexico','New York','North Carolina','North Dakota','Ohio','Oklahoma','Oregon','Pennsylvania','Rhode Island','South Carolina','South Dakota','Tennessee','Texas','Utah','Vermont','Virginia','Washington','West Virginia','Wisconsin','Wyoming'];
   for(const name of stateNames){const o=document.createElement('option');o.value=o.textContent=name;$('state').append(o)}
   let accounts=[];
-  try{const response=await fetch('accounts.json?v=20261201-sort83');if(!response.ok)throw new Error('Data unavailable');accounts=await response.json()}catch{$('rows').innerHTML='<tr><td colspan="5" class="empty">Account data is unavailable. Please try again later.</td></tr>';return}
+  try{const response=await fetch('accounts.json?v=20261201-landscape92');if(!response.ok)throw new Error('Data unavailable');accounts=await response.json()}catch{$('rows').innerHTML='<tr><td colspan="5" class="empty">Account data is unavailable. Please try again later.</td></tr>';return}
   $('coverage-gaps').textContent=stateNames.filter(state=>!accounts.some(a=>a.state===state)).join(', ')||'None';
-  const categories=['GOP','Young Republicans','College Republicans','Precinct Projects','National organizations'];
+  const categories=['GOP','Young Republicans','College Republicans','Teen Age Republicans','Precinct Projects','National organizations','Independent movement & research','America First policy & legal'];
   for(const category of categories){
     const count=accounts.filter(a=>a.category===category).length;
     const a=document.createElement('a');a.className='category-total';a.href='#account-table';
@@ -22,6 +22,7 @@
   function metricCurrent(a){return a.followers!=null&&a.checked_at&&Date.now()-Date.parse(a.checked_at+'T23:59:59Z')<=30*day}
   const svgNS='http://www.w3.org/2000/svg';
   const mapAnchors=new Map();
+  const stateCodes=new Map([['District of Columbia','DC']]);
   let mapView='accounts';
   function matchingAccounts(name){const cat=$('category').value,term=$('search').value.trim().toLowerCase();return accounts.filter(a=>a.state===name&&(!cat||a.category===cat)&&(!term||[a.state,a.category,a.name,a.handle].some(v=>clean(v).toLowerCase().includes(term))))}
   function stateMetrics(name){const listed=matchingAccounts(name);return {count:listed.length,recent:listed.filter(verifiedRecent).length}}
@@ -48,6 +49,7 @@
       panel.append(node('h3','',selected+' accounts'));
       if(!listed.length)panel.append(node('p','','No source-linked account matches the current filters.'));
       else{const list=node('ul');for(const a of listed){const item=node('li');item.append(link(a.profile_url,a.name+' · @'+a.handle),node('small','',(a.followers_display?'Followers: '+a.followers_display+' · checked '+a.checked_at:'Follower count unverified')+' · '+(verifiedRecent(a)?'Recent post verified':'Recent activity unverified')));list.append(item)}panel.append(list)}
+      const code=stateCodes.get(selected);if(code){const guide=node('p','map-guide');guide.append(link('https://amfirstinfo.com/#'+code,'Open independent '+selected+' GOP guide ↗'),document.createTextNode(' · Directory information; verify current rules and dates with the state party or election office.'));panel.append(guide)}
     }else $('map-selection').textContent='Select a state to see its account coverage.';
   }
   async function initMap(){
@@ -60,7 +62,7 @@
         const path=document.createElementNS(svgNS,'path');path.setAttribute('d',state.path);anchor.append(path);
         if(state.label){const label=document.createElementNS(svgNS,'text');label.setAttribute('x',state.label[0]);label.setAttribute('y',state.label[1]);label.setAttribute('aria-hidden','true');label.textContent=state.code;anchor.append(label)}
         anchor.addEventListener('click',event=>{event.preventDefault();selectMapState(state.name)});
-        mapAnchors.set(state.name,anchor);map.append(anchor);
+        mapAnchors.set(state.name,anchor);stateCodes.set(state.name,state.code);map.append(anchor);
       }
       $('map-status').hidden=true;updateMap();
     }catch{$('map-status').textContent='Map unavailable. Use the State filter below.'}
@@ -93,7 +95,7 @@
       const kind=node('td','',a.state);kind.append(node('span','sub',a.category));
       const reach=node('td');reach.append(node('div','',a.followers_display||'Unverified'));const current=metricCurrent(a),reachGood=current&&a.followers>=threshold;const reachClass=current?reachGood?'good':'low':'unknown';reach.append(node('span','pill '+reachClass,current?reachGood?'● Large account':'● Below threshold':a.followers_display?'● Snapshot stale':'● Unverified'));if(a.followers_display)reach.append(node('small','sub','Checked '+a.checked_at));
       const activity=node('td');if(verifiedRecent(a)){activity.append(node('span','pill good','● Active'));activity.append(link(a.latest_post_url,'View post · '+a.latest_post_at.slice(0,10)))}else{activity.append(node('span','pill unknown','● Unverified'));if(a.latest_post_url){activity.append(link(a.latest_post_url,'Latest observed · '+a.latest_post_at.slice(0,10)))}}
-      const source=node('td','source');source.append(link(a.identity_source,'Organization site ↗'),node('span','sub','Checked '+a.identity_checked_at));if(a.identity_note)source.append(node('span','sub',a.identity_note));
+      const source=node('td','source');source.append(link(a.identity_source,'Identity source ↗'),node('span','sub','Checked '+a.identity_checked_at));if(a.identity_note)source.append(node('span','sub',a.identity_note));
       tr.append(account,kind,reach,activity,source);body.append(tr)
     }
   }
