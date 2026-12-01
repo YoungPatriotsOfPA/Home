@@ -68,8 +68,17 @@ for (const file of readdirSync(dir).filter(f => f.endsWith('.json') && !['summar
   const t = d.totals;
   const named = d.precincts.reduce((n, p) => n + p.seats.filter(s => s.holder).length, 0);
   const mapped = d.precincts.filter(p => p.map_id).length;
-  const rosterUrls = new Set((d.sources || []).filter(s => s.type === 'roster').map(s => s.url));
+  const rosterDates = new Map((d.sources || []).filter(s => s.type === 'roster').map(s => [s.url, s.as_of]));
+  const rosterUrls = new Set(rosterDates.keys());
   const laterRosterSeats = d.precincts.reduce((n, p) => n + p.seats.filter(s => s.source_checked_at && s.source_checked_at > d.as_of && rosterUrls.has(s.source_url)).length, 0);
+  const rosterVacancies = {};
+  for (const precinct of d.precincts) {
+    for (const seat of precinct.seats) {
+      if (seat.status !== 'empty') continue;
+      const date = seat.source_url ? rosterDates.get(seat.source_url) : d.method === 'roster' ? d.as_of : null;
+      if (date) rosterVacancies[date] = (rosterVacancies[date] || 0) + 1;
+    }
+  }
   const atLargeUnits = d.precincts.filter(p => p.unit_type === 'at_large');
   const next = nextElection(d);
   const target = d.coverage === 'partial' ? partialTotal : total;
@@ -83,6 +92,7 @@ for (const file of readdirSync(dir).filter(f => f.endsWith('.json') && !['summar
     empty_no_filer: t.empty_no_filer || 0, unknown: t.unknown, named, mapped,
     ...(atLargeUnits.length ? {at_large_units: atLargeUnits.length, at_large_seats: atLargeUnits.reduce((n, p) => n + p.seats.length, 0)} : {}),
     ...(laterRosterSeats ? {later_roster_seats: laterRosterSeats} : {}),
+    ...(Object.keys(rosterVacancies).length ? {roster_vacancies: rosterVacancies} : {}),
     ...(next ? {next_election: next} : {}),
     sources: (d.sources || []).map(s => ({url: s.url, title: s.title, type: s.type})), file
   };

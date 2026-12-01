@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pennsylvania Republican Committee Vacancies | PA Civic Atlas</title>
+<meta name="description" content="Map and county-by-county breakdown of Republican precinct committee vacancies, older election gaps, and unknown seats in Pennsylvania.">
+<link rel="icon" href="../../favicon.ico">
+<link rel="stylesheet" href="vacancy-map.css">
+<script src="vacancy-map.js?v=20261201-evidence" defer></script>
+</head>
+<body>
+<header class="site-header">
+  <a href="../../">PA Civic Atlas</a>
+  <a href="../?layer=chairs">Precinct map</a>
+</header>
+<main>
+  <section id="overview" aria-labelledby="map-heading">
+    <div class="intro">
+      <div>
+        <p class="eyebrow">Pennsylvania Republican committee</p>
+        <h1 id="map-heading">Where are the empty seats?</h1>
+      </div>
+      <button id="screenshot" type="button" aria-pressed="false">Screenshot mode</button>
+    </div>
+    <p class="subhead">Precinct committee seats by county and quality of evidence.</p>
+    <div class="totals" aria-label="Statewide evidence totals">
+      <div class="total recent"><strong id="recent-total">—</strong><span>Open in recent rosters</span></div>
+      <div class="total earlier"><strong id="earlier-total">—</strong><span>Empty in earlier records</span></div>
+      <div class="total unclear"><strong id="unverified-total">—</strong><span>Unverified occupancy</span></div>
+    </div>
+    <fieldset id="metrics" class="metrics">
+      <legend>Show on the map</legend>
+      <label><input type="radio" name="metric" value="recent" checked> Recent roster openings</label>
+      <label><input type="radio" name="metric" value="earlier"> Earlier gaps</label>
+      <label><input type="radio" name="metric" value="unverified"> Unverified occupancy</label>
+    </fieldset>
+    <figure>
+      <svg id="county-map" viewBox="0 0 1000 565" aria-labelledby="svg-title">
+        <title id="svg-title">Pennsylvania county map of committee seats</title>
+      </svg>
+      <figcaption id="map-caption">Loading county records…</figcaption>
+    </figure>
+    <p class="coverage" id="coverage"></p>
+    <noscript><p>The county map requires JavaScript. <a href="summary.json">Open the county data</a>.</p></noscript>
+  </section>
+
+  <section class="county-section" aria-labelledby="county-heading">
+    <div class="county-heading">
+      <div>
+        <h2 id="county-heading">County breakdown</h2>
+        <p id="county-status" aria-live="polite">Select a county on the map or in the table.</p>
+      </div>
+      <a id="precinct-link" href="../?layer=chairs">Explore precinct seats →</a>
+    </div>
+    <div class="table-wrap">
+      <table>
+        <thead><tr>
+          <th scope="col">County</th>
+          <th scope="col">Recent openings</th>
+          <th scope="col">Earlier gaps</th>
+          <th scope="col">Unknown</th>
+          <th scope="col">No filer</th>
+          <th scope="col">Filled</th>
+          <th scope="col">Recorded seats</th>
+          <th scope="col">Base evidence</th>
+        </tr></thead>
+        <tbody id="county-rows"></tbody>
+      </table>
+    </div>
+  </section>
+  <section class="guidance county-evidence" aria-labelledby="evidence-heading">
+    <h2 id="evidence-heading">What the counts verify</h2>
+    <div>
+      <h3>Open in recent rosters</h3>
+      <p>A county or party roster explicitly marked the seat open as of its evidence date. Even a dated roster can miss an appointment made since it was published. <a href="https://www.franklincountyrepublicans.org/about-fcrc">Franklin County roster</a></p>
+    </div>
+    <div>
+      <h3>Empty in earlier records</h3>
+      <p>These are historical gaps. Philadelphia’s June 2026 list predates a July court order recognizing additional write-in winners. Get a current roster before treating any June gap as open. <a href="https://vote.phila.gov/news/2026/06/02/2026-primary-committeepeople-write-in-results-reports/">City Commissioners’ June reports</a> · <a href="https://billypenn.com/2026/07/20/write-in-candidates-election-lawsuit-philadelphia-commissioners-wolfe/">July ruling coverage</a></p>
+    </div>
+    <div>
+      <h3>Unverified occupancy</h3>
+      <p>Includes unresolved write-ins and seats without a filed candidate. Adams and Delaware have partial inventories. Elk’s precinct committee seat count is unverified. <a href="https://countyofelkpa.gov/elk-county-offices/elections-voter-registration/election-results/">Elk County election records</a></p>
+    </div>
+  </section>
+  <section class="guidance" aria-labelledby="guidance-heading">
+    <h2 id="guidance-heading">Serving on your precinct committee</h2>
+    <div>
+      <h3>Why precinct seats matter</h3>
+      <p>Committee members give their precinct a voice in local party decisions. They help recruit candidates and volunteers, organize registration and turnout, and may vote on party leadership or endorsements under county rules. The Precinct Strategy focuses on filling these seats from the precinct up. <a href="https://lancasterrepublicans.com/about/rclc-bylaws/">Example county bylaws</a> · <a href="https://www.precinctstrategy.com/">Precinct Strategy</a> · <a href="https://precinctprojectusa.org/background">Precinct Project USA</a></p>
+    </div>
+    <div>
+      <h3>Pay</h3>
+      <p>Precinct committeeperson is generally unpaid party work. Judge of Election and other poll worker positions are separate paid roles. <a href="https://www.witf.org/2024/04/25/lancaster-county-gop-reacts-to-commissioners-spending-on-local-commit/">Committee role reporting</a> · <a href="https://www.pa.gov/services/vote/apply-to-become-an-election-poll-worker">PA poll worker program</a></p>
+    </div>
+    <div>
+      <h3>Residency and appointments</h3>
+      <p>Start with the voting precinct where you live and are registered Republican. Check the county party’s bylaws for the exact seat. Lancaster requires residence in the voting district. Dauphin requires it for vacancy appointments. Allegheny permits some appointments from elsewhere in the same municipality with the local chair’s consent. <a href="https://lancasterrepublicans.com/about/rclc-bylaws/article-one-section-one/">Lancaster rules</a> · <a href="https://dauphingop.org/wp-content/uploads/2025/03/DCRC_bylaws.pdf">Dauphin rules</a> · <a href="https://assets.nationbuilder.com/alleghenygop/pages/14/attachments/original/1649263501/RCAC_Bylaws_%282020%29.pdf">Allegheny rules</a></p>
+    </div>
+    <div>
+      <h3>Where to start</h3>
+      <p>For immediate appointments, prioritize a verified opening where an eligible local resident can serve. Give precincts with both seats vacant first look if the goal is to restore local representation. Franklin, Lycoming and Lawrence have recent countywide rosters. Ask for updated rosters in Philadelphia, Allegheny, Montgomery and Berks before relying on their earlier counts. <a href="https://www.franklincountyrepublicans.org/about-fcrc">Franklin</a> · <a href="https://www.lycomingcountypa.gov/Documents/Government/Departments/Voter%20Services/RepublicanCommittee.pdf">Lycoming</a> · <a href="https://lawrencecountypa.gov/getmedia/22a187c1-6e6d-4ea9-88a4-d7db094171e9/REPUBLICAN-COUNTY-COMMITTEE-2026-updated-NOV-19-2026.pdf">Lawrence</a></p>
+    </div>
+    <div>
+      <h3>Find your seat and ask about appointment</h3>
+      <p>Confirm your home precinct and Republican registration, then ask the county party for the current roster, vacancy procedure, and next election for your seat. If the seat is on a ballot, get the current petition packet from county election officials. <a href="https://www.pa.gov/agencies/vote/voter-registration/check-my-registration-status">Check registration</a> · <a href="https://pagop.org/home/about/counties/">Find your county GOP</a> · <a href="https://www.pa.gov/agencies/vote/contact-us/contact-your-election-officials">County election offices</a> · <a href="https://www.legis.state.pa.us/WU01/LI/LI/US/HTM/1937/0/0320..HTM#19370320u807s">PA Election Code §807</a></p>
+    </div>
+  </section>
+  <footer><a href="summary.json">County data and sources</a> · <a href="https://github.com/YoungPatriotsOfPA/Home/tree/main/war_map/committee">Evidence rules</a> · <a href="https://gis.penndot.pa.gov/gis/rest/services/opendata/municipalboundaries/MapServer/0">County outlines derived from PennDOT boundaries</a></footer>
+</main>
+</body>
+</html>

@@ -548,6 +548,7 @@ function renderHome() {
     headBlock = [...head({eyebrow: 'Republican committee seats', title: fmt(emptyOf(t)) + ' of ' + fmt(t.seats) + ' seats documented empty at their source date',
       lede: 'Statewide totals include ' + fmt(committee.counties_counted) + ' counties with a complete seat inventory for their source election. County rules set the number of seats and election cycle. Red dots mark the ' + fmt(vacancies.rows.length) + ' mapped precincts with a documented empty seat at the source date; click one for its evidence or search your address.'}),
       seatBar(t), seatTable(t),
+      h('p', {}, h('a', {href: 'committee/', text: 'Open the county vacancy map for screenshots and counts →'})),
       h('p', {class: 'note', text: 'Counties use results and rosters from different dates. Partial or outdated seat inventories remain visible on county pages but are excluded from statewide totals. A seat with no filed candidate is shown separately; a write-in or later appointment may have filled it. Other unknown seats include unresolved write-ins and counties without a current roster. Election-result vacancies may also have been filled by appointment since the source date.'}),
       primaryScheduleBlock()].filter(Boolean);
     sortOptions = null;

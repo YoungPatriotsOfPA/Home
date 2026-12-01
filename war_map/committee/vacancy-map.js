@@ -1,0 +1,204 @@
+'use strict';
+
+const ROSTER_CUTOFF = '2026-11-01';
+const SVG = 'http://www.w3.org/2000/svg';
+const format = new Intl.NumberFormat('en-US');
+const byId = id => document.getElementById(id);
+const number = value => value == null ? '—' : format.format(value);
+const evidenceDate = iso => iso
+  ? new Date(iso + 'T12:00:00Z').toLocaleDateString('en-US', {month: 'short', day: 'numeric', year: 'numeric', timeZone: 'UTC'})
+  : 'Date unverified';
+const metricInfo = {
+  recent: {label: 'Recent roster openings', note: 'Explicit vacancies in county or party rosters dated or checked Nov. 1, 2026 or later.', colors: ['#f4dcda', '#eab4b2', '#d68b88', '#c47976']},
+  earlier: {label: 'Earlier gaps', note: 'Seats recorded empty in election results or earlier rosters. Later appointments or rulings may change these figures.', colors: ['#f7e7c8', '#f2d49a', '#e9bb74', '#dfab62']},
+  unverified: {label: 'Unverified occupancy', note: 'The sum of unknown seats and seats with no filed candidate. Counties without a verified inventory may have additional uncounted seats.', colors: ['#e0e9f3', '#ccdced', '#aec6df', '#94b2d3']}
+};
+const labelOffsets = {Delaware: [-11, 11], Philadelphia: [24, 12], Montour: [3, -6]};
+const sourceType = {roster: 'Roster', election_results: 'Election results', candidate_listing: 'Candidate listing', seat_allocation: 'Seat allocation', none_found: 'No record'};
+const project = ([lon, lat]) => [(lon + 80.65) * 160 + 23, (42.43 - lat) * 193 + 15];
+const countyURL = county => '../?layer=chairs&county=' + encodeURIComponent(county);
+
+function metricValues(record) {
+  const recent = Object.entries(record.roster_vacancies || {})
+    .filter(([date]) => date >= ROSTER_CUTOFF)
+    .reduce((total, [, count]) => total + count, 0);
+  return {recent, earlier: record.empty - recent, unverified: record.unknown + record.empty_no_filer};
+}
+
+function countyGeometry(geometry) {
+  const polygons = geometry.type === 'Polygon' ? [geometry.coordinates] : geometry.coordinates;
+  const points = polygons.map(polygon => polygon.map(ring => ring.map(project)));
+  const path = points.flatMap(polygon => polygon.map(ring => 'M' + ring.map(point => point.map(n => n.toFixed(1)).join(',')).join('L') + 'Z')).join('');
+  // Use horizontal slices to put the label inside the widest part of the county, avoiding holes.
+  const ys = points.flatMap(polygon => polygon[0].map(point => point[1]));
+  const min = Math.min(...ys), max = Math.max(...ys);
+  let center = points[0][0][0], best = -Infinity;
+  for (const fraction of [.50, .42, .58, .34, .66]) {
+    const y = min + (max - min) * fraction;
+    for (const polygon of points) {
+      const cuts = [];
+      for (const ring of polygon) {
+        for (let i = 1; i < ring.length; i++) {
+          const [[ax, ay], [bx, by]] = [ring[i - 1], ring[i]];
+          if ((ay > y) !== (by > y)) cuts.push(ax + (bx - ax) * (y - ay) / (by - ay));
+        }
+      }
+      cuts.sort((a, b) => a - b);
+      for (let i = 0; i + 1 < cuts.length; i += 2) {
+        const width = cuts[i + 1] - cuts[i];
+        const score = width - Math.abs(fraction - .5) * (max - min);
+        if (score > best) {
+          center = [(cuts[i] + cuts[i + 1]) / 2, y];
+          best = score;
+        }
+      }
+    }
+  }
+  return {path, center};
+}
+
+function svgElement(tag, attributes, value) {
+  const node = document.createElementNS(SVG, tag);
+  for (const [key, attr] of Object.entries(attributes)) node.setAttribute(key, attr);
+  if (value != null) node.textContent = value;
+  return node;
+}
+
+function countFill(value, colors) {
+  if (!value) return value == null ? '#e2e0da' : '#f0eee7';
+  return colors[value >= 500 ? 3 : value >= 100 ? 2 : value >= 25 ? 1 : 0];
+}
+
+function td(value) {
+  const cell = document.createElement('td');
+  cell.textContent = number(value);
+  return cell;
+}
+
+async function loadJSON(url) {
+  const result = await fetch(url);
+  if (!result.ok) throw new Error(url + ' returned ' + result.status);
+  return result.json();
+}
+
+async function start() {
+  const [summary, geo] = await Promise.all([loadJSON('summary.json'), loadJSON('../counties.geojson')]);
+  const counties = Object.entries(summary.counties).map(([name, record]) => ({name, record, values: metricValues(record)}));
+  const totals = Object.fromEntries(Object.keys(metricInfo).map(key => [key, counties.reduce((sum, county) => sum + county.values[key], 0)]));
+  const shapes = new Map(geo.features.map(feature => [feature.properties.county, countyGeometry(feature.geometry)]));
+  const map = byId('county-map');
+  const rows = byId('county-rows');
+  const stateCaption = byId('map-caption');
+  const status = byId('county-status');
+  const precinctLink = byId('precinct-link');
+  const groups = new Map();
+  let selected = null;
+  let metric = 'recent';
+
+  for (const key of Object.keys(metricInfo)) byId(key + '-total').textContent = number(totals[key]);
+  byId('coverage').textContent = summary.counties_counted + ' complete county inventories · ' +
+    counties.filter(county => county.record.coverage === 'partial').map(county => county.name).join(', ') +
+    ' have partial coverage. Totals include available partial records. A dash means the selected measure has no verified seat inventory.';
+
+  function chooseCounty(county) {
+    selected = county;
+    for (const [name, {group}] of groups) group.classList.toggle('selected', name === county.name);
+    for (const row of rows.rows) row.classList.toggle('selected', row.dataset.county === county.name);
+    const {values, record, name} = county;
+    const counts = record.seats
+      ? number(values.recent) + ' recent openings · ' + number(values.earlier) + ' earlier gaps · ' + number(values.unverified) + ' unverified'
+      : 'No verified seat inventory';
+    status.textContent = name + ' County · ' + counts;
+    precinctLink.href = countyURL(name);
+    precinctLink.textContent = 'Explore ' + name + ' precinct seats →';
+  }
+
+  for (const county of counties) {
+    const shape = shapes.get(county.name);
+    if (!shape) continue;
+    const {path, center: [x, y]} = shape;
+    const [dx, dy] = labelOffsets[county.name] || [0, 0];
+    const group = svgElement('g', {class: 'county-target', role: 'button', tabindex: '0'});
+    const title = svgElement('title', {});
+    const boundary = svgElement('path', {d: path, class: 'county-shape', 'fill-rule': 'evenodd'});
+    const label = svgElement('text', {class: 'county-count', x: x + dx, y: y + dy, 'aria-hidden': 'true'});
+    group.append(title, boundary);
+    if (dx || dy) group.append(svgElement('path', {d: 'M' + x + ',' + y + 'L' + (x + dx) + ',' + (y + dy), class: 'county-leader'}));
+    group.append(label);
+    group.addEventListener('click', () => chooseCounty(county));
+    group.addEventListener('keydown', event => {
+      if (!['Enter', ' '].includes(event.key)) return;
+      event.preventDefault();
+      chooseCounty(county);
+    });
+    groups.set(county.name, {group, title, boundary, label});
+    map.append(group);
+  }
+
+  function renderMetric() {
+    const info = metricInfo[metric];
+    stateCaption.textContent = 'County labels show ' + info.label.toLowerCase() + '. ' + info.note;
+    byId('svg-title').textContent = 'Pennsylvania county map showing ' + info.label.toLowerCase();
+    for (const county of counties) {
+      const mark = groups.get(county.name);
+      if (!mark) continue;
+      const value = county.record.seats ? county.values[metric] : null;
+      const label = county.name + ' County · ' + (value == null ? 'seat inventory unverified' : number(value) + ' ' + info.label.toLowerCase());
+      mark.group.setAttribute('aria-label', label);
+      mark.title.textContent = label;
+      mark.boundary.setAttribute('fill', countFill(value, info.colors));
+      mark.label.classList.toggle('missing', value == null);
+      mark.label.textContent = number(value);
+    }
+    const ordered = [...counties].sort((a, b) => b.values[metric] - a.values[metric] || a.name.localeCompare(b.name));
+    rows.replaceChildren(...ordered.map(county => {
+      const {record, name, values} = county;
+      const row = document.createElement('tr');
+      row.dataset.county = name;
+      row.classList.toggle('selected', selected === county);
+      const heading = document.createElement('th');
+      heading.scope = 'row';
+      const button = document.createElement('button');
+      button.type = 'button';
+      button.textContent = name;
+      button.addEventListener('click', () => chooseCounty(county));
+      heading.append(button);
+      if (record.coverage === 'partial') {
+        const badge = document.createElement('small');
+        badge.textContent = 'Partial';
+        badge.title = record.coverage_note || 'Some committee seats or precincts have no verified inventory.';
+        heading.append(badge);
+      }
+      const source = document.createElement('td');
+      const primary = record.sources.find(s => s.type === (record.method === 'roster' ? 'roster' : 'results'));
+      const base = (sourceType[record.method] || 'Record') + ' · ' + evidenceDate(record.as_of);
+      if (primary) {
+        const link = document.createElement('a');
+        link.href = primary.url;
+        link.textContent = base;
+        link.title = primary.title;
+        source.append(link);
+      } else source.textContent = base;
+      const valuesToShow = [values.recent, values.earlier, record.unknown, record.empty_no_filer, record.filled, record.seats];
+      row.append(heading, ...valuesToShow.map(value => td(record.seats ? value : null)), source);
+      return row;
+    }));
+  }
+
+  byId('metrics').addEventListener('change', event => {
+    if (!Object.hasOwn(metricInfo, event.target.value)) return;
+    metric = event.target.value;
+    renderMetric();
+  });
+  byId('screenshot').addEventListener('click', event => {
+    const on = document.body.classList.toggle('screenshot-mode');
+    event.currentTarget.setAttribute('aria-pressed', String(on));
+    event.currentTarget.textContent = on ? 'Exit screenshot mode' : 'Screenshot mode';
+  });
+  renderMetric();
+}
+
+start().catch(error => {
+  byId('map-caption').textContent = 'The county map could not load. Open the county data below or try reloading this page.';
+  console.error(error);
+});
