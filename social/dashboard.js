@@ -23,7 +23,8 @@
   const svgNS='http://www.w3.org/2000/svg';
   const mapAnchors=new Map();
   let mapView='accounts';
-  function stateMetrics(name){const cat=$('category').value,term=$('search').value.trim().toLowerCase();const listed=accounts.filter(a=>a.state===name&&(!cat||a.category===cat)&&(!term||[a.state,a.category,a.name,a.handle].some(v=>clean(v).toLowerCase().includes(term))));return {count:listed.length,recent:listed.filter(verifiedRecent).length}}
+  function matchingAccounts(name){const cat=$('category').value,term=$('search').value.trim().toLowerCase();return accounts.filter(a=>a.state===name&&(!cat||a.category===cat)&&(!term||[a.state,a.category,a.name,a.handle].some(v=>clean(v).toLowerCase().includes(term))))}
+  function stateMetrics(name){const listed=matchingAccounts(name);return {count:listed.length,recent:listed.filter(verifiedRecent).length}}
   function selectMapState(name){$('state').value=name;render()}
   function updateMap(){
     const selected=$('state').value;
@@ -39,8 +40,15 @@
     $('dc-map').dataset.tier=mapView==='accounts'?(dc.count===0?'none':dc.count===1?'one':'many'):(dc.count===0?'none':dc.recent?'active':'unverified');
     $('dc-map').setAttribute('aria-pressed',String(selected==='District of Columbia'));
     $('map-reset').disabled=!selected;
-    if(selected){const {count,recent}=stateMetrics(selected);$('map-selection').textContent=selected+': '+count+' source-linked '+(count===1?'account':'accounts')+' · '+recent+' verified recent '+(recent===1?'post':'posts')+'. The table is filtered to this place.'}
-    else $('map-selection').textContent='Select a state to see its account coverage.';
+    const panel=$('map-profiles');panel.hidden=!selected;panel.replaceChildren();
+    if(selected){
+      const listed=matchingAccounts(selected).sort((a,b)=>(b.followers??-1)-(a.followers??-1)||a.name.localeCompare(b.name));
+      const recent=listed.filter(verifiedRecent).length;
+      $('map-selection').textContent=selected+': '+listed.length+' source-linked '+(listed.length===1?'account':'accounts')+' · '+recent+' verified recent '+(recent===1?'post':'posts')+'. The table is filtered to this place.';
+      panel.append(node('h3','',selected+' accounts'));
+      if(!listed.length)panel.append(node('p','','No source-linked account matches the current filters.'));
+      else{const list=node('ul');for(const a of listed){const item=node('li');item.append(link(a.profile_url,a.name+' · @'+a.handle),node('small','',(a.followers_display?'Followers: '+a.followers_display+' · checked '+a.checked_at:'Follower count unverified')+' · '+(verifiedRecent(a)?'Recent post verified':'Recent activity unverified')));list.append(item)}panel.append(list)}
+    }else $('map-selection').textContent='Select a state to see its account coverage.';
   }
   async function initMap(){
     try{
