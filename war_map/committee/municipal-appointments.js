@@ -24,7 +24,7 @@ function appLink(label, href) {
 }
 
 async function municipalJSON(name) {
-  const response = await fetch(name + '?v=20261201-municipal');
+  const response = await fetch(name + '?v=20261201-local-contacts');
   if (!response.ok) throw new Error('Could not load ' + name);
   return response.json();
 }
@@ -75,16 +75,21 @@ function renderMunicipality(county, data, precincts, rosterSources) {
   const contactLinks = contact?.url || contact?.email;
   const label = contact?.name
     ? contact.name + (contact.group ? ' · ' + contact.group : ' · local Republican chair')
-    : contactLinks ? 'Local committee contact' : 'No local chair contact verified for this municipality.';
+    : contactLinks ? (contact.group || 'Local committee contact') : 'No local chair contact verified for this municipality.';
   contacts.replaceChildren(label);
   if (contact?.email) contacts.append(' · ', appLink(contact.email, 'mailto:' + contact.email));
   if (contact?.url) contacts.append(' · ', appLink('Local committee page', contact.url));
-  if (!contactLinks) contacts.append(' · ', appLink('Ask the county party to route your request', data.county_contact));
+  if (!contactLinks) {
+    contacts.append(' · ', appLink('Ask the county party to route your request', data.county_contact));
+    if (data.county_phone) contacts.append(' · ', appLink('Call the county office', 'tel:' + data.county_phone));
+  }
   const sources = element('municipal-sources');
   sources.replaceChildren(appLink('Official chair directory', data.directory),
     ' · checked ' + formatMunicipalDate(data.checked_at),
     ' · ', appLink('County appointment steps', '#appointment-' + county),
     ' · ', appLink('County seat records', county + '.json'));
+  if (contact?.source) sources.append(' · ', appLink('Local leadership source', contact.source));
+  if (!contactLinks && data.county_phone_source) sources.append(' · ', appLink('County phone source', data.county_phone_source));
   if (data.region_source) sources.append(' · ', appLink('Berks region assignments', data.region_source));
 }
 
