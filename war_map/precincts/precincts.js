@@ -59,7 +59,7 @@ async function read(url) {
 async function start() {
   const [directory, geo, coverage] = await Promise.all([
     read('november-2026.json?v=20261201'), read('../counties.geojson'),
-    read('coverage.json?v=20261201-whole-municipality-precincts')
+    read('coverage.json?v=20261201-municipal-and-ward-boundaries')
   ]);
   const countySelect = byId('county');
   const search = byId('search');
@@ -98,7 +98,7 @@ async function start() {
     const heading = element('th', null, [link]);
     heading.scope = 'row';
     let label = info.municipalCount ? 'Reference · ' + info.municipalCount + ' municipal matches' : coverageLabels[info.status];
-    if (info.localCount) label += ' · ' + info.localCount + ' verified from township maps';
+    if (info.localCount) label += ' · ' + info.localCount + ' verified from local maps';
     if (county === 'Adams' && info.status === 'reference') label += ' plus official Straban and Conewago maps';
     if (info.status === 'reference' && info.mapCount !== info.reportingCount) label += ' · count differs';
     const missing = info.reportingCount - verifiedCount(info) - (info.municipalCount ?? 0);
@@ -115,7 +115,7 @@ async function start() {
     if (!state) {
       const pending = {};
       layers.set(county, pending);
-      read(layerUrl + '?v=20261201-whole-municipality-precincts')
+      read(layerUrl + '?v=20261201-municipal-and-ward-boundaries')
         .then(data => {
           pending.paths = new Map([...data.features, ...(data.partialAreas ?? [])].map(({properties, geometry}) =>
             [properties.id, pathData(rings(geometry))]));
@@ -152,7 +152,7 @@ async function start() {
     const covered = format.format(precinctFeatures.length);
     const partialAreas = layer?.partialAreas ?? [];
     const partialText = partialAreas.length ? format.format(partialAreas.length) + ' precincts with partial outlines. ' : '';
-    const localText = localCount ? format.format(localCount) + ' verified from township maps. ' : '';
+    const localText = localCount ? format.format(localCount) + ' verified from local maps. ' : '';
     const municipalText = municipalCount ? format.format(municipalCount) + ' municipal matches. ' : '';
     byId('boundary-count').textContent = layer
       ? foundText + covered + countLabel + '. ' + localText + municipalText + partialText + electionTotal
@@ -163,10 +163,12 @@ async function start() {
     byId('boundary-links').hidden = !layer;
     byId('municipal-source').hidden = !layer || !municipalCount;
     byId('township-boundary-source').hidden = !layer?.localSource;
+    byId('ward-boundary-source').hidden = !layer?.wardSource;
     for (const [id, url] of [
       ['boundary-gis', layer?.sources[0]], ['boundary-verification', layer?.sources[1]],
       ['municipal-gis', municipalCount && layer?.sources[2]],
       ['municipal-registration', municipalCount && layer?.sources[3]], ['township-boundary-gis', layer?.localSource],
+      ['ward-boundary-gis', layer?.wardSource],
       ['boundary-download', layer && layerUrl]
     ]) {
       const link = byId(id);
@@ -230,10 +232,12 @@ async function start() {
       selectedMarker = undefined;
       selectedButton = undefined;
     };
-    const precinctShapes = [...precinctFeatures, ...partialAreas].map(({properties}, index) => {
+    const isVerifiedFeature = ({properties}) => Boolean(properties.municipalMatch || properties.localMatch);
+    const orderedFeatures = precinctFeatures.toSorted((a, b) => isVerifiedFeature(a) - isVerifiedFeature(b));
+    const precinctShapes = [...orderedFeatures, ...partialAreas].map(({properties}, index) => {
       const partial = index >= precinctFeatures.length;
       const {id, name, previous, municipalMatch, localMatch} = properties;
-      const qualifier = partial ? ' (confirmed portion)' : municipalMatch ? ' (municipal match)' : localMatch ? ' (township map)' : isReference ? ' (reference)' : '';
+      const qualifier = partial ? ' (confirmed portion)' : municipalMatch ? ' (municipal match)' : localMatch ? ' (' + (properties.localSource ?? 'township map') + ')' : isReference ? ' (reference)' : '';
       const label = name + ' · ' + id + qualifier;
       const path = svg('path', {
         class: 'precinct-outline' + (partial ? ' partial-area' : municipalMatch ? ' municipal-match' : localMatch ? ' local-match' : '')
