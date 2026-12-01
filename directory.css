@@ -1,0 +1,18 @@
+.directory{width:min(100% - 2rem,76rem);margin:0 auto;padding:1.25rem 0 3rem}
+.directory nav{display:flex;flex-wrap:wrap;gap:.5rem 1rem;padding-block:.75rem;border-bottom:2px solid var(--gold)}
+.directory nav a[aria-current]{font-weight:700;text-decoration-thickness:.15em}
+.directory main>header{padding:1.25rem 0}
+.directory h1{margin:.25rem 0;font-size:clamp(2.3rem,6vw,4rem)}
+.directory h2{margin-top:0}
+.directory section,.directory details{background:#fff;border:1px solid var(--line);border-top:3px solid var(--gold);border-radius:var(--radius);padding:1rem 1.25rem;margin:0 0 1rem}
+.directory summary{font-weight:700;cursor:pointer}
+.directory ul{padding-left:1.25rem;margin-block:.5rem}
+.directory li+li{margin-top:.35rem}
+.directory .site-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,17rem),1fr));gap:1rem}
+.directory .site-grid section{margin:0}
+.directory .profile-list{columns:14rem;overflow-wrap:anywhere}
+.directory .table-scroll{overflow-x:auto}
+.directory table{width:100%;min-width:36rem;border-collapse:collapse}
+.directory :is(th,td){padding:.6rem;text-align:left;vertical-align:top;border-bottom:1px solid var(--line)}
+.directory thead th{background:var(--parchment)}
+.directory :focus-visible{outline:3px solid var(--gold-ink);outline-offset:3px}
