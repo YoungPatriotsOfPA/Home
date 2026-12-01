@@ -103,6 +103,14 @@ SOURCES = {
         125, "name2_",
         "https://services.co.schuylkill.pa.us/arcgis/rest/services/Hosted/Election_Precincts/FeatureServer/0",
     ),
+    "Snyder": (
+        25, "NAME",
+        "https://mapservices.pasda.psu.edu/server/rest/services/pasda/SnyderCounty/MapServer/11",
+    ),
+    "Union": (
+        26, "NAME",
+        "https://mapservices.pasda.psu.edu/server/rest/services/pasda/UnionCounty/MapServer/11",
+    ),
     "Wayne": (
         35, "NAME",
         "https://services1.arcgis.com/VMKRr2Ecl6EFwJpm/arcgis/rest/services/VotingDistricts_Polling_School/FeatureServer/0",
@@ -146,6 +154,12 @@ def normalized_label(county, value):
         label = re.sub(r"(?<!VENANGO)(?<!WOODCOCK) TWP$", "", label)
     if county == "Forest":
         label = label.replace("TOWNSHIP", "TWP").replace("BOROUGH", "BORO")
+    if county in {"Snyder", "Union"}:
+        label = re.sub(r"\b(TWP|TWSP|TOWNSHIP|BORO|BOROUGH|DISTRICT|WARD|NO)\b", "", label)
+        label = re.sub(r"(?<=\d)(ST|ND|RD|TH)\b", "", label)
+        label = label.replace("INDEPENDANT", "1").strip()
+        if county == "Union" and label == "UNION":
+            label = "UNION 1"
     if county == "Wayne":
         label = label.replace("TOWNSHIP", "TWP").replace("BOROUGH", "BORO")
         if label == "FORMER CONVENT":
@@ -166,6 +180,7 @@ LAYER_NOTES = {
     "Clearfield": "The county’s 2026 GIS includes all eight districts of the consolidated City of DuBois. All 63 county precinct codes match the November polling-place file.",
     "Lehigh": "The county GIS shows 158 whole precincts. Three additional school-district codes in the November polling-place file share those precincts.",
     "Schuylkill": "County GIS is matched to November precincts by municipality and district name. South Manheim’s two GIS features form one precinct.",
+    "Union": "County GIS shows 27 features, including two parts of Union Township. Those appear as one outline to match the state’s 26 reporting precincts.",
     "Wayne": "The county GIS shows 35 whole precincts. Mount Pleasant appears as one township precinct with two school-district entries in the state registration data.",
     "Wyoming": "The county GIS shows 28 whole precincts. Windham Township is shown as one precinct across its two school-district codes.",
     "Bucks": "County GIS shows 304 whole precincts. The state polling file lists extra school-district subcodes for Hilltown Fairhill 2 and New Britain West 2.",
@@ -256,6 +271,9 @@ def build(county, source, polling_sites):
             if code not in precincts or code[:-1] not in precincts:
                 raise ValueError(f"Missing expected school-district split {code}")
             del precincts[code]
+    if county == "Union":
+        if not precincts.pop("090002").startswith("UNION TWSP"):
+            raise ValueError("Expected the second Union Township polling code")
     if county == "Wayne":
         if not precincts.pop("380").startswith("MOUNT PLEASANT") or not precincts["230"].startswith("MOUNT PLEASANT"):
             raise ValueError("Expected two Mount Pleasant polling codes")
@@ -278,7 +296,7 @@ def build(county, source, polling_sites):
     excluded = []
     for feature in source:
         code = county_code(county, feature["properties"], code_field)
-        if county in {"Blair", "Clinton", "Crawford", "Forest", "Pike", "Wayne", "Wyoming"}:
+        if county in {"Blair", "Clinton", "Crawford", "Forest", "Pike", "Snyder", "Union", "Wayne", "Wyoming"}:
             code = label_codes.get(normalized_label(county, code), code)
         if county == "Schuylkill":
             municipality, district = schuylkill_key(code, feature["properties"]["name1_"])
