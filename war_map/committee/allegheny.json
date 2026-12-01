@@ -1,6 +1,6 @@
 {
   "county": "Allegheny",
-  "checked_at": "2026-11-28",
+  "checked_at": "2026-12-01",
   "method": "election_results",
   "election": "May 19, 2026 General Primary",
   "as_of": "2026-06-08",
@@ -52,6 +52,12 @@
       "type": "roster",
       "as_of": "2026-11-28",
       "sha256": "d52728a9f2b5aac01621d3cedf8836d64e67efbab3d8b5cb855283586ff00d05"
+    },
+    {
+      "url": "https://www.monroevillegop.com/members",
+      "title": "Monroeville Republican Committee current officer directory; checked December 1, 2026; precinct assignments are not listed",
+      "type": "source_directory",
+      "as_of": "2026-12-01"
     }
   ],
   "precincts": [
@@ -15747,7 +15753,7 @@
         {
           "seat": "Committeewoman",
           "status": "filled",
-          "holder": "Donna D\ufffdAmico"
+          "holder": "Donna D�Amico"
         }
       ]
     },
@@ -19128,5 +19134,5 @@
     "empty_no_filer": 0,
     "unknown": 1493
   },
-  "notes": "Built by war_map/tools/committee/run.mjs from the official May 19, 2026 General Primary results for every Republican county committee contest (2654 contests). A seat is filled when a named ballot candidate had the most votes, and holder is that winner's name as printed in the results; empty when no candidate was on the ballot and no write-in votes were cast; unknown when only write-in votes were cast and occupancy is not confirmed, or when the result was tied or a named candidate had zero votes. Appointments made since the election are not counted. Clarity blocks scripted and headless access (HTTP 403), so the Summary CSV export is downloaded by a person from the results page Downloads menu. The county's separate 2026 Primary Write-in Results workbook, checked November 28, 2026, identifies 41 Republican county committee write-in vote recipients; 32 have a DATE FILED value and nine do not. Each matches one unknown precinct/sex seat; its named votes do not exceed the official precinct XML aggregate write-in votes and exceed any named ballot candidate's votes. The workbook does not define what DATE FILED means or confirm current membership, so all 41 remain unknown. The original workbook URL (https://www.alleghenycounty.us/files/assets/county/v/13/government/elections/documents/candidates/2026-primary-write-in-results.xlsx) returned 404 on November 28; the archived county workbook is linked in sources. Recheck with war_map/tools/committee/audit-allegheny-2026-writeins.py. The county Board of Elections June 8, 2026 certification minutes report 39 Republican county committee write-in winners and explain that write-in claim paperwork would be mailed after certification, with ten days to respond. The minutes do not name or locate those winners. This count differs from the 41 uniquely mapped named vote recipients in the separate county workbook, so the workbook cannot identify which 39 won or prove acceptance of office; none of these unknown seats is upgraded. Bethel Park live party member roll checked November 28, 2026 lists 33 names in 22 ward/district pairs. Ward 6 District 3 names Joe Papp and Susan Love; Susan matches the previously elected Committeewoman, so Joe fills the other position. Ward 7 District 2 names Rory Smith and Lynn Sheahen; Rory matches the elected Committeeman, so Lynn fills the other position. Ward 8 District 1 names Walter Donnellan and Colleen Jones, proving two filled positions without identifying which person holds the sex-labeled office. Four other precincts have one newly named member whose sex-labeled office cannot be matched from this page; those seats remain unknown. Twenty-seven seat holders also match the live roll within their precinct. The party page is undated and not a complete roster; unlisted names do not prove vacancies, and other election-result statuses retain their original source dates."
+  "notes": "Built by war_map/tools/committee/run.mjs from the official May 19, 2026 General Primary results for every Republican county committee contest (2654 contests). A seat is filled when a named ballot candidate had the most votes, and holder is that winner's name as printed in the results; empty when no candidate was on the ballot and no write-in votes were cast; unknown when only write-in votes were cast and occupancy is not confirmed, or when the result was tied or a named candidate had zero votes. Appointments made since the election are not counted. Clarity blocks scripted and headless access (HTTP 403), so the Summary CSV export is downloaded by a person from the results page Downloads menu. The county's separate 2026 Primary Write-in Results workbook, checked November 28, 2026, identifies 41 Republican county committee write-in vote recipients; 32 have a DATE FILED value and nine do not. Each matches one unknown precinct/sex seat; its named votes do not exceed the official precinct XML aggregate write-in votes and exceed any named ballot candidate's votes. The workbook does not define what DATE FILED means or confirm current membership, so all 41 remain unknown. The original workbook URL (https://www.alleghenycounty.us/files/assets/county/v/13/government/elections/documents/candidates/2026-primary-write-in-results.xlsx) returned 404 on November 28; the archived county workbook is linked in sources. Recheck with war_map/tools/committee/audit-allegheny-2026-writeins.py. The county Board of Elections June 8, 2026 certification minutes report 39 Republican county committee write-in winners and explain that write-in claim paperwork would be mailed after certification, with ten days to respond. The minutes do not name or locate those winners. This count differs from the 41 uniquely mapped named vote recipients in the separate county workbook, so the workbook cannot identify which 39 won or prove acceptance of office; none of these unknown seats is upgraded. Bethel Park live party member roll checked November 28, 2026 lists 33 names in 22 ward/district pairs. Ward 6 District 3 names Joe Papp and Susan Love; Susan matches the previously elected Committeewoman, so Joe fills the other position. Ward 7 District 2 names Rory Smith and Lynn Sheahen; Rory matches the elected Committeeman, so Lynn fills the other position. Ward 8 District 1 names Walter Donnellan and Colleen Jones, proving two filled positions without identifying which person holds the sex-labeled office. Four other precincts have one newly named member whose sex-labeled office cannot be matched from this page; those seats remain unknown. Twenty-seven seat holders also match the live roll within their precinct. The party page is undated and not a complete roster; unlisted names do not prove vacancies, and other election-result statuses retain their original source dates. December 1, 2026 review: the June 8 board minutes certify 39 Republican county committee write-in winners in aggregate. The archived workbook identifies 41 uniquely mapped named recipients, so it cannot tell which 39 were certified. The Monroeville 2026–2030 officer list does not identify the officers’ precincts."
 }

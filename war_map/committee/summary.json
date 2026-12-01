@@ -21,9 +21,9 @@
  "total": {
   "seats": 17946,
   "filled": 5607,
-  "empty": 5639,
+  "empty": 5003,
   "empty_no_filer": 169,
-  "unknown": 6531,
+  "unknown": 7167,
   "named": 5593,
   "precincts": 8602,
   "mapped": 8271
@@ -134,7 +134,7 @@
    "method": "election_results",
    "election": "May 19, 2026 General Primary",
    "as_of": "2026-06-08",
-   "checked_at": "2026-11-28",
+   "checked_at": "2026-12-01",
    "coverage": "full",
    "precincts": 1327,
    "seats": 2654,
@@ -145,6 +145,7 @@
    "named": 428,
    "mapped": 1327,
    "later_roster_seats": 29,
+   "both_open": 307,
    "next_election": {
     "year": 2030,
     "date": "2030-05-21",
@@ -190,6 +191,11 @@
      "url": "https://www.bpgop.org/members",
      "title": "Bethel Park Republican Committee live member roll: 33 names by ward and district; offices not sex-labeled",
      "type": "roster"
+    },
+    {
+     "url": "https://www.monroevillegop.com/members",
+     "title": "Monroeville Republican Committee current officer directory; checked December 1, 2026; precinct assignments are not listed",
+     "type": "source_directory"
     }
    ],
    "file": "allegheny.json"
@@ -208,6 +214,7 @@
    "unknown": 78,
    "named": 37,
    "mapped": 59,
+   "both_open": 4,
    "sources": [
     {
      "url": "https://www.co.armstrong.pa.us/index.php/county-government-m/elections-voters-registration-m/past-election-results-m-evr?catid=12&id=350%3Aelection-results-official-may-2026-a&layout=edit&view=article",
@@ -238,6 +245,7 @@
    "mapped": 120,
    "at_large_units": 20,
    "at_large_seats": 69,
+   "both_open": 11,
    "sources": [
     {
      "url": "https://www.beavercountypa.gov/getmedia/2145b2e1-e2ae-4e76-a59e-7d5ceb30769d/April-2024-Summary-Report.pdf",
@@ -271,6 +279,7 @@
    "unknown": 58,
    "named": 12,
    "mapped": 40,
+   "both_open": 5,
    "sources": [
     {
      "url": "https://www.bedfordcountypa.org/OfficialElectionSummaryDistrictReportRPT.pdf",
@@ -299,7 +308,7 @@
    "method": "election_results",
    "election": "May 19, 2026 General Primary",
    "as_of": "2026-06-05",
-   "checked_at": "2026-11-28",
+   "checked_at": "2026-12-01",
    "coverage": "full",
    "precincts": 202,
    "seats": 548,
@@ -309,6 +318,7 @@
    "unknown": 22,
    "named": 95,
    "mapped": 188,
+   "both_open": 68,
    "next_election": {
     "year": 2030,
     "date": "2030-05-21",
@@ -349,6 +359,11 @@
      "url": "https://berksgop.org/wp-content/uploads/2026/03/BCRC-Bylaws-3-14-2026.pdf",
      "title": "Berks County Republican Committee Bylaws, adopted March 14, 2026, Article 2.2(b): committeeperson candidates need a minimum of ten votes to be elected",
      "type": "rules"
+    },
+    {
+     "url": "https://berksgop.org/members",
+     "title": "Berks GOP members and governance directory, checked December 1, 2026; no precinct seating roster verified",
+     "type": "source_directory"
     }
    ],
    "file": "berks.json"
@@ -411,6 +426,7 @@
    "unknown": 123,
    "named": 43,
    "mapped": 61,
+   "both_open": 4,
    "sources": [
     {
      "url": "https://www.bradfordcountypa.gov/DocumentCenter/View/358/2024-Primary-Results-PDF",
@@ -453,6 +469,7 @@
    "roster_vacancies": {
     "2026-11-28": 1
    },
+   "both_open": 1,
    "next_election": {
     "year": 2028,
     "date": "2028-04-25",
@@ -516,6 +533,7 @@
    "unknown": 97,
    "named": 82,
    "mapped": 81,
+   "both_open": 5,
    "sources": [
     {
      "url": "https://butlercountypa.gov/DocumentCenter/View/13313/SUMMARY-REPORT-PDF",
@@ -549,6 +567,7 @@
    "unknown": 194,
    "named": 33,
    "mapped": 124,
+   "both_open": 10,
    "sources": [
     {
      "url": "https://www.cambriacountypa.gov/download/515/2026-general-primary/14981/cambria_pa_dos_official_summary_text_groups_6-8-26.pdf",
@@ -707,6 +726,7 @@
    "named": 273,
    "mapped": 230,
    "later_roster_seats": 11,
+   "both_open": 1,
    "next_election": {
     "year": 2028,
     "date": "2028-04-25",
@@ -795,6 +815,7 @@
    "unknown": 54,
    "named": 21,
    "mapped": 37,
+   "both_open": 2,
    "sources": [
     {
      "url": "https://cms9files.revize.com/clarioncountypa/calendar_app/Document%20Center/Department/Election/Archived%20Election%20Results/2024%20Primary%20County%20Wide%20Election%20Results.pdf",
@@ -828,6 +849,7 @@
    "unknown": 116,
    "named": 14,
    "mapped": 59,
+   "both_open": 5,
    "sources": [
     {
      "url": "https://clearfieldcountypa.gov/DocumentCenter/View/129/Precinct-Report-PDF",
@@ -866,6 +888,7 @@
    "unknown": 42,
    "named": 11,
    "mapped": 33,
+   "both_open": 6,
    "sources": [
     {
      "url": "https://www.clintoncountypa.gov/home/showpublisheddocument/9291",
@@ -1049,6 +1072,7 @@
    "unknown": 49,
    "named": 26,
    "mapped": 31,
+   "both_open": 4,
    "sources": [
     {
      "url": "https://columbiapa.org/voter/2026/2026GeneralPrimaryCertifiedResults.pdf",
@@ -1077,6 +1101,7 @@
    "unknown": 105,
    "named": 15,
    "mapped": 61,
+   "both_open": 1,
    "next_election": {
     "year": 2030,
     "date": "2030-05-21",
@@ -1130,6 +1155,7 @@
    "unknown": 19,
    "named": 123,
    "mapped": 105,
+   "both_open": 36,
    "next_election": {
     "year": 2030,
     "date": "2030-05-21",
@@ -1198,6 +1224,7 @@
    "unknown": 181,
    "named": 114,
    "mapped": 158,
+   "both_open": 7,
    "next_election": {
     "year": 2030,
     "date": "2030-05-21",
@@ -1263,6 +1290,7 @@
    "named": 366,
    "mapped": 421,
    "later_roster_seats": 14,
+   "both_open": 31,
    "next_election": {
     "year": 2028,
     "date": "2028-04-25",
@@ -1395,6 +1423,7 @@
    "named": 49,
    "mapped": 144,
    "later_roster_seats": 2,
+   "both_open": 10,
    "sources": [
     {
      "url": "https://www.eriecountycouncilpa.gov/uploads/modules/resources/031365_2026_general_primary_official_results.pdf",
@@ -1567,6 +1596,7 @@
    "roster_vacancies": {
     "2026-11-28": 91
    },
+   "both_open": 37,
    "sources": [
     {
      "url": "https://www.livevoterturnout.com/ENR/franklinpaenr/14/en/Index_14.html",
@@ -1705,6 +1735,7 @@
    "named": 58,
    "mapped": 63,
    "later_roster_seats": 12,
+   "both_open": 4,
    "next_election": {
     "year": 2030,
     "date": "2030-05-21",
@@ -1753,6 +1784,7 @@
    "unknown": 55,
    "named": 17,
    "mapped": 37,
+   "both_open": 1,
    "sources": [
     {
      "url": "https://www.jeffersoncountypa.gov/wp-content/uploads/2024/05/ElectionSummaryReportRPTOfficial.pdf",
@@ -1819,6 +1851,7 @@
    "unknown": 100,
    "named": 193,
    "mapped": 151,
+   "both_open": 10,
    "sources": [
     {
      "url": "https://www.lackawannacounty.org/Document_center/Department/Elections/P26.SUM.Certified.pdf",
@@ -1858,6 +1891,7 @@
    "named": 318,
    "mapped": 239,
    "later_roster_seats": 3,
+   "both_open": 47,
    "next_election": {
     "year": 2028,
     "date": "2028-04-25",
@@ -1930,6 +1964,7 @@
    "roster_vacancies": {
     "2026-11-19": 46
    },
+   "both_open": 16,
    "sources": [
     {
      "url": "https://www.lawrencecountypa.gov/getmedia/f37ec8d4-fe7c-4145-a6df-64b489157db8/POLLING-SITES-2026-UPDATED.pdf",
@@ -2125,6 +2160,7 @@
    "roster_vacancies": {
     "2026-11-24": 51
    },
+   "both_open": 18,
    "sources": [
     {
      "url": "https://www.lycomingcountypa.gov/Documents/Government/Departments/Voter%20Services/PreviousResults/2026GPOfficial.pdf",
@@ -2206,6 +2242,7 @@
    "unknown": 92,
    "named": 62,
    "mapped": 90,
+   "both_open": 11,
    "sources": [
     {
      "url": "https://www.mercercountypa.gov/election/Election.Results/2026/PRIMARY/PRECINCT.pdf",
@@ -2290,7 +2327,7 @@
    "method": "election_results",
    "election": "May 19, 2026 General Primary",
    "as_of": "2026-06-08",
-   "checked_at": "2026-11-28",
+   "checked_at": "2026-12-01",
    "coverage": "full",
    "precincts": 428,
    "seats": 856,
@@ -2300,6 +2337,7 @@
    "unknown": 72,
    "named": 329,
    "mapped": 426,
+   "both_open": 191,
    "sources": [
     {
      "url": "https://webapp07.montcopa.org/election/2026UnofficialPrimaryElectionSummaryReport.pdf",
@@ -2314,6 +2352,11 @@
     {
      "url": "https://atrogop.org/committee-members/",
      "title": "Abington Township Rockledge Borough Republican Organization committee-member page; undated roll call conflicts with multiple county-certified 2026 precinct results, so not used for current seat status",
+     "type": "source_directory"
+    },
+    {
+     "url": "https://www.wissgop.com/meet-our-team",
+     "title": "Wissahickon Republicans historical Whitpain and Ambler precinct roster, rechecked December 1, 2026; later county results take precedence",
      "type": "source_directory"
     }
    ],
@@ -2333,6 +2376,7 @@
    "unknown": 19,
    "named": 4,
    "mapped": 13,
+   "both_open": 2,
    "sources": [
     {
      "url": "https://montourcounty.gov/getmedia/95249aa6-64cd-4f46-b216-4e94692e4604/19-May-2026-Official-Election-Summary.pdf",
@@ -2361,6 +2405,7 @@
    "unknown": 180,
    "named": 108,
    "mapped": 112,
+   "both_open": 11,
    "sources": [
     {
      "url": "https://www.norcopa.gov/corecode/uploads/document6/uploaded_pdfs/corecode/PE26%20Precinct%20Level%20Summary%20Results_2715.pdf",
@@ -2404,6 +2449,7 @@
    "unknown": 95,
    "named": 33,
    "mapped": 58,
+   "both_open": 10,
    "sources": [
     {
      "url": "https://northumberlandcountypa.gov/htdocs/wp-content/uploads/documents/elections/polling_places20260225.pdf",
@@ -2442,6 +2488,7 @@
    "unknown": 73,
    "named": 42,
    "mapped": 28,
+   "both_open": 2,
    "sources": [
     {
      "url": "https://perryco.org/wp-content/uploads/2025/04/Statement-of-Votes-Cast-by-Precincts-for-PA_Perry_2024P_Official-198.pdf",
@@ -2470,16 +2517,17 @@
    "method": "election_results",
    "election": "May 19, 2026 General Primary",
    "as_of": "2026-06-02",
-   "checked_at": "2026-11-28",
+   "checked_at": "2026-12-01",
    "coverage": "full",
    "precincts": 1703,
    "seats": 3406,
    "filled": 304,
-   "empty": 3101,
+   "empty": 2465,
    "empty_no_filer": 0,
-   "unknown": 1,
+   "unknown": 637,
    "named": 304,
    "mapped": 1703,
+   "both_open": 1101,
    "sources": [
     {
      "url": "https://vote.phila.gov/media/2026_PRI_COMMITTEEPEOPLE_WINNERS_REPUBLICAN.xlsx",
@@ -2510,6 +2558,11 @@
      "url": "https://vote.phila.gov/media/2026_REPUBLICAN_COMMITTEEPEOPLE.xlsx",
      "title": "Philadelphia City Commissioners Republican committeepeople workbook, HTTP last-modified June 24, 2026; 304 listed members, checked November 28, 2026",
      "type": "roster"
+    },
+    {
+     "url": "https://billypenn.com/2026/07/20/write-in-candidates-election-lawsuit-philadelphia-commissioners-wolfe/",
+     "title": "July court order reporting on four Philadelphia write-in candidates",
+     "type": "source_directory"
     }
    ],
    "file": "philadelphia.json"
@@ -2558,6 +2611,7 @@
    "unknown": 56,
    "named": 5,
    "mapped": 32,
+   "both_open": 1,
    "sources": [
     {
      "url": "https://www.pa.gov/content/dam/copapwp-pagov/en/dos/resources/voting-and-elections/reports/2026-postprimary-election-reports/potter-2-percent-statistical-sample.pdf",
@@ -2628,6 +2682,7 @@
    "roster_vacancies": {
     "2024-05-21": 14
    },
+   "both_open": 3,
    "sources": [
     {
      "url": "https://www.snydercounty.org/wp-content/uploads/2024/08/Republican-Committee.Snyder.County.8.16.2024.pdf",
@@ -2709,6 +2764,7 @@
    "unknown": 10,
    "named": 16,
    "mapped": 15,
+   "both_open": 1,
    "sources": [
     {
      "url": "https://www.sullivancountypa.gov/s/SOVC2-OFFICIAL_PA_Sullivan_2024_Primary_bdfx.pdf",
@@ -2752,6 +2808,7 @@
    "unknown": 59,
    "named": 20,
    "mapped": 38,
+   "both_open": 1,
    "sources": [
     {
      "url": "https://susqco.com/getmedia/d5a1316c-a32e-496d-bd3c-9a0cac859a2c/2026-Primary-Official-Summary-Report.pdf",
@@ -2775,6 +2832,7 @@
    "unknown": 46,
    "named": 15,
    "mapped": 41,
+   "both_open": 7,
    "sources": [
     {
      "url": "https://tiogacountypa.us/getmedia/323fceeb-bb07-486c-9912-75a93b4bae7b/Official-Primary-Election-Results-2026.pdf",
@@ -2876,6 +2934,7 @@
    "unknown": 67,
    "named": 15,
    "mapped": 43,
+   "both_open": 2,
    "sources": [
     {
      "url": "https://www.venangocountypa.gov/Documents/Government/Voters%20and%20Elections/Election%20Results%20Archive/2024%20Generl%20Primary%20Summary%20Report%20with%20write-ins.pdf",
@@ -2909,6 +2968,7 @@
    "unknown": 39,
    "named": 20,
    "mapped": 27,
+   "both_open": 3,
    "sources": [
     {
      "url": "https://warrencountypa.gov/DocumentCenter/View/3832/Official-Results-2026-General-Primary",
@@ -2943,6 +3003,7 @@
    "named": 85,
    "mapped": 107,
    "later_roster_seats": 5,
+   "both_open": 10,
    "sources": [
     {
      "url": "https://cms.washingtoncopa.gov/uploads/2026_Precinct_Committee_People_Republican_5b50b16b59.pdf",
@@ -3054,6 +3115,7 @@
    "unknown": 93,
    "named": 745,
    "mapped": 306,
+   "both_open": 33,
    "sources": [
     {
      "url": "https://www.westmorelandcountypa.gov/DocumentCenter/View/35896/Official-Results",
@@ -3120,6 +3182,7 @@
    "unknown": 205,
    "named": 101,
    "mapped": 161,
+   "both_open": 8,
    "sources": [
     {
      "url": "https://results.enr.clarityelections.com/PA/York/126283/",

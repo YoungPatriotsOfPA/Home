@@ -79,6 +79,8 @@ for (const file of readdirSync(dir).filter(f => f.endsWith('.json') && !['summar
       if (date) rosterVacancies[date] = (rosterVacancies[date] || 0) + 1;
     }
   }
+  const bothOpen = d.precincts.filter(p => p.unit_type !== 'at_large' &&
+    p.seats.length === 2 && p.seats.every(s => s.status === 'empty')).length;
   const atLargeUnits = d.precincts.filter(p => p.unit_type === 'at_large');
   const next = nextElection(d);
   const target = d.coverage === 'partial' ? partialTotal : total;
@@ -93,6 +95,7 @@ for (const file of readdirSync(dir).filter(f => f.endsWith('.json') && !['summar
     ...(atLargeUnits.length ? {at_large_units: atLargeUnits.length, at_large_seats: atLargeUnits.reduce((n, p) => n + p.seats.length, 0)} : {}),
     ...(laterRosterSeats ? {later_roster_seats: laterRosterSeats} : {}),
     ...(Object.keys(rosterVacancies).length ? {roster_vacancies: rosterVacancies} : {}),
+    ...(bothOpen ? {both_open: bothOpen} : {}),
     ...(next ? {next_election: next} : {}),
     sources: (d.sources || []).map(s => ({url: s.url, title: s.title, type: s.type})), file
   };

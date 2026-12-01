@@ -35,6 +35,7 @@ const SEAT_STATE = {
   unknown: {color: '#6b7891', label: 'Not known'},
   none: {color: '#2a3446', label: 'No record matched'}
 };
+const COMMITTEE_DATA_VERSION = '?v=20261201-both';
 const VACANCY_RED = '#ff3b47';
 const SEAT_COLOR = {filled: '#4f9a66', empty: '#d9434c', empty_no_filer: '#e3a33b', unknown: '#6b7891'};
 const SEAT_TEXT = {filled: 'Filled at source date', empty: 'Empty at source date', empty_no_filer: 'No Republican filed; occupancy unverified', unknown: 'Not known'};
@@ -201,7 +202,7 @@ const loadPlaces = once(() => json('place-index.json'));
 const committeeFiles = new Map();
 // The county's committee file, with precincts indexed by map precinct id. Null if none loads.
 function loadCommittee(name) {
-  if (!committeeFiles.has(name)) committeeFiles.set(name, json('committee/' + (committee.counties[name]?.file || slug(name) + '.json')).then(d => {
+  if (!committeeFiles.has(name)) committeeFiles.set(name, json('committee/' + (committee.counties[name]?.file || slug(name) + '.json') + COMMITTEE_DATA_VERSION).then(d => {
     d.byMapId = new Map(d.precincts.filter(p => p.map_id).map(p => [p.map_id, p]));
     return d;
   }).catch(() => null));
@@ -289,7 +290,8 @@ function addLayers() {
   map.addLayer({id: 'vacancies-dot', type: 'circle', source: 'vacancies', layout: {visibility: 'none'}, paint: {
     'circle-color': VACANCY_RED,
     'circle-radius': ['interpolate', ['linear'], ['zoom'], 6, ['case', ['>=', ['get', 'open'], 2], 2.6, 2], 10, ['case', ['>=', ['get', 'open'], 2], 5, 4], 14, ['case', ['>=', ['get', 'open'], 2], 8, 6.5]],
-    'circle-stroke-color': '#ffffff', 'circle-stroke-width': ['interpolate', ['linear'], ['zoom'], 6, .4, 11, 1.2], 'circle-opacity': .95
+    'circle-stroke-color': ['case', ['all', ['==', ['get', 'open'], 2], ['==', ['get', 'seats'], 2]], '#ffd267', '#ffffff'],
+    'circle-stroke-width': ['case', ['all', ['==', ['get', 'open'], 2], ['==', ['get', 'seats'], 2]], 1.8, .7], 'circle-opacity': .95
   }}, before);
   const label = {'text-font': ['Noto Sans Regular'], 'text-size': 11, 'text-letter-spacing': .04};
   const labelPaint = {'text-color': '#e9eef7', 'text-halo-color': '#0a1424', 'text-halo-width': 1.6};
@@ -546,7 +548,7 @@ function renderHome() {
   } else if (l === 'chairs') {
     const t = committee.total;
     headBlock = [...head({eyebrow: 'Republican committee seats', title: fmt(emptyOf(t)) + ' of ' + fmt(t.seats) + ' seats documented empty at their source date',
-      lede: 'Statewide totals include ' + fmt(committee.counties_counted) + ' counties with a complete seat inventory for their source election. County rules set the number of seats and election cycle. Red dots mark the ' + fmt(vacancies.rows.length) + ' mapped precincts with a documented empty seat at the source date; click one for its evidence or search your address.'}),
+      lede: 'Statewide totals include ' + fmt(committee.counties_counted) + ' counties with a complete seat inventory for their source election. County rules set the number of seats and election cycle. Red dots mark the ' + fmt(vacancies.rows.length) + ' mapped precincts with a documented empty seat at the source date. A gold ring flags two-seat precincts with both open at that date.'}),
       seatBar(t), seatTable(t),
       h('p', {}, h('a', {href: 'committee/', text: 'Open the county vacancy map for screenshots and counts →'})),
       h('p', {class: 'note', text: 'Counties use results and rosters from different dates. Partial or outdated seat inventories remain visible on county pages but are excluded from statewide totals. A seat with no filed candidate is shown separately; a write-in or later appointment may have filled it. Other unknown seats include unresolved write-ins and counties without a current roster. Election-result vacancies may also have been filled by appointment since the source date.'}),
@@ -625,6 +627,7 @@ function renderCounty() {
       ch ? h('p', {class: 'note', text: (METHOD_LABEL[ch.method] || ch.method) + (ch.election ? ' · ' + ch.election : '') + (ch.as_of ? ' · base evidence as of ' + ch.as_of : '') + ' · checked ' + ch.checked_at + '. Appointments after each source date may not be reflected.' +
         (ch.later_roster_seats ? ' ' + ch.later_roster_seats + ' named seat' + (ch.later_roster_seats === 1 ? ' has' : 's have') + ' later roster checks shown in precinct details.' : '') +
         (ch.named ? ' Holders are named as printed in official results or a published roster.' : ch.filled ? ' This county\'s record doesn\'t include holders\' names yet.' : '')}) : null,
+      ch?.both_open ? h('p', {}, h('a', {href: 'committee/?metric=both&county=' + encodeURIComponent(c.county) + '#county-heading', text: 'List ' + fmt(ch.both_open) + ' precincts with both seats open at source date →'})) : null,
       nextElectionBlock(ch?.next_election),
       precinctSection(ch && ch.mapped < ch.precincts && ch.mapped ? fmt(ch.precincts - ch.mapped) + ' committee units have no map marker; their seat records are listed below.' : ch && !ch.mapped ? 'No committee unit in this county\'s record is linked to a map precinct yet; seat records are listed below.' : null),
       atLargeSection,
@@ -819,7 +822,7 @@ async function renderChairsPrecinct(f, address, token) {
     h('span', {class: 'seat-label'}, h('i', {style: 'background:' + SEAT_COLOR[s.status]}), s.seat),
     h('span', {class: 'seat-status', text: SEAT_TEXT[s.status]}),
     h('strong', {class: 'seat-holder', text: s.holder || (s.status === 'filled' ? 'Name not on record' : s.status === 'unknown' ? (com.method === 'election_results' ? 'Write-in winner, or no clear winner; not named in results' : 'No result on record') : s.status === 'empty_no_filer' ? 'Occupancy unverified' : 'No winner at source date')}),
-    s.source_url && s.source_checked_at ? h('small', {class: 'seat-evidence'}, h('a', {href: s.source_url, text: 'Roster checked ' + longDate(s.source_checked_at)})) : null)))
+    s.source_url && s.source_checked_at ? h('small', {class: 'seat-evidence'}, h('a', {href: s.source_url, text: 'Source checked ' + longDate(s.source_checked_at)})) : null)))
     : h('p', {class: 'lede', text: !com || !com.precincts.length ? 'No public committee record was found for ' + county + ' County.'
       : 'This map precinct has no matching committee unit in ' + county + ' County\'s record. Some committees elect by municipality or at large; the county record (JSON) lists every documented unit.'});
   $('panel').replaceChildren(...[
@@ -1016,8 +1019,8 @@ function wireSearch() {
 
 /* ---------- Start ---------- */
 async function start() {
-  const [geo, meta, chairs, vac] = await Promise.all([json('counties.geojson'), loadMeta(), json('committee/summary.json').catch(() => null),
-    json('committee/vacancies.json').catch(() => null)]);
+  const [geo, meta, chairs, vac] = await Promise.all([json('counties.geojson'), loadMeta(), json('committee/summary.json' + COMMITTEE_DATA_VERSION).catch(() => null),
+    json('committee/vacancies.json' + COMMITTEE_DATA_VERSION).catch(() => null)]);
   if (chairs) committee = {schedule: null, ...chairs};
   if (vac) { vacancies = vac; for (const r of vac.rows) vacancyCount.set(r[0], (vacancyCount.get(r[0]) || 0) + 1); }
   countyInfo = meta;

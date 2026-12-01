@@ -1,6 +1,6 @@
 {
   "county": "Berks",
-  "checked_at": "2026-11-28",
+  "checked_at": "2026-12-01",
   "method": "election_results",
   "election": "May 19, 2026 General Primary",
   "as_of": "2026-06-05",
@@ -42,6 +42,12 @@
       "type": "rules",
       "as_of": "2026-03-14",
       "sha256": "fd25e3b85d40c830f6502bbbe0226fa7ed34850d51712bf309b8d3ff4fdb836d"
+    },
+    {
+      "url": "https://berksgop.org/members",
+      "title": "Berks GOP members and governance directory, checked December 1, 2026; no precinct seating roster verified",
+      "type": "source_directory",
+      "as_of": "2026-12-01"
     }
   ],
   "precincts": [
@@ -3543,5 +3549,5 @@
     "empty_no_filer": 0,
     "unknown": 22
   },
-  "notes": "Seats are the Republican county committee contests printed in the county's official 2026 primary summary report: every one of the 202 precincts has a Committeeman and a Committeewoman contest, and 128 precincts also have a County Committeeperson contest (113 vote-for-1, 14 vote-for-2, 1 vote-for-3), so seats per precinct range from 2 to 5. The March 14, 2026 Berks GOP bylaws provide one Committeeman, one Committeewoman, and bonus Committeeperson seats per precinct and require at least ten votes to elect a committeeperson. Status is as of the June 5 official election certification: a filed candidate with votes = filled (marked unknown if the write-in total exceeded that candidate or a tie decided the last seat); no filed candidate and fewer than ten total write-in votes = empty because no individual write-in could meet the party's ten-vote election threshold; an unfilled additional seat in a multi-seat contest with fewer than ten total write-ins = empty; a contest with at least ten total write-ins and no identifiable certified winner = unknown. The county states that write-in winners were reviewed at the June 5 certification meeting and included in the official Grand Totals report. Its two certified write-in winners (Bradley O. Gammons for Albany Twp Committeeman and Ericka M. Thomas-Ernst for Rockland Twp 2 Committeeperson) are counted filled and named from the official report; unresolved write-in totals remain unknown. Appointments after the primary are not reflected. Holder names come from winning ballot candidates and certified write-in winners in the official results export."
+  "notes": "Seats are the Republican county committee contests printed in the county's official 2026 primary summary report: every one of the 202 precincts has a Committeeman and a Committeewoman contest, and 128 precincts also have a County Committeeperson contest (113 vote-for-1, 14 vote-for-2, 1 vote-for-3), so seats per precinct range from 2 to 5. The March 14, 2026 Berks GOP bylaws provide one Committeeman, one Committeewoman, and bonus Committeeperson seats per precinct and require at least ten votes to elect a committeeperson. Status is as of the June 5 official election certification: a filed candidate with votes = filled (marked unknown if the write-in total exceeded that candidate or a tie decided the last seat); no filed candidate and fewer than ten total write-in votes = empty because no individual write-in could meet the party's ten-vote election threshold; an unfilled additional seat in a multi-seat contest with fewer than ten total write-ins = empty; a contest with at least ten total write-ins and no identifiable certified winner = unknown. The county states that write-in winners were reviewed at the June 5 certification meeting and included in the official Grand Totals report. Its two certified write-in winners (Bradley O. Gammons for Albany Twp Committeeman and Ericka M. Thomas-Ernst for Rockland Twp 2 Committeeperson) are counted filled and named from the official report; unresolved write-in totals remain unknown. Appointments after the primary are not reflected. Holder names come from winning ballot candidates and certified write-in winners in the official results export. December 1, 2026 review: the county publishes write-in ballot snippets and states the validated winners appear in the June 5 Grand Totals report. The snippets are not an appointment or membership roster. The county party’s public members page provides rules and governance documents without a dated precinct seating roster. Several precincts have bonus seats, which are excluded from the exactly-two-seat map count."
 }

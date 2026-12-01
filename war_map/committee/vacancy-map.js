@@ -1,6 +1,7 @@
 'use strict';
 
 const ROSTER_CUTOFF = '2026-11-01';
+const DATA_VERSION = '?v=20261201-both';
 const SVG = 'http://www.w3.org/2000/svg';
 const format = new Intl.NumberFormat('en-US');
 const byId = id => document.getElementById(id);
@@ -11,6 +12,7 @@ const evidenceDate = iso => iso
 const metricInfo = {
   recent: {label: 'Recent roster openings', note: 'Explicit vacancies in county or party rosters dated or checked Nov. 1, 2026 or later.', colors: ['#f4dcda', '#eab4b2', '#d68b88', '#c47976']},
   earlier: {label: 'Earlier gaps', note: 'Seats recorded empty in election results or earlier rosters. Later appointments or rulings may change these figures.', colors: ['#f7e7c8', '#f2d49a', '#e9bb74', '#dfab62']},
+  both: {label: 'Two-seat precincts with both open', note: 'Both positions were documented empty at the source date. Select a county to see precincts and their dated sources.', colors: ['#ebdff3', '#dbc5e8', '#cdb0df', '#b897cc']},
   unverified: {label: 'Unverified occupancy', note: 'The sum of unknown seats and seats with no filed candidate. Counties without a verified inventory may have additional uncounted seats.', colors: ['#e0e9f3', '#ccdced', '#aec6df', '#94b2d3']}
 };
 const labelOffsets = {Delaware: [-11, 11], Philadelphia: [24, 12], Montour: [3, -6]};
@@ -22,7 +24,7 @@ function metricValues(record) {
   const recent = Object.entries(record.roster_vacancies || {})
     .filter(([date]) => date >= ROSTER_CUTOFF)
     .reduce((total, [, count]) => total + count, 0);
-  return {recent, earlier: record.empty - recent, unverified: record.unknown + record.empty_no_filer};
+  return {recent, earlier: record.empty - recent, unverified: record.unknown + record.empty_no_filer, both: record.both_open || 0};
 }
 
 function countyGeometry(geometry) {
@@ -82,7 +84,7 @@ async function loadJSON(url) {
 }
 
 async function start() {
-  const [summary, geo] = await Promise.all([loadJSON('summary.json'), loadJSON('../counties.geojson')]);
+  const [summary, geo] = await Promise.all([loadJSON('summary.json' + DATA_VERSION), loadJSON('../counties.geojson')]);
   const counties = Object.entries(summary.counties).map(([name, record]) => ({name, record, values: metricValues(record)}));
   const totals = Object.fromEntries(Object.keys(metricInfo).map(key => [key, counties.reduce((sum, county) => sum + county.values[key], 0)]));
   const shapes = new Map(geo.features.map(feature => [feature.properties.county, countyGeometry(feature.geometry)]));
@@ -92,13 +94,64 @@ async function start() {
   const status = byId('county-status');
   const precinctLink = byId('precinct-link');
   const groups = new Map();
+  const params = new URLSearchParams(location.search);
+  const requestedMetric = params.get('metric');
   let selected = null;
-  let metric = 'recent';
+  let metric = Object.hasOwn(metricInfo, requestedMetric) ? requestedMetric : 'recent';
+  byId('metrics').querySelector('[value="' + metric + '"]').checked = true;
 
-  for (const key of Object.keys(metricInfo)) byId(key + '-total').textContent = number(totals[key]);
+  for (const key of ['recent', 'earlier', 'unverified']) byId(key + '-total').textContent = number(totals[key]);
   byId('coverage').textContent = summary.counties_counted + ' complete county inventories · ' +
     counties.filter(county => county.record.coverage === 'partial').map(county => county.name).join(', ') +
     ' have partial coverage. Totals include available partial records. A dash means the selected measure has no verified seat inventory.';
+
+  async function renderBothOpen(county) {
+    const panel = byId('both-open-panel');
+    const list = byId('both-open-list');
+    const {name, record, values} = county;
+    panel.hidden = !values.both;
+    byId('both-open-heading').textContent = name + ' County · ' + number(values.both) + ' precincts with both seats open at source date';
+    if (!values.both) {
+      list.replaceChildren();
+      return;
+    }
+    if (metric === 'both') panel.open = true;
+    list.textContent = 'Loading precincts…';
+    try {
+      const doc = await loadJSON(record.file + DATA_VERSION);
+      if (selected !== county) return;
+      const sources = new Map(doc.sources.map(source => [source.url, source]));
+      const baseSource = doc.sources.find(source => source.type === (doc.method === 'roster' ? 'roster' : 'results'));
+      const precincts = doc.precincts.filter(p => p.unit_type !== 'at_large' &&
+        p.seats.length === 2 && p.seats.every(seat => seat.status === 'empty'));
+      list.replaceChildren(...precincts.map(p => {
+        const li = document.createElement('li');
+        if (p.map_id) {
+          const link = document.createElement('a');
+          link.href = countyURL(name) + '&precinct=' + encodeURIComponent(p.map_id);
+          link.textContent = p.name;
+          li.append(link);
+        } else li.append(p.name);
+        const evidence = p.seats.map(seat => sources.get(seat.source_url || p.source_url) || baseSource);
+        const distinct = [...new Set(evidence)];
+        const freshRoster = evidence.every(source => source?.type === 'roster' && source.as_of >= ROSTER_CUTOFF);
+        li.append(' · ' + (freshRoster ? 'Recent roster' : 'Historical evidence') + ' · ');
+        distinct.forEach((source, i) => {
+          if (i) li.append(' / ');
+          const date = evidenceDate(source?.as_of || doc.as_of);
+          if (source) {
+            const link = document.createElement('a');
+            link.href = source.url;
+            link.textContent = date;
+            li.append(link);
+          } else li.append(date);
+        });
+        return li;
+      }));
+    } catch {
+      if (selected === county) list.textContent = 'Precinct evidence could not load. Try selecting the county again.';
+    }
+  }
 
   function chooseCounty(county) {
     selected = county;
@@ -106,11 +159,12 @@ async function start() {
     for (const row of rows.rows) row.classList.toggle('selected', row.dataset.county === county.name);
     const {values, record, name} = county;
     const counts = record.seats
-      ? number(values.recent) + ' recent openings · ' + number(values.earlier) + ' earlier gaps · ' + number(values.unverified) + ' unverified'
+      ? number(values.recent) + ' recent openings · ' + number(values.earlier) + ' earlier gaps · ' + number(values.unverified) + ' unverified · ' + number(values.both) + ' two-seat precincts with both open at source date'
       : 'No verified seat inventory';
     status.textContent = name + ' County · ' + counts;
     precinctLink.href = countyURL(name);
     precinctLink.textContent = 'Explore ' + name + ' precinct seats →';
+    renderBothOpen(county);
   }
 
   for (const county of counties) {
@@ -138,6 +192,7 @@ async function start() {
   function renderMetric() {
     const info = metricInfo[metric];
     stateCaption.textContent = 'County labels show ' + info.label.toLowerCase() + '. ' + info.note;
+    if (metric === 'both') stateCaption.textContent += ' ' + number(totals.both) + ' recorded statewide.';
     byId('svg-title').textContent = 'Pennsylvania county map showing ' + info.label.toLowerCase();
     for (const county of counties) {
       const mark = groups.get(county.name);
@@ -179,7 +234,7 @@ async function start() {
         link.title = primary.title;
         source.append(link);
       } else source.textContent = base;
-      const valuesToShow = [values.recent, values.earlier, record.unknown, record.empty_no_filer, record.filled, record.seats];
+      const valuesToShow = [values.recent, values.earlier, values.both, record.unknown, record.empty_no_filer, record.filled, record.seats];
       row.append(heading, ...valuesToShow.map(value => td(record.seats ? value : null)), source);
       return row;
     }));
@@ -189,6 +244,7 @@ async function start() {
     if (!Object.hasOwn(metricInfo, event.target.value)) return;
     metric = event.target.value;
     renderMetric();
+    if (metric === 'both' && selected) byId('both-open-panel').open = Boolean(selected.values.both);
   });
   byId('screenshot').addEventListener('click', event => {
     const on = document.body.classList.toggle('screenshot-mode');
@@ -196,6 +252,8 @@ async function start() {
     event.currentTarget.textContent = on ? 'Exit screenshot mode' : 'Screenshot mode';
   });
   renderMetric();
+  const initialCounty = counties.find(county => county.name === params.get('county'));
+  if (initialCounty) chooseCounty(initialCounty);
 }
 
 start().catch(error => {

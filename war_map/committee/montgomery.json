@@ -1,6 +1,6 @@
 {
  "county": "Montgomery",
- "checked_at": "2026-11-28",
+ "checked_at": "2026-12-01",
  "method": "election_results",
  "election": "May 19, 2026 General Primary",
  "as_of": "2026-06-08",
@@ -24,6 +24,12 @@
    "title": "Abington Township Rockledge Borough Republican Organization committee-member page; undated roll call conflicts with multiple county-certified 2026 precinct results, so not used for current seat status",
    "type": "source_directory",
    "as_of": "2026-11-28"
+  },
+  {
+   "url": "https://www.wissgop.com/meet-our-team",
+   "title": "Wissahickon Republicans historical Whitpain and Ambler precinct roster, rechecked December 1, 2026; later county results take precedence",
+   "type": "source_directory",
+   "as_of": "2026-12-01"
   }
  ],
  "precincts": [
@@ -6355,5 +6361,5 @@
   "empty_no_filer": 0,
   "unknown": 72
  },
- "notes": "Each of 428 precincts has a \"Republican Committeeperson (Vote for 2)\" contest, so seats are labelled \"Committeeperson\". The file name says \"Unofficial\", but its pages are marked OFFICIAL RESULTS and dated 6/8/2026. The appended county notice lists the leading write-in candidate for each office eligible for write-in adjudication, with a 10-vote minimum for committeeperson, and says offices not listed did not qualify. Filled = a ballot candidate in the top two with more than the write-in total, or with any votes where no write-in was listed for the precinct. Empty = an open seat with no ballot candidate and no listed write-in. Unknown = a seat tied to a listed write-in (72 rows), because the county says it is still verifying write-in winners' eligibility. The precinct count (428) differs from the 426 in war_map/counties.geojson. Holder names come from the official results export: on each seat already counted as filled, the winning ballot candidate as printed (named write-ins are never used). Public local-roster review (2026-11-28): the undated ATRO Abington/Rockledge page lists many names in districts where the county 2026 official report has different winners or no elected candidate (for example Abington 1-1 and Rockledge). Its membership date is not established, so no seat was promoted or overwritten from that page."
+ "notes": "Each of 428 precincts has a \"Republican Committeeperson (Vote for 2)\" contest, so seats are labelled \"Committeeperson\". The file name says \"Unofficial\", but its pages are marked OFFICIAL RESULTS and dated 6/8/2026. The appended county notice lists the leading write-in candidate for each office eligible for write-in adjudication, with a 10-vote minimum for committeeperson, and says offices not listed did not qualify. Filled = a ballot candidate in the top two with more than the write-in total, or with any votes where no write-in was listed for the precinct. Empty = an open seat with no ballot candidate and no listed write-in. Unknown = a seat tied to a listed write-in (72 rows), because the county says it is still verifying write-in winners' eligibility. The precinct count (428) differs from the 426 in war_map/counties.geojson. Holder names come from the official results export: on each seat already counted as filled, the winning ballot candidate as printed (named write-ins are never used). Public local-roster review (2026-11-28): the undated ATRO Abington/Rockledge page lists many names in districts where the county 2026 official report has different winners or no elected candidate (for example Abington 1-1 and Rockledge). Its membership date is not established, so no seat was promoted or overwritten from that page. December 1, 2026 review: the county report lists the leading write-in in Whitpain 8 with 17 votes, but expressly says eligibility is still being verified. The local Whitpain/Ambler roster agrees with both June gaps in Whitpain 5 and 6 and Ambler 2. The roster predates the primary and conflicts with the June results in Whitpain 7, so it does not establish current vacancies or accepted write-in outcomes."
 }

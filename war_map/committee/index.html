@@ -6,8 +6,8 @@
 <title>Pennsylvania Republican Committee Vacancies | PA Civic Atlas</title>
 <meta name="description" content="Map and county-by-county breakdown of Republican precinct committee vacancies, older election gaps, and unknown seats in Pennsylvania.">
 <link rel="icon" href="../../favicon.ico">
-<link rel="stylesheet" href="vacancy-map.css">
-<script src="vacancy-map.js?v=20261201-evidence" defer></script>
+<link rel="stylesheet" href="vacancy-map.css?v=20261201-both">
+<script src="vacancy-map.js?v=20261201-both" defer></script>
 </head>
 <body>
 <header class="site-header">
@@ -34,6 +34,7 @@
       <label><input type="radio" name="metric" value="recent" checked> Recent roster openings</label>
       <label><input type="radio" name="metric" value="earlier"> Earlier gaps</label>
       <label><input type="radio" name="metric" value="unverified"> Unverified occupancy</label>
+      <label><input type="radio" name="metric" value="both"> Both seats open at source date</label>
     </fieldset>
     <figure>
       <svg id="county-map" viewBox="0 0 1000 565" aria-labelledby="svg-title">
@@ -53,12 +54,18 @@
       </div>
       <a id="precinct-link" href="../?layer=chairs">Explore precinct seats →</a>
     </div>
+    <details id="both-open-panel" hidden>
+      <summary id="both-open-heading">Precincts with both seats open</summary>
+      <p class="coverage">This list covers units assigned exactly two seats. Confirm current availability with the county party, especially for election results or older rosters.</p>
+      <ul id="both-open-list" class="both-open-list" aria-live="polite"></ul>
+    </details>
     <div class="table-wrap">
       <table>
         <thead><tr>
           <th scope="col">County</th>
           <th scope="col">Recent openings</th>
           <th scope="col">Earlier gaps</th>
+          <th scope="col">Both open<br><small>Precincts</small></th>
           <th scope="col">Unknown</th>
           <th scope="col">No filer</th>
           <th scope="col">Filled</th>
@@ -77,11 +84,30 @@
     </div>
     <div>
       <h3>Empty in earlier records</h3>
-      <p>These are historical gaps. Philadelphia’s June 2026 list predates a July court order recognizing additional write-in winners. Get a current roster before treating any June gap as open. <a href="https://vote.phila.gov/news/2026/06/02/2026-primary-committeepeople-write-in-results-reports/">City Commissioners’ June reports</a> · <a href="https://billypenn.com/2026/07/20/write-in-candidates-election-lawsuit-philadelphia-commissioners-wolfe/">July ruling coverage</a></p>
+      <p>These are historical gaps. Philadelphia’s June 2026 list predates a July court order recognizing additional write-in winners. The division workbook identifies 636 seats whose status is unverified because of recorded write-ins. Get a current roster before treating any June gap as open. <a href="https://vote.phila.gov/news/2026/06/02/2026-primary-committeepeople-write-in-results-reports/">City Commissioners’ June reports</a> · <a href="https://billypenn.com/2026/07/20/write-in-candidates-election-lawsuit-philadelphia-commissioners-wolfe/">July ruling coverage</a></p>
     </div>
     <div>
       <h3>Unverified occupancy</h3>
       <p>Includes unresolved write-ins and seats without a filed candidate. Adams and Delaware have partial inventories. Elk’s precinct committee seat count is unverified. <a href="https://countyofelkpa.gov/elk-county-offices/elections-voter-registration/election-results/">Elk County election records</a></p>
+    </div>
+  </section>
+  <section class="guidance county-evidence" aria-labelledby="review-heading">
+    <h2 id="review-heading">Four-county review · December 1, 2026</h2>
+    <div>
+      <h3>Philadelphia</h3>
+      <p>The division workbook records write-ins in 430 divisions with June gaps. The map moved 636 seats to unverified while retaining the 304 winners listed by the City Commissioners. <a href="https://vote.phila.gov/media/2026_Primary_Committeepeople_Results.xlsx">Division workbook</a></p>
+    </div>
+    <div>
+      <h3>Allegheny</h3>
+      <p>Certification minutes report 39 Republican committee write-in winners in aggregate. They do not identify their precincts. <a href="https://www.alleghenycounty.us/files/assets/county/v/1/government/elections/documents/board-of-elections/2026/06-08-2026-boe-meeting-minutes.pdf">Certification minutes</a></p>
+    </div>
+    <div>
+      <h3>Montgomery</h3>
+      <p>The county lists leading write-ins and says it is verifying eligibility. An older local roster agrees with the June gaps in Ambler 2 and Whitpain 5 and 6, but conflicts with June results in Whitpain 7. <a href="https://webapp07.montcopa.org/election/2026UnofficialPrimaryElectionSummaryReport.pdf">County report</a> · <a href="https://www.wissgop.com/meet-our-team">Local roster</a></p>
+    </div>
+    <div>
+      <h3>Berks</h3>
+      <p>The county points to its June Grand Totals for certified write-in winners. The public party directory did not supply a dated seating roster. The two-seat filter excludes precincts assigned bonus seats. <a href="https://www.berkspa.gov/departments/election-services/election-results/2024-general-primary-write-ins-7ba52d3353df3577294b5e04dd141583">County certification and write-ins</a> · <a href="https://berksgop.org/members">Berks GOP directory</a></p>
     </div>
   </section>
   <section class="guidance" aria-labelledby="guidance-heading">
