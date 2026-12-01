@@ -6,8 +6,8 @@
 <title>Pennsylvania precinct directory | PA Civic Atlas</title>
 <link rel="icon" href="../../favicon.ico">
 <link rel="stylesheet" href="../committee/vacancy-map.css?v=20261201-allegheny-precincts">
-<link rel="stylesheet" href="precincts.css?v=20261201-four-counties">
-<script src="precincts.js?v=20261201-four-counties" defer></script>
+<link rel="stylesheet" href="precincts.css?v=20261201-statewide">
+<script src="precincts.js?v=20261201-statewide" defer></script>
 </head>
 <body>
 <header class="site-header">
@@ -19,6 +19,7 @@
   <h1>Pennsylvania precinct directory</h1>
   <p class="subhead">November 2026 precinct records and polling locations from the Pennsylvania Department of State.</p>
   <p id="state-count" class="coverage" role="status">Loading the statewide directory…</p>
+  <a href="#coverage-heading">See boundary coverage by county</a>
   <div class="controls">
     <label for="county">County <select id="county"></select></label>
     <label for="search">Find a district or polling site <input id="search" type="search" placeholder="Name or district code"></label>
@@ -41,7 +42,7 @@
   <div class="precinct-layout">
     <section aria-labelledby="map-heading">
       <h2 id="map-heading">Polling locations</h2>
-      <div id="boundary-sources" class="boundary-sources" hidden>
+      <div id="boundary-sources" class="boundary-sources">
         <p id="boundary-count" class="coverage" role="status"></p>
         <label><input id="show-polling" type="checkbox"> Show polling locations</label>
         <p id="boundary-note"></p>
@@ -68,6 +69,18 @@
       </div>
     </section>
   </div>
+  <section class="county-section" aria-labelledby="coverage-heading">
+    <h2 id="coverage-heading">Boundary coverage by county</h2>
+    <p id="boundary-summary" class="coverage"></p>
+    <p>Verified counts reflect county GIS or published changes cross-checked against the November precinct totals. Reference shapes can predate precinct splits or mergers, even when totals match.</p>
+    <div class="table-wrap">
+      <table>
+        <thead><tr><th scope="col">County</th><th scope="col">November precincts</th><th scope="col">Shapes on map</th><th scope="col">Boundary status</th></tr></thead>
+        <tbody id="coverage-rows"></tbody>
+      </table>
+    </div>
+    <p><a id="reporting-source" href="https://www.pa.gov/content/dam/copapwp-pagov/en/vote/elections/pados_enrsupplementalboard_2026general.pdf">November election district totals</a></p>
+  </section>
   <section class="county-section" aria-labelledby="sources-heading">
     <h2 id="sources-heading">Sources and coverage</h2>
     <p>The statewide registration release includes precinct records and some precinct splits. The polling-location layer uses its own precinct codes. Marker positions show polling sites. Precinct boundary polygons and current committee occupancy require separate sources.</p>

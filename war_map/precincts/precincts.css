@@ -31,3 +31,8 @@
 .unlabeled-boundary { fill: url(#unlabeled-area); stroke: #7a8793; }
 #straban-boundaries { margin-bottom: 1.5rem; }
 #straban-boundaries img { display: block; width: min(100%, 36rem); height: auto; border: 1px solid var(--line); }
+
+.reference-map .precinct-outline { fill: #e1e6ed; stroke: #66798d; stroke-dasharray: 2 1; }
+.reference-map .precinct-outline.dimmed { opacity: .45; }
+.reference-map .precinct-outline:hover, .reference-map .precinct-outline.selected { fill: #f3cc72; }
+#coverage-heading { scroll-margin-top: 1rem; }

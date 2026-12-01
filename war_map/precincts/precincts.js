@@ -13,7 +13,11 @@ const localBoundaries = {
   Lancaster: 'https://services1.arcgis.com/I6XnrlnguPDoEObn/ArcGIS/rest/services/VotingDistricts/FeatureServer',
   Berks: 'https://www.berkspa.gov/departments/gis/map-gallery/election-services-maps',
   Montgomery: 'https://www.montgomerycountypa.gov/departments/voter-services/montgomery-county-districts-legislators-maps',
-  Philadelphia: 'https://votes.phila.gov/resources-data/election-resources/political-maps/'
+  Philadelphia: 'https://votes.phila.gov/resources-data/election-resources/political-maps/',
+  Clearfield: 'https://clearfieldcountypa.gov/197/Election-Voter-Registration',
+  Fayette: 'https://www.fayettecountypa.org/230/Election-Bureau',
+  Monroe: 'https://monroecountypa.gov/departments/assessment/resources/gis',
+  Washington: 'https://www.washingtoncopa.gov/elections'
 };
 
 const boundaryNotes = {
@@ -53,8 +57,9 @@ async function read(url) {
 }
 
 async function start() {
-  const [directory, geo] = await Promise.all([
-    read('november-2026.json?v=20261201'), read('../counties.geojson')
+  const [directory, geo, coverage] = await Promise.all([
+    read('november-2026.json?v=20261201'), read('../counties.geojson'),
+    read('coverage.json?v=20261201-statewide')
   ]);
   const countySelect = byId('county');
   const search = byId('search');
@@ -69,22 +74,42 @@ async function start() {
   const params = new URLSearchParams(window.location.search);
   countySelect.replaceChildren(...names.map(name => new Option(name, name)));
   countySelect.value = names.includes(params.get('county')) ? params.get('county') : names[0];
-  showPolling.checked = countySelect.value === 'Delaware';
+  showPolling.checked = countySelect.value === 'Delaware' || coverage.counties[countySelect.value].status === 'reference';
   search.value = params.get('q') || '';
   const records = Object.values(counties).reduce((sum, c) => sum + c.districts.length, 0);
   byId('state-count').textContent = format.format(records) + ' state precinct records across ' + names.length + ' counties.';
 
+  const coverageLabels = {verified: 'Verified', partial: 'Partially verified', reference: 'Reference only'};
+  const coverageRows = Object.entries(coverage.counties);
+  const reportingTotal = coverageRows.reduce((sum, [, info]) => sum + info.reportingCount, 0);
+  const verifiedTotal = coverageRows.reduce((sum, [, info]) =>
+    sum + (info.status === 'reference' ? 0 : info.mapCount), 0);
+  byId('boundary-summary').textContent = format.format(verifiedTotal) + ' verified map shapes across '
+    + coverageRows.filter(([, info]) => info.status !== 'reference').length + ' counties. Pennsylvania reported '
+    + format.format(reportingTotal) + ' precincts statewide.';
+  byId('reporting-source').href = coverage.reportingSource;
+  byId('coverage-rows').replaceChildren(...coverageRows.map(([county, info]) => {
+    const link = element('a', county);
+    link.href = '?county=' + encodeURIComponent(county);
+    const heading = element('th', null, [link]);
+    heading.scope = 'row';
+    let label = coverageLabels[info.status];
+    if (county === 'Adams' && info.status === 'reference') label += ' plus the official Straban map';
+    if (info.status === 'reference' && info.mapCount !== info.reportingCount) label += ' · count differs';
+    return element('tr', null, [heading, element('td', format.format(info.reportingCount)),
+      element('td', format.format(info.mapCount)), element('td', label)]);
+  }));
+
   function render() {
     const county = countySelect.value;
-    const note = boundaryNotes[county];
-    const layerUrl = county.toLowerCase() + '-boundaries.geojson';
-    byId('boundary-sources').hidden = !note;
+    const {status, file: layerUrl, reportingCount} = coverage.counties[county];
+    const isReference = status === 'reference';
     byId('straban-boundaries').hidden = county !== 'Adams';
     const state = layers.get(county);
-    if (note && !state) {
+    if (!state) {
       const pending = {};
       layers.set(county, pending);
-      read(layerUrl + '?v=20261201')
+      read(layerUrl + '?v=20261201-statewide')
         .then(data => {
           pending.paths = new Map(data.features.map(({properties, geometry}) =>
             [properties.id, pathData(rings(geometry))]));
@@ -113,12 +138,18 @@ async function start() {
     const matchedBoundaries = new Set(precinctFeatures.filter(({properties}) => exactCode
       ? properties.id.toLowerCase() === codeQuery : matches(properties.name + ' ' + properties.id))
       .map(({properties}) => properties.id));
-    byId('map-heading').textContent = layer ? 'Precinct boundaries' : 'Polling locations';
+    byId('map-heading').textContent = isReference ? 'Reference precinct boundaries' : 'Precinct boundaries';
+    map.classList.toggle('reference-map', isReference);
+    const countLabel = isReference ? ' reference shapes' : ' verified shapes';
+    const electionTotal = format.format(reportingCount) + ' precincts in the November election.';
+    const foundText = terms.length ? format.format(matchedBoundaries.size) + ' of ' : '';
+    const covered = format.format(precinctFeatures.length);
     byId('boundary-count').textContent = layer
-      ? (terms.length ? format.format(matchedBoundaries.size) + ' of ' + format.format(precinctFeatures.length) + ' precincts match.'
-        : format.format(precinctFeatures.length) + ' current precinct boundaries.')
+      ? foundText + covered + countLabel + '. ' + electionTotal
       : state?.error ? 'Boundary layer unavailable. Reload to try again.' : 'Loading ' + county + ' boundaries…';
-    byId('boundary-note').textContent = layer ? note : '';
+    byId('boundary-note').textContent = layer ? (layer.note ?? boundaryNotes[county]
+      ?? (isReference ? 'The statewide GIS uses older voting districts. Their geometry has not been verified for November 2026.'
+        : 'County GIS boundaries were cross-checked against the November election records.')) : '';
     byId('boundary-links').hidden = !layer;
     for (const [id, url] of [
       ['boundary-gis', layer?.sources[0]], ['boundary-verification', layer?.sources[1]], ['boundary-download', layer && layerUrl]
@@ -154,7 +185,8 @@ async function start() {
     boundaryLink.hidden = !boundaryUrl;
     if (boundaryUrl) boundaryLink.href = boundaryUrl;
     locationCaption.textContent = layer
-      ? 'Select a precinct outline to see its county code.' + (displayPolling ? ' Red markers show polling sites.' : '')
+      ? (isReference ? 'Select an outline to see its name and reference ID.' : 'Select a precinct outline to see its name and code.')
+        + (displayPolling ? ' Red markers show November polling sites.' : '')
       : locationPrompt;
 
     const shape = boundaries.get(county);
@@ -185,7 +217,7 @@ async function start() {
     };
     const precinctShapes = precinctFeatures.map(({properties}) => {
       const {id, name, previous} = properties;
-      const label = name + ' · ' + id;
+      const label = name + ' · ' + id + (isReference ? ' (reference)' : '');
       const path = svg('path', {
         class: 'precinct-outline' + (matchedBoundaries.has(id) ? '' : ' dimmed'),
         'data-precinct': id,
@@ -248,7 +280,7 @@ async function start() {
     byId('site-list').replaceChildren(...siteItems);
   }
   countySelect.addEventListener('change', () => {
-    showPolling.checked = countySelect.value === 'Delaware';
+    showPolling.checked = countySelect.value === 'Delaware' || coverage.counties[countySelect.value].status === 'reference';
     render();
   });
   search.addEventListener('input', render);
