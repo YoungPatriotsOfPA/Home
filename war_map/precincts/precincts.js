@@ -11,7 +11,17 @@ const localBoundaries = {
   Chester: 'https://www.chesco.org/5182/Precinct-Maps',
   Delaware: 'https://delcopa.gov/sites/default/files/2026-02/2026-Precinct-Consolidation-Overview-and-Maps-2-19-2026.pdf',
   Lancaster: 'https://services1.arcgis.com/I6XnrlnguPDoEObn/ArcGIS/rest/services/VotingDistricts/FeatureServer',
+  Berks: 'https://www.berkspa.gov/departments/gis/map-gallery/election-services-maps',
+  Montgomery: 'https://www.montgomerycountypa.gov/departments/voter-services/montgomery-county-districts-legislators-maps',
   Philadelphia: 'https://votes.phila.gov/resources-data/election-resources/political-maps/'
+};
+
+const boundaryNotes = {
+  Allegheny: 'County GIS matches the November polling-place codes. The registration list counts the two congressional portions of Swissvale District 2 separately. The map shows their combined precinct.',
+  Berks: 'Exeter 10 and Perry are shown as whole precincts. The hatched Adamstown area in the GIS has no Berks polling-place precinct code.',
+  Delaware: 'Boundaries use the county’s January GIS polygons and its official consolidation list. The hatched area has no precinct label in the GIS source.',
+  Montgomery: 'The county GIS includes separately drawn ballot districts within some precincts. The map shows each whole voting precinct.',
+  Philadelphia: 'City GIS and the November polling-place list agree on 1,703 divisions. The state registration file also lists Ward 26, Division 24, for which those sources show no current boundary.'
 };
 
 function element(tag, text, children = []) {
@@ -52,58 +62,81 @@ async function start() {
   const locationCaption = byId('location');
   const locationPrompt = locationCaption.textContent;
   const showPolling = byId('show-polling');
-  let delaware, delawareLoading, delawareError;
-  const delawarePaths = new Map();
+  const layers = new Map();
   const counties = directory.counties;
   const names = Object.keys(counties);
   const boundaries = new Map(geo.features.map(f => [f.properties.county, f.geometry]));
   const params = new URLSearchParams(window.location.search);
   countySelect.replaceChildren(...names.map(name => new Option(name, name)));
   countySelect.value = names.includes(params.get('county')) ? params.get('county') : names[0];
+  showPolling.checked = countySelect.value === 'Delaware';
   search.value = params.get('q') || '';
   const records = Object.values(counties).reduce((sum, c) => sum + c.districts.length, 0);
   byId('state-count').textContent = format.format(records) + ' state precinct records across ' + names.length + ' counties.';
 
   function render() {
     const county = countySelect.value;
-    const isDelaware = county === 'Delaware';
-    const displayBoundaries = isDelaware && Boolean(delaware);
-    const displayPolling = !isDelaware || showPolling.checked;
-    byId('delaware-sources').hidden = !isDelaware;
+    const note = boundaryNotes[county];
+    const layerUrl = county.toLowerCase() + '-boundaries.geojson';
+    byId('boundary-sources').hidden = !note;
     byId('straban-boundaries').hidden = county !== 'Adams';
-    if (isDelaware && !delawareLoading && !delaware) {
-      delawareLoading = read('delaware-boundaries.geojson?v=20261201')
-        .then(layer => {
-          for (const {properties, geometry} of layer.features) {
-            delawarePaths.set(properties.id, pathData(rings(geometry)));
-          }
-          delaware = layer;
+    const state = layers.get(county);
+    if (note && !state) {
+      const pending = {};
+      layers.set(county, pending);
+      read(layerUrl + '?v=20261201')
+        .then(data => {
+          pending.paths = new Map(data.features.map(({properties, geometry}) =>
+            [properties.id, pathData(rings(geometry))]));
+          pending.data = data;
         })
         .catch(error => {
-          delawareError = true;
+          pending.error = true;
           console.error(error);
         })
-        .then(render);
+        .then(() => {
+          if (countySelect.value === county) render();
+        });
     }
+    const layer = state?.data;
+    const displayPolling = !layer || showPolling.checked;
     const query = normalized(search.value);
     const terms = query.split(' ').filter(Boolean);
     const matches = value => {
       const text = normalized(value);
       return terms.every(term => text.includes(term));
     };
-    const precinctFeatures = displayBoundaries ? delaware.features : [];
-    const matchedBoundaries = new Set(precinctFeatures.filter(({properties}) =>
-      matches(properties.name + ' ' + properties.id)).map(({properties}) => properties.id));
-    byId('map-heading').textContent = displayBoundaries ? 'Precinct boundaries' : 'Polling locations';
-    byId('boundary-count').textContent = displayBoundaries
-      ? (terms.length ? matchedBoundaries.size + ' of ' + precinctFeatures.length + ' current precincts match.'
-        : precinctFeatures.length + ' current precinct boundaries.')
-      : delawareError ? 'Boundary layer unavailable. Reload to try again.' : 'Loading the Delaware County boundaries…';
+    const precinctFeatures = layer?.features ?? [];
+    const codeQuery = query.replaceAll(' ', '');
+    const wardDivisionCode = county === 'Philadelphia' && /^\d{2}[- ]?\d{2}$/.test(search.value.trim());
+    const exactCode = wardDivisionCode || precinctFeatures.some(({properties}) => properties.id.toLowerCase() === codeQuery);
+    const matchedBoundaries = new Set(precinctFeatures.filter(({properties}) => exactCode
+      ? properties.id.toLowerCase() === codeQuery : matches(properties.name + ' ' + properties.id))
+      .map(({properties}) => properties.id));
+    byId('map-heading').textContent = layer ? 'Precinct boundaries' : 'Polling locations';
+    byId('boundary-count').textContent = layer
+      ? (terms.length ? format.format(matchedBoundaries.size) + ' of ' + format.format(precinctFeatures.length) + ' precincts match.'
+        : format.format(precinctFeatures.length) + ' current precinct boundaries.')
+      : state?.error ? 'Boundary layer unavailable. Reload to try again.' : 'Loading ' + county + ' boundaries…';
+    byId('boundary-note').textContent = layer ? note : '';
+    byId('boundary-links').hidden = !layer;
+    for (const [id, url] of [
+      ['boundary-gis', layer?.sources[0]], ['boundary-verification', layer?.sources[1]], ['boundary-download', layer && layerUrl]
+    ]) {
+      const link = byId(id);
+      if (url) link.href = url;
+      else link.removeAttribute('href');
+    }
 
     const {districts, pollingSites} = counties[county];
-    const districtsFound = districts.filter(([code, label]) => matches(label + ' ' + code));
-    const sitesFound = pollingSites.filter(([, , name, address, precincts]) =>
-      matches([name, address, ...precincts.flat()].join(' ')));
+    const districtsFound = districts.filter(([code, label]) => {
+      if (!wardDivisionCode) return matches(label + ' ' + code);
+      const wardDivision = label.match(/\bW (\d+) P (\d+)\b/);
+      return wardDivision && wardDivision.slice(1).map(part => part.padStart(2, '0')).join('') === codeQuery;
+    });
+    const sitesFound = pollingSites.filter(([, , name, address, precincts]) => exactCode
+      ? precincts.some(([code]) => code.toLowerCase() === codeQuery)
+      : matches([name, address, ...precincts.flat()].join(' ')));
 
     byId('district-count').textContent = format.format(districtsFound.length) + ' of ' + format.format(districts.length) + ' records in ' + county + ' County.';
     byId('districts').replaceChildren(...districtsFound.map(([code, label]) => {
@@ -120,7 +153,7 @@ async function start() {
     const boundaryUrl = localBoundaries[county];
     boundaryLink.hidden = !boundaryUrl;
     if (boundaryUrl) boundaryLink.href = boundaryUrl;
-    locationCaption.textContent = displayBoundaries
+    locationCaption.textContent = layer
       ? 'Select a precinct outline to see its county code.' + (displayPolling ? ' Red markers show polling sites.' : '')
       : locationPrompt;
 
@@ -134,7 +167,7 @@ async function start() {
     const width = Math.max(...xs) - x, height = Math.max(...ys) - y;
     const margin = Math.max(width, height) * .04;
     map.setAttribute('viewBox', [x - margin, y - margin, width + 2 * margin, height + 2 * margin].join(' '));
-    map.setAttribute('aria-label', county + ' County ' + (displayBoundaries ? 'precinct boundaries' : 'outline')
+    map.setAttribute('aria-label', county + ' County ' + (layer ? 'precinct boundaries' : 'outline')
       + (displayPolling ? ' with polling locations' : ''));
 
     const outline = svg('path', {
@@ -156,7 +189,7 @@ async function start() {
       const path = svg('path', {
         class: 'precinct-outline' + (matchedBoundaries.has(id) ? '' : ' dimmed'),
         'data-precinct': id,
-        d: delawarePaths.get(id)
+        d: state.paths.get(id)
       });
       const title = svg('title', {});
       title.textContent = label;
@@ -166,14 +199,14 @@ async function start() {
         selectedMarker = path;
         path.classList.add('selected');
         locationCaption.replaceChildren(element('strong', label));
-        if (previous.length !== 1 || previous[0] !== id) {
+        if (previous && (previous.length !== 1 || previous[0] !== id)) {
           locationCaption.append(document.createElement('br'),
             document.createTextNode('Former county codes: ' + previous.join(', ')));
         }
       });
       return path;
     });
-    if (displayBoundaries) {
+    if (layer?.unlabeledSourceArea) {
       const defs = svg('defs', {});
       const pattern = svg('pattern', {
         id: 'unlabeled-area', width: .9, height: .9, patternUnits: 'userSpaceOnUse',
@@ -182,7 +215,7 @@ async function start() {
       pattern.append(svg('path', {d: 'M0 0V.9', stroke: '#8a97a4', 'stroke-width': '.17'}));
       defs.append(pattern);
       precinctShapes.push(defs, svg('path', {
-        class: 'unlabeled-boundary', d: pathData(rings(delaware.unlabeledSourceArea))
+        class: 'unlabeled-boundary', d: pathData(rings(layer.unlabeledSourceArea))
       }));
     }
     for (const {site, point: [cx, cy]} of sites) {
@@ -214,7 +247,10 @@ async function start() {
     map.replaceChildren(outline, ...precinctShapes, ...markers);
     byId('site-list').replaceChildren(...siteItems);
   }
-  countySelect.addEventListener('change', render);
+  countySelect.addEventListener('change', () => {
+    showPolling.checked = countySelect.value === 'Delaware';
+    render();
+  });
   search.addEventListener('input', render);
   showPolling.addEventListener('change', render);
   render();

@@ -6,8 +6,8 @@
 <title>Pennsylvania precinct directory | PA Civic Atlas</title>
 <link rel="icon" href="../../favicon.ico">
 <link rel="stylesheet" href="../committee/vacancy-map.css?v=20261201-allegheny-precincts">
-<link rel="stylesheet" href="precincts.css?v=20261201-boundaries">
-<script src="precincts.js?v=20261201-boundaries" defer></script>
+<link rel="stylesheet" href="precincts.css?v=20261201-four-counties">
+<script src="precincts.js?v=20261201-four-counties" defer></script>
 </head>
 <body>
 <header class="site-header">
@@ -41,11 +41,11 @@
   <div class="precinct-layout">
     <section aria-labelledby="map-heading">
       <h2 id="map-heading">Polling locations</h2>
-      <div id="delaware-sources" class="boundary-sources" hidden>
+      <div id="boundary-sources" class="boundary-sources" hidden>
         <p id="boundary-count" class="coverage" role="status"></p>
-        <label><input id="show-polling" type="checkbox" checked> Show polling locations</label>
-        <p>2026 boundaries use the county’s January GIS polygons and its official consolidation list. The pale hatched area has no precinct label in the GIS source.</p>
-        <p><a href="https://maps.pasda.psu.edu/ArcGIS/rest/services/pasda/DelawareCounty/MapServer/9">January GIS</a> · <a href="https://delcopa.gov/sites/default/files/2026-01/2026-List-of-Delaware-County-Precincts-after-consolidations.pdf">Current list</a> · <a href="delaware-boundaries.geojson" download>Download GeoJSON</a></p>
+        <label><input id="show-polling" type="checkbox"> Show polling locations</label>
+        <p id="boundary-note"></p>
+        <p id="boundary-links" hidden><a id="boundary-gis">GIS source</a> · <a id="boundary-verification">Precinct verification</a> · <a id="boundary-download" download>Download GeoJSON</a></p>
       </div>
       <p id="polling-count" class="coverage"></p>
       <figure>
