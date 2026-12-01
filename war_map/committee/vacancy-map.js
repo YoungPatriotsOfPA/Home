@@ -1,7 +1,7 @@
 'use strict';
 
 const ROSTER_CUTOFF = '2026-11-01';
-const DATA_VERSION = '?v=20261201-local-rosters';
+const DATA_VERSION = '?v=20261201-appointments';
 const SVG = 'http://www.w3.org/2000/svg';
 const format = new Intl.NumberFormat('en-US');
 const byId = id => document.getElementById(id);
@@ -161,6 +161,13 @@ async function start() {
             li.append(link);
           } else li.append(date);
         });
+        if (name === 'Philadelphia' && p.name.startsWith('30-')) {
+          const link = document.createElement('a');
+          link.href = '#appointment-ward-30';
+          link.textContent = 'Appointment steps';
+          link.setAttribute('aria-label', 'Appointment steps for Philadelphia division ' + p.name);
+          li.append(' · ', link);
+        }
         return li;
       }));
     } catch {
@@ -179,6 +186,8 @@ async function start() {
     status.textContent = name + ' County · ' + counts;
     precinctLink.href = countyURL(name);
     precinctLink.textContent = 'Explore ' + name + ' precinct seats →';
+    const countyGuide = document.getElementById('appointment-' + name.toLowerCase());
+    byId('appointment-link').href = '#' + (countyGuide?.id || 'appointment-other');
     renderBothOpen(county);
   }
 

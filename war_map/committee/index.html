@@ -6,8 +6,8 @@
 <title>Pennsylvania Republican Committee Vacancies | PA Civic Atlas</title>
 <meta name="description" content="Map and county-by-county breakdown of Republican precinct committee vacancies, older election gaps, and unknown seats in Pennsylvania.">
 <link rel="icon" href="../../favicon.ico">
-<link rel="stylesheet" href="vacancy-map.css?v=20261201-both">
-<script src="vacancy-map.js?v=20261201-local-rosters" defer></script>
+<link rel="stylesheet" href="vacancy-map.css?v=20261201-appointments">
+<script src="vacancy-map.js?v=20261201-appointments" defer></script>
 </head>
 <body>
 <header class="site-header">
@@ -23,7 +23,7 @@
       </div>
       <button id="screenshot" type="button" aria-pressed="false">Screenshot mode</button>
     </div>
-    <p class="subhead">Precinct committee seats by county and quality of evidence.</p>
+    <p class="subhead">Precinct committee seats by county and quality of evidence. <a href="#appointments">How to request an appointment</a></p>
     <div class="totals" aria-label="Statewide evidence totals">
       <div class="total recent"><strong id="recent-total">—</strong><span>Open in recent rosters</span></div>
       <div class="total earlier"><strong id="earlier-total">—</strong><span>Empty in earlier records</span></div>
@@ -53,7 +53,10 @@
         <h2 id="county-heading">County breakdown</h2>
         <p id="county-status" aria-live="polite">Select a county on the map or in the table.</p>
       </div>
-      <a id="precinct-link" href="../?layer=chairs">Explore precinct seats →</a>
+      <nav class="county-links" aria-label="County actions">
+        <a id="precinct-link" href="../?layer=chairs">Explore precinct seats →</a>
+        <a id="appointment-link" href="#appointments">Appointment steps and contacts ↓</a>
+      </nav>
     </div>
     <details id="both-open-panel" hidden>
       <summary id="both-open-heading">Precincts with both seats open</summary>
@@ -75,6 +78,71 @@
         </tr></thead>
         <tbody id="county-rows"></tbody>
       </table>
+    </div>
+  </section>
+  <section class="guidance appointments" id="appointments" aria-labelledby="appointments-heading">
+    <header>
+      <h2 id="appointments-heading">Request a precinct appointment</h2>
+      <p>Eligible residents can ask the party to fill a verified vacancy between primaries. The party confirms availability and decides on the appointment. Rules and contacts checked December 1, 2026.</p>
+    </header>
+    <div id="appointment-ward-30" class="ward-appointment">
+      <h3>Philadelphia · Ward 30</h3>
+      <p>The ward’s November 30 roster listed 15 divisions with both seats open. <a href="?metric=both_recent&amp;county=Philadelphia#county-heading">View all 15 divisions on the map</a>.</p>
+      <ol>
+        <li>Confirm you live in the division and are registered Republican. <a href="https://phillygop.org/wards">Find your ward and division</a> · <a href="https://www.pa.gov/agencies/vote/voter-registration/check-my-registration-status">Check your registration</a></li>
+        <li>Contact Ward Leader <strong>Scott Cohen</strong> through the ward’s <a href="https://phillygop30thward.com/#start">Get in Touch form</a> or email <a href="mailto:info@phillygop30thward.com?subject=Ward%2030%20precinct%20appointment">info@phillygop30thward.com</a>. Include your name and division and ask whether a seat is still available and how to request appointment.</li>
+        <li>Follow the ward’s instructions and ask for written confirmation if appointed. Under Rule IX, Article 2, the City Committeeman, commonly called the ward leader, fills the vacancy for the rest of the term.</li>
+      </ol>
+      <p><a href="https://phillygop30thward.com/committee-seat.html">Ward 30 eligibility</a> · <a href="https://assets.ctfassets.net/i9q3kobl32q0/2Fl5mMO5dKQkKkI6SKeM4S/cc1f29f4ca07370fa160bed0726b3554/Republican_City_Committee_Rules__REVISED_ByLAWS__April_2014__1_.pdf#page=25">Philadelphia Republican rules</a></p>
+    </div>
+    <div id="appointment-philadelphia">
+      <h3>Philadelphia · Other wards</h3>
+      <ol>
+        <li>Check your division and Republican registration. Find the Republican leader for your ward.</li>
+        <li>Ask the ward leader to confirm a current vacancy and how to request appointment. If the ward leader position is open, ask the Republican City Committee to route your inquiry.</li>
+        <li>If appointed by the ward leader, confirm your division and effective date.</li>
+      </ol>
+      <p><a href="https://phillygop.org/wards">Ward leader directory</a> · <a href="mailto:admin@phillygop.com">Republican City Committee</a></p>
+    </div>
+    <div id="appointment-allegheny">
+      <h3>Allegheny</h3>
+      <ol>
+        <li>Find your local Republican chair by municipality or Pittsburgh council district. Share your precinct and Republican registration status and ask the chair to verify the open seat and route your request to the county chair.</li>
+        <li>The county chair can appoint someone who qualifies for election in that precinct. With the local chair’s consent, the county chair may appoint a registered Republican from elsewhere in the same municipality.</li>
+        <li>Ask when the county chair has signed the appointment certificate. Voting rights begin after it is signed.</li>
+      </ol>
+      <p><a href="https://www.allegheny.gop/local-committees">Local chairs</a> · <a href="https://www.allegheny.gop/">County party contact form</a> · <a href="https://irp.cdn-website.com/d2155d5d/files/uploaded/2022-07-09+RCAC+BYLAWS.pdf#page=2">Bylaws §§2.2–2.3</a></p>
+    </div>
+    <div id="appointment-montgomery">
+      <h3>Montgomery</h3>
+      <ol>
+        <li>Contact your township or borough Republican chair or area leader. Ask them to confirm a vacancy in your precinct and give you the current appointment instructions.</li>
+        <li>Show that you live and are registered Republican in the precinct. Ask about the same-municipality exception if Republicans are under 20% of that precinct’s registered voters.</li>
+        <li>The municipal chair or area leader sends your information to the county chair, who selects the replacement in consultation and with the agreement of the local or area leader. Ask when approval is recorded. The appointment covers the rest of the term. After a committee election, the bylaws generally pause appointments until county and area reorganization meetings have both occurred.</li>
+      </ol>
+      <p><a href="https://montgomerycountygop.com/about/">Township, borough and area leaders</a> · <a href="https://montgomerycountygop.com/contact/">County contact form</a> · <a href="https://montgomerycountygop.com/wp-content/uploads/2019/03/2019-Bylaws.pdf#page=4">Bylaws Article III</a></p>
+    </div>
+    <div id="appointment-berks">
+      <h3>Berks</h3>
+      <ol>
+        <li>Find your region chair or call the county office to be routed. Give your municipality and precinct. Ask which position is vacant, including whether it is a bonus seat.</li>
+        <li>Ask the region chair to nominate you. Submit the signed membership application and notarized candidate affidavit, and file the sworn oath of office as directed by the county party. The bylaws specify precinct residence, age 18, one year of Republican registration and one year of county residence, with eligibility waivers considered by the Executive Committee.</li>
+        <li>The Credentials Committee reviews your application. Appointment requires majority approval by Executive Committee members present in person or by proxy at its meeting.</li>
+      </ol>
+      <p><a href="https://berksgop.org/about">Region chairs</a> · <a href="mailto:info@berksgop.org">County office email</a> · <a href="tel:+16103741100">610-374-1100</a> · <a href="https://berksgop.org/members">Bylaws and forms</a></p>
+    </div>
+    <div id="appointment-lancaster">
+      <h3>Lancaster</h3>
+      <ol>
+        <li>Confirm you live and are registered Republican in the precinct. Check the party roster for the seat and find your area chair.</li>
+        <li>Contact the area chair or the county office to ask whether the seat is still open and request appointment. The county chair consults the area chair and the other precinct member, if seated, before appointing for the rest of the term.</li>
+        <li>Ask the county office about timing. Article I generally bars appointments in the 60 days before the full county convention and provides a narrow exception.</li>
+      </ol>
+      <p><a href="https://lancasterrepublicans.com/rclc-committee-members/">Area chairs and roster</a> · <a href="mailto:contact@goplancaster.com">County office email</a> · <a href="tel:+17173924165">717-392-4165</a> · <a href="https://lancasterrepublicans.com/about/rclc-bylaws/article-one-section-one/">Bylaws Article I §1</a></p>
+    </div>
+    <div id="appointment-other">
+      <h3>Other Pennsylvania counties</h3>
+      <p>Ask your county party to confirm your precinct’s current vacancy, eligibility and appointment process. <a href="https://pagop.org/home/about/counties/">Pennsylvania Republican county directory</a></p>
     </div>
   </section>
   <section class="guidance county-evidence" aria-labelledby="evidence-heading">
@@ -119,7 +187,7 @@
     <h2 id="guidance-heading">Serving on your precinct committee</h2>
     <div>
       <h3>When the seats are elected</h3>
-      <p>County party rules set the election cycle. Philadelphia, Allegheny, Montgomery and Berks elected Republican committee members at the May 19, 2026 primary. Under current rules, Lancaster is projected to vote again April 25, 2028, and Philadelphia, Allegheny and Berks on May 21, 2030. Montgomery’s next cycle remains unverified. County party rules may also allow appointments between elections. <a href="https://www.pa.gov/agencies/vote/elections/types-of-elections">Pennsylvania primary schedule</a> · <a href="https://assets.montgomerycountypa.gov/files/2026-Committeeperson-Petition-Packet-2-2-26-2-53677.pdf">Montgomery’s 2026 petition instructions</a></p>
+      <p>County party rules set the election cycle. Philadelphia, Allegheny, Montgomery and Berks elected Republican committee members at the May 19, 2026 primary. Under current rules, Lancaster is projected to vote again April 25, 2028, and Philadelphia, Allegheny, Montgomery and Berks on May 21, 2030. County party rules may also allow appointments between elections. <a href="https://www.pa.gov/agencies/vote/elections/types-of-elections">Pennsylvania primary schedule</a> · <a href="https://assets.montgomerycountypa.gov/files/2026-Committeeperson-Petition-Packet-2-2-26-2-53677.pdf">Montgomery’s 2026 petition instructions</a></p>
     </div>
     <div>
       <h3>Why precinct seats matter</h3>

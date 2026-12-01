@@ -2388,6 +2388,16 @@
    "named": 329,
    "mapped": 426,
    "both_open": 191,
+   "next_election": {
+    "year": 2030,
+    "date": "2030-05-21",
+    "petitions_from": "2030-02-19",
+    "petitions_to": "2030-03-12",
+    "date_status": "projected_from_current_law",
+    "cycle_years": 4,
+    "cycle_confirmed": true,
+    "last_election_year": 2026
+   },
    "sources": [
     {
      "url": "https://webapp07.montcopa.org/election/2026UnofficialPrimaryElectionSummaryReport.pdf",
@@ -2408,6 +2418,11 @@
      "url": "https://www.wissgop.com/meet-our-team",
      "title": "Wissahickon Republicans historical Whitpain and Ambler precinct roster, rechecked December 1, 2026; later county results take precedence",
      "type": "source_directory"
+    },
+    {
+     "url": "https://montgomerycountygop.com/wp-content/uploads/2019/03/2019-Bylaws.pdf",
+     "title": "Montgomery County Republican Committee party-published bylaws, Article III §§2–3, four-year gubernatorial cycle and appointments; checked December 1, 2026",
+     "type": "rules"
     }
    ],
    "file": "montgomery.json"
