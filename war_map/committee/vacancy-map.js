@@ -1,7 +1,7 @@
 'use strict';
 
 const ROSTER_CUTOFF = '2026-11-01';
-const DATA_VERSION = '?v=20261201-philly-wards';
+const DATA_VERSION = '?v=20261201-municipal';
 const SVG = 'http://www.w3.org/2000/svg';
 const format = new Intl.NumberFormat('en-US');
 const byId = id => document.getElementById(id);
@@ -20,6 +20,7 @@ const labelOffsets = {Delaware: [-11, 11], Philadelphia: [24, 12], Montour: [3, 
 const sourceType = {roster: 'Roster', election_results: 'Election results', candidate_listing: 'Candidate listing', seat_allocation: 'Seat allocation', none_found: 'No record'};
 const project = ([lon, lat]) => [(lon + 80.65) * 160 + 23, (42.43 - lat) * 193 + 15];
 const countyURL = county => '../?layer=chairs&county=' + encodeURIComponent(county);
+const municipalGuideCounties = new Set(['Allegheny', 'Montgomery', 'Berks']);
 const precinctURL = (county, id) => countyURL(county) + '&precinct=' + encodeURIComponent(id);
 const phillyWardURL = ward => '?metric=both&county=Philadelphia&ward=' + ward + '#appointment-philadelphia';
 
@@ -264,6 +265,11 @@ async function start() {
           link.textContent = 'Appointment steps';
           link.setAttribute('aria-label', 'Appointment steps for Philadelphia division ' + p.name);
           li.append(' · ', link);
+        } else if (municipalGuideCounties.has(name)) {
+          const link = document.createElement('a');
+          link.href = '?metric=' + metric + '&county=' + name + '&division=' + encodeURIComponent(p.name) + '#municipal-appointments';
+          link.textContent = 'Local contact';
+          li.append(' · ', link);
         }
         return li;
       }));
@@ -284,7 +290,9 @@ async function start() {
     precinctLink.href = countyURL(name);
     precinctLink.textContent = 'Explore ' + name + ' precinct seats →';
     const countyGuide = document.getElementById('appointment-' + name.toLowerCase());
-    byId('appointment-link').href = '#' + (countyGuide?.id || 'appointment-other');
+    byId('appointment-link').href = municipalGuideCounties.has(name)
+      ? '?county=' + name + '#municipal-appointments'
+      : '#' + (countyGuide?.id || 'appointment-other');
     renderBothOpen(county);
   }
 

@@ -6,8 +6,9 @@
 <title>Pennsylvania Republican Committee Vacancies | PA Civic Atlas</title>
 <meta name="description" content="Map and county-by-county breakdown of Republican precinct committee vacancies, older election gaps, and unknown seats in Pennsylvania.">
 <link rel="icon" href="../../favicon.ico">
-<link rel="stylesheet" href="vacancy-map.css?v=20261201-philly-wards">
-<script src="vacancy-map.js?v=20261201-philly-wards" defer></script>
+<link rel="stylesheet" href="vacancy-map.css?v=20261201-municipal">
+<script src="vacancy-map.js?v=20261201-municipal" defer></script>
+<script src="municipal-appointments.js?v=20261201-municipal" defer></script>
 </head>
 <body>
 <header class="site-header">
@@ -109,6 +110,20 @@
       <ul id="philly-ward-leaders" class="ward-leaders"></ul>
       <p><a id="philly-ward-contact-source" href="https://phillygop.org/wards">Ward contact source</a> · <a href="https://phillygop.org/wards">City party directory</a> · <a href="https://vote.phila.gov/news/2026/06/02/2026-primary-committeepeople-write-in-results-reports/">June election records</a></p>
       <noscript><p><a href="https://phillygop.org/wards">Open the party’s ward directory for contacts</a>.</p></noscript>
+    </div>
+    <div id="municipal-appointments" class="ward-directory">
+      <h3>Allegheny, Montgomery and Berks · Municipal appointment guide</h3>
+      <p>Select a township, borough or city. June election gaps are leads to check with the local party. Berks lists both regular seats even where bonus seats also exist.</p>
+      <div class="ward-picker">
+        <label for="municipal-county">County</label>
+        <select id="municipal-county"><option value="allegheny">Allegheny</option><option value="montgomery">Montgomery</option><option value="berks">Berks</option></select>
+        <label for="municipal-place">Municipality</label>
+        <select id="municipal-place" disabled></select>
+      </div>
+      <p id="municipal-contact" aria-live="polite"></p>
+      <p id="municipal-sources"></p>
+      <p id="municipal-evidence" aria-live="polite">Loading municipal records…</p>
+      <ul id="municipal-divisions" class="ward-divisions"></ul>
     </div>
     <div id="appointment-allegheny">
       <h3>Allegheny</h3>

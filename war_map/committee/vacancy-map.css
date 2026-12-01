@@ -76,7 +76,9 @@ tbody small { color: var(--muted); margin-left: .35rem; }
 .ward-directory { grid-column: 1 / -1; }
 .ward-directory .ward-picker { margin: .65rem 0; }
 .ward-picker label { font-weight: 700; }
-.ward-picker select { font: inherit; padding: .25rem; }
+.ward-picker select { font: inherit; padding: .25rem; max-width: 100%; }
+#municipal-appointments .ward-picker { display: flex; flex-wrap: wrap; align-items: center; gap: .45rem .6rem; }
+#municipal-evidence { margin-top: .6rem; }
 .ward-divisions, .ward-leaders { margin: .4rem 0 .75rem; padding: 0; list-style: none; }
 .ward-divisions { display: flex; flex-wrap: wrap; gap: .35rem; }
 .ward-divisions a { display: inline-block; padding: .2rem .45rem; border: 1px solid var(--line); border-radius: .25rem; }
