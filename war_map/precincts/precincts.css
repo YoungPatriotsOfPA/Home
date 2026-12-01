@@ -18,3 +18,16 @@
   #polling-map { height: 19rem; }
   .site-header { flex-wrap: wrap; }
 }
+
+.boundary-sources p { margin: .35rem 0; }
+.precinct-outline, .unlabeled-boundary {
+  fill-rule: evenodd;
+  vector-effect: non-scaling-stroke;
+  stroke-width: .8;
+}
+.precinct-outline { fill: #a6c9c1; stroke: #315e58; cursor: pointer; }
+.precinct-outline.dimmed { fill: #e3e8ed; stroke: #8a97a4; }
+.precinct-outline:hover, .precinct-outline.selected { fill: #f3cc72; stroke: #443517; }
+.unlabeled-boundary { fill: url(#unlabeled-area); stroke: #7a8793; }
+#straban-boundaries { margin-bottom: 1.5rem; }
+#straban-boundaries img { display: block; width: min(100%, 36rem); height: auto; border: 1px solid var(--line); }

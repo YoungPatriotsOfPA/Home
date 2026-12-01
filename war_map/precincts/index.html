@@ -6,8 +6,8 @@
 <title>Pennsylvania precinct directory | PA Civic Atlas</title>
 <link rel="icon" href="../../favicon.ico">
 <link rel="stylesheet" href="../committee/vacancy-map.css?v=20261201-allegheny-precincts">
-<link rel="stylesheet" href="precincts.css?v=20261201">
-<script src="precincts.js?v=20261201" defer></script>
+<link rel="stylesheet" href="precincts.css?v=20261201-boundaries">
+<script src="precincts.js?v=20261201-boundaries" defer></script>
 </head>
 <body>
 <header class="site-header">
@@ -28,13 +28,29 @@
     <a id="local-boundaries" hidden>County precinct boundaries</a>
     <a href="https://www.pa.gov/services/vote/find-your-local-polling-place">Verify a polling place by address</a>
   </div>
+  <section id="straban-boundaries" class="county-section" aria-labelledby="straban-heading" hidden>
+    <h2 id="straban-heading">Straban Township’s four election districts</h2>
+    <p>The Adams County GIS Division published this map on April 15, 2026. Districts 1 and 2 vote at the Department of Emergency Services. Districts 3 and 4 vote at Freedom Valley Church.</p>
+    <figure>
+      <a href="https://adamscountypa.gov/getmedia/6b3e4fdc-3337-497e-8df9-cf81df23fc86/Election-Districts-Straban-Township.pdf">
+        <img src="straban-2026.jpg" width="1410" height="1822" loading="lazy" alt="Official Straban Township election map showing District 1 to the south, District 2 to the north and east, District 3 in the center, and District 4 to the west.">
+      </a>
+      <figcaption><a href="https://adamscountypa.gov/getmedia/6b3e4fdc-3337-497e-8df9-cf81df23fc86/Election-Districts-Straban-Township.pdf">Open the county’s full map and polling addresses (PDF)</a></figcaption>
+    </figure>
+  </section>
   <div class="precinct-layout">
     <section aria-labelledby="map-heading">
       <h2 id="map-heading">Polling locations</h2>
+      <div id="delaware-sources" class="boundary-sources" hidden>
+        <p id="boundary-count" class="coverage" role="status"></p>
+        <label><input id="show-polling" type="checkbox" checked> Show polling locations</label>
+        <p>2026 boundaries use the county’s January GIS polygons and its official consolidation list. The pale hatched area has no precinct label in the GIS source.</p>
+        <p><a href="https://maps.pasda.psu.edu/ArcGIS/rest/services/pasda/DelawareCounty/MapServer/9">January GIS</a> · <a href="https://delcopa.gov/sites/default/files/2026-01/2026-List-of-Delaware-County-Precincts-after-consolidations.pdf">Current list</a> · <a href="delaware-boundaries.geojson" download>Download GeoJSON</a></p>
+      </div>
       <p id="polling-count" class="coverage"></p>
       <figure>
         <svg id="polling-map" role="img" aria-label="County outline with polling locations"></svg>
-        <figcaption id="location">Select a marker or polling site to see the state’s precinct labels for that location.</figcaption>
+        <figcaption id="location" aria-live="polite">Select a marker or polling site to see the state’s precinct labels for that location.</figcaption>
       </figure>
       <details id="site-details">
         <summary>Polling site list</summary>
