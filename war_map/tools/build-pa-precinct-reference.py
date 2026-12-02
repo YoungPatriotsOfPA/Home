@@ -166,11 +166,11 @@ def apply_penn_township(features, local, units, registration):
     return len(local_features)
 
 
-def check_partition(outlines, units, county, municipality):
+def check_partition(outlines, units, county, municipality, minimum_coverage=.99):
     city, = (item for item in units[county.upper()] if item["properties"]["MUNICIPAL1"] == municipality.upper())
     city_outline = shape(cleaned(city["geometry"]))
     union = union_all(list(outlines.values()))
-    if union.intersection(city_outline).area < .99 * max(union.area, city_outline.area):
+    if union.intersection(city_outline).area < minimum_coverage * max(union.area, city_outline.area):
         raise ValueError(f"{municipality} precinct outlines do not align with the city boundary")
     if sum(part.area for part in outlines.values()) - union.area > .0001 * union.area:
         raise ValueError(f"{municipality} precinct outlines overlap")
@@ -245,12 +245,35 @@ def apply_scranton_districts(features, district_data, units, registration):
     return len(mapped)
 
 
+def apply_monessen_districts(features, city_map, units, registration):
+    rows = registration[("WESTMORELAND", "2", "MONESSEN")]
+    if any(row[27] != "W" or row[29] != "P" or row[31] != "0" for row in rows):
+        raise ValueError("Expected only Monessen ward and precinct subdivisions")
+    codes = {(int(row[28]), int(row[30])): row[3] for row in rows}
+    outlines = {(item["properties"]["ward"], item["properties"]["precinct"]): shape(cleaned(item["geometry"]))
+                for item in city_map["features"]}
+    if len(codes) != 13 or len(outlines) != len(city_map["features"]) or set(outlines) != set(codes):
+        raise ValueError("Monessen city map does not match all 13 November precinct labels")
+    # The 2023 precinct map and July 2026 municipal GIS use different river boundaries.
+    check_partition(outlines, units, "Westmoreland", "Monessen", minimum_coverage=.985)
+    for (ward, precinct), outline in outlines.items():
+        name = f"MONESSEN WARD {ward:02d} PRECINCT {precinct:02d}"
+        feature, = (item for item in features if item["properties"]["name"] == name)
+        old = shape(feature["geometry"])
+        if outline.intersection(old).area < .5 * max(outline.area, old.area):
+            raise ValueError(f"Monessen {ward}-{precinct} differs from its prior precinct location")
+        feature["geometry"] = mapping(outline)
+        feature["properties"].update(stateRegistrationCode=codes[ward, precinct], localMatch=True,
+                                     localSource="2023 city precinct map")
+    return len(outlines)
+
+
 def build(source, report, output, registration_path=None, penn_township_path=None, greensburg_path=None, latrobe_path=None,
-          scranton_path=None):
+          scranton_path=None, monessen_path=None):
     directory = json.loads((output / "november-2026.json").read_text())["counties"]
     counties = sorted(directory)
     counts = precinct_counts(report)
-    if any((penn_township_path, greensburg_path, latrobe_path, scranton_path)) and not registration_path:
+    if any((penn_township_path, greensburg_path, latrobe_path, scranton_path, monessen_path)) and not registration_path:
         raise ValueError("Local boundary verification requires state registration records")
     if registration_path:
         units, registration = municipality_input(source, registration_path, counties)
@@ -319,9 +342,13 @@ def build(source, report, output, registration_path=None, penn_township_path=Non
                     count = apply_city_wards(features, json.loads(path.read_text()), units, registration, city)
                     local_count += count
                     city_sources.append({"name": f"{city} ward GIS", "url": url})
+            if monessen_path:
+                monessen = json.loads(monessen_path.read_text())
+                local_count += apply_monessen_districts(features, monessen, units, registration)
+                city_sources.append({"name": "Monessen precinct map (PDF)", "url": monessen["source"]})
             if city_sources:
                 layer["localLinks"] = city_sources
-                layer["note"] = "Solid green outlines match November precinct records to county ward GIS or the official Penn Township map. Solid blue outlines use July 2026 PennDOT boundaries for whole-municipality precincts. Dashed outlines use older state GIS."
+                layer["note"] = "Solid green outlines match November precinct records to county ward GIS and published local boundary maps for Penn Township and Monessen. Solid blue outlines use July 2026 PennDOT boundaries for whole-municipality precincts. Dashed outlines use older state GIS."
         if county == "Lackawanna" and scranton_path:
             local_count = apply_scranton_districts(features, json.loads(scranton_path.read_text()), units, registration)
             layer["localLinks"] = [{"name": "Scranton election district GIS", "url": SCRANTON_GIS}]
@@ -345,6 +372,7 @@ if __name__ == "__main__":
     parser.add_argument("--greensburg-wards", type=Path, help="GeoJSON for the county’s Greensburg ward layer")
     parser.add_argument("--latrobe-wards", type=Path, help="GeoJSON for the county’s Latrobe ward layer")
     parser.add_argument("--scranton-districts", type=Path, help="GeoJSON for the City of Scranton election districts")
+    parser.add_argument("--monessen-districts", type=Path, help="Precincts extracted from the official Monessen map")
     args = parser.parse_args()
     build(args.source, args.report.read_text(), args.output, args.registration, args.penn_township,
-          args.greensburg_wards, args.latrobe_wards, args.scranton_districts)
+          args.greensburg_wards, args.latrobe_wards, args.scranton_districts, args.monessen_districts)
