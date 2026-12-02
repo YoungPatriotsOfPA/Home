@@ -6,15 +6,28 @@ Requires Shapely 2.
 """
 import argparse
 import json
+from math import atan, degrees, sinh
 import re
 from collections import defaultdict
 from pathlib import Path
 
-from shapely import make_valid, set_precision, union_all
-from shapely.geometry import mapping, shape
+from shapely import make_valid, set_precision, symmetric_difference_all, union_all
+from shapely.geometry import Polygon, mapping, shape
 
 STATE_REPORT = "https://www.pa.gov/content/dam/copapwp-pagov/en/vote/elections/pados_enrsupplementalboard_2026general.pdf"
 SOURCES = {
+    "Juniata": (
+        18, "District",
+        "https://www.arcgis.com/home/item.html?id=2de742c066b8484e8cfbf453d33fdc11",
+    ),
+    "McKean": (
+        42, "vote00",
+        "https://gis.mckeancountypa.gov/server/rest/services/Voter_Polling_Place_and_Precinct_Map/FeatureServer/5",
+    ),
+    "Somerset": (
+        67, "PLACE",
+        "https://services7.arcgis.com/3t8a8pNihhGS6bDO/arcgis/rest/services/Somerset_County_Polling_Locations_WFL1/FeatureServer/1",
+    ),
     "Bedford": (
         40, "name",
         "https://services2.arcgis.com/tXFMtuwRfEDEFdnG/arcgis/rest/services/Voting_Precinct/FeatureServer/0",
@@ -220,6 +233,14 @@ def normalized_label(county, value):
             label = "STARRUCCA BORO"
     if county == "Wyoming":
         label = label.replace(" DIST ", " #").replace(" TOWNSHIP DISTRICT", " TOWNSHIP")
+    if county == "Somerset" and label.startswith("ADDISON "):
+        label = label.replace("TOWNSHIP", "TWP").replace("BOROUGH", "BORO")
+        return re.sub(r"[^A-Z0-9]", "", label)
+    if county in {"Juniata", "Somerset"}:
+        label = re.sub(r"(?<=\d)(ST|ND|RD|TH)\b", "", label)
+        label = re.sub(r"\b(TWP|BORO|TOWNSHIP|BOROUGH|WARD|WD|DISTRICT|DIST|NO)\b", "", label)
+        if county == "Juniata" and label.strip() == "TUSCARORA":
+            label = "TUSCARORA/TUSCARORA"
     if county == "Potter":
         label = re.sub(r"\b(TOWNSHIP|BOROUGH|WARD)\b", lambda m: {"TOWNSHIP": "TWP", "BOROUGH": "BORO", "WARD": ""}[m[1]], label)
         label = re.sub(r"^COUDERSPORT(?=,)", "COUDERSPORT BORO", label)
@@ -237,6 +258,9 @@ def normalized_label(county, value):
 
 
 LAYER_NOTES = {
+    "Juniata": "The county’s published election map has an outline for each of the 18 November precincts, including both Tuscarora voting districts.",
+    "McKean": "All 42 precinct codes in the county GIS match the November 2026 state registration file.",
+    "Somerset": "The county polling precinct map matches all 67 November precinct names. Separate map pieces of Jefferson, Middlecreek, and Seven Springs are grouped by precinct.",
     "Bedford": "All 40 county election map polygons match the November polling list using the codes in their displayed names.",
     "Clarion": "The county GIS matches the November precinct codes. Monroe Township and the Oak Hall school-district entry share one reporting precinct and are drawn as one outline.",
     "Franklin": "The county’s published local election boundaries match all 73 November 2026 polling codes.",
@@ -350,7 +374,7 @@ def polygon_parts(geometry):
             yield from polygon_parts(part)
 
 
-def build(county, source, polling_sites):
+def build(county, source, polling_sites, registration_districts=()):
     expected, code_field, url = SOURCES[county]
     precincts = {}
     for *_, codes in polling_sites:
@@ -390,6 +414,8 @@ def build(county, source, polling_sites):
         jackson = precincts.pop("330001")
         precincts.update({f"330001-{split}": f"{jackson} (GIS portion {split})" for split in (1, 2)})
 
+    if county == "McKean":
+        precincts = dict(registration_districts)
     label_codes = {normalized_label(county, name): code for code, name in precincts.items()}
     if county == "Schuylkill":
         schuylkill_codes = defaultdict(dict)
@@ -400,7 +426,7 @@ def build(county, source, polling_sites):
     excluded = []
     for feature in source:
         code = county_code(county, feature["properties"], code_field)
-        if county in {"Blair", "Butler", "Clinton", "Crawford", "Forest", "Pike", "Potter", "Snyder", "Tioga", "Union", "Wayne", "Wyoming"}:
+        if county in {"Blair", "Butler", "Clinton", "Crawford", "Forest", "Juniata", "Pike", "Potter", "Snyder", "Somerset", "Tioga", "Union", "Wayne", "Wyoming"}:
             code = label_codes.get(normalized_label(county, code), code)
         if county == "Schuylkill":
             municipality, district = schuylkill_key(code, feature["properties"]["name1_"])
@@ -445,6 +471,22 @@ def build(county, source, polling_sites):
     return dataset
 
 
+def juniata_features(webmap):
+    district_layer, = (s for layer in webmap["operationalLayers"]
+                      for s in layer.get("featureCollection", {}).get("layers", [])
+                      if s["featureSet"]["geometryType"] == "esriGeometryPolygon")
+    if district_layer["layerDefinition"]["extent"]["spatialReference"]["latestWkid"] != 3857:
+        raise ValueError("Juniata precinct web map should use Web Mercator")
+    radius = 6378137
+    for feature in district_layer["featureSet"]["features"]:
+        rings = feature["geometry"]["rings"]
+        # The embedded feature collection stores outer and interior rings together.
+        parts = [Polygon([(degrees(x / radius), degrees(atan(sinh(y / radius)))) for x, y in ring])
+                 for ring in rings]
+        geometry = symmetric_difference_all(parts)
+        yield {"geometry": mapping(geometry), "properties": feature["attributes"]}
+
+
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("source_dir", type=Path, help="Folder containing <County>.json arrays of ArcGIS GeoJSON features")
@@ -454,9 +496,12 @@ if __name__ == "__main__":
     directory = json.loads((args.precinct_dir / "november-2026.json").read_text())
     for county in args.counties or SOURCES:
         source = json.loads((args.source_dir / f"{county}.json").read_text())
-        if isinstance(source, dict):
+        if county == "Juniata" and isinstance(source, dict) and "operationalLayers" in source:
+            source = juniata_features(source)
+        elif isinstance(source, dict):
             source = source["features"]
-        layer = build(county, source, directory["counties"][county]["pollingSites"])
+        records = directory["counties"][county]
+        layer = build(county, source, records["pollingSites"], records["districts"])
         output = args.precinct_dir / f"{county.lower()}-boundaries.geojson"
         output.write_text(json.dumps(layer, separators=(",", ":")) + "\n")
         print(f"{county}: {len(layer['features'])} precinct boundaries")
