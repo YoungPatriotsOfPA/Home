@@ -16,6 +16,10 @@ from shapely.geometry import Polygon, mapping, shape
 
 STATE_REPORT = "https://www.pa.gov/content/dam/copapwp-pagov/en/vote/elections/pados_enrsupplementalboard_2026general.pdf"
 SOURCES = {
+    "Mifflin": (
+        26, "precinct",
+        "https://gis.mifflincountypa.gov/arcgis/rest/services/Hosted/voting_districts/FeatureServer/0",
+    ),
     "Juniata": (
         18, "District",
         "https://www.arcgis.com/home/item.html?id=2de742c066b8484e8cfbf453d33fdc11",
@@ -196,6 +200,9 @@ MONTGOMERY_CODES = {"MONTGOMERY 3": "460003", "MONTGOMERY 7": "460007"}
 
 def normalized_label(county, value):
     label = value.upper().strip()
+    if county == "Mifflin":
+        label = re.sub(r"\b(TOWNSHIP|BOROUGH|BORO)\b", "", label)
+        label = label.replace("REEDSVILLE/BV", "REEDSVILLE/BIG VALLEY")
     if county == "Blair":
         label = re.sub(r"\b(TOWNSHIP|BOROUGH|TWP|BORO)\b", "", label)
         label = re.sub(r"\b(WARD|WD)\b", "W", label)
@@ -258,6 +265,7 @@ def normalized_label(county, value):
 
 
 LAYER_NOTES = {
+    "Mifflin": "All 26 precincts in the county’s 2026 election viewer match the November polling-place list.",
     "Juniata": "The county’s published election map has an outline for each of the 18 November precincts, including both Tuscarora voting districts.",
     "McKean": "All 42 precinct codes in the county GIS match the November 2026 state registration file.",
     "Somerset": "The county polling precinct map matches all 67 November precinct names. Separate map pieces of Jefferson, Middlecreek, and Seven Springs are grouped by precinct.",
@@ -426,7 +434,7 @@ def build(county, source, polling_sites, registration_districts=()):
     excluded = []
     for feature in source:
         code = county_code(county, feature["properties"], code_field)
-        if county in {"Blair", "Butler", "Clinton", "Crawford", "Forest", "Juniata", "Pike", "Potter", "Snyder", "Somerset", "Tioga", "Union", "Wayne", "Wyoming"}:
+        if county in {"Blair", "Butler", "Clinton", "Crawford", "Forest", "Juniata", "Mifflin", "Pike", "Potter", "Snyder", "Somerset", "Tioga", "Union", "Wayne", "Wyoming"}:
             code = label_codes.get(normalized_label(county, code), code)
         if county == "Schuylkill":
             municipality, district = schuylkill_key(code, feature["properties"]["name1_"])
