@@ -44,6 +44,71 @@ SPELLINGS = {
 }
 
 
+ADDITIONAL_COUNTIES = {
+    "Beaver": {
+        "count": 129,
+        "results": "https://results.enr.clarityelections.com/PA/Beaver/127285/web.345435/#/reporting",
+        "official": "https://www.beavercountypa.gov/departments/election-bureau/election-results",
+        "geometry": "https://results.enr.clarityelections.com/PA/Beaver/127285/387324/json/aa4a05fa-92c5-43c5-a7ee-95bc03e96e5f.json",
+        "enclaves": [
+            ("DARLINGTON TOWNSHIP", "DARLINGTON BOROUGH"),
+            ("GREENE TOWNSHIP", "HOOKSTOWN BOROUGH"),
+            ("BIG BEAVER BOROUGH", "HOMEWOOD BOROUGH"),
+            ("BIG BEAVER BOROUGH", "NEW GALILEE BOROUGH"),
+        ],
+        "codes": {
+            "DARLINGTON TOWNSHIP": "630", "DARLINGTON BOROUGH": "640",
+            "ROCHESTER TOWNSHIP 1": "1430", "ROCHESTER TOWNSHIP 2": "1445",
+            "ROCHESTER BOROUGH 1": "1460", "ROCHESTER BOROUGH 2": "1470",
+        },
+        "aliases": {
+            "BEAVER3": "BEAVER31", "FRANKLIN1": "FRANKLINEAST", "FRANKLIN2": "FRANKLINWEST",
+            "HANOVER1": "HANOVEREAST", "HANOVER2": "HANOVERWEST",
+            "NEWSEWICKLEY1": "NEWSEWICKLEYFEAZEL", "NEWSEWICKLEY2": "NEWSEWICKLEYFREEDOM",
+            "NEWSEWICKLEY3": "NEWSEWICKLEYUNIONVILLE", "NORTHSEWICKLEY4": "NORTHSEWICKLEY4ELLWOOD",
+        },
+    },
+    "Cambria": {
+        "count": 125,
+        "results": "https://results.enr.clarityelections.com/PA/Cambria/127572/web.345435/#/reporting",
+        "official": "https://www.cambriacountypa.gov/election-office/",
+        "geometry": "https://results.enr.clarityelections.com/PA/Cambria/127572/386147/json/72384258-49f9-495e-a38c-229cc91e64c4.json",
+        "enclaves": [
+            ("Allegheny Township", "Loretto Borough."),
+            ("Washington Township", "Lilly Borough - 1st Ward"),
+            ("Washington Township", "Lilly Borough - 2nd Ward"),
+            ("Cambria Township No. 1", "Cambria Township - Revloc"),
+            ("Summerhill Township - North", "Wilmore Borough"),
+        ],
+        "codes": {"Gallitzin Township": "610", "Gallitzin Borough": "635"},
+        "aliases": {"BARR": "BARRSOUTH", "ADAMSGRAMLINGTOWN": "ADAMSGRAMLINGTON"},
+    },
+    "Susquehanna": {
+        "count": 41,
+        "results": "https://results.enr.clarityelections.com/PA/Susquehanna/127393/web.345435/#/reporting",
+        "official": "https://susqco.com/departments/voter-registration/election-results",
+        "geometry": "https://results.enr.clarityelections.com/PA/Susquehanna/127393/386509/json/b15739e5-d85e-4164-a0f6-ff4138a5adcf.json",
+        "enclaves": [
+            ("BRIDGEWATER TWP", "MONTROSE BORO-1W"), ("BRIDGEWATER TWP", "MONTROSE BORO-2W"),
+            ("GREAT BEND TWP", "HALLSTEAD BORO"), ("GREAT BEND TWP", "GREAT BEND BORO"),
+            ("NEW MILFORD TWP", "NEW MILFORD BORO"), ("OAKLAND TWP", "OAKLAND BORO"),
+            ("THOMPSON TWP", "THOMPSON BORO"),
+        ],
+        "codes": {
+            "GREAT BEND TWP": "150", "GREAT BEND BORO": "160",
+            "NEW MILFORD TWP": "320", "NEW MILFORD BORO": "330",
+            "OAKLAND TWP": "340", "OAKLAND BORO": "350",
+            "THOMPSON TWP": "410", "THOMPSON BORO": "420",
+        },
+        "aliases": {"LITTLEMDWS": "LITTLEMEADOWS", "SUSQUEHANNA": "SUSQUEHANNADEPOT"},
+    },
+}
+ORDINALS = {
+    "SEVENTH": "7", "EIGHTH": "8", "SEVENTEENTH": "17", "EIGHTEENTH": "18",
+    "NINETEENTH": "19", "TWENTIETH": "20", "TWENTY-FIRST": "21",
+}
+
+
 def decode_polyline(encoded):
     """Decode a Google polyline to longitude/latitude pairs."""
     deltas = []
@@ -84,7 +149,7 @@ def county_outlines(rows, reported_names, count, enclaves):
         raise ValueError("County geometry and official election precinct names differ")
     outlines = {name: union_all(parts) for name, parts in grouped.items()}
     # The display map draws these boroughs atop their surrounding townships.
-    for township, borough in enclaves.items():
+    for township, borough in enclaves:
         if not outlines[township].covers(outlines[borough]):
             raise ValueError(f"{borough} no longer fits inside {township}")
         outlines[township] = outlines[township].difference(outlines[borough])
@@ -114,7 +179,7 @@ def equivalent_names(county_name, registration_name):
 
 def westmoreland(rows, status, directory, reference):
     precincts = dict(directory["counties"]["Westmoreland"]["districts"])
-    outlines = county_outlines(rows, status["P"], 306, ENCLAVES)
+    outlines = county_outlines(rows, status["P"], 306, ENCLAVES.items())
     ref = [(item["properties"]["id"][5:].lstrip("0"), shape(item["geometry"]))
            for item in reference["features"]]
     shapes = [outline for _, outline in ref]
@@ -157,7 +222,7 @@ def westmoreland(rows, status, directory, reference):
 
 
 def luzerne(rows, status, registration_path):
-    outlines = county_outlines(rows, status["P"], 186, {})
+    outlines = county_outlines(rows, status["P"], 186, ())
     kinds = {"2": "CITY", "4": "TOWNSHIP", "6": "BORO"}
     registration = defaultdict(list)
     with registration_path.open() as stream:
@@ -190,6 +255,41 @@ def luzerne(rows, status, registration_path):
     )
 
 
+def short_label(name):
+    name = name.upper()
+    for word, number in ORDINALS.items():
+        name = re.sub(rf"\b{word}\b", number, name)
+    name = re.sub(r"\b(\d+)(?:ST|ND|RD|TH|W)\b", r"\1", name)
+    name = re.sub(r"\b(?:BOROUGH|TOWNSHIP|CITY|BORO|TWP|NO|WARD|DISTRICT|[WXPD])\b", "", name)
+    return name_key(re.sub(r"\b0+(?=\d)", "", name))
+
+
+def named_county(county, rows, status, directory):
+    config = ADDITIONAL_COUNTIES[county]
+    count = config["count"]
+    precincts = dict(directory["counties"][county]["districts"])
+    # These identical names occur in distinct municipalities. The state
+    # registration file distinguishes boroughs from townships by class.
+    explicit_codes = config["codes"]
+    records = {short_label(label): code for code, label in precincts.items() if code not in explicit_codes.values()}
+
+    features = []
+    used_codes = set()
+    for name, outline in county_outlines(rows, status["P"], count, config["enclaves"]).items():
+        label = short_label(name)
+        code = explicit_codes.get(name) or records.pop(config["aliases"].get(label, label))
+        used_codes.add(code)
+        features.append(precinct(name.title().rstrip("."), outline, [code]))
+    if len(used_codes) != count or used_codes != precincts.keys():
+        raise ValueError(f"Unmatched {county} registration records")
+
+    return layer(
+        features, [config["results"], config["official"], config["geometry"], REGISTRATION],
+        f"The county’s November 2026 results map shows all {count} precincts. Precinct names were cross-checked against state registration records.",
+        [{"name": "County map geometry", "url": config["geometry"]}],
+    )
+
+
 def precinct(name, outline, codes):
     return {
         "type": "Feature", "geometry": mapping(outline),
@@ -207,7 +307,7 @@ def layer(features, sources, note, links):
 
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("county", choices=("westmoreland", "luzerne"))
+    parser.add_argument("county", choices=("westmoreland", "luzerne", *(county.lower() for county in ADDITIONAL_COUNTIES)))
     parser.add_argument("geometry", type=Path)
     parser.add_argument("status", type=Path)
     parser.add_argument("site", type=Path)
@@ -219,9 +319,12 @@ if __name__ == "__main__":
         directory = json.loads((args.site / "november-2026.json").read_text())
         reference = json.loads((args.site / "reference" / "westmoreland.geojson").read_text())
         result = westmoreland(rows, status, directory, reference)
-    else:
+    elif args.county == "luzerne":
         if args.registration is None:
             parser.error("--registration is required for Luzerne")
         result = luzerne(rows, status, args.registration)
+    else:
+        directory = json.loads((args.site / "november-2026.json").read_text())
+        result = named_county(args.county.title(), rows, status, directory)
     destination = args.site / f"{args.county}-boundaries.geojson"
     destination.write_text(json.dumps(result, separators=(",", ":")) + "\n")
