@@ -59,7 +59,7 @@ async function read(url) {
 async function start() {
   const [directory, geo, coverage] = await Promise.all([
     read('november-2026.json?v=20261201'), read('../counties.geojson'),
-    read('coverage.json?v=20261201-mifflin')
+    read('coverage.json?v=20261201-conewago')
   ]);
   const countySelect = byId('county');
   const search = byId('search');
@@ -99,7 +99,7 @@ async function start() {
     heading.scope = 'row';
     let label = info.municipalCount ? 'Reference · ' + info.municipalCount + ' municipal matches' : coverageLabels[info.status];
     if (info.localCount) label += ' · ' + info.localCount + ' verified from local maps';
-    if (county === 'Adams' && info.status === 'reference') label += ' plus official Straban and Conewago maps';
+    if (county === 'Adams' && info.status === 'reference') label += ' plus a separate official Straban map';
     if (info.status === 'reference' && info.mapCount !== info.reportingCount) label += ' · count differs';
     const missing = info.reportingCount - verifiedCount(info) - (info.municipalCount ?? 0);
     return element('tr', null, [heading, element('td', format.format(info.reportingCount)),
@@ -115,7 +115,7 @@ async function start() {
     if (!state) {
       const pending = {};
       layers.set(county, pending);
-      read(layerUrl + '?v=20261201-mifflin')
+      read(layerUrl + '?v=20261201-conewago')
         .then(data => {
           pending.paths = new Map([...data.features, ...(data.partialAreas ?? [])].map(({properties, geometry}) =>
             [properties.id, pathData(rings(geometry))]));

@@ -336,12 +336,37 @@ def apply_gettysburg_wards(features, roads, units, registration, districts):
     return len(outlines)
 
 
+def apply_conewago_districts(features, county_map, units, registration, districts):
+    rows = registration[("ADAMS", "4", "CONEWAGO")]
+    codes = {int(row[28]): row[3] for row in rows if row[27] == "X" and row[29:32] == ["", "", "0"]}
+    outlines = {item["properties"]["district"]: shape(cleaned(item["geometry"]))
+                for item in county_map["features"]}
+    polling = dict(districts)
+    if set(codes) != {1, 2, 3} or set(outlines) != codes.keys() or any(
+        name_key(polling.get(code, "")) != f"CONEWAGOX{district}" for district, code in codes.items()
+    ):
+        raise ValueError("Conewago precincts differ between the map and November records")
+    check_partition(outlines, units, "Adams", "Conewago")
+    former = [item for item in features if item["properties"]["name"].startswith("CONEWAGO DISTRICT ")]
+    if {item["properties"]["id"] for item in former} != {"42001000090", "42001000100"}:
+        raise ValueError("Expected two former Conewago precincts")
+    features[:] = [item for item in features if item not in former]
+    for district, code in codes.items():
+        features.append({
+            "type": "Feature",
+            "properties": {"id": "42001" + code.zfill(6), "name": f"Conewago District {district}",
+                           "stateRegistrationCode": code, "localMatch": True, "localSource": "county election map"},
+            "geometry": mapping(outlines[district]),
+        })
+    return len(outlines)
+
+
 def build(source, report, output, registration_path=None, penn_township_path=None, greensburg_path=None, latrobe_path=None,
-          scranton_path=None, monessen_path=None, gettysburg_path=None):
+          scranton_path=None, monessen_path=None, gettysburg_path=None, conewago_path=None):
     directory = json.loads((output / "november-2026.json").read_text())["counties"]
     counties = sorted(directory)
     counts = precinct_counts(report)
-    if any((penn_township_path, greensburg_path, latrobe_path, scranton_path, monessen_path, gettysburg_path)) and not registration_path:
+    if any((penn_township_path, greensburg_path, latrobe_path, scranton_path, monessen_path, gettysburg_path, conewago_path)) and not registration_path:
         raise ValueError("Local boundary verification requires state registration records")
     if registration_path:
         units, registration = municipality_input(source, registration_path, counties)
@@ -435,6 +460,15 @@ def build(source, report, output, registration_path=None, penn_township_path=Non
                  "url": "https://mapservices.pasda.psu.edu/server/rest/services/pasda/AdamsCounty/MapServer/0"},
             ]
             layer["note"] = "Gettysburg’s three ward outlines trace the borough’s published street boundaries using county street centerlines and the PennDOT borough outline."
+        if county == "Adams" and conewago_path:
+            county_map = json.loads(conewago_path.read_text())
+            local_count += apply_conewago_districts(features, county_map, units, registration, directory[county]["districts"])
+            layer.setdefault("localLinks", []).append({
+                "name": "Conewago Township election district map (PDF)",
+                "url": "https://conewagotwp.us/wp-content/uploads/2025/03/ElectionDistricts-ConewagoTwp.pdf",
+            })
+            layer["note"] = (layer.get("note", "") + " Conewago's three district outlines come from the "
+                             "county’s published 2025 map and match the November 2026 records.").strip()
         write(output / file, layer)
         coverage[county] = {"status": "reference", "mapCount": len(features), "reportingCount": target, "file": file}
         if municipal_count:
@@ -456,6 +490,8 @@ if __name__ == "__main__":
     parser.add_argument("--scranton-districts", type=Path, help="GeoJSON for the City of Scranton election districts")
     parser.add_argument("--monessen-districts", type=Path, help="Precincts extracted from the official Monessen map")
     parser.add_argument("--gettysburg-roads", type=Path, help="Dissolved Adams County street centerlines for Gettysburg")
+    parser.add_argument("--conewago-districts", type=Path, help="Precincts extracted from the county Conewago map")
     args = parser.parse_args()
     build(args.source, args.report.read_text(), args.output, args.registration, args.penn_township,
-          args.greensburg_wards, args.latrobe_wards, args.scranton_districts, args.monessen_districts, args.gettysburg_roads)
+          args.greensburg_wards, args.latrobe_wards, args.scranton_districts, args.monessen_districts,
+          args.gettysburg_roads, args.conewago_districts)
