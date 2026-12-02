@@ -12,7 +12,8 @@ from collections import defaultdict
 from pathlib import Path
 
 from shapely import make_valid, set_precision, union_all
-from shapely.geometry import mapping, shape
+from shapely.geometry import LineString, Point, mapping, shape
+from shapely.ops import linemerge, nearest_points, polygonize
 from shapely.strtree import STRtree
 
 STATE_LAYER = "https://services3.arcgis.com/dBSpWiMm4bd648G0/arcgis/rest/services/Voting_Districts/FeatureServer/0"
@@ -25,6 +26,20 @@ GREENSBURG_GIS = "https://services.arcgis.com/ovPvGwAAJ4YassIM/ArcGIS/rest/servi
 LATROBE_GIS = "https://services.arcgis.com/ovPvGwAAJ4YassIM/ArcGIS/rest/services/Latrobe_Wards/FeatureServer/0"
 SCRANTON_GIS = "https://services7.arcgis.com/c8axx5qqzVWAC8iN/arcgis/rest/services/Scranton_City_Voting_District/FeatureServer/0"
 MUNICIPAL_CLASS = {"BORO": "6", "CITY": "2", "TOWN": "5", "1TWP": "4", "2TWP": "4"}
+
+# November registration and polling records both identify a single whole
+# municipality in these cases. The older shape only identifies the row to replace.
+WHOLE_MUNICIPAL_REFERENCE_LABELS = {
+    ("Armstrong", "Manorville"): "MANORVILLE Voting District",
+    ("Armstrong", "Elderton"): "ELDERTON Voting District",
+    ("Fulton", "Valley-Hi"): "VALLEY-HI Voting District",
+    ("Indiana", "Glen Campbell"): "GLEN CAMPBELL Voting District",
+    ("Indiana", "Armagh"): "ARMAGH Voting District",
+    ("Jefferson", "Washington"): "WASHINGTON DISTRICT EAST",
+    ("Jefferson", "Young"): "YOUNG DISTRICT NORTH DIVISION 01",
+    ("Perry", "Landisburg"): "LANDISBURG Voting District",
+    ("Venango", "Emlenton"): "EMLENTON Voting District",
+}
 
 
 def precinct_counts(report):
@@ -105,6 +120,10 @@ def match_municipalities(county, features, units, registration, districts):
                 candidates.append(index)
                 continue
             if current_labels.get(code) != muni_key:
+                continue
+            confirmed_label = WHOLE_MUNICIPAL_REFERENCE_LABELS.get((county, municipality.title()))
+            if label == confirmed_label and agreement >= .60:
+                candidates.append(index)
                 continue
             # The two November records establish the undivided precinct. The older
             # outline is used only to identify which display feature to replace.
@@ -268,12 +287,61 @@ def apply_monessen_districts(features, city_map, units, registration):
     return len(outlines)
 
 
+def extend_to_borough_boundary(coordinate, boundary):
+    point = Point(coordinate)
+    edge = nearest_points(point, boundary)[1]
+    if point.distance(edge) > .0005:
+        raise ValueError("Gettysburg street ends too far from the borough boundary")
+    return tuple(start + 1.2 * (end - start) for start, end in zip(coordinate, edge.coords[0]))
+
+
+def apply_gettysburg_wards(features, roads, units, registration, districts):
+    rows = registration[("ADAMS", "6", "GETTYSBURG")]
+    wards = {int(row[28]): row[3] for row in rows if row[27] == "W" and row[29:32] == ["", "", "0"]}
+    polling = dict(districts)
+    if set(wards) != {1, 2, 3} or any(name_key(polling.get(code, "")) != f"GETTYSBURGW{ward}"
+                                       for ward, code in wards.items()):
+        raise ValueError("Gettysburg wards differ from the November registration or polling records")
+    borough, = (item for item in units["ADAMS"] if item["properties"]["MUNICIPAL1"] == "GETTYSBURG")
+    outline = shape(cleaned(borough["geometry"]))
+    lines = {item["properties"]["Abr_Anno"]: linemerge(shape(item["geometry"])) for item in roads["features"]}
+    north = list(lines["CARLISLE ST"].coords)
+    south = list(lines["BALTIMORE ST"].coords)
+    west = list(lines["W MIDDLE ST"].coords)
+    if Point(north[0]).distance(Point(south[0])) > .0005:
+        raise ValueError("Gettysburg's north and south centerlines no longer meet at the town square")
+    # Reconnect the north and south street centerlines across Lincoln Square.
+    north_south = [extend_to_borough_boundary(south[-1], outline.boundary), *reversed(south),
+                   *north, extend_to_borough_boundary(north[-1], outline.boundary)]
+    west.append(extend_to_borough_boundary(west[-1], outline.boundary))
+    pieces = [piece for piece in polygonize(union_all([outline.boundary, LineString(north_south), LineString(west)]))
+              if outline.covers(piece.representative_point())]
+    if len(pieces) != 3:
+        raise ValueError("Expected three parts from Gettysburg's official street boundaries")
+    # The borough defines Ward 1 as east, Ward 2 as northwest and Ward 3 as southwest.
+    east = max(pieces, key=lambda piece: piece.representative_point().x)
+    northwest, southwest = sorted((piece for piece in pieces if piece != east),
+                                 key=lambda piece: piece.representative_point().y, reverse=True)
+    outlines = {1: east, 2: northwest, 3: southwest}
+    check_partition(outlines, units, "Adams", "Gettysburg", minimum_coverage=.999)
+    for ward, code in wards.items():
+        feature, = (item for item in features if item["properties"]["id"] == "42001" + code.zfill(6))
+        old = shape(feature["geometry"])
+        piece = outlines[ward]
+        if old.intersection(piece).area < .95 * max(old.area, piece.area):
+            raise ValueError(f"Gettysburg Ward {ward} differs from the prior precinct location")
+        feature["geometry"] = cleaned(mapping(piece))
+        feature["properties"].update(name=f"Gettysburg Ward {ward}", stateRegistrationCode=code,
+                                     localMatch=True, localSource="borough ward map and county street GIS")
+    return len(outlines)
+
+
 def build(source, report, output, registration_path=None, penn_township_path=None, greensburg_path=None, latrobe_path=None,
-          scranton_path=None, monessen_path=None):
+          scranton_path=None, monessen_path=None, gettysburg_path=None):
     directory = json.loads((output / "november-2026.json").read_text())["counties"]
     counties = sorted(directory)
     counts = precinct_counts(report)
-    if any((penn_township_path, greensburg_path, latrobe_path, scranton_path, monessen_path)) and not registration_path:
+    if any((penn_township_path, greensburg_path, latrobe_path, scranton_path, monessen_path, gettysburg_path)) and not registration_path:
         raise ValueError("Local boundary verification requires state registration records")
     if registration_path:
         units, registration = municipality_input(source, registration_path, counties)
@@ -357,6 +425,16 @@ def build(source, report, output, registration_path=None, penn_township_path=Non
                 {"name": "Lackawanna public court index, case 2004-04650", "url": "https://www.lpa-homes.org/"},
             ]
             layer["note"] = "Solid green outlines show the 48 Scranton districts verified against November 2026 registration. Solid blue outlines use July 2026 PennDOT municipal boundaries. Dashed outlines use older state GIS. The South Abington court exhibits document districts 1-1, 1-2, 3-1 and 3-2. Parts of those mapped lines differ from the state outlines, which remain dashed."
+        if county == "Adams" and gettysburg_path:
+            roads = json.loads(gettysburg_path.read_text())
+            local_count = apply_gettysburg_wards(features, roads, units, registration, directory[county]["districts"])
+            layer["localLinks"] = [
+                {"name": "Gettysburg ward definitions and official map",
+                 "url": "https://www.gettysburgpa.gov/201/Wards-and-Ward-Maps"},
+                {"name": "Adams County street centerlines",
+                 "url": "https://mapservices.pasda.psu.edu/server/rest/services/pasda/AdamsCounty/MapServer/0"},
+            ]
+            layer["note"] = "Gettysburg’s three ward outlines trace the borough’s published street boundaries using county street centerlines and the PennDOT borough outline."
         write(output / file, layer)
         coverage[county] = {"status": "reference", "mapCount": len(features), "reportingCount": target, "file": file}
         if municipal_count:
@@ -377,6 +455,7 @@ if __name__ == "__main__":
     parser.add_argument("--latrobe-wards", type=Path, help="GeoJSON for the county’s Latrobe ward layer")
     parser.add_argument("--scranton-districts", type=Path, help="GeoJSON for the City of Scranton election districts")
     parser.add_argument("--monessen-districts", type=Path, help="Precincts extracted from the official Monessen map")
+    parser.add_argument("--gettysburg-roads", type=Path, help="Dissolved Adams County street centerlines for Gettysburg")
     args = parser.parse_args()
     build(args.source, args.report.read_text(), args.output, args.registration, args.penn_township,
-          args.greensburg_wards, args.latrobe_wards, args.scranton_districts, args.monessen_districts)
+          args.greensburg_wards, args.latrobe_wards, args.scranton_districts, args.monessen_districts, args.gettysburg_roads)
