@@ -59,7 +59,7 @@ async function read(url) {
 async function start() {
   const [directory, geo, coverage] = await Promise.all([
     read('november-2026.json?v=20261201'), read('../counties.geojson'),
-    read('coverage.json?v=20261201-monessen-precincts')
+    read('coverage.json?v=20261201-westmoreland-enr')
   ]);
   const countySelect = byId('county');
   const search = byId('search');
@@ -115,7 +115,7 @@ async function start() {
     if (!state) {
       const pending = {};
       layers.set(county, pending);
-      read(layerUrl + '?v=20261201-monessen-precincts')
+      read(layerUrl + '?v=20261201-westmoreland-enr')
         .then(data => {
           pending.paths = new Map([...data.features, ...(data.partialAreas ?? [])].map(({properties, geometry}) =>
             [properties.id, pathData(rings(geometry))]));
@@ -140,9 +140,11 @@ async function start() {
     const precinctFeatures = layer?.features ?? [];
     const codeQuery = query.replaceAll(' ', '');
     const wardDivisionCode = county === 'Philadelphia' && /^\d{2}[- ]?\d{2}$/.test(search.value.trim());
-    const exactCode = wardDivisionCode || precinctFeatures.some(({properties}) => properties.id.toLowerCase() === codeQuery);
+    const matchesCode = ({id, stateRegistrationCodes = []}) =>
+      [id, ...stateRegistrationCodes].some(code => code.toLowerCase() === codeQuery);
+    const exactCode = wardDivisionCode || precinctFeatures.some(({properties}) => matchesCode(properties));
     const matchedBoundaries = new Set(precinctFeatures.filter(({properties}) => exactCode
-      ? properties.id.toLowerCase() === codeQuery : matches(properties.name + ' ' + properties.id))
+      ? matchesCode(properties) : matches(properties.name + ' ' + properties.id))
       .map(({properties}) => properties.id));
     byId('map-heading').textContent = isReference ? 'Reference precinct boundaries' : 'Precinct boundaries';
     map.classList.toggle('reference-map', isReference);
@@ -247,7 +249,8 @@ async function start() {
       const partial = index >= precinctFeatures.length;
       const {id, name, previous, municipalMatch, localMatch} = properties;
       const qualifier = partial ? ' (confirmed portion)' : municipalMatch ? ' (municipal match)' : properties.localSource || localMatch ? ' (' + (properties.localSource ?? 'township map') + ')' : isReference ? ' (reference)' : '';
-      const label = name + ' · ' + id + qualifier;
+      const codes = properties.stateRegistrationCodes?.join(' / ') ?? id;
+      const label = name + ' · ' + codes + qualifier;
       const path = svg('path', {
         class: 'precinct-outline' + (partial ? ' partial-area' : municipalMatch ? ' municipal-match' : localMatch ? ' local-match' : '')
           + ((partial ? matches(name) : matchedBoundaries.has(id)) ? '' : ' dimmed'),
