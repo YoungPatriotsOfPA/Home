@@ -15,6 +15,34 @@ from shapely.geometry import mapping, shape
 
 STATE_REPORT = "https://www.pa.gov/content/dam/copapwp-pagov/en/vote/elections/pados_enrsupplementalboard_2026general.pdf"
 SOURCES = {
+    "Bedford": (
+        40, "name",
+        "https://services2.arcgis.com/tXFMtuwRfEDEFdnG/arcgis/rest/services/Voting_Precinct/FeatureServer/0",
+    ),
+    "Clarion": (
+        40, "DESIGNATIO",
+        "https://services1.arcgis.com/vPnMbqTxbhNgGUqs/arcgis/rest/services/Map_WFL1/FeatureServer/11",
+    ),
+    "Franklin": (
+        73, "PRECINCTID",
+        "https://fcgis.franklincountypa.gov/fcgishosting/rest/services/FranklinGIS/ReferenceLayers/MapServer/6",
+    ),
+    "Huntingdon": (
+        58, "NAME1_",
+        "https://services3.arcgis.com/liWtJPxLI3mlx8pH/arcgis/rest/services/VotingBoundaries/FeatureServer/0",
+    ),
+    "Lawrence": (
+        74, "PRECINCTID",
+        "https://services6.arcgis.com/SPg6lw9jlYmTOiLi/arcgis/rest/services/ElectoralDistricts/FeatureServer/1",
+    ),
+    "Potter": (
+        32, "Label",
+        "https://services3.arcgis.com/vqFmmrJngO1NzsuX/arcgis/rest/services/Voter_WFL/FeatureServer/1",
+    ),
+    "Tioga": (
+        41, "NAME",
+        "https://tiogagis.tiogacountypa.us/arcgis2017/rest/services/18_Voting_Districts_HST/MapServer/0",
+    ),
     "Carbon": (
         51, "DISTRICT",
         "https://gis.carboncounty.com/arcgis/rest/services/Temporary_Precinct_Location_Map_Publishing_Map_Apr072021/MapServer/1",
@@ -192,6 +220,15 @@ def normalized_label(county, value):
             label = "STARRUCCA BORO"
     if county == "Wyoming":
         label = label.replace(" DIST ", " #").replace(" TOWNSHIP DISTRICT", " TOWNSHIP")
+    if county == "Potter":
+        label = re.sub(r"\b(TOWNSHIP|BOROUGH|WARD)\b", lambda m: {"TOWNSHIP": "TWP", "BOROUGH": "BORO", "WARD": ""}[m[1]], label)
+        label = re.sub(r"^COUDERSPORT(?=,)", "COUDERSPORT BORO", label)
+    if county == "Tioga":
+        label = re.sub(r"\b(BORO|VTD)\b", "", label)
+        label = re.sub(r"\bWD\b", "WARD", label)
+        label = re.sub(r"\b0+(?=\d)", "", label)
+        if re.fullmatch(r" *WESTFIELD TWP +1 *", label):
+            label = "WESTFIELD TWP"
     if county == "Pike":
         label = label.replace("BOROUGH", "BORO").replace("TOWNSHIP", "TWP")
         if not label.startswith(("MILFORD", "MATAMORAS")):
@@ -200,6 +237,13 @@ def normalized_label(county, value):
 
 
 LAYER_NOTES = {
+    "Bedford": "All 40 county election map polygons match the November polling list using the codes in their displayed names.",
+    "Clarion": "The county GIS matches the November precinct codes. Monroe Township and the Oak Hall school-district entry share one reporting precinct and are drawn as one outline.",
+    "Franklin": "The county’s published local election boundaries match all 73 November 2026 polling codes.",
+    "Huntingdon": "All 58 county GIS precincts match the November 2026 polling codes.",
+    "Lawrence": "The county GIS matches all 74 November 2026 polling codes. Separate GIS pieces of Taylor District 1 and Shenango District 3 are combined by precinct.",
+    "Potter": "The county election map matches all 32 November precincts. The two older Sharon Township areas form one reporting precinct.",
+    "Tioga": "All 41 precinct names in the county GIS match November 2026 polling records.",
     "Carbon": "All 51 precinct codes in the county GIS match the November 2026 polling records.",
     "Lebanon": "All 60 precinct codes in the county election information map match the November 2026 polling records.",
     "Mercer": "All 90 precinct codes in the county GIS match the November 2026 polling records, including the Wheatland precinct in Hermitage.",
@@ -238,6 +282,19 @@ def schuylkill_key(municipality, district):
 
 def county_code(county, row, code_field):
     code = row[code_field]
+    if county == "Bedford":
+        return code.split(maxsplit=1)[0]
+    if county == "Clarion":
+        return str(code).replace(".", "").removesuffix("-2")
+    if county == "Franklin":
+        return f"{int(code):03d}"
+    if county == "Huntingdon":
+        return str(code).zfill(2)
+    if county == "Potter":
+        if row["MUNICIPAL1"] == "SHARON":
+            return "SHARON TWP"
+        ward = row["WARD"].strip()
+        return f"{code} {ward}" if ward else code
     if county == "Carbon":
         municipality, separator, district = str(code).partition("-")
         return municipality.zfill(2) + (f"-{int(district)}" if separator else "")
@@ -307,6 +364,9 @@ def build(county, source, polling_sites):
             if code not in precincts or code[:-1] not in precincts:
                 raise ValueError(f"Missing expected school-district split {code}")
             del precincts[code]
+    if county == "Clarion":
+        if precincts.pop("1901-2") != "OAK HALL" or precincts["1901"] != "MONROE TWP.":
+            raise ValueError("Expected Monroe Township’s Oak Hall school-district portion")
     if county == "Centre":
         if not precincts.pop("44-2").startswith("44-2 College"):
             raise ValueError("Expected the additional College West polling code")
@@ -340,7 +400,7 @@ def build(county, source, polling_sites):
     excluded = []
     for feature in source:
         code = county_code(county, feature["properties"], code_field)
-        if county in {"Blair", "Butler", "Clinton", "Crawford", "Forest", "Pike", "Snyder", "Union", "Wayne", "Wyoming"}:
+        if county in {"Blair", "Butler", "Clinton", "Crawford", "Forest", "Pike", "Potter", "Snyder", "Tioga", "Union", "Wayne", "Wyoming"}:
             code = label_codes.get(normalized_label(county, code), code)
         if county == "Schuylkill":
             municipality, district = schuylkill_key(code, feature["properties"]["name1_"])
