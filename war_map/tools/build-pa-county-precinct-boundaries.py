@@ -15,6 +15,18 @@ from shapely.geometry import mapping, shape
 
 STATE_REPORT = "https://www.pa.gov/content/dam/copapwp-pagov/en/vote/elections/pados_enrsupplementalboard_2026general.pdf"
 SOURCES = {
+    "Carbon": (
+        51, "DISTRICT",
+        "https://gis.carboncounty.com/arcgis/rest/services/Temporary_Precinct_Location_Map_Publishing_Map_Apr072021/MapServer/1",
+    ),
+    "Lebanon": (
+        60, "DIST",
+        "https://utility.arcgis.com/usrsvcs/servers/9ce45f507ff64c5a9e1ea666940b4cc3/rest/services/Voting_Data/Districts_PollingPlaces22_SVC/MapServer/1",
+    ),
+    "Mercer": (
+        90, "PollingPlaceUID",
+        "https://gis.mercercountypa.gov/mercserver/rest/services/ElectionGeography/FeatureServer/1",
+    ),
     "Allegheny": (
         1327, "MWD_PAD_1",
         "https://services1.arcgis.com/vdNDkVykv9vEWFX4/arcgis/rest/services/Allegheny_County_Election_Districts/FeatureServer/0",
@@ -188,6 +200,9 @@ def normalized_label(county, value):
 
 
 LAYER_NOTES = {
+    "Carbon": "All 51 precinct codes in the county GIS match the November 2026 polling records.",
+    "Lebanon": "All 60 precinct codes in the county election information map match the November 2026 polling records.",
+    "Mercer": "All 90 precinct codes in the county GIS match the November 2026 polling records, including the Wheatland precinct in Hermitage.",
     "Blair": "Tunnelhill’s Blair County portion shares the Allegheny Township District 4 reporting precinct. County GIS labels and statewide geography resolve conflicting GIS IDs in Altoona Ward 5 and Greenfield.",
     "Butler": "The county’s public election GIS matches all 95 November 2026 precincts by name.",
     "Centre": "The map shows November 2026 precincts. College West has one outline for two polling codes. The county began a separate change process for Ferguson Township in October.",
@@ -223,6 +238,11 @@ def schuylkill_key(municipality, district):
 
 def county_code(county, row, code_field):
     code = row[code_field]
+    if county == "Carbon":
+        municipality, separator, district = str(code).partition("-")
+        return municipality.zfill(2) + (f"-{int(district)}" if separator else "")
+    if county in {"Lebanon", "Mercer"}:
+        return str(code).replace("-", "")
     if county == "Blair" and row["PRECINCTID"] == "25_01":
         return "ALLEGHENY - 4"
     if county == "Montgomery":
@@ -278,6 +298,7 @@ def build(county, source, polling_sites):
     precincts = {}
     for *_, codes in polling_sites:
         for code, name in codes:
+            code = code.strip()
             if code in precincts and precincts[code] != name:
                 raise ValueError(f"Conflicting labels for {county} precinct {code}")
             precincts[code] = name
