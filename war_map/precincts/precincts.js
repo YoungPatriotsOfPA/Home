@@ -59,7 +59,7 @@ async function read(url) {
 async function start() {
   const [directory, geo, coverage] = await Promise.all([
     read('november-2026.json?v=20261201'), read('../counties.geojson'),
-    read('coverage.json?v=20261201-westmoreland-enr')
+    read('coverage.json?v=20261201-county-results-maps')
   ]);
   const countySelect = byId('county');
   const search = byId('search');
@@ -115,7 +115,7 @@ async function start() {
     if (!state) {
       const pending = {};
       layers.set(county, pending);
-      read(layerUrl + '?v=20261201-westmoreland-enr')
+      read(layerUrl + '?v=20261201-county-results-maps')
         .then(data => {
           pending.paths = new Map([...data.features, ...(data.partialAreas ?? [])].map(({properties, geometry}) =>
             [properties.id, pathData(rings(geometry))]));
