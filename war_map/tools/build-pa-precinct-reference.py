@@ -22,6 +22,8 @@ MUNICIPAL_LAYER = "https://mapservices.pasda.psu.edu/server/rest/services/pasda/
 REGISTRATION_SOURCE = "https://www.pa.gov/content/dam/copapwp-pagov/en/dos/resources/voting-and-elections/voting-and-election-statistics/vrstat2026_g-9098-_20261110.txt"
 WHOLE_MUNICIPAL_COUNTIES = {"Lackawanna", "Luzerne", "Westmoreland"}
 GREENSBURG_GIS = "https://services.arcgis.com/ovPvGwAAJ4YassIM/ArcGIS/rest/services/Greensburg_Wards/FeatureServer/0"
+LATROBE_GIS = "https://services.arcgis.com/ovPvGwAAJ4YassIM/ArcGIS/rest/services/Latrobe_Wards/FeatureServer/0"
+SCRANTON_GIS = "https://services7.arcgis.com/c8axx5qqzVWAC8iN/arcgis/rest/services/Scranton_City_Voting_District/FeatureServer/0"
 MUNICIPAL_CLASS = {"BORO": "6", "CITY": "2", "TOWN": "5", "1TWP": "4", "2TWP": "4"}
 
 
@@ -164,26 +166,33 @@ def apply_penn_township(features, local, units, registration):
     return len(local_features)
 
 
-def apply_greensburg_wards(features, ward_data, units, registration):
-    rows_by_ward = defaultdict(list)
-    for row in registration[("WESTMORELAND", "2", "GREENSBURG")]:
-        if row[27] != "W":
-            raise ValueError("Expected ward subdivisions for Greensburg")
-        rows_by_ward[int(row[28])].append(row)
-
-    ward_names = ["First", "Second", "Third", "Fourth", "Fifth", "Sixth", "Seventh", "Eighth"]
-    outlines = {ward_names.index(item["properties"]["Ward"].split()[0]) + 1: shape(cleaned(item["geometry"]))
-                for item in ward_data["features"]}
-    if set(outlines) != set(rows_by_ward) or len(outlines) != len(ward_data["features"]):
-        raise ValueError("Greensburg wards differ between county GIS and the November file")
-    city, = (item for item in units["WESTMORELAND"] if item["properties"]["MUNICIPAL1"] == "GREENSBURG"
-             and item["properties"]["CLASS_OF_M"] == "CITY")
+def check_partition(outlines, units, county, municipality):
+    city, = (item for item in units[county.upper()] if item["properties"]["MUNICIPAL1"] == municipality.upper())
     city_outline = shape(cleaned(city["geometry"]))
     union = union_all(list(outlines.values()))
     if union.intersection(city_outline).area < .99 * max(union.area, city_outline.area):
-        raise ValueError("Greensburg ward outlines do not align with the city boundary")
+        raise ValueError(f"{municipality} precinct outlines do not align with the city boundary")
     if sum(part.area for part in outlines.values()) - union.area > .0001 * union.area:
-        raise ValueError("Greensburg ward outlines overlap")
+        raise ValueError(f"{municipality} precinct outlines overlap")
+
+
+def apply_city_wards(features, ward_data, units, registration, city):
+    rows_by_ward = defaultdict(list)
+    for row in registration[("WESTMORELAND", "2", city.upper())]:
+        if row[27] != "W":
+            raise ValueError(f"Expected ward subdivisions for {city}")
+        rows_by_ward[int(row[28])].append(row)
+
+    ward_names = ["First", "Second", "Third", "Fourth", "Fifth", "Sixth", "Seventh", "Eighth"]
+    pieces = defaultdict(list)
+    for item in ward_data["features"]:
+        props = item["properties"]
+        ward = props.get("WardNUMBER") or ward_names.index(props["Ward"].split()[0]) + 1
+        pieces[ward].append(shape(cleaned(item["geometry"])))
+    outlines = {ward: union_all(parts) for ward, parts in pieces.items()}
+    if set(outlines) != set(rows_by_ward):
+        raise ValueError(f"{city} wards differ between county GIS and the November file")
+    check_partition(outlines, units, "Westmoreland", city)
 
     count = 0
     for ward, rows in sorted(rows_by_ward.items()):
@@ -195,22 +204,53 @@ def apply_greensburg_wards(features, ward_data, units, registration):
         code = row[3]
         feature, = (item for item in features
                     if item["properties"]["id"] == "42129" + code.zfill(6)
-                    and item["properties"]["name"].startswith(f"GREENSBURG WARD {ward:02d}"))
+                    and item["properties"]["name"].startswith(f"{city.upper()} WARD {ward:02d}"))
         old = shape(feature["geometry"])
         if old.intersection(outlines[ward]).area < .5 * max(old.area, outlines[ward].area):
-            raise ValueError(f"Greensburg Ward {ward} does not match the prior precinct's location")
+            raise ValueError(f"{city} Ward {ward} differs from the prior precinct's location")
         feature["geometry"] = mapping(outlines[ward])
-        feature["properties"].update(name=f"Greensburg Ward {ward}" + (" Precinct 1" if row[29] else ""),
+        feature["properties"].update(name=f"{city} Ward {ward}" + (" Precinct 1" if row[29] else ""),
                                      stateRegistrationCode=code, localMatch=True, localSource="county ward GIS")
         count += 1
     return count
 
 
-def build(source, report, output, registration_path=None, penn_township_path=None, greensburg_path=None):
+def apply_scranton_districts(features, district_data, units, registration):
+    rows = registration[("LACKAWANNA", "2", "SCRANTON")]
+    if any(row[27] != "W" or row[29] != "D" or row[31] != "0" for row in rows):
+        raise ValueError("Expected only Scranton ward and district subdivisions")
+    codes = {(int(row[28]), int(row[30])): row[3] for row in rows}
+    outlines = {tuple(map(int, item["properties"]["Voting_D_1"].split("-"))): shape(cleaned(item["geometry"]))
+                for item in district_data["features"] if item["properties"]["Muni"] == "Scranton City"}
+    if len(codes) != 48 or len(outlines) != len(district_data["features"]) or set(outlines) != set(codes):
+        raise ValueError("Scranton city GIS does not match all 48 November district names")
+    check_partition(outlines, units, "Lackawanna", "Scranton")
+
+    mapped = set()
+    for item in features:
+        props = item["properties"]
+        match = re.fullmatch(r"Scranton Ward (\d+)(?: District (\d+))?", props["name"], re.I)
+        if match is None:
+            continue
+        key = int(match[1]), int(match[2] or 1)
+        outline = outlines[key]
+        older = shape(item["geometry"])
+        if key in mapped or outline.intersection(older).area < .85 * max(outline.area, older.area):
+            raise ValueError(f"Scranton {key} differs from its prior district location")
+        mapped.add(key)
+        item["geometry"] = mapping(outline)
+        props.update(stateRegistrationCode=codes[key], localMatch=True, localSource="city election GIS")
+    if mapped != set(codes):
+        raise ValueError("Every current Scranton precinct must replace one prior precinct")
+    return len(mapped)
+
+
+def build(source, report, output, registration_path=None, penn_township_path=None, greensburg_path=None, latrobe_path=None,
+          scranton_path=None):
     directory = json.loads((output / "november-2026.json").read_text())["counties"]
     counties = sorted(directory)
     counts = precinct_counts(report)
-    if (penn_township_path or greensburg_path) and not registration_path:
+    if any((penn_township_path, greensburg_path, latrobe_path, scranton_path)) and not registration_path:
         raise ValueError("Local boundary verification requires state registration records")
     if registration_path:
         units, registration = municipality_input(source, registration_path, counties)
@@ -271,13 +311,21 @@ def build(source, report, output, registration_path=None, penn_township_path=Non
             local_count = apply_penn_township(features, local, units, registration)
             layer["localSource"] = local["source"]
             layer["note"] = "Solid green outlines follow the official Penn Township ward map. All 11 precincts match the November 2026 registration file. Dashed shapes are older state reference boundaries. Solid blue outlines use July 2026 PennDOT municipal boundaries where the November records show a single precinct for the municipality."
-        if county == "Westmoreland" and greensburg_path:
-            greensburg = json.loads(greensburg_path.read_text())
-            ward_count = apply_greensburg_wards(features, greensburg, units, registration)
-            local_count += ward_count
-            layer["wardSource"] = GREENSBURG_GIS
-            township_note = "Penn Township’s 11 precincts and " if penn_township_path else ""
-            layer["note"] = f"Solid green outlines follow official maps for {township_note}{ward_count} Greensburg wards with one precinct each. Dashed shapes are older state reference boundaries. Solid blue outlines use July 2026 PennDOT boundaries for whole-municipality precincts."
+        if county == "Westmoreland":
+            city_sources = []
+            for city, path, url in (("Greensburg", greensburg_path, GREENSBURG_GIS),
+                                    ("Latrobe", latrobe_path, LATROBE_GIS)):
+                if path:
+                    count = apply_city_wards(features, json.loads(path.read_text()), units, registration, city)
+                    local_count += count
+                    city_sources.append({"name": f"{city} ward GIS", "url": url})
+            if city_sources:
+                layer["localLinks"] = city_sources
+                layer["note"] = "Solid green outlines match November precinct records to county ward GIS or the official Penn Township map. Solid blue outlines use July 2026 PennDOT boundaries for whole-municipality precincts. Dashed outlines use older state GIS."
+        if county == "Lackawanna" and scranton_path:
+            local_count = apply_scranton_districts(features, json.loads(scranton_path.read_text()), units, registration)
+            layer["localLinks"] = [{"name": "Scranton election district GIS", "url": SCRANTON_GIS}]
+            layer["note"] = "Solid green outlines use City of Scranton election GIS. All 48 districts match the November 2026 registration file by name. Solid blue outlines use July 2026 PennDOT municipal boundaries. Dashed outlines use older state GIS."
         write(output / file, layer)
         coverage[county] = {"status": "reference", "mapCount": len(features), "reportingCount": target, "file": file}
         if municipal_count:
@@ -295,5 +343,8 @@ if __name__ == "__main__":
     parser.add_argument("--registration", type=Path, help="November SURE precinct CSV, with PennDOT muni-*.json in the source directory")
     parser.add_argument("--penn-township", type=Path, help="Precincts extracted from the official Penn Township ward map")
     parser.add_argument("--greensburg-wards", type=Path, help="GeoJSON for the county’s Greensburg ward layer")
+    parser.add_argument("--latrobe-wards", type=Path, help="GeoJSON for the county’s Latrobe ward layer")
+    parser.add_argument("--scranton-districts", type=Path, help="GeoJSON for the City of Scranton election districts")
     args = parser.parse_args()
-    build(args.source, args.report.read_text(), args.output, args.registration, args.penn_township, args.greensburg_wards)
+    build(args.source, args.report.read_text(), args.output, args.registration, args.penn_township,
+          args.greensburg_wards, args.latrobe_wards, args.scranton_districts)

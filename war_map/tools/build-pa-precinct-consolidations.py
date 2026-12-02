@@ -5,11 +5,21 @@ import re
 from pathlib import Path
 
 from shapely import make_valid, set_precision, union_all
-from shapely.geometry import mapping, shape
+from shapely.geometry import LineString, mapping, shape
+from shapely.ops import split
 
 FAYETTE = "https://www.fayettecountypa.org/230/Election-Bureau"
 WASHINGTON = "https://www.washingtoncopa.gov/elections"
 WASHINGTON_DOCKET = "https://efile.ctrack.washingtoncourts.us/portal/court/3d764b2a-2faa-4613-aac6-7da3b06325f4/case/6c778257-0b4a-4c3c-ad9a-cdd7c6208756"
+DONORA_MAP = "https://web.archive.org/web/20260430040210id_/https://donoraboro.org/wp-content/uploads/2026/04/NewPrecincts.jpg"
+# Trace of the dividing line in the borough’s exhibit, aligned to ten shared
+# vertices in the county GIS. Both ends extend beyond former Precinct 4.
+DONORA_SPLIT = [
+    (-79.8731101, 40.1802091), (-79.8724899, 40.1799646),
+    (-79.8689653, 40.1787482), (-79.8670709, 40.1784132),
+    (-79.8657352, 40.1778894), (-79.8630034, 40.1778558),
+    (-79.8621069, 40.1763849), (-79.8610897, 40.1755308),
+]
 FAYETTE_GROUPS = {
     "Brownsville Borough Precinct 1": ["BROWNSVILLE WARD 01", "BROWNSVILLE WARD 03"],
     "Connellsville City Precinct 2": ["CONNELLSVILLE WARD 02", "CONNELLSVILLE WARD 03"],
@@ -89,19 +99,27 @@ def build_washington(source):
     rows = {(item["properties"]["munic"], item["properties"]["district_n"]): item for item in source["features"]}
     if len(rows) != 180:
         raise ValueError("Expected 180 former Washington precincts")
-    split_area = dissolve([rows.pop(("Donora Borough", "4"))])
-    confirmed_parts = [
-        feature(f"Donora {number}", [rows.pop(("Donora Borough", old)) for old in former])
-        for number, former in ((1, ("1", "2")), (2, ("5", "7")))
-    ]
+    former_fourth = shape(dissolve([rows.pop(("Donora Borough", "4"))]))
+    halves = sorted(split(former_fourth, LineString(DONORA_SPLIT)).geoms, key=lambda part: part.centroid.y)
+    if len(halves) != 2 or union_all(halves).symmetric_difference(former_fourth).area > 1e-10:
+        raise ValueError("Expected the mapped line to partition former Donora Precinct 4")
+    donora = []
+    for number, former, portion in ((1, ("1", "2"), halves[0]), (2, ("5", "7"), halves[1])):
+        parts = [rows.pop(("Donora Borough", old)) for old in former]
+        linked = shape(dissolve(parts)).boundary.intersection(portion.boundary).length
+        if linked < .001:
+            raise ValueError(f"Expected former Precinct 4 portion to adjoin Donora {number}")
+        district = feature(f"Donora {number}", [*parts, {"geometry": mapping(portion)}])
+        district["properties"]["localSource"] = "boundary traced from the borough’s map"
+        donora.append(district)
     result = [feature(name, [rows.pop((muni, number)) for number in prior])
               for name, (muni, prior) in WASHINGTON_GROUPS.items()]
     for (muni, number), item in rows.items():
         result.append(feature(f"{muni} Precinct {number}", [item]))
-    return result, split_area, confirmed_parts
+    return result + donora
 
 
-def write(path, features, excluded, sources, expected, status, note, partial_areas=()):
+def write(path, features, excluded, sources, expected, status, note):
     if len(features) != expected or len({f["properties"]["id"] for f in features}) != expected:
         raise ValueError(f"Unexpected shape count for {path.stem}: {len(features)}")
     data = {
@@ -113,8 +131,6 @@ def write(path, features, excluded, sources, expected, status, note, partial_are
         "features": sorted(features, key=lambda f: f["properties"]["name"]),
         "unlabeledSourceArea": excluded,
     }
-    if partial_areas:
-        data["partialAreas"] = partial_areas
     path.write_text(json.dumps(data, separators=(",", ":")) + "\n")
 
 
@@ -131,8 +147,7 @@ if __name__ == "__main__":
           "The 2026 county consolidation and renumbering list was applied to the former precinct polygons. The hatched Seven Springs area has no Fayette precinct code in the November polling list.")
 
     washington = json.loads(args.washington_source.read_text())
-    features, excluded, partial_areas = build_washington(washington)
-    write(args.precinct_dir / "washington-boundaries.geojson", features, excluded,
-          [washington["url"], WASHINGTON, WASHINGTON_DOCKET], 154, "partial",
-          "The county’s published 2026 mergers were applied to its former GIS precincts. Donora 1 includes former precincts 1 and 2. Donora 2 includes former precincts 5 and 7. The gray hatched area is former Donora Precinct 4, which the county divided between the two. The public docket lists the March 30, 2026 order and exhibits under CV-2026-01744. The online docket lists the full filing as unavailable to anonymous viewers, so the dividing line remains unverified.",
-          partial_areas)
+    features = build_washington(washington)
+    write(args.precinct_dir / "washington-boundaries.geojson", features, None,
+          [washington["url"], WASHINGTON, WASHINGTON_DOCKET, DONORA_MAP], 156, "verified",
+          "The county’s published 2026 mergers were applied to its former GIS precincts. Donora 1 and 2 include the two portions of former Precinct 4 shown in the borough’s published map. The dividing line is digitized from that map and is approximate at street or parcel scale. The public docket lists the March 30 order and exhibits under CV-2026-01744.")

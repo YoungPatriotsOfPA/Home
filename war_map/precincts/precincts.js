@@ -59,7 +59,7 @@ async function read(url) {
 async function start() {
   const [directory, geo, coverage] = await Promise.all([
     read('november-2026.json?v=20261201'), read('../counties.geojson'),
-    read('coverage.json?v=20261201-ward-boundaries-donora-docket')
+    read('coverage.json?v=20261201-scranton-latrobe-donora')
   ]);
   const countySelect = byId('county');
   const search = byId('search');
@@ -115,7 +115,7 @@ async function start() {
     if (!state) {
       const pending = {};
       layers.set(county, pending);
-      read(layerUrl + '?v=20261201-ward-boundaries-donora-docket')
+      read(layerUrl + '?v=20261201-scranton-latrobe-donora')
         .then(data => {
           pending.paths = new Map([...data.features, ...(data.partialAreas ?? [])].map(({properties, geometry}) =>
             [properties.id, pathData(rings(geometry))]));
@@ -163,14 +163,21 @@ async function start() {
     byId('boundary-links').hidden = !layer;
     byId('municipal-source').hidden = !layer || !municipalCount;
     byId('township-boundary-source').hidden = !layer?.localSource;
-    byId('ward-boundary-source').hidden = !layer?.wardSource;
-    const docket = county === 'Washington' && layer?.sources[2];
+    byId('local-boundary-links').replaceChildren(...(layer?.localLinks ?? []).flatMap(({name, url}) => {
+      const link = element('a', name);
+      link.href = url;
+      return [document.createTextNode(' · '), link];
+    }));
+    const washingtonSources = county === 'Washington' ? layer?.sources : [];
+    const docket = washingtonSources?.[2];
+    const donoraMap = washingtonSources?.[3];
+    byId('donora-map-source').hidden = !donoraMap;
     byId('precinct-court-source').hidden = !docket;
     for (const [id, url] of [
       ['boundary-gis', layer?.sources[0]], ['boundary-verification', layer?.sources[1]],
       ['municipal-gis', municipalCount && layer?.sources[2]],
       ['municipal-registration', municipalCount && layer?.sources[3]], ['township-boundary-gis', layer?.localSource],
-      ['ward-boundary-gis', layer?.wardSource], ['precinct-court-docket', docket],
+      ['precinct-court-docket', docket], ['donora-borough-map', donoraMap],
       ['boundary-download', layer && layerUrl]
     ]) {
       const link = byId(id);
@@ -239,7 +246,7 @@ async function start() {
     const precinctShapes = [...orderedFeatures, ...partialAreas].map(({properties}, index) => {
       const partial = index >= precinctFeatures.length;
       const {id, name, previous, municipalMatch, localMatch} = properties;
-      const qualifier = partial ? ' (confirmed portion)' : municipalMatch ? ' (municipal match)' : localMatch ? ' (' + (properties.localSource ?? 'township map') + ')' : isReference ? ' (reference)' : '';
+      const qualifier = partial ? ' (confirmed portion)' : municipalMatch ? ' (municipal match)' : properties.localSource || localMatch ? ' (' + (properties.localSource ?? 'township map') + ')' : isReference ? ' (reference)' : '';
       const label = name + ' · ' + id + qualifier;
       const path = svg('path', {
         class: 'precinct-outline' + (partial ? ' partial-area' : municipalMatch ? ' municipal-match' : localMatch ? ' local-match' : '')
