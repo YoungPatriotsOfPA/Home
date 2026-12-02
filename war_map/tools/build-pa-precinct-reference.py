@@ -20,7 +20,7 @@ STATE_REPORT = "https://www.pa.gov/content/dam/copapwp-pagov/en/vote/elections/p
 CHECKED = "2026-12-01"
 MUNICIPAL_LAYER = "https://mapservices.pasda.psu.edu/server/rest/services/pasda/PennDOT/MapServer/10"
 REGISTRATION_SOURCE = "https://www.pa.gov/content/dam/copapwp-pagov/en/dos/resources/voting-and-elections/voting-and-election-statistics/vrstat2026_g-9098-_20261110.txt"
-WHOLE_MUNICIPAL_COUNTIES = {"Lackawanna", "Luzerne", "Westmoreland"}
+COUNTIES_WITH_MUNICIPAL_NAMES = {"Lackawanna", "Luzerne", "Westmoreland"}
 GREENSBURG_GIS = "https://services.arcgis.com/ovPvGwAAJ4YassIM/ArcGIS/rest/services/Greensburg_Wards/FeatureServer/0"
 LATROBE_GIS = "https://services.arcgis.com/ovPvGwAAJ4YassIM/ArcGIS/rest/services/Latrobe_Wards/FeatureServer/0"
 SCRANTON_GIS = "https://services7.arcgis.com/c8axx5qqzVWAC8iN/arcgis/rest/services/Scranton_City_Voting_District/FeatureServer/0"
@@ -104,7 +104,7 @@ def match_municipalities(county, features, units, registration, districts):
             if old_name == muni_key and label.endswith(" Voting District") and agreement >= .995:
                 candidates.append(index)
                 continue
-            if county not in WHOLE_MUNICIPAL_COUNTIES or current_labels.get(code) != muni_key:
+            if current_labels.get(code) != muni_key:
                 continue
             # The two November records establish the undivided precinct. The older
             # outline is used only to identify which display feature to replace.
@@ -119,7 +119,7 @@ def match_municipalities(county, features, units, registration, districts):
         properties = features[index]["properties"]
         properties["municipalMatch"] = True
         properties["stateRegistrationCode"] = code
-        if county in WHOLE_MUNICIPAL_COUNTIES:
+        if county in COUNTIES_WITH_MUNICIPAL_NAMES:
             kind = {"2": "City", "4": "Township", "5": "Town", "6": "Borough"}[rows[0][25]]
             properties["name"] = f"{municipality.title()} {kind}"
     return len(used)
