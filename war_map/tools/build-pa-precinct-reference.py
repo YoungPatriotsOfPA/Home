@@ -351,8 +351,12 @@ def build(source, report, output, registration_path=None, penn_township_path=Non
                 layer["note"] = "Solid green outlines match November precinct records to county ward GIS and published local boundary maps for Penn Township and Monessen. Solid blue outlines use July 2026 PennDOT boundaries for whole-municipality precincts. Dashed outlines use older state GIS."
         if county == "Lackawanna" and scranton_path:
             local_count = apply_scranton_districts(features, json.loads(scranton_path.read_text()), units, registration)
-            layer["localLinks"] = [{"name": "Scranton election district GIS", "url": SCRANTON_GIS}]
-            layer["note"] = "Solid green outlines use City of Scranton election GIS. All 48 districts match the November 2026 registration file by name. Solid blue outlines use July 2026 PennDOT municipal boundaries. Dashed outlines use older state GIS."
+            layer["localLinks"] = [
+                {"name": "Scranton election district GIS", "url": SCRANTON_GIS},
+                {"name": "South Abington court maps and order (PDF)", "url": "lackawanna-south-abington-court-excerpts.pdf"},
+                {"name": "Lackawanna public court index, case 2004-04650", "url": "https://www.lpa-homes.org/"},
+            ]
+            layer["note"] = "Solid green outlines show the 48 Scranton districts verified against November 2026 registration. Solid blue outlines use July 2026 PennDOT municipal boundaries. Dashed outlines use older state GIS. The South Abington court exhibits document districts 1-1, 1-2, 3-1 and 3-2. Parts of those mapped lines differ from the state outlines, which remain dashed."
         write(output / file, layer)
         coverage[county] = {"status": "reference", "mapCount": len(features), "reportingCount": target, "file": file}
         if municipal_count:
